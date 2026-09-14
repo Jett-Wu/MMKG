@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "乒乓球火箭",
+    "keyword": "乒乓球火箭",
+    "qid": "Q118439640"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "八一",
+    "article_title": "八一",
+    "page_id": 377281,
+    "revision_id": 87703374,
+    "revision_time": "2025-06-11T23:10:19Z",
+    "revision_sha1": "b55f42afa1a83372cb5cd43c00f3994d2ff62361",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87703374&variant=zh-cn",
+    "collected_at": "2026-08-21T02:37:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">八一</span></span>",
+    "html": "<p><b>八一</b>可以指： </p> <ul><li>整数<a>81</a></li> <li><a>中国人民解放军建军纪念日</a></li> <li><a>中国人民解放军文化艺术中心电影电视制作部</a>，原八一电影制片厂</li> <li><a title=\"八一飞行表演队\">中国人民解放军空军八一飞行表演队</a></li> <li><a>中央军委训练管理部军事体育训练中心</a>，原八一体工大队</li> <li>中国人民解放军八一体工大队下属<a>八一南昌火箭篮球俱乐部</a></li> <li>中国人民解放军八一体工大队下属<a>八一足球俱乐部</a>，已解散</li> <li><a>中国乒乓球超级联赛</a>中的<a title=\"八一工商（页面不存在）\">八一工商</a>队</li> <li><a>八一镇</a></li> <li><a>八一勋章</a>，中国人民解放军1955年和2017年两度设立的勋章</li> <li><a>八一大楼</a></li> <li><a>八一广场</a></li> <li><a>八一街道</a></li></ul>",
+    "navboxes": []
+  }
+}

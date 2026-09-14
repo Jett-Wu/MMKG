@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "阵地战",
+    "keyword": "阵地战",
+    "qid": "Q743488"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "阵地战",
+    "article_title": "阵地战",
+    "page_id": 568859,
+    "revision_id": 89848286,
+    "revision_time": "2025-11-07T10:15:27Z",
+    "revision_sha1": "2b192cc60a739c95a28a0ce48f0bc5f44d8454b6",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89848286&variant=zh-cn",
+    "collected_at": "2026-08-20T15:59:05+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">阵地战</span></span>",
+    "html": "<p><b>阵地战</b>意指双方阵营调集合大量<a>兵力</a>在一地进行大规模的<a>战斗</a>行为，其中也包括友军在战斗中驰援加入。 </p> <figure><figcaption>1805年的<a>奥斯特利茨之战</a></figcaption></figure> <p>阵地战的目的有： </p> <ol><li>守方阻绝攻方到某一地的<a>防御</a></li> <li>攻方意图以武力夺占某一地的攻守</li> <li>以消灭或消耗一战斗集团的有生<a title=\"战力（页面不存在）\">战力</a></li> <li>企图一次重创对方</li></ol> <p>阵地战或定位战之中，双方可以选择位置和时间。战斗开始前或开始后不久，任何一方都可以选择退却。 </p><p>阵地战并非因偶然发生，所以异于如遭遇战，亦异于其中一方被迫在地点、时间上无可选择底下爆发的战斗，例如攻城守城、奇袭。1805年，第三次反法同盟的决定性会战<a>奥斯特利茨之战</a>，拿破仑先放弃了战略重地“普拉茨高地”，诱使敌军如同他的计谋般行动。 </p><p>会战又可以是因为遭遇战而起。如果双方散兵相遇而交战时，两边将军都不退却，反而加强战斗阵势，散兵遭遇战就会演变成大会战。1863年<a>美国内战</a>时期的<a>盖茨堡之役</a>便是一例。 </p><p>会战的引申义可指：国家、地区或企业为了迅速解决某项生产或技术问题，调动各方面力量，突击完成任务。如著名的“<a>大庆石油会战</a>”、各企事业单位与地方常见的某某事项的“百日会战”。 </p><p><br> </p>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Ranger School",
+    "keyword": "Ranger School",
+    "qid": "Q3418943"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "遊騎兵學校",
+    "article_title": "遊騎兵學校",
+    "page_id": 1525865,
+    "revision_id": 90473626,
+    "revision_time": "2025-12-04T08:14:31Z",
+    "revision_sha1": "aa4f42b5e271152630efc5190099427ade5244f2",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90473626&variant=zh-cn",
+    "collected_at": "2026-08-20T23:51:38+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">游骑兵学校</span></span>",
+    "html": "<figure><figcaption>在突击兵学校结业后，即可获得<a title=\"突击兵臂章（页面不存在）\">突击兵臂章</a></figcaption></figure> <p><b>美国陆军突击兵学校</b>（英语：United States Army Ranger School）是<a>美国陆军</a>的训练单位，总部位于<a>佐治亚州</a><a>本宁堡</a>（Fort Benning）军事基地中，受<a>美国陆军训练与准则司令部</a>指挥。在此提供一次为期61天的训练，目标在于训练出具备领导能力的<a title=\"美国陆军突击兵部队（页面不存在）\">突击兵</a>。美国陆军各个近战部队都会挑选出菁英份子到此受训，然而它的及格率低于30%，训练极为严格。 </p> <h2>概论</h2> <p>游骑兵训练包括了数个不同的阶段，在不同训练基地中进行，最初的训练开始于班宁堡。 </p> <h2>历史</h2> <p>2015年，在总统奥巴马的要求下，游骑兵学校首度招收19名女学员。其中有3名通过第一阶段训练。8月17日，包括宪兵上尉戈里斯特（Kristen Griest）与<a>阿帕契直升机</a>中尉飞官赫佛（Shaye Haver），共两名女性学员，通过游骑兵训练，获得游骑兵臂章，成为史上最早通过这项训练的女性军人。 </p> <h2>延伸阅读</h2> <ul><li><cite>Lock, John. <a href=\"https://archive.org/details/covetedblackgold0000lock\">The Coveted Black and Gold: A Daily Journey Through the U.S. Army Ranger School Experience</a>. Arizona: Fenestra Books. 2005. <a title=\"Special:BookSources/1-58736-367-4\">ISBN 1-58736-367-4</a>.</cite> </li> <li><cite>United States Army. <a href=\"https://web.archive.org/web/20130313024209/http://www.benning.army.mil/infantry/rtb/RTBList.html\">First Graduating Class</a>. Ranger School Graduation Gallery. United States Army. [19 March 2010]. （<a href=\"https://www.benning.army.mil/infantry/rtb/RTBList.html\">原始内容</a>存档于2013-03-13）.</cite> </li></ul> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20110101174045/http://www.benning.army.mil/RTB/\">美国陆军游骑兵学校首页</a></li> <li><a href=\"https://web.archive.org/web/20100601185652/http://forum.armyranger.com/viewforum.php?f=5\">Ranger School information forum</a></li> <li><a href=\"http://www.stripes.com/news/is-combat-experience-making-ranger-school-unnecessary-1.129472\">Is combat experience making Ranger School unnecessary?</a> （<a href=\"//web.archive.org/web/20201201144636/http://www.stripes.com/news/is-combat-experience-making-ranger-school-unnecessary-1.129472\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": [
+      {
+        "title": "美国陆军训练与准则司令部（TRADOC）",
+        "format": "text/html",
+        "sha256": "5d1f484fde70db65cd305565f2bdc4524cf25dba50f65db1225379020631b2f1",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>美国陆军训练与准则司令部</a>（TRADOC）</th></tr><tr><th scope=\"row\" class=\"navbox-group\">附属司令部</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军参军司令部（页面不存在）\">参军司令部</a></li> <li><a title=\"美国陆军军事训练中心（页面不存在）\">军事训练中心</a></li> <li><a title=\"美国陆军联合兵种司令部\">联合兵种中心</a></li> <li><a title=\"美国陆军联合兵种支援司令部（页面不存在）\">联合兵种支援司令部</a> / <a title=\"支援中心（页面不存在）\">支援中心</a></li> <li><a title=\"美国陆军训练与条令司令部分析中心（页面不存在）\">分析中心</a></li></ul> </td><td rowspan=\"3\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">基地</th><td class=\"navbox-list\"> <ul><li><a>阿伯丁试验场</a></li> <li><a title=\"卡莱尔兵营（页面不存在）\">卡莱尔兵营</a></li> <li><a title=\"贝尔堡 (美国)（页面不存在）\">贝尔堡</a></li> <li><a>班宁堡</a></li> <li><a title=\"尤斯蒂斯堡（页面不存在）\">尤斯蒂斯堡</a></li> <li><a>戈登堡</a></li> <li><a title=\"瓦丘卡堡（页面不存在）\">瓦丘卡堡</a></li> <li><a title=\"杰克逊堡基地\">杰克逊堡</a></li> <li><a>欧文堡国家训练中心</a></li> <li><a>诺克斯堡</a></li> <li><a>莱文沃思堡</a></li> <li><a title=\"李堡（页面不存在）\">李堡</a></li> <li><a>伦纳德伍德堡</a></li> <li><a>鲁克尔堡</a></li> <li><a>锡尔堡</a></li> <li><a title=\"蒙特利堡（页面不存在）\">蒙特利堡</a></li> <li><a>红石兵工厂</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">学校</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军空中突击学校（页面不存在）\">空中突击学校</a></li> <li><a title=\"美国陆军防空炮兵学校（页面不存在）\">防空炮兵学校</a></li> <li><a title=\"美国陆军空降兵学校（页面不存在）\">空降兵学校</a></li> <li><a title=\"美国陆军装甲兵学校（页面不存在）\">装甲兵学校</a></li> <li><a title=\"美国陆军航空兵训练中心（页面不存在）\">航空兵学校</a></li> <li><a title=\"美国陆军基础训练\">新兵训练</a></li> <li><a title=\"美国陆军生化兵学校（页面不存在）\">生化兵学校</a></li> <li><a>美国陆军狙击兵学校</a></li> <li>格斗学校</li> <li><a title=\"美国陆军指挥参谋学院\">指挥参谋学院</a></li> <li><a title=\"美国国防语言学院\">国防语言学院</a></li> <li><a title=\"美国陆军工程兵学校（页面不存在）\">工程兵学校</a></li> <li><a title=\"美国陆军炮兵学校（页面不存在）\">炮兵学校</a></li> <li><a title=\"美国陆军步兵学校\">步兵学校</a></li> <li><a title=\"美国陆军情报中心（页面不存在）\">情报中心</a></li> <li><a title=\"美国陆军高级空降兵学校（页面不存在）\">高级空降兵学校</a></li> <li><a title=\"美国陆军后勤大学\">后勤大学</a></li> <li><a title=\"陆军山地作战学校（页面不存在）\">山地作战学校</a></li> <li><a title=\"陆军军官候选学校（页面不存在）\">军官候选学校</a></li> <li><a title=\"美国陆军探路者学校（页面不存在）\">探路者学校</a></li> <li><a title=\"美国陆军电力学校（页面不存在）\">电力学校</a></li> <li><a title=\"美国陆军军需学校（页面不存在）\">军需学校</a></li> <li><a>游骑兵学校</a></li> <li><a title=\"高级军事研修学校（页面不存在）\">高级军事研修学校</a></li> <li><a title=\"美国陆军军士长学院（页面不存在）\">军士长学院</a></li> <li><a title=\"美国陆军特种部队选拔与训练课程（页面不存在）\">特种部队选拔课程</a></li> <li><a title=\"士兵支援学院（页面不存在）\">士兵支援学院</a></li> <li><a title=\"美国陆军战争学院\">战争学院</a></li> <li><a title=\"美国陆军准尉候选学校（页面不存在）\">准尉候选学校</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

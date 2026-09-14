@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "杰克逊堡",
+    "keyword": "杰克逊堡",
+    "qid": "Q5471392"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "杰克遜堡基地",
+    "article_title": "杰克遜堡基地",
+    "page_id": 7476225,
+    "revision_id": 69354132,
+    "revision_time": "2021-12-29T16:20:51Z",
+    "revision_sha1": "a66cf3ebc6dbc42026ec0000e2eec4294b6f621a",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=69354132&variant=zh-cn",
+    "collected_at": "2026-08-20T15:39:47+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">杰克逊堡基地</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">杰克逊堡基地<br>United States Army Training Center &amp; Fort Jackson</th></tr><tr><td colspan=\"2\"></td></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">设施信息</th></tr><tr><th scope=\"row\">位置</th><td><a title=\"哥伦比亚 (南卡罗来纳州)\">哥伦比亚</a></td></tr><tr><th scope=\"row\">坐标</th><td><a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E6%9D%B0%E5%85%8B%E9%81%9C%E5%A0%A1%E5%9F%BA%E5%9C%B0&amp;params=34_2_21_N_80_49_20_W_type:city\">34°2′21″N 80°49′20″W / 34.03917°N 80.82222°W / 34.03917; -80.82222</a></td></tr><tr><th scope=\"row\">控制者</th><td>美国陆军</td></tr><tr><th colspan=\"2\">历史</th></tr><tr><th scope=\"row\">使用时期</th><td>1917–</td></tr></tbody></table><p><b>杰克逊堡基地</b>（United States Army Training Center &amp; Fort Jackson）是<a>美国陆军</a>下辖的一个军事设施，位于<a>南卡罗来纳州</a>的<a title=\"哥伦比亚 (南卡罗来纳州)\">哥伦比亚</a>市内。该军事设施由<a>美国陆军训练及准则司令部</a>负责运营，美国陆军在此进行<a title=\"美国陆军基础训练\">基本战斗训练</a>（BCT），该军事设施的名字来自于美国陆军<a title=\"上将 (美国)\">将军</a>、<a>美利坚合众国</a><a title=\"美国总统列表\">第七</a><a title=\"美国总统\">任总统</a><a>安德鲁·杰克逊</a>，他出生在南、北卡罗来纳州的边境地区。该军事设施也是美国陆军最大的新兵训练中心。 </p><h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "美国陆军训练与准则司令部（TRADOC）",
+        "format": "text/html",
+        "sha256": "b2627954fb550dd4d1a3eac320ea098d9ba108662ccd8661802858448a66dc9d",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>美国陆军训练与准则司令部</a>（TRADOC）</th></tr><tr><th scope=\"row\" class=\"navbox-group\">附属司令部</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军参军司令部（页面不存在）\">参军司令部</a></li> <li><a title=\"美国陆军军事训练中心（页面不存在）\">军事训练中心</a></li> <li><a title=\"美国陆军联合兵种司令部\">联合兵种中心</a></li> <li><a title=\"美国陆军联合兵种支援司令部（页面不存在）\">联合兵种支援司令部</a> / <a title=\"支援中心（页面不存在）\">支援中心</a></li> <li><a title=\"美国陆军训练与条令司令部分析中心（页面不存在）\">分析中心</a></li></ul> </td><td rowspan=\"3\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">基地</th><td class=\"navbox-list\"> <ul><li><a>阿伯丁试验场</a></li> <li><a title=\"卡莱尔兵营（页面不存在）\">卡莱尔兵营</a></li> <li><a title=\"贝尔堡 (美国)（页面不存在）\">贝尔堡</a></li> <li><a>班宁堡</a></li> <li><a title=\"尤斯蒂斯堡（页面不存在）\">尤斯蒂斯堡</a></li> <li><a>戈登堡</a></li> <li><a title=\"瓦丘卡堡（页面不存在）\">瓦丘卡堡</a></li> <li><a>杰克逊堡</a></li> <li><a>欧文堡国家训练中心</a></li> <li><a>诺克斯堡</a></li> <li><a>莱文沃思堡</a></li> <li><a title=\"李堡（页面不存在）\">李堡</a></li> <li><a>伦纳德伍德堡</a></li> <li><a>鲁克尔堡</a></li> <li><a>锡尔堡</a></li> <li><a title=\"蒙特利堡（页面不存在）\">蒙特利堡</a></li> <li><a>红石兵工厂</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">学校</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军空中突击学校（页面不存在）\">空中突击学校</a></li> <li><a title=\"美国陆军防空炮兵学校（页面不存在）\">防空炮兵学校</a></li> <li><a title=\"美国陆军空降兵学校（页面不存在）\">空降兵学校</a></li> <li><a title=\"美国陆军装甲兵学校（页面不存在）\">装甲兵学校</a></li> <li><a title=\"美国陆军航空兵训练中心（页面不存在）\">航空兵学校</a></li> <li><a title=\"美国陆军基础训练\">新兵训练</a></li> <li><a title=\"美国陆军生化兵学校（页面不存在）\">生化兵学校</a></li> <li><a>美国陆军狙击兵学校</a></li> <li>格斗学校</li> <li><a title=\"美国陆军指挥参谋学院\">指挥参谋学院</a></li> <li><a title=\"美国国防语言学院\">国防语言学院</a></li> <li><a title=\"美国陆军工程兵学校（页面不存在）\">工程兵学校</a></li> <li><a title=\"美国陆军炮兵学校（页面不存在）\">炮兵学校</a></li> <li><a title=\"美国陆军步兵学校\">步兵学校</a></li> <li><a title=\"美国陆军情报中心（页面不存在）\">情报中心</a></li> <li><a title=\"美国陆军高级空降兵学校（页面不存在）\">高级空降兵学校</a></li> <li><a title=\"美国陆军后勤大学\">后勤大学</a></li> <li><a title=\"陆军山地作战学校（页面不存在）\">山地作战学校</a></li> <li><a title=\"陆军军官候选学校（页面不存在）\">军官候选学校</a></li> <li><a title=\"美国陆军探路者学校（页面不存在）\">探路者学校</a></li> <li><a title=\"美国陆军电力学校（页面不存在）\">电力学校</a></li> <li><a title=\"美国陆军军需学校（页面不存在）\">军需学校</a></li> <li><a>游骑兵学校</a></li> <li><a title=\"高级军事研修学校（页面不存在）\">高级军事研修学校</a></li> <li><a title=\"美国陆军军士长学院（页面不存在）\">军士长学院</a></li> <li><a title=\"美国陆军特种部队选拔与训练课程（页面不存在）\">特种部队选拔课程</a></li> <li><a title=\"士兵支援学院（页面不存在）\">士兵支援学院</a></li> <li><a title=\"美国陆军战争学院\">战争学院</a></li> <li><a title=\"美国陆军准尉候选学校（页面不存在）\">准尉候选学校</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

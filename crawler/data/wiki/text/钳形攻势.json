@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "钳形攻势",
+    "keyword": "钳形攻势",
+    "qid": "Q146889"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "钳形攻势",
+    "article_title": "钳形攻势",
+    "page_id": 1098708,
+    "revision_id": 79720422,
+    "revision_time": "2023-11-11T21:47:59Z",
+    "revision_sha1": "2ef18b1b7cc0fad97fe3222649d58d6ac2555b7d",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=79720422&variant=zh-cn",
+    "collected_at": "2026-08-20T06:13:24+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">钳形攻势</span></span>",
+    "html": "<figure><figcaption>钳形攻势的一例，红军以二路进攻蓝军</figcaption></figure> <p><b>钳形攻势</b>是一种<a>战术</a>。主要是将己方军队分成两路，于两个方向对敌方进攻。 </p> <h2>形式</h2> <p>钳形攻势优势是迫使敌方拉长战线、两面作战，能避免<a title=\"利剑攻势（页面不存在）\">利剑攻势</a>所可能带来的阻力和损伤。从军事地图上来看，钳形攻势宛若一只巨蟹的利钳，朝敌方咽部钳去。 </p><p>钳形攻势的还有分散我方兵力，比起<a title=\"利剑攻势（页面不存在）\">利剑攻势</a>来说，大大减少了敌方单次攻击所造成的伤害。但其劣势为需要大量军队参与，分散的兵力又增加了被围歼的危险。 </p> <h2>钳形攻势案例</h2> <ul><li><a>马拉松战役</a></li> <li><a>希达斯皮斯河战役</a></li> <li><a>坎尼战役</a></li> <li><a title=\"瓦拉哈战役（页面不存在）\">瓦拉哈战役</a></li> <li><a>曼齐刻尔特战役</a></li> <li><a>第一次摩哈赤战役</a></li> <li><a>肯彭战役 </a></li> <li><a title=\"弗斯霍瓦战役（页面不存在）\">弗斯霍瓦战役</a></li> <li><a title=\"基尔库克战役（页面不存在）\">基尔库克战役</a></li> <li><a>图德拉战役</a></li> <li><a>奥卡尼亚战役</a></li> <li><a>基辅战役 (1941年)</a></li> <li><a>2022年乌克兰哈尔科夫反攻</a></li> <li><a>赫尔松战役</a></li> <li><a>Tenet</a>（电影）</li></ul> <h2>参见</h2> <ul><li><a>马拉松战役</a></li> <li><a>坎尼会战</a></li> <li><a>考彭斯战役</a></li> <li><a title=\"坦能堡战役 (1914年)\">坦能堡战役</a>（包围行动）</li> <li><a>斯大林格勒战役</a>（包围战术）</li> <li><a>八月风暴行动</a></li> <li><a>第三次中东战争</a></li> <li><a>包围</a></li> <li><a href=\"https://en.wiktionary.org/wiki/犄角之勢\">犄角之势</a> （<a href=\"//web.archive.org/web/20190606013752/https://en.wiktionary.org/wiki/%E7%8A%84%E8%A7%92%E4%B9%8B%E5%8B%A2\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a>Tenet</a>（电影）</li></ul>",
+    "navboxes": []
+  }
+}

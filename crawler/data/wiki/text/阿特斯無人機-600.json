@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "阿特斯无人机-600",
+    "keyword": "阿特斯无人机-600",
+    "qid": "Q116945527"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "阿特斯無人機-600",
+    "article_title": "阿特斯無人機-600",
+    "page_id": 9051399,
+    "revision_id": 93070549,
+    "revision_time": "2026-06-15T01:14:53Z",
+    "revision_sha1": "b433f9d51c1f4f525ed2082ab83a3888d1f25c0d",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93070549&variant=zh-cn",
+    "collected_at": "2026-08-21T00:28:45+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿特斯无人机-600</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">阿特斯无人机-600</th></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">概观</th></tr><tr><th scope=\"row\"><a title=\"军用航空器\">类型</a></th><td><a>无人航空载具</a></td></tr><tr><th scope=\"row\">设计</th><td>Area-I</td></tr><tr><th scope=\"row\">生产</th><td>Area-I</td></tr><tr><th scope=\"row\">主要用户</th><td> <a>美国</a><br> <a>中华民国</a></td></tr><tr><th colspan=\"2\">技术数据</th></tr><tr><th scope=\"row\">空重</th><td>12<a>千克</a></td></tr><tr><th colspan=\"2\">性能数据</th></tr><tr><th scope=\"row\">最大航程</th><td>440<a>公里</a></td></tr></tbody></table> <p><b>阿特斯无人机-600</b>（英文：<b>ALTIUS-600</b>）， 是一款小型<a>美国</a>制<a>游荡弹药</a>，可以从空中、海上或地面发射。它是由 Area-I研制，于2021年4月<a>安杜里尔工业公司</a>收购了Area-I。 </p> <h2>使用国情形</h2> <ul><li> <a>美国</a>：<a>美国空军</a>与安杜里尔工业公司签订价值5000万美元合约，用于采购ALTIUS-600无人机，预计2028年10月前全数交付。</li></ul> <ul><li> <a>乌克兰</a>：<a>乌俄战争</a>期间<a title=\"乌克兰安全局\">乌克兰国家安全局</a>曾实验性部属使用，因多次发生坠毁问题，且难以准确击中目标而暂停使用。</li></ul> <ul><li> <a>中华民国</a>：<a>中华民国国军</a>以代号“猎鸮专案”采购美国<a>游荡弹药</a>以强化地面全纵深防卫与反装甲打击能力，ALTIUS 600M-V于2025年8月首批交付，2026年3月完成全数291架交运。首批实战训练时因脱靶遭受外界质疑性能可靠，<a title=\"中华民国陆军\">陆军</a>司令部随即发布新闻稿澄清报导不实，强调装备维保与教育训练均正常执行。经过原厂商安杜里尔工业公司更新软件，2026年6月9至12日陆军第五作战区执行“重炮暨新式武器换装射击”训练期间，发射12枚全数命中目标。</li></ul> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "中华民国陆军现役军备",
+        "format": "text/html",
+        "sha256": "b23155e654a491720b2e1f5ec41cbbc35d3b14c37dcdb49349b091e5ca99b8fa",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>中华民国陆军</a><a title=\"军备\">现役军备</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a>导弹</a></b></th><td class=\"navbox-list\"><a title=\"复仇者防空导弹系统\">AN/TWQ-1/M1097复仇者防空导弹系统</a>（74辆/台发射器及弹药1,299枚） · <a title=\"FIM-92刺针便携式防空导弹\">FIM-92</a>（116具双连装发射器及弹药1,193枚） · <a title=\"FIM-92刺针便携式防空导弹\">FIM-92</a>（单兵发射器108套、敌我识别器108套及弹药250枚） · <a title=\"AIM-92毒刺导弹\">AIM-92</a>（空射型装备AH-64E 173枚） · <a title=\"AIM-9响尾蛇导弹\">AIM-9S</a>（300枚） · <a title=\"BGM-71拖式导弹\">BGM-71A/B/H</a>（约4,600枚以上） · <a title=\"AGM-114地狱火导弹\">AGM-114L/M/C/K</a>（约2,300枚） · <a>陆剑二防空导弹系统</a>（29套发射器、接战管制车与6套<a title=\"MPQ-90雷达\">CS/MPQ-951蜂眼相位阵列雷达次系统</a>，弹药246枚） · <a>MGM-140 陆军战术导弹系统</a>（64枚）</td><td rowspan=\"12\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a title=\"火箭弹发射器\">反战车火箭筒</a><br><a title=\"反坦克导弹\">单兵反战车导弹</a></b></th><td class=\"navbox-list\"><a title=\"M72轻型反装甲武器\">国造六六火箭弹</a> · <a title=\"AT4反坦克火箭筒\">AT4反战车火箭筒</a> · <a title=\"APILAS反装甲火箭筒（页面不存在）\">APILAS反装甲火箭筒</a> · <a>红隼反装甲火箭</a> · <a>FGM-148标枪导弹</a>（102具发射器及弹药约940枚）</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a>直升机</a></b>（270架以下）</th><td class=\"navbox-list\"><a title=\"AH-1W 超级眼镜蛇\">AH-1W攻击直升机</a>（61架） · <a title=\"AH-64阿帕契直升机\">AH-64E攻击直升机</a>（29架） · <a title=\"CH-47直升机\">CH-47SD运输直升机</a>（8架） · <a title=\"OH-58奇奥瓦侦察直升机\">OH-58D侦察直升机</a>（38架） · <a title=\"TH-67 克里克教练直升机\">TH-67教练直升机</a>（30架） · <a title=\"UH-60黑鹰直升机\">UH-60M通用直升机</a>（30架）</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a>战车</a></b>（1,018辆）</th><td class=\"navbox-list\"><a title=\"M1艾布兰主力战车\">M1A2T战车</a>（108辆） · <a title=\"M60巴顿\">M60A3 TTS战车</a>（460辆） · <a title=\"CM-11勇虎式战车\">CM-11战车</a>（450辆）</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a>装甲车</a></b>（2,431辆以上）</th><td class=\"navbox-list\"><a title=\"CM-21装甲车\">CM-21装甲运兵车</a>（1,000辆以上） · <a title=\"CM-21装甲车\">CM-22装甲迫炮车</a> · <a title=\"CM-21装甲车\">CM-23装甲迫炮车</a> · <a title=\"CM-21装甲车\">CM-26装甲指挥车</a> · <a title=\"云豹装甲车族\">CM-32/33装步战斗车／指挥车</a>（368辆） · <a title=\"云豹装甲车族\">CM-34 30毫米机炮装步战斗车</a>（278辆） · <a title=\"V-150\">V-150装甲车</a>（700辆）</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a>战斗车辆</a></b>（10,000辆以上）</th><td class=\"navbox-list\"><a title=\"悍马 (军用汽车)\">悍马</a>（9,000辆以上） · <a title=\"轻型战术轮型车辆\">0.5吨轻型战术轮型车辆</a>(3,598辆) · <a>中型战术轮车</a>(4,788辆) · <a>多角度倾卸车</a>(88辆) · <a>M1070重型拖车</a> · <a title=\"重型增程机动战术卡车\">M978油罐车</a> · <a title=\"M1084A2弹药运输车（页面不存在）\">M1084A2弹药运输车</a> · <a title=\"M1088牵引车（页面不存在）\">M1088牵引车</a> · <a title=\"M1089A2救济车（页面不存在）\">M1089A2救济车</a> · <a>SC-09A 4WD特战突击车</a>（56辆）</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a>火炮</a></b>（1,660辆/台以上）</th><td class=\"navbox-list\"><a>M101榴弹炮</a> · <a>63甲式105毫米榴弹炮</a>（650辆/台） · <a title=\"M114 155毫米榴弹炮\">M114榴弹炮</a>（250辆/台） · <a>T-65榴弹炮</a>（205辆/台） · <a>M115榴弹炮</a>（70/台） · <a>M59加农炮</a>（155辆/台） · <a title=\"M1式240毫米榴弹炮\">M1 240mm榴弹炮</a>（30辆/台） · <a title=\"M109自走炮\">M109A2/A5自走炮</a>（225辆/台以上） · <a title=\"M110自走炮\">M110A2自走炮</a>（75辆/台） · <a title=\"L7线膛炮\">T112战车炮</a> · <a title=\"L7线膛炮\">M68战车炮</a> · <a title=\"Rh-120滑膛炮\">M256A1 120毫米战车炮</a> · <a>T-75 20毫米机炮</a> · <a>近程自动化防御武器系统</a> · <a>M197加特林机炮</a> · <a>M230链炮</a> · <a>M242巨蝮式链炮</a> · <a>Mk 44巨蝮二式链炮</a> · <a title=\"波佛斯40毫米高射炮\">M1高射炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a title=\"多管火箭炮\">多管火箭</a></b>（54辆/台以上）</th><td class=\"navbox-list\"><a>雷霆2000多管火箭系统</a>（43辆/台） · <a>M142高机动性多管火箭系统</a>（11套）</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a>迫击炮</a></b></th><td class=\"navbox-list\"><a>63式120毫米迫击炮</a> · <a>T-75 81毫米迫击炮</a> · <a>T-75式60毫米迫击炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自行防空炮</a></th><td class=\"navbox-list\"><a>M42防空炮车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a>无人航空载具</a></b></th><td class=\"navbox-list\"><a title=\"摩羯旋翼型无人机\">魔羯旋翼型无人机</a>（301架） · <a>阿特斯无人机</a>（291架）</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b>计划中</b></th><td class=\"navbox-list\"><a>弹簧刀无人机</a>（720架） · <a>M142高机动性多管火箭系统</a>（100套） · <a>MGM-140 陆军战术导弹系统</a>（440枚） · <a title=\"云豹装甲车族\">云豹105毫米轮型战车</a>（282辆） · <a title=\"火山车载布雷系统\">M139火山车载分散式布雷系统</a>（14套） · <a title=\"重型增程机动战术卡车\">M977重型增程机动战术卡车</a> · <a title=\"反坦克地雷\">BLU-91/B战防雷</a> · <a title=\"国际野战炮兵战术数据系统（页面不存在）\">国际野战炮兵战术数据系统</a> · <a>FIM-92刺针便携式防空导弹</a>（单兵发射器549套，敌我识别器549套及弹药1985枚） · <a title=\"M109自走炮\">M109A7自走炮</a>（60辆） · M992A3弹药补给车（60辆）</td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"><a title=\"国防大学 (中华民国)\">国防大学</a>（<a title=\"国防大学 (中华民国)\">空军指挥参谋学院</a>、<a title=\"国防大学 (中华民国)\">中正理工学院</a>、<a title=\"国防大学 (中华民国)\">国防管理学院</a>） · <a title=\"中华民国陆军军官学校\">陆军军官学校</a> · <a title=\"中正国防干部预备学校\">中正预校</a> · <a title=\"陆军步兵训练指挥部暨步兵学校\">陆军步兵学校</a> · <a title=\"陆军炮兵训练指挥部暨导弹炮兵学校\">陆军导弹炮兵学校</a> · <a title=\"陆军装甲兵训练指挥部暨装甲兵学校\">陆军装甲兵学校</a> · <a>陆军化学兵学校</a> · <a>陆军工兵学校</a> · <a>陆军通信电子资讯学校</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

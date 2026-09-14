@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "胡德堡",
+    "keyword": "胡德堡",
+    "qid": "Q783854"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "胡德堡",
+    "article_title": "胡德堡",
+    "page_id": 1162594,
+    "revision_id": 93280079,
+    "revision_time": "2026-07-01T18:18:58Z",
+    "revision_sha1": "d6e14a244c07f2c9af06e546daef9e44a343ca67",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93280079&variant=zh-cn",
+    "collected_at": "2026-08-20T08:14:37+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">胡德堡</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">胡德堡</th></tr><tr><td colspan=\"2\">胡德堡达纳尔医院</td></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">设施信息</th></tr><tr><th scope=\"row\">位置</th><td><a>得克萨斯州</a><a title=\"基林 (得克萨斯州)\">基林</a></td></tr><tr><th scope=\"row\">类型</th><td>陆军基地</td></tr><tr><th scope=\"row\">控制者</th><td> <a>美国陆军</a></td></tr><tr><th colspan=\"2\">历史</th></tr><tr><th scope=\"row\">建于</th><td>1942年</td></tr><tr><th scope=\"row\">使用时期</th><td>1942年至今</td></tr><tr><th colspan=\"2\">驻军状态</th></tr><tr><th scope=\"row\">派驻部队</th><td><a title=\"美国陆军第3军\">第3军</a><br><a title=\"美国第一军团\">第一军团西部管区部队</a><br><a title=\"美国陆军第1骑兵师\">第1骑兵师</a><br><a title=\"美国陆军第3骑兵团\">第3装甲骑兵团</a><br><a title=\"美国陆军第41火力旅（页面不存在）\">第41火力旅</a><br><a title=\"第13远征保障司令部（页面不存在）\">第13远征保障司令部</a><br><a title=\"第504战场侦察旅（页面不存在）\">第504战场侦察旅</a><br><a title=\"美国陆军第89宪兵旅\">第89宪兵旅</a></td></tr></tbody></table> <p><b>胡德堡</b>（英语：<b>Fort Hood</b>）是<a>美国陆军</a>在<a>德克萨斯州</a><a title=\"基林 (得克萨斯州)\">基林</a>附近的一处基地，大部分营房位于<a title=\"贝尔县 (得克萨斯州)\">贝尔县</a>，其他部分位于<a title=\"科里尔县 (德克萨斯州)\">科里尔县</a>。该基地是以<a>南北战争</a>期间<a title=\"美利坚联盟国\">南方联盟</a>的将军<a title=\"约翰·贝尔·胡德（页面不存在）\">约翰·贝尔·胡德</a>的名字命名。该基地距离<a title=\"奥斯汀 (德克萨斯州)\">奥斯汀</a>和<a title=\"韦科 (得克萨斯州)\">韦科</a>各约100公里，是美国陆军现役装甲部队最大的本土基地。于1942年建成投入使用至今，2009年年初该基地共驻扎5.2万名士兵。面积相当于四分之三的香港面积。 </p><p>2009年11月5日，在胡德堡军营发生了一起<a title=\"2009年胡德堡枪击案\">枪击事件</a>，12名军人和1名军方雇员在事件中丧生，枪手为巴勒斯坦裔的美国陆军少校<a title=\"尼达尔·马利克·哈桑（页面不存在）\">尼达尔·马利克·哈桑</a>。2020年又发生<a>瓦内萨·吉伦失踪案</a>。在当年有25名胡德堡士兵非自然死亡，使得<a>美国陆军部长</a>下令整改。2020年12月8日，<a>胡德堡军事基地</a>内的14名军官和士兵遭解雇或停职，其中包括时任胡德堡司令官<a title=\"斯科特·埃夫兰德\">埃夫兰德</a><a>少将</a>。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "贝尔县行政区划",
+        "format": "text/html",
+        "sha256": "668c1c283b40998e935df826662f17910faf9266549d47b8db22b23c610ad4d1",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a title=\"贝尔县 (德克萨斯州)\">贝尔县</a>行政区划</th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\">县治：<b><a title=\"贝尔顿 (德克萨斯州)\">贝尔顿</a></b></td></tr><tr><th scope=\"row\" class=\"navbox-group\">城市</th><td class=\"navbox-list\"> <ul><li><a title=\"巴特利特 (德克萨斯州)（页面不存在）\">巴特利特</a>‡</li> <li><a title=\"贝尔顿 (德克萨斯州)\">贝尔顿</a></li> <li><a title=\"科珀勒斯科夫 (德克萨斯州)（页面不存在）\">科珀勒斯科夫</a>‡</li> <li><a title=\"哈克海茨 (德克萨斯州)（页面不存在）\">哈克海茨</a></li> <li><a title=\"基林 (得克萨斯州)\">基林</a></li> <li>Little River-Academy</li> <li><a title=\"摩根斯波因特里索特 (德克萨斯州)（页面不存在）\">摩根斯波因特里索特</a></li> <li><a title=\"诺兰维尔 (德克萨斯州)（页面不存在）\">诺兰维尔</a></li> <li><a title=\"坦普尔 (德克萨斯州)\">坦普尔</a></li> <li><a title=\"特洛伊 (德克萨斯州)（页面不存在）\">特洛伊</a></li></ul> </td><td rowspan=\"7\"><figure><figcaption>贝尔县 map</figcaption></figure></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>镇</a></th><td class=\"navbox-list\"> <ul><li><a title=\"荷兰 (德克萨斯州)（页面不存在）\">荷兰</a></li> <li><a title=\"罗杰斯 (德克萨斯州)（页面不存在）\">罗杰斯</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">村落</th><td class=\"navbox-list\"> <ul><li><a title=\"萨拉多 (德克萨斯州)（页面不存在）\">萨拉多</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>普查规定居民点</a></th><td class=\"navbox-list\"> <ul><li><a>胡德堡</a>‡</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>非建制地区</a></th><td class=\"navbox-list\"> <ul><li>Cyclone</li> <li><a title=\"叮咚 (德克萨斯州)\">叮咚</a></li> <li>Doubleheader</li> <li><a title=\"海登海默 (德克萨斯州)（页面不存在）\">海登海默</a></li> <li><a title=\"莫弗特 (德克萨斯州)（页面不存在）\">莫弗特</a></li> <li><a title=\"彭德尔顿 (德克萨斯州)（页面不存在）\">彭德尔顿</a></li> <li><a title=\"普雷里德尔 (德克萨斯州)（页面不存在）\">普雷里德尔</a></li> <li><a title=\"锡顿 (德克萨斯州)（页面不存在）\">锡顿</a></li> <li><a title=\"怀特霍尔 (德克萨斯州)（页面不存在）\">怀特霍尔</a></li> <li>Zabcikville</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>鬼镇</a></th><td class=\"navbox-list\"> <ul><li>Aligator</li> <li><a title=\"多纳霍 (德克萨斯州)（页面不存在）\">多纳霍</a></li> <li>Okay</li> <li><a title=\"旧特洛伊 (德克萨斯州)（页面不存在）\">旧特洛伊</a></li> <li>Sefcikville</li> <li><a title=\"斯巴达 (德克萨斯州)（页面不存在）\">斯巴达</a></li> <li><a title=\"斯特灵敦 (德克萨斯州)（页面不存在）\">斯特灵敦</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">注</th><td class=\"navbox-list\"> <p>‡该聚居地有部分位在邻近一个或以上的县份中 </p> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

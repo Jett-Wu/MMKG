@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "美国陆军附编韩军",
+    "keyword": "美国陆军附编韩军",
+    "qid": "Q563160"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "美國陸軍附編韓軍",
+    "article_title": "美國陸軍附編韓軍",
+    "page_id": 4287665,
+    "revision_id": 88303678,
+    "revision_time": "2025-07-16T12:10:55Z",
+    "revision_sha1": "c6441b4f9f0d30e8d0208bcf90cd2bd326281efd",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88303678&variant=zh-cn",
+    "collected_at": "2026-08-20T15:59:46+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国陆军附编韩军</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Korean Augmentation To the United States Army<br>KATUSA<br>美国陆军附编韩军</th></tr><tr><td colspan=\"2\">대한민국 육군 카투사</td></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">存在时期</th><td>1950年7月 – 现在<br>(76年1个月)</td></tr><tr><th scope=\"row\">国家／地区</th><td> <a title=\"大韩民国\">韩国</a></td></tr><tr><th scope=\"row\">直属</th><td> <a>大韩民国陆军</a><br> <a>美国第八集团军</a></td></tr><tr><th scope=\"row\">格言</th><td>Solidarity (<a title=\"Korean language（页面不存在）\">Korean</a>: 단결)</td></tr><tr><th scope=\"row\">参与战役</th><td><a>朝鲜战争</a></td></tr></tbody></table> <figure><figcaption>KATUSA 训练学院，位于韩国<a>京畿道</a><a>议政府市</a><a title=\"Camp Jackson (Korea)（页面不存在）\">杰克逊营</a>（Camp Jackson）。</figcaption></figure> <figure><figcaption>KATUSA soldier assigned to 2nd Battalion, 9th Infantry Regiment, 1st Heavy Brigade Combat Team, 2nd Infantry Division wearing the U.S. Army's <a title=\"Battle dress uniform（页面不存在）\">battle dress uniform</a>, the <a title=\"Army Combat Uniform（页面不存在）\">Army Combat Uniform</a></figcaption></figure> <p><b>美国陆军附编韩军</b>（英语：Korean Augmentation To the United States Army，<a>缩写</a>：KATUSA），于<a>韩战</a>期间的1950年7月由<a>韩国总统</a><a>李承晚</a>和<a title=\"道格拉斯·麦克阿瑟\">麦克阿瑟</a>建立，并一直沿用至今。不过现在驻韩美军中的韩军士兵数量已大为减少。 </p><p>韩国每年有1800名通过美军综合英语沟通能力测试的现役军人被编入韩美联合师。这些同美军混编的士兵归<a>美国第八集团军</a>司令部指挥，却仍接受<a title=\"大韩民国宪兵\">韩国宪兵队</a>的管理。他们着美军军服，装备美军武器，只是右臂佩戴<a>韩国国旗</a>而非<a>美国国旗</a>。 </p><p>KATUSA的意义不仅仅是壮大美韩联合军力和节约美军军费开销，而是体现在韩美两军的相互合作、支持与友谊。与美军混编的韩军士兵在战时也可以为美军提供<a>翻译</a>、<a>导航</a>、审讯和反侦查等协助。 </p> <h2>参考文献</h2> <h2>参见</h2> <ul><li><a title=\"英联邦军附编韩军（页面不存在）\">英联邦军附编韩军</a>，<a>朝鲜战争</a>期间附属于<a title=\"驻韩英联邦军（页面不存在）\">驻韩英联邦军</a>之下的韩人部队</li> <li><a>驻韩美军</a></li> <li><a>大韩民国国军</a></li> <li><a>韩国军事</a></li></ul>",
+    "navboxes": []
+  }
+}

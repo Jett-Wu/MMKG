@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "W52核弹头",
+    "keyword": "W52核弹头",
+    "qid": "Q2749171"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "W52 (核彈頭)",
+    "article_title": "W52 (核彈頭)",
+    "page_id": 7979649,
+    "revision_id": 71700470,
+    "revision_time": "2022-05-18T17:22:20Z",
+    "revision_sha1": "d590ff1823da493f23c9c1a81adcc5b17e08b619",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=71700470&variant=zh-cn",
+    "collected_at": "2026-08-21T02:46:29+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">W52 (核弹头)</span></span>",
+    "html": "<p>W52 (核弹头) W52是设计用于<a title=\"MGM-29导弹\">MGM-29</a><a>短程弹道导弹</a>的热核弹头，MGM-29在1962-1977年间于<a>美国陆军</a>服役。W52的直径为24英寸(61 cm)，长57英寸(140 cm)，重950磅(430 kg)。W52的<a>爆炸当量</a>为20万吨。总共生产了300枚W52核弹头。 </p><p>研究员<a title=\"Chuck Hansen（页面不存在）\">Chuck Hansen</a>声称基于他的美国核计划研究，W52热核弹头和W30弹头(仅采用核裂变)使用同一个初级核弹设计或初级裂变阶段设计，他称它为Boa初级核弹设计。 </p> <h2>可靠性争议</h2> <p>W52总共生产了三种型号，分别是W52-1，W52-2，W52-3。W52弹头的试验在1963年进行，但试验失败了，显示出W52-1，W52-2基本上毫无用处。W52-3随后进行重新设计，以确保它运作正常。 </p><p>W52-1，W52-2的设计失败，以及<a title=\"W45 (核弹头)（页面不存在）\">W45</a>和<a title=\"W47 (核弹头)\">W47</a>弹头的早期问题，是美国核武器部队在没有持续核试验走向未来的情况下，武器的可靠性仍然是经常被谈论的议题。 </p> <h2>参考资料</h2> <h2>外部链接</h2> <ul><li><a href=\"http://nuclearweaponarchive.org/Usa/Weapons/Allbombs.html\">Allbombs.html</a> list of all US nuclear weapons at <a href=\"http://nuclearweaponarchive.org\">nuclearweaponarchive.org</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Mobile Subscriber Equipment",
+    "keyword": "Mobile Subscriber Equipment",
+    "qid": "Q64679535"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Mobile Subscriber Equipment",
+    "article_title": "Mobile Subscriber Equipment",
+    "page_id": 61056997,
+    "revision_id": 1285661627,
+    "revision_time": "2025-04-15T00:25:27Z",
+    "revision_sha1": "81686b737a2fefc9e136c394c2c11f47094db1f3",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1285661627",
+    "collected_at": "2026-08-20T23:29:21+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mobile Subscriber Equipment</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> Mobile Subscriber Equipment </th></tr><tr><td colspan=\"2\">Mobile Subscriber Equipment antenna trucks in use during <a>Operation Desert Storm</a></td></tr><tr><th scope=\"row\">Type</th><td>Secure multichannel digital communications system</td></tr><tr><th scope=\"row\">Place of origin</th><td><a>United States</a></td></tr><tr><th colspan=\"2\">Service history</th></tr><tr><th scope=\"row\">In service</th><td><a>United States Army</a></td></tr><tr><th scope=\"row\">Wars</th><td><ul><li><a>Gulf War</a></li><li><a>Kosovo War</a></li><li><a>Iraq War</a></li></ul></td></tr><tr><th colspan=\"2\">Production history</th></tr><tr><th scope=\"row\">Designer</th><td><a title=\"United States Army Communications-Electronics Command\">U.S. Army Communications-Electronics Command (CECOM)</a></td></tr><tr><th scope=\"row\">Designed</th><td>1 October 1979 — 1 September 1983</td></tr><tr><th scope=\"row\">Manufacturer</th><td>GTE Government Systems</td></tr><tr><th scope=\"row\">Unit cost</th><td>Over US$4.3 billion (equivalent to $12.872 billion in 2025) (Project total)</td></tr><tr><th scope=\"row\">Produced</th><td>19 December 1985 — 1 July 1993</td></tr></tbody></table> <p>The <b>Mobile Subscriber Equipment</b> (MSE) system was a tactical communication system created by GTE Government Systems (later acquired by <a>General Dynamics</a>) for the <a>United States Army</a>. Acquisition began in 1985 for echelons below Corps and down to the battalion level. The system was first fielded in February 1988 to the 13th Signal Battalion, <a title=\"1st Cavalry Division (United States)\">1st Cavalry Division</a> at <a>Fort Hood</a>, <a>Texas</a>. </p> <figure><figcaption>Mobile Subscriber Equipment concept</figcaption></figure> <p>The first version included phones for both stationary and portable use, plus <a title=\"Fax\">fax</a> service. When a user placed a call, the MSE software automatically found the destination telephone and connected the call. Tactical Packet Network services were provided by <a>BBN Technologies</a> as a packet-switching overlay to the MSE circuit-switched network; these services added <a>Internet Protocol</a> switching and routing to support end-to-end data communications. </p><p>MSE was intended to provide communications support from the Corps' rear boundary to the division's maneuver battalion rear boundary, covering an area of approximately 37,500 square kilometres (14,500 sq mi). It consisted of the following major subsystems. The Node Center Switch (NCS) made up the backbone of the MSE system and provided connectivity through the use of extension switches, Large Extension Nodes (LENs), <a title=\"Small extension node\">Small Extension Nodes</a> (SENs), and Radio Access Units (RAUs). To communicate with other mobile and wire telephone users throughout the theater, the Radio Access Units allow the Mobile Subscriber Radio Telephone (MSRT) to interface into the MSE system through the NCS, LEN or SEN. </p> <h2>See also</h2> <ul><li><a>Tactical communications</a></li> <li><a title=\"PM WIN-T\">Warfighter Information Network-Tactical (WIN-T)</a> - successor to MSE.</li></ul> <h2>References</h2> <h2>Further reading</h2> <ul><li><cite>Carestio, R.; McLeskey, F.; Coyle, D. (16 June 1986). <a href=\"https://apps.dtic.mil/sti/pdfs/ADA169469.pdf\">An Analysis of Planned Army Ground Mobile Forces (GMF) Satellite Use in Support in Mobile Subscriber Equipment</a> (PDF) (Report). M/A-COM Government Systems, Inc. <a href=\"https://web.archive.org/web/20220826222646/https://apps.dtic.mil/sti/pdfs/ADA169469.pdf\">Archived</a> (PDF) from the original on 26 August 2022. Retrieved 26 August 2022 – via <a>Defense Technical Information Center</a>.</cite></li> <li><cite>Shively, Robert G. (15 April 1993). <a href=\"https://web.archive.org/web/20210301093924/https://apps.dtic.mil/sti/pdfs/ADA263904.pdf\">Updating The Joint Common User Communications Architecture — A Case For The Army's View</a> (PDF). <a>United States Army War College</a> (Report). <a>Carlisle Barracks</a>, <a>Pennsylvania</a>. ADA263904. Archived from <a href=\"https://apps.dtic.mil/sti/pdfs/ADA263904.pdf\">the original</a> (PDF) on 1 March 2021. Retrieved 24 August 2022 – via <a>Defense Technical Information Center</a>.</cite></li> <li><cite><a href=\"https://www.bits.de/NRANEU/others/amd-us-archive/FM24-24%2894%29.pdf\">Field Manual 24-24: Signal Data References: Signal Equipment</a> (PDF) (Report). <a title=\"United States Department of the Army\">Department of the Army</a>. 29 December 1994. <a href=\"https://web.archive.org/web/20220827051851/https://www.bits.de/NRANEU/others/amd-us-archive/FM24-24%2894%29.pdf\">Archived</a> (PDF) from the original on 27 August 2022. Retrieved 27 August 2022 – via Berlin Information-center for Transatlantic Security.</cite></li></ul>",
+    "navboxes": []
+  }
+}

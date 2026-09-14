@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "底火",
+    "keyword": "底火",
+    "qid": "Q7243398"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "底火",
+    "article_title": "底火",
+    "page_id": 6311909,
+    "revision_id": 93909978,
+    "revision_time": "2026-08-16T03:15:56Z",
+    "revision_sha1": "6723143f5ce466c5c039c70a0e1e65a991549628",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93909978&variant=zh-cn",
+    "collected_at": "2026-08-21T02:49:42+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">底火</span></span>",
+    "html": "<figure><figcaption></figcaption></figure> <p><b>底火</b>（英语：primer）是<a>火器</a>类武器（<a>枪械</a>和<a>火炮</a>）中负责引燃<a>推进药</a>以便驱动<a>抛射物</a>飞出<a title=\"枪管\">身管</a>的装置。 </p><p>早期<a>火铳</a>的底火和推进药一样都是<a>黑火药</a>（只不过颗粒较细），使用时倒在枪外的<a>火药池</a>内再用<a>火绳</a>或击打<a>燧石</a>点燃，燃烧的火星通过引火孔进入枪膛后方点燃火药主体发射枪械。因为暴露在外，一旦受潮变湿就很难击发。后期的底火则使用特殊的制造成分，分为用<a title=\"撞击感度\">撞击敏感</a>的化学品打火和用电打火两种。枪械上的底火通常使用前者，而且基本上是<a>定装子弹</a>的一部分，射击时由<a>枪机</a>中的<a>击针</a>冲撞引燃。重型火炮使用的底火则通常是后者，并且是独立于<a title=\"炮弹\">弹体</a>和推进剂以外。如果底火没能成功做到引燃功能，那么弹药就不会被击发，称为“<a>哑弹</a>”。 </p><p>因为底火通常较小，所产生的能量也不足以将抛射物推出身管，但是却足够让弹头和弹壳分离，导致弹头进入并滞留在身管内，称为“<a title=\"枪管\">卡弹</a>”。卡弹是非常危险的情况，如果没有加以清除就进行随后射击，可以引发炸膛。在卡弹后使用<a>空包弹</a>射击则被认为是影星<a title=\"李国豪 (演员)\">李国豪</a>拍戏时发生意外身亡的原因。 </p> <h2>种类</h2> <ul><li><a>中央式底火</a>（centerfire）</li> <li><a>凸缘式底火</a>（rimfire）</li> <li><a>针式底火</a>（pinfire）——已淘汰</li> <li>杯式底火 （cupfire）——已淘汰</li> <li>唇式底火（lipfire）——已淘汰</li> <li>乳头式底火（teatfire）——已淘汰</li> <li><a title=\"雷管\">火帽</a>（percussion cap）——老式<a title=\"雷管枪\">撞发</a><a title=\"前膛火器\">前装枪</a>上仍有使用</li></ul>",
+    "navboxes": []
+  }
+}

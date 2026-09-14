@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "林区跳伞",
+    "keyword": "林区跳伞",
+    "qid": "Q7837688"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Treejumping",
+    "article_title": "Treejumping",
+    "page_id": 583003,
+    "revision_id": 1143629711,
+    "revision_time": "2023-03-08T22:54:53Z",
+    "revision_sha1": "d9494cfaa616831e0988416a92820a3041837272",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1143629711",
+    "collected_at": "2026-08-20T23:31:49+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Treejumping</span></span>",
+    "html": "<p><b>Treejumping</b> is a form of <a title=\"Parachuting\">parachuting</a>, into a <a title=\"Forest\">forest</a> or <a title=\"Jungle (terrain)\">jungle</a> – typically, from a relatively low <a title=\"Altitude\">altitude</a>. It is generally considered to be a particularly dangerous form of parachuting. Treejumping is also especially damaging to the parachuting equipment. </p><p>The technique was pioneered by the British <a>Special Air Service</a> Regiment in 1951 during the <a>Malayan Emergency</a>, when insertion into dense jungle was required to combat the insurgents of the <a>Malayan National Liberation Army</a>. Soldiers carried a 30-metre rope to enable them to <a title=\"Abseil\">abseil</a> down from the <a title=\"Canopy (biology)\">forest canopy</a>. </p><p>In the <a>United States Army</a>, there is one company of <a title=\"Combat engineer\">combat engineers</a>, Bravo Company of the <a title=\"27th Engineer Battalion (United States)\"> 27th Engineer Battalion</a> (Combat)(Airborne), trained to intentionally jump into forested areas in order to create drop zones for follow-on forces. In 2008, the 27th Engineer Battalion (Combat)(Airborne) transformed, changing Bravo Company (Combat)(Airborne)(Rough Terrain) to the 57th Engineer Company (Airborne)(Sapper)(Rough Terrain). </p> <h2>Recent Rough Terrain Operations</h2> <p>On October 27, 2011, 37 Soldiers from the 57th EN CO exited a <a>C-23 Sherpa</a> over Luzon Tree Drop Zone, located in <a>Fort Bragg</a>, NC. Three Soldiers from the 161st Engineer Support Company also participated in the jump. The 161st ESC also supported the Rough Terrain operation by providing a large detail to recover parachutes stuck amongst the trees. CPT Benjamin Shean, Commander of the 57th EN CO, performed duties as the <a title=\"Airborne forces\">Airborne</a> Commander and primary <a title=\"Jumpmaster\">jumpmaster</a> on the first and fourth pass. </p> <figure><figcaption>A Rough Terrain Paratrooper from the 57th Engineer Company finds himself suspended from the trees. To reach the ground, he must rappel from a letdown line tied into his parachute risers.</figcaption></figure> <p>Most paratroopers landed within the boundaries of the drop zone and assembled in the South East corner of Luzon Tree Drop Zone. Numerous soldiers who landed in the trees found themselves suspended up to 40 feet above the ground. These soldiers rappelled to the ground by securing a letdown line to the risers of their MC1-1 steerable parachute. </p><p>The Rough Terrain operation on 27 October was the first such operation conducted by the 57th Engineer Company since 2009. The purpose and intent of the Rough Terrain operation was to demonstrate the ability to land in a tree drop zone, and the proficiency to do so safely. The 57th Engineer Company is planning multiple Rough Terrain operations in 2012 in order to build proficiency, certify more soldiers as Rough Terrain, and continue to train the full spectrum of Rough Terrain operations. Training for the Rough Terrain operation was conducted at the United States Army Advanced Airborne School in September, 2011. </p> <h2>References</h2>",
+    "navboxes": []
+  }
+}

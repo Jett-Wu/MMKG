@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M112",
+    "keyword": "M112",
+    "qid": "Q137773445"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M111手榴彈",
+    "article_title": "M111手榴彈",
+    "page_id": 9509570,
+    "revision_id": 93041034,
+    "revision_time": "2026-06-12T13:29:36Z",
+    "revision_sha1": "f72dc44fe293f65e891fef1912beb644820d6a9c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93041034&variant=zh-cn",
+    "collected_at": "2026-08-20T22:51:26+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M111手榴弹</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> M111手榴弹 </th></tr><tr><td colspan=\"2\">M111手榴弹</td></tr><tr><th scope=\"row\">类型</th><td><a>手榴弹</a></td></tr><tr><th scope=\"row\">原产地</th><td><a>美国</a></td></tr></tbody></table> <p><b>M111手榴弹</b>（英语：M111 offensive hand grenade）为<a>美国</a>制造的<a>手榴弹</a>。M111在2025年正式获美军使用，旨在取代旧式的Mk 3。</p><figure><figcaption>M111 OHG 的设计图</figcaption></figure> <h2>衍生型</h2> <figure><figcaption>M111和M112</figcaption></figure> <h3>M112</h3> <p>M111的训练型号。 </p> <h2>参见</h2> <ul><li><a title=\"F-1手榴弹 (苏联)\">F-1手榴弹</a></li> <li><a>Mk 2手榴弹</a></li> <li><a>RGD-33手榴弹</a></li> <li><a>RGD-5手榴弹</a></li> <li><a title=\"DM51手榴弹\">DM51</a></li> <li><a title=\"M26手榴弹\">M26</a></li> <li><a>RGO手榴弹</a></li> <li><a>RGN手榴弹</a></li> <li><a>HG 85手榴弹</a></li> <li><a title=\"SFG 87手榴弹\">SFG 87</a></li> <li><a>67式木柄手榴弹</a></li> <li><a>77式木柄手榴弹</a></li> <li><a>82式手榴弹</a></li> <li><a>86式手榴弹</a></li> <li><a title=\"DSS161 手榴弹\">DSS161手榴弹</a></li> <li><a>Shgr 07手榴弹</a></li> <li><a>V40 迷你手榴弹</a></li> <li><a>GLI-F4手榴弹</a></li> <li><a>F1手榴弹 (法国)</a></li> <li><a>M67手榴弹</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

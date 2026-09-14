@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "五大湖及俄亥俄河师",
+    "keyword": "五大湖及俄亥俄河师",
+    "qid": "Q5599495"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Great Lakes and Ohio River Division",
+    "article_title": "Great Lakes and Ohio River Division",
+    "page_id": 36496796,
+    "revision_id": 1285525574,
+    "revision_time": "2025-04-14T06:31:40Z",
+    "revision_sha1": "a563eb87cad2eedcd9268ffc0786e04194715c5d",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1285525574",
+    "collected_at": "2026-08-20T16:21:30+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Great Lakes and Ohio River Division</span></span>",
+    "html": "<figure><figcaption>USACE Great Lakes and Ohio River Division, shown in fuchsia</figcaption></figure> <p>The <a>United States Army Corps of Engineers</a> <b>Great Lakes and Ohio River Division</b> (<b>LRD</b>) is one of the eight permanent divisions of the <a title=\"United States Army\">Army</a> organization, providing civil works and military water resource services/infrastructure. It also supports economically viable and environmentally sustainable watershed management and water resources development in its territory. </p><p>The Division, headquartered in <a>Cincinnati, Ohio</a>, covers the American industrial heartland, stretching from the <a>St Lawrence Seaway</a>, across all of the <a>Great Lakes</a>, down the <a>Ohio River Valley</a> to the <a title=\"Tennessee River\">Tennessee</a> and <a title=\"Cumberland River\">Cumberland Rivers</a>. It covers 355,300 square miles (920,000 km<sup>2</sup>), parts of 17 states, and serves 56 million people. </p><p>The Division Commander is directly responsible to the <a>Chief of Engineers</a>. The LRD Commander directs and supervises the individual District Commanders, and also serves on two national and international decision-making bodies: co-chair of the Lake Superior, Niagara, and Ontario/St Lawrence Seaway boards of control; and the <a>Mississippi River Commission</a>. In September 2011 <a>Margaret W. Burcham</a> became the first woman to command a USACE division when she was appointed commander of the Great Lakes and Ohio River Division. </p><p>LRD duties include: </p> <ul><li>Preparing engineering studies and design.</li> <li>Constructing, operating, and maintaining flood control and river and harbor facilities and installations.</li> <li>Administering the laws on civil works activities.</li> <li>Acquiring, managing, and disposing of real estate.</li> <li>Mobilization support of military, natural disaster, and national emergency operations.</li></ul> <h2>Districts</h2> <p>The Division's seven districts are headquartered in: </p> <ul><li><a>Buffalo, New York</a></li> <li><a>Chicago</a>, <a>Illinois</a></li> <li><a>Detroit</a>, <a>Michigan</a></li> <li><a>Louisville, Kentucky</a></li> <li><a>Nashville, Tennessee</a></li> <li><a>Pittsburgh, Pennsylvania</a></li> <li><a>Huntington, West Virginia</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://www.lrd.usace.army.mil/\">USACE Great Lakes and Ohio River Division website</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "Divisions of the United States Army Corps of Engineers",
+        "format": "text/html",
+        "sha256": "c81a507a8da7df5a5dbec84489f38abb1410ed7d571d9691eb43ef1884a4935c",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> Divisions of the <a>United States Army Corps of Engineers</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>Great Lakes and Ohio River</a></li> <li><a title=\"Mississippi Valley Division\">Mississippi Valley</a></li> <li><a title=\"North Atlantic Division\">North Atlantic</a></li> <li><a title=\"Northwestern Division\">Northwestern</a></li> <li><a title=\"Pacific Ocean Division\">Pacific Ocean</a></li> <li><a title=\"South Atlantic Division\">South Atlantic</a></li> <li><a title=\"South Pacific Division\">South Pacific</a></li> <li><a title=\"Southwestern Division\">Southwestern</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

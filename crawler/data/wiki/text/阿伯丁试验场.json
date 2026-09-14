@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "阿伯丁试验场",
+    "keyword": "阿伯丁试验场",
+    "qid": "Q319506"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "阿伯丁试验场",
+    "article_title": "阿伯丁试验场",
+    "page_id": 1502344,
+    "revision_id": 93933921,
+    "revision_time": "2026-08-18T02:27:10Z",
+    "revision_sha1": "932dbdf3d8a4db95e22f9500ac2d90c8b85a338e",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93933921&variant=zh-cn",
+    "collected_at": "2026-08-20T15:37:49+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿伯丁试验场</span></span>",
+    "html": "<figure><figcaption><a>马里兰州</a>40号公路指示牌往<a>阿伯丁试验场</a>方向</figcaption></figure> <p><b>阿伯丁试验场</b>（英语：Aberdeen Proving Ground）是<a>美国陆军</a>的一个<a>兵器</a><a title=\"演习场\">试验中心</a>，位于<a>美国</a>东部<a>马里兰州</a><a>哈福德县</a><a title=\"阿伯丁 (马里兰州)\">阿伯丁</a>附近。 </p><p>阿伯丁试验场是美国历史最悠久的<a>兵器</a>试验中心，成立于1917年10月20日。阿伯丁试验场负责为美国陆军<a>常规武器</a>进行检测，训练军械人员。此外还对外国陆军武器的性能数据进行检测。 </p> <h2>参考资料</h2> <ul><li><a href=\"http://203.212.9.4:8080/was40/document?ColumnName=docum&amp;MultiNo=1&amp;record=1&amp;downloadtype=open&amp;&amp;channelid=50776&amp;primarykeyvalue=comNameCh%3D%E9%98%BF%E4%BC%AF%E4%B8%81%E8%AF%95%E9%AA%8C%E4%B8%AD%E5%BF%83\">[1]</a></li> <li><a href=\"https://web.archive.org/web/20080407213347/http://mil.huanqiu.com/Exclusive/2008-04/84309.html\">环球网：揭秘美国四大新武器试验场</a></li></ul> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20041014225512/http://www.apg.army.mil/\">apg.army.mil</a>, the APG's official website</li> <li><a href=\"https://web.archive.org/web/20070624203557/http://www.apg.army.mil/apghome/sites/about/history.asp\">History</a></li> <li><a href=\"http://www.globalsecurity.org/military/facility/aberdeen.htm\">Aberdeen Proving Ground at globalsecurity.org</a> （<a href=\"//web.archive.org/web/20101226140925/http://www.globalsecurity.org/military/facility/aberdeen.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"http://www.globalsecurity.org/wmd/facility/edgewood.htm\">Edgewood Chemical Activity at globalsecurity.org</a> （<a href=\"//web.archive.org/web/20110525005144/http://www.globalsecurity.org/wmd/facility/edgewood.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"https://web.archive.org/web/20100804011848/http://www.goordnance.apg.army.mil/sitefiles/OrdnanceMuseum.htm\">U.S. Army Ordnance Museum</a></li> <li><a href=\"https://web.archive.org/web/20070118024420/http://www.ordmusfound.org/overview.html\">U.S. Army Ordnance Foundation</a></li></ul> <p><a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E9%98%BF%E4%BC%AF%E4%B8%81%E8%AF%95%E9%AA%8C%E5%9C%BA&amp;params=39.473451_N_76.140837_W_type:landmark_region:US-MA\">39°28′24″N 76°08′27″W / 39.473451°N 76.140837°W / 39.473451; -76.140837</a> </p>",
+    "navboxes": [
+      {
+        "title": "美国陆军训练与准则司令部（TRADOC）",
+        "format": "text/html",
+        "sha256": "5d1f484fde70db65cd305565f2bdc4524cf25dba50f65db1225379020631b2f1",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>美国陆军训练与准则司令部</a>（TRADOC）</th></tr><tr><th scope=\"row\" class=\"navbox-group\">附属司令部</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军参军司令部（页面不存在）\">参军司令部</a></li> <li><a title=\"美国陆军军事训练中心（页面不存在）\">军事训练中心</a></li> <li><a title=\"美国陆军联合兵种司令部\">联合兵种中心</a></li> <li><a title=\"美国陆军联合兵种支援司令部（页面不存在）\">联合兵种支援司令部</a> / <a title=\"支援中心（页面不存在）\">支援中心</a></li> <li><a title=\"美国陆军训练与条令司令部分析中心（页面不存在）\">分析中心</a></li></ul> </td><td rowspan=\"3\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">基地</th><td class=\"navbox-list\"> <ul><li><a>阿伯丁试验场</a></li> <li><a title=\"卡莱尔兵营（页面不存在）\">卡莱尔兵营</a></li> <li><a title=\"贝尔堡 (美国)（页面不存在）\">贝尔堡</a></li> <li><a>班宁堡</a></li> <li><a title=\"尤斯蒂斯堡（页面不存在）\">尤斯蒂斯堡</a></li> <li><a>戈登堡</a></li> <li><a title=\"瓦丘卡堡（页面不存在）\">瓦丘卡堡</a></li> <li><a title=\"杰克逊堡基地\">杰克逊堡</a></li> <li><a>欧文堡国家训练中心</a></li> <li><a>诺克斯堡</a></li> <li><a>莱文沃思堡</a></li> <li><a title=\"李堡（页面不存在）\">李堡</a></li> <li><a>伦纳德伍德堡</a></li> <li><a>鲁克尔堡</a></li> <li><a>锡尔堡</a></li> <li><a title=\"蒙特利堡（页面不存在）\">蒙特利堡</a></li> <li><a>红石兵工厂</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">学校</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军空中突击学校（页面不存在）\">空中突击学校</a></li> <li><a title=\"美国陆军防空炮兵学校（页面不存在）\">防空炮兵学校</a></li> <li><a title=\"美国陆军空降兵学校（页面不存在）\">空降兵学校</a></li> <li><a title=\"美国陆军装甲兵学校（页面不存在）\">装甲兵学校</a></li> <li><a title=\"美国陆军航空兵训练中心（页面不存在）\">航空兵学校</a></li> <li><a title=\"美国陆军基础训练\">新兵训练</a></li> <li><a title=\"美国陆军生化兵学校（页面不存在）\">生化兵学校</a></li> <li><a>美国陆军狙击兵学校</a></li> <li>格斗学校</li> <li><a title=\"美国陆军指挥参谋学院\">指挥参谋学院</a></li> <li><a title=\"美国国防语言学院\">国防语言学院</a></li> <li><a title=\"美国陆军工程兵学校（页面不存在）\">工程兵学校</a></li> <li><a title=\"美国陆军炮兵学校（页面不存在）\">炮兵学校</a></li> <li><a title=\"美国陆军步兵学校\">步兵学校</a></li> <li><a title=\"美国陆军情报中心（页面不存在）\">情报中心</a></li> <li><a title=\"美国陆军高级空降兵学校（页面不存在）\">高级空降兵学校</a></li> <li><a title=\"美国陆军后勤大学\">后勤大学</a></li> <li><a title=\"陆军山地作战学校（页面不存在）\">山地作战学校</a></li> <li><a title=\"陆军军官候选学校（页面不存在）\">军官候选学校</a></li> <li><a title=\"美国陆军探路者学校（页面不存在）\">探路者学校</a></li> <li><a title=\"美国陆军电力学校（页面不存在）\">电力学校</a></li> <li><a title=\"美国陆军军需学校（页面不存在）\">军需学校</a></li> <li><a>游骑兵学校</a></li> <li><a title=\"高级军事研修学校（页面不存在）\">高级军事研修学校</a></li> <li><a title=\"美国陆军军士长学院（页面不存在）\">军士长学院</a></li> <li><a title=\"美国陆军特种部队选拔与训练课程（页面不存在）\">特种部队选拔课程</a></li> <li><a title=\"士兵支援学院（页面不存在）\">士兵支援学院</a></li> <li><a title=\"美国陆军战争学院\">战争学院</a></li> <li><a title=\"美国陆军准尉候选学校（页面不存在）\">准尉候选学校</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

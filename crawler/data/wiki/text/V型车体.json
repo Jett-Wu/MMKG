@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "V形车体",
+    "keyword": "V形车体",
+    "qid": "Q2328736"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "V型车体",
+    "article_title": "V型车体",
+    "page_id": 7458323,
+    "revision_id": 90481220,
+    "revision_time": "2025-12-04T14:00:08Z",
+    "revision_sha1": "4c615ee412d24f5cfc20f5e04bf1772152c35246",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90481220&variant=zh-cn",
+    "collected_at": "2026-08-21T04:13:42+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">V型车体</span></span>",
+    "html": "<figure><figcaption>在步兵输送车的背面，用绿线显示出的部分是V形。这样的设计可以防止地雷等爆炸装置攻击造成的损害，但是作为交换，车辆的重心会上升，翻车的可能性也会增加</figcaption></figure> <p><b>V型车体</b>（英语：V-hull），是一种使用于轮式装甲运输车、步兵输送车、<a>步兵战车</a>等车辆的装甲设计。设计的目的是在车辆底盘接触到<a>地雷</a>等爆炸装置时，分流或减弱爆炸力量对整车的冲击作用，从而提高车组人员的生存能力。 </p><p>该设计起源于1970年代，其标志性的车辆包括在<a>南非边境战争</a>中广泛使用<a title=\"卡斯皮地雷防护车（页面不存在）\">卡斯皮地雷防护车</a>、<a>罗得西亚丛林战争</a>的<a title=\"豹式安全车（页面不存在）\">豹式安全车</a>以及南非装甲车辆公司Land Systems OMC's和<a title=\"水牛装甲车（页面不存在）\">水牛装甲车</a> 。 </p><p>该设计是透过一定的弹道防护角度呈现倾斜的装甲面，在遭遇向上<a title=\"爆破拆卸\">定向爆炸</a>时，提高爆炸威力穿透车辆所必须的通过面积，并增加偏移的机会。V型车体以几种不同的方式结合到装甲车辆的设计中。许多车辆将V型车体结合到了一体式底盘中（例如<a title=\"RG-33轻型装甲车（页面不存在）\">RG-33轻型装甲车</a>），而其他车辆（例如<a>野犬式全方位防护运输车</a>）则使用了车体底盘以及装备V型的乘员舱，还有一个用于保护传动系统的V形或半圆形的零件。诸如Cougar H之类的其他飞机则具有V型乘员机舱，可以在遭受攻击的同时牺牲动力传动系统和悬架组件，同时保持机组人员的安全。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

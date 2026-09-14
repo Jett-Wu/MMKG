@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M1064迫击炮车",
+    "keyword": "M1064迫击炮车",
+    "qid": "Q6713480"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "M1064 mortar carrier",
+    "article_title": "M1064 mortar carrier",
+    "page_id": 26868502,
+    "revision_id": 1368383620,
+    "revision_time": "2026-08-08T19:16:39Z",
+    "revision_sha1": "6c5b60b4a744bfd7cd986fde11a075bd80450779",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1368383620",
+    "collected_at": "2026-08-21T02:37:10+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">M1064 mortar carrier</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> M1064 mortar carrier </th></tr><tr><td colspan=\"2\">M1064 mortar carrier, Iraq April 25, 2009</td></tr><tr><th scope=\"row\">Type</th><td><a>Mortar carrier</a></td></tr><tr><th scope=\"row\">Place of origin</th><td>United States</td></tr><tr><th colspan=\"2\">Service history</th></tr><tr><th scope=\"row\">In service</th><td>1990–present</td></tr><tr><th scope=\"row\">Used by</th><td>United States, <a>Egypt</a>, <a>Thailand</a></td></tr><tr><th colspan=\"2\">Specifications</th></tr><tr><th scope=\"row\">Mass</th><td>14.1 short tons (12.8 t)</td></tr><tr><th scope=\"row\">Length</th><td>17.45 feet (5.32 m)</td></tr><tr><th scope=\"row\">Width</th><td>9.92 feet (3.02 m)</td></tr><tr><th scope=\"row\">Height</th><td>Chassis top:6 feet (1.8 m) <br> Overall:8.19 feet (2.50 m)</td></tr><tr><th scope=\"row\">Crew</th><td>4</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\"><a title=\"Vehicle armour\">Armor</a></th><td>5083 Aluminum</td></tr><tr><th scope=\"row\">Main<br>armament</th><td><a>M120 mortar</a></td></tr><tr><th scope=\"row\">Secondary<br>armament</th><td><a>M2 Browning</a></td></tr><tr><th scope=\"row\">Engine</th><td>Detroit Diesel 6V53T</td></tr><tr><th scope=\"row\">Transmission</th><td>Allison X200-4 series</td></tr><tr><th scope=\"row\">Ground clearance</th><td>17 inches (43 cm)</td></tr><tr><th scope=\"row\">Fuel capacity</th><td>95 US gallons (360 L)</td></tr><tr><th scope=\"row\">Operational<br>range</th><td>300 miles (480 km)</td></tr></tbody></table> <p>The <b>M1064</b> <a title=\"Mortar carrier\">mortar carrier</a> is an American vehicle, consisting of the M121 mortar – a version of the <a title=\"Soltam K6\">M120 mortar</a> – mounted on an <a title=\"M113 armored personnel carrier\">M113</a> chassis. The <a>M1287 mortar carrier vehicle</a> will replace the M1064 in U.S. Army service. </p> <h2>Design</h2> <p>The design consists of the M298 cannon, M191 bipod, M9 baseplate, and the carrier adaptation kit. With the use of an auxiliary M9 baseplate and extension feet for the M191 bipod, the M121 can be dismounted from the vehicle and emplaced for ground-mounted operations. The first M1064s were converted from <a title=\"M106 mortar carrier\">M106 mortar carriers</a>, whose 107 mm mortars had been replaced by the 120 mm mortars. </p> <h2>Operators</h2> <figure><figcaption>Map of M1064 mortar carrier operators in blue</figcaption></figure> <h3>Current operators</h3> <ul><li> <a>Egypt</a>: 36 M1064A3.</li> <li> <a>Thailand</a>: 12 M1064A3 ordered in 1995 and delivered in 1997.</li> <li> <a title=\"United States\">USA</a>: 1076 <a title=\"M120 120 mm mortar\">M120</a>/M1064A3</li> <li> <a>Ukraine</a>: Unknown number of M1064A3</li></ul> <h2>Gallery</h2> <ul> <li> </li> <li> </li> <li> </li> <li> </li> <li> </li> <li> </li> </ul> <h2>See also</h2> <ul><li><a>M1129 mortar carrier</a>, U.S. Army mortar carrier based on Stryker</li> <li><a>XM1204 Non-Line-of-Sight Mortar</a>, U.S. Army Future Combat Systems mortar carrier canceled in 2009</li></ul> <h2>References</h2> <h2>External links</h2> <h2>See also</h2> <ul><li><a>Variants of the M113 armored personnel carrier</a></li></ul>",
+    "navboxes": []
+  }
+}

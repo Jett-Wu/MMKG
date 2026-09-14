@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Height finder",
+    "keyword": "Height finder",
+    "qid": "Q1422471"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Height finder",
+    "article_title": "Height finder",
+    "page_id": 4457159,
+    "revision_id": 1238242919,
+    "revision_time": "2024-08-02T21:39:46Z",
+    "revision_sha1": "9c8fe280c13b0b8a929dc7816f9b311a7e38c415",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1238242919",
+    "collected_at": "2026-08-21T04:14:52+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Height finder</span></span>",
+    "html": "<figure><figcaption><a title=\"Mill Valley Air Force Station\">Mill Valley AFS</a> height finder <a title=\"General Electric AN/FPS-6 Radar\"> AN/FPS-6</a> using <a title=\"Fan-beam antenna\">fan-beam antenna</a> (1973).</figcaption></figure> <p>A <b>height finder</b> is a ground-based aircraft altitude measuring device. Early height finders were optical <a title=\"Range finder\">range finder</a> devices combined with simple <a title=\"Mechanical computer\">mechanical computers</a>, while later systems migrated to <a title=\"Radar\">radar</a> devices. The unique vertical oscillating motion of height finder radars led to them also being known as <b>nodding radar</b>. Devices combining both optics and radar were deployed by the U.S. Military. </p> <h2>Optical</h2> <p>In World War II, a <b>height finder</b> was an <a title=\"Coincidence rangefinder\">optical rangefinder</a> used to determine the altitude of an aircraft (actually the <a title=\"Slant range\">slant range</a> from the emplacement which was combined with the angle of sight, in a mechanical computer, to produce altitude), used to direct <a title=\"Anti-aircraft gun\">anti-aircraft guns</a>. Examples of American and Japanese versions exist. In the Soviet Union it was usually combined with optical rangefinders. </p> <h2>Radar</h2> <p>A <b>height finder</b> <a title=\"Radar\">radar</a> is a type of <a>2-dimensional</a> <a title=\"Radar\">radar</a> that measures <a title=\"Altitude\">altitude</a> of a target. </p><p>The operator slews the antenna toward a desired <a title=\"Bearing (navigation)\">bearing</a>, identifies a target echo at a desired range on the range height indicator display, then bisects the target with a cursor that is scaled to indicate the approximate altitude of the target. Such systems often complement 2-dimensional radars which find distance and direction (search radar); thus using two 2-dimensional systems to obtain a 3-dimensional aerial picture. Height finding radars of the 1960s and 70s were distinguished by their antenna being tall, but narrow. As beam shape is a function of antenna shape, the height finder beam was flat and wide horizontally (i.e., not very good at determining bearing to the target), but very thin vertically, allowing accurate measurement of elevation angle, thus altitude. </p><p>Modern <a>3D radar</a> sets find both azimuth and elevation, making separate height finder radars largely obsolete. </p> <h2>See also</h2> <ul><li><a>Radar</a></li> <li><a>Air Ministry Experimental Station</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://web.archive.org/web/20051217135159/http://www.uni-ulm.de/~s_mlomni/S-200/\">A page about a type of height finders found in surface-to-air missile sites (German)</a></li></ul>",
+    "navboxes": []
+  }
+}

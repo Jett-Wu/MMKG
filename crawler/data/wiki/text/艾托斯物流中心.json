@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "艾托斯物流中心",
+    "keyword": "艾托斯物流中心",
+    "qid": "Q4699342"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "艾托斯物流中心",
+    "article_title": "艾托斯物流中心",
+    "page_id": 8910505,
+    "revision_id": 84857272,
+    "revision_time": "2024-11-05T03:54:59Z",
+    "revision_sha1": "a7efc95d5e41a8de02780098181b821796a99a3b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=84857272&variant=zh-cn",
+    "collected_at": "2026-08-21T03:21:11+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">艾托斯物流中心</span></span>",
+    "html": "<figure><figcaption>保加利亚境内美国军事基地</figcaption></figure> <p><b>艾托斯物流中心</b>由位于<a>艾托斯</a>镇附近的军事储存设施组成，用来支持<a>诺芙西洛演习场</a>。 </p><p>艾托斯物流中心是根据2006年美国和<a>保加利亚</a>国防合作协议建立的联合军事基地之一。 </p> <h2>参考</h2> <ul><li>L. Ivanov and P. Pantev eds., <a href=\"https://web.archive.org/web/20170818190859/https://www.researchgate.net/publication/318590032_Joint_Bulgarian-American_Military_Facilities_Public_Attitudes_and_Strategic_Political_Economic_and_Environmental_Aspects_in_Bulgarian\"><i>The Joint Bulgarian-American Military Facilities: Public opinion and strategic, political, economic, and environmental aspects</i></a>, NI Plus Publishing House, Sofia, 2006 (in Bulgarian)</li> <li>L. Ivanov ed., <a href=\"https://web.archive.org/web/20090227083430/http://bezmer.info/Bezmer_guide_for_US%20military.pdf\"><i>Bulgaria: Bezmer and adjacent regions – Guide for American military</i></a>, Multiprint Ltd., Sofia, 2007, <a title=\"国际标准书号\">ISBN</a> <a title=\"Special:BookSources/978-954-90437-8-5\">978-954-90437-8-5</a></li></ul> <p><a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E8%89%BE%E6%89%98%E6%96%AF%E7%89%A9%E6%B5%81%E4%B8%AD%E5%BF%83&amp;params=42_42_41_N_27_13_58_E_region:BG\">42°42′41″N 27°13′58″E / 42.71139°N 27.23278°E / 42.71139; 27.23278</a> </p>",
+    "navboxes": []
+  }
+}

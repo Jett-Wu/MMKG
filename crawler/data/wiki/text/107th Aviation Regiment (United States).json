@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "107th Aviation Regiment",
+    "keyword": "107th Aviation Regiment",
+    "qid": "Q30716922"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "107th Aviation Regiment (United States)",
+    "article_title": "107th Aviation Regiment (United States)",
+    "page_id": 52729621,
+    "revision_id": 1360844358,
+    "revision_time": "2026-06-23T23:54:21Z",
+    "revision_sha1": "fbad5eb34cd464c5e2608d26554167b34e24ce7d",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1360844358",
+    "collected_at": "2026-08-21T02:59:26+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">107th Aviation Regiment (United States)</span></span>",
+    "html": "<figure><figcaption>Unit crest</figcaption></figure> <p>The <b>107th Aviation Regiment</b> is an aviation regiment of the <a>United States Army</a>, primarily provided by the Army National Guard. </p><p>The regiment was organized and Federally recognized 1 April 1979 in the Tennessee Army National Guard as the 670th Air Traffic Control Platoon. It was reorganized 1 September 1996 in the Tennessee Army National Guard as the 107th Aviation, a parent regiment under the United States Army Regimental System, to consist of Company E. </p><p>Redesignated 1 October 2005 as the 107th Aviation Regiment. </p><p>The 1st Battalion, 107th Aviation, is an air operations battalion in the <a>Tennessee Army National Guard</a>. It is part of the <a>30th Troop Command</a>. In August 2021, they were deployed to the <a>Horn of Africa</a>. </p> <h2>Organization</h2> <ul><li> <b>1st Battalion (Airfield Operations), 107th Aviation Regiment</b>, at <a title=\"Smyrna Airport (Tennessee)\">Smyrna Airport</a> (TN) <ul><li>Headquarters and Headquarters Company, 1st Battalion (Airfield Operations), 107th Aviation Regiment, at Smyrna Airport (TN)</li> <li>Airfield Management Element, 1st Battalion (Airfield Operations), 107th Aviation Regiment, at Smyrna Airport (TN)</li> <li>Company A (ATS), 1st Battalion (Airfield Operations), 107th Aviation Regiment, at Smyrna Airport (TN)</li></ul></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

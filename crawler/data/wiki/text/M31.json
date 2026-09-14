@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M31反坦克枪榴弹",
+    "keyword": "M31反坦克枪榴弹",
+    "qid": "Q247722"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M31",
+    "article_title": "M31",
+    "page_id": 91262,
+    "revision_id": 77644632,
+    "revision_time": "2023-06-11T17:44:13Z",
+    "revision_sha1": "2801a372160141a95c45acaec969d9ceeac11294",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=77644632&variant=zh-cn",
+    "collected_at": "2026-08-20T16:16:37+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M31</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"3\">导航 </th></tr> <tr> <td> </td> <td><a title=\"L31（页面不存在）\">L31</a> </td> <td> </td></tr> <tr> <td><a>M30</a> </td> <td><b>M31</b> </td> <td><a>M32</a> </td></tr> <tr> <td> </td> <td><a title=\"N31（页面不存在）\">N31</a> </td> <td> </td></tr> <tr> <td><b>M31</b> </td> <td>- </td> <td><a title=\"31M（页面不存在）\">31M</a><b></b> </td></tr></tbody></table> <p><b>M31</b>或<b>M-31</b>、<b>M<sub>31</sub></b>可以指： </p> <ul><li><a>仙女座星系</a>，梅西耶31，一个<a>梅西耶天体</a></li> <li>M<sub>31</sub> = 0x7FFFFFFF = <a>2147483647</a></li> <li><a>索米M1931冲锋枪</a>，索米M/31</li> <li><a>M31反坦克枪榴弹</a></li> <li><a>三星Galaxy M31</a></li> <li><a>休姆高速公路</a>，澳大利亚\"M31\"国道</li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

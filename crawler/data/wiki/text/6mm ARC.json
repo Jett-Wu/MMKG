@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "6mm ARC",
+    "keyword": "6mm ARC",
+    "qid": "Q97626763"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "6mm ARC",
+    "article_title": "6mm ARC",
+    "page_id": 7237716,
+    "revision_id": 92567290,
+    "revision_time": "2026-05-07T12:01:27Z",
+    "revision_sha1": "e856577b2782e14c539e1b2b720cf71bf02a19aa",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92567290&variant=zh-cn",
+    "collected_at": "2026-08-20T16:44:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">6mm ARC</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">6 mm Advanced Rifle Cartridge</th></tr><tr><td colspan=\"2\">（从左向右）<a>.308 Win</a>、6mm ARC、<a>.300 BLK</a>、<a>.223 Rem</a></td></tr><tr><th scope=\"row\">类型</th><td><a>中央式底火</a></td></tr><tr><th scope=\"row\">原产地</th><td><a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">生产商</th><td><a>霍纳迪制造公司</a></td></tr><tr><th scope=\"row\">生产日期</th><td>2020年至今</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">前代弹系</th><td><a title=\"5.6×39 mm（页面不存在）\">5.6×39 mm</a> (.220 Russian)、<a>6.5mm Grendel</a></td></tr><tr><th scope=\"row\"><a>弹壳</a>类型</th><td>无缘缩颈</td></tr><tr><th scope=\"row\"><a>弹头</a>直径</th><td>6.18 mm（0.243英寸）</td></tr><tr><th scope=\"row\">弹颈直径</th><td>6.96 mm（0.274英寸）</td></tr><tr><th scope=\"row\">弹肩直径</th><td>10.924 mm（0.4301英寸）</td></tr><tr><th scope=\"row\">壳底直径</th><td>11.201 mm（0.4410英寸）</td></tr><tr><th scope=\"row\">底缘直径</th><td>10.44 mm（0.411英寸）</td></tr><tr><th scope=\"row\">底缘厚度</th><td>1.5 mm（0.059英寸）</td></tr><tr><th scope=\"row\">弹壳长度</th><td>37.85 mm（1.490英寸）</td></tr><tr><th scope=\"row\">全长</th><td>57.40 mm（2.260英寸）</td></tr><tr><th scope=\"row\">弹壳容量</th><td>2.20 cm<sup>3</sup>（34.0 <a title=\"格令\">gr H<sub>2</sub>O</a>）</td></tr><tr><th scope=\"row\"><a>膛线</a>缠距</th><td>190.5 mm (1:7.50\")</td></tr><tr><th scope=\"row\">底火种类</th><td>步枪-小型</td></tr><tr><th scope=\"row\">最大压力（SAAMI）</th><td>358.53 MPa（52,000 psi）</td></tr><tr><th colspan=\"2\">弹道表现</th></tr><tr><td colspan=\"2\"><table> <tbody><tr> <th scope=\"col\">弹头重量／种类</th> <th scope=\"col\">枪口初速</th> <th scope=\"col\">能量</th> </tr><tr> <td>6.67 g（103 gr） ELD-X Precision Hunter</td> <td>853.44 m/s（2,800.0 ft/s）</td> <td colspan=\"2\">2,429 J（1,792 ft·lbf）</td> </tr><tr> <td>6.80 g（105 gr） BTHP BLACK</td> <td>838.2 m/s（2,750 ft/s）</td> <td colspan=\"2\">2,388 J（1,761 ft·lbf）</td> </tr><tr> <td>7.00 g（108 gr） ELD Match</td> <td>838.2 m/s（2,750 ft/s）</td> <td colspan=\"2\">2,459 J（1,814 ft·lbf）</td> </tr></tbody></table></td></tr><tr><td colspan=\"2\">测试枪管长度：610 mm（24英寸）<br>来源：</td></tr></tbody></table> <p><b>6毫米“先进步枪弹”</b>（6mm Advanced Rifle Cartridge），简称<b>6毫米ARC弹</b>（6mm ARC），（非官方）也称<b>6×38毫米弹</b>，是由<a>美国</a><a>霍纳迪制造公司</a>在2020年推出的一款6毫米（.243英寸）<a>口径</a>的无缘缩颈<a>中央底火</a><a>步枪子弹</a>，用来为<a>AR-15</a>平台提供低<a>后坐力</a>的长距离高精度<a>子弹</a>。 </p><p>6毫米弹头因为外形狭长拥有较高的<a title=\"截面 (几何)\">截面</a>密度和弹道系数，在飞行中能够更有效的抗衡<a>空气阻力</a>和侧向风吹，<a>动能</a>损耗也更慢。在2020年上市后，霍纳迪推出了三款弹头重量分别为103、105、108 gr（6.7、6.8、7.0 g）的厂装型号，厂方所公布的G1弹道系数分别是0.512、0.530和0.536。 </p> <h2>与AR-15的兼容性</h2> <p>通常使用<a>.223 Rem</a>/<a>5.56mm NATO</a>的<a>AR-15半自动步枪</a>如果使用6毫米ARC弹就必须更换新<a>枪管</a>，同时改用为<a>6.5mm Grendel</a>设计的<a>弹匣</a>和<a>枪栓</a>。6毫米ARC也可以用在“迷你型”<a>枪机</a>的<a>栓动步枪</a>上。 </p><p>在霍纳迪宣布推出6毫米ARC后，许多枪械制造商就宣布将推出与其兼容的步枪型号。 </p> <h2>与其他弹药相比</h2> <h3>.223 Rem</h3> <p>与<a>.223 Remington</a>/<a>5.56×45mm NATO</a>相比，6毫米ARC的<a>后坐力</a>更大，但是<a title=\"弹丸\">弹头</a>更重的同时<a>枪口初速</a>更高、<a>外弹道</a>更平直、受风偏移更少，长距离性能优越，也拥有更多的终端<a>动能</a>。 </p> <h3>.308 Win</h3> <p>与<a>.308 Winchester</a>/<a>7.62×51mm NATO</a>相比，6毫米ARC的后坐力更低、枪口初速更高、外弹道更平直、风偏更少。虽然6毫米ARC的<a>枪口动能</a>较低，但因为拥有更高的弹道系数，反而能在长距离外保持更多的终端动能和<a>穿透力</a>。 </p> <h3>其它6毫米弹药</h3> <p>作为意图<a>量产</a>的厂弹，6毫米ARC与由<a>6.5mm Grendel</a>缩颈制成的6mm AR“野猫弹”十分相似。6毫米ARC的弹壳体积为大约2.20<a>毫升</a>（34<a>格令</a><a>水</a>），在另外两款在<a title=\"射击运动\">桌台依托射击</a>中很受欢迎的6毫米口径子弹——6mm PPC（2.10毫升，或32格令水）和6mm BR（2.50毫升，或38.5格令水）之间，但和6mm AR一样，6毫米ARC有着30度的壳肩斜角，可以在AR-15步枪内保证供弹的可靠性。 </p><p>用于更大的<a>AR-10</a>平台上的6 mm XC、6.5×47mm Lapua、6.5×47mm Lapua、6mm Creedmoor和<a>6.5mm Creedmoor</a>等子弹有着更好的长距离弹道性能，但是后坐力更大，而且因为弹体长度无法在AR-15上使用。 </p> <h2>另见</h2> <ul><li><a>.223 Remington</a></li> <li><a>.224 Valkyrie</a></li> <li><a>6.5mm Grendel</a></li></ul> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

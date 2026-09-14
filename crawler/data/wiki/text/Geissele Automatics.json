@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "URG-I",
+    "keyword": "URG-I",
+    "qid": "Q86725894"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "Geissele Automatics",
+    "article_title": "Geissele Automatics",
+    "page_id": 6724480,
+    "revision_id": 92867840,
+    "revision_time": "2026-05-31T11:59:17Z",
+    "revision_sha1": "22060eb6d2f22feedfc57c1f07b24a1ba4d90a4d",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92867840&variant=zh-cn",
+    "collected_at": "2026-08-20T15:52:27+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">Geissele Automatics</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Geissele Automatics</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\"><a title=\"Category:公司\">公司类型</a></th><td><a title=\"有限公司\">有限责任公司</a></td></tr><tr><th scope=\"row\">成立</th><td>2004年（2004）</td></tr><tr><th scope=\"row\"><a title=\"组织创始人\">创办人</a></th><td>Bill Geissele</td></tr><tr><th scope=\"row\">总部</th><td><a>宾夕法尼亚州</a>北威尔士</td></tr><tr><th scope=\"row\">标语口号</th><td>我们生产信心。（英语：We Manufacture Confidence.）<br>为了上帝和国家（英语：For God and Country）<br>我们是武器制造者（英语：We are Weaponmakers）</td></tr><tr><th scope=\"row\"><a>产业</a></th><td>军事工业</td></tr><tr><th scope=\"row\">产品</th><td>枪械、枪械配件</td></tr><tr><th scope=\"row\">网站</th><td><a href=\"https://geissele.com/\">geissele.com</a></td></tr></tbody></table> <p><b>Geissele Automatics</b>是美国一家原位于<a>宾夕法尼亚州</a>诺里斯敦，现迁于北威尔士的轻兵器及配件生产商。该公司主要生产枪械扳机及护木。 </p> <h2>历史</h2> <p>Bill Geissele于2004年成立Geissele Automatics（下称Geissele），起初为生产可用于<a title=\"高威力步枪竞赛（页面不存在）\">高威力步枪竞赛</a>的<a title=\"AR-15半自动步枪\">AR-15</a>扳机组。后来<a>美国国防部</a>向Geissele提出研发质量与其半自动竞赛扳机相当的击发调变扳机的请求，作为回应，Geissele推出了其SSF（<b>S</b>uper-<b>S</b>elect <b>F</b>ire，超级击发调变）扳机，并于2006年被美国特种部队采用为M4系枪械的扳机。而对于无需全自动射击功能的民间及执法射手，Geissele则推出了SSF的半自动版──SSA（<b>S</b>uper-<b>S</b>emi <b>A</b>utomactic，超级半自动）扳机。 </p><p>后来Geissele的扳机系列扩展到AR-15以外的枪械，如<a>雷明顿700步枪</a>、<a title=\"IMI TAR-21突击步枪\">Tavor</a>、<a title=\"IWI塔沃尔X95突击步枪\">X95</a>、<a title=\"SIG MPX冲锋枪\">MPX</a>、<a title=\"SIG MCX突击步枪\">MCX</a>等，亦有生产各类护木、配件。 </p><p>2013年，Geissele耗资185万美元购买了一座位于北威尔士，占地70000平方英尺的设施，用作日后的办公室。 </p><p>2018年，Geissele联同Daniel Defense赢得了<a>美国陆军特种作战司令部</a>的“改进型上机匣组（英语：Upper Receiver Group - Improved，简称URG-I）”，并将配发到诸如<a>第75游骑兵团</a>等特种部队。 </p> <h2>产品</h2> <h3>配件</h3> <figure><figcaption>装有HK SMR护木的<a title=\"HK416突击步枪\">HK416</a></figcaption></figure> <figure><figcaption>装有HK417 M-LOK护木及Geissele镜座的<a title=\"HK417自动步枪\">M110A1 SDMR</a></figcaption></figure> <p>Geissele的主要产品为各类枪械之一/二段扳机，以及AR-15、<a title=\"HK416突击步枪\">HK416</a>/<a title=\"HK416突击步枪\">MR556</a>及<a title=\"HK417自动步枪\">HK417</a>/<a title=\"HK417自动步枪\">MR762</a>的模块化护木。同时亦有生产各类瞄具镜座及AR-15的配件。 </p><p>当中为HK416设计的HK SMR护木被大量用家使用，Geissele亦推出了采用<a>M-LOK</a>的HK SMR后继版本MK15；而为HK417设计的M-LOK护木则被采用于<a title=\"HK G28狙击步枪\">CSASS</a>系统。 </p><p>由于AR护木长度变长，不少枪械改用低轮廓导气座，因此失去了安装<a>刺刀</a>的功能。所以Geissele在研究美国陆军的<a title=\"M4卡宾枪\">M4A1+</a>升级案时加入了安装在5格<a title=\"皮卡汀尼导轨\">1913导轨</a>上的<a>刺刀座</a>。尽管M4A1+升级案已被取消，Geissele仍在2016年现代海军陆战队军事博览会（Modern Day Marine 2016）展出并在2020年9月28日正式推出“超级戳戳刺刀座（Super Stabby Bayonet Mount，简称SSBM）”。SSBM可供用家在本来没有刺刀座的武器安装<a>M9刺刀</a>使用。 </p> <h3>枪械</h3> <p>Geissele亦有推出完整枪械，并供买家从Geissele、<a title=\"ALG防务（页面不存在）\">ALG防务</a>、<a title=\"B5系统（页面不存在）\">B5系统</a>等厂商的产品中自定需要的配件，甚至可由Geissele预先安装所需的瞄具和枪灯等配件。 </p> <h4>超级勤务（Super Duty）系列</h4> <p>超级勤务（Super Duty）系列是一系列Geissele推出的AR-15步枪/手枪系列，步枪型配有B5 SOPMOD枪托，手枪型则配有<a title=\"SB Tactical\">SBA3手臂支撑器</a>。其中新推出的超级勤务步枪/手枪采用了新的MK16护木，并采用了类似HK416/417的Geissele中央凸点（Geissele Center Tab）以固定护木。 </p> <h4>URG-I</h4> <p>URG-I（Upper Receiver Group - Improved，改进型上机匣组）于2018年<a>SHOT Show</a>展出，为Geissele与Daniel Defense合作，被<a>美国陆军特种作战司令部</a>采用，为使用M855A1最佳化的AR-15上机匣。URG-I采用了中等长度气动系统、低轮廓导气座等对军方而言相对较新的改进，并采用了Geissele为<a>美国陆军特种作战司令部</a>的需求度身订制的MK16 <a>M-LOK</a>护木。 </p> <h3>瞄具</h3> <p>Geissele于2020年1月发布了Super Precision 1-6 1-6倍第二焦镜准星低倍率可调瞄具（LPVO，英语：Low Power Variable Optic），为其首款瞄具产品，相比市场同类产品，Super Precision改用了稍大的26毫米物镜。 </p> <h3>工具</h3> <p>Geissele生产了各种AR-10/15的组装工具，以方便需要修理及组装大量枪械的枪匠。 </p> <h2>相关企业</h2> <p>ALG防务（英语：ALG Defense）为Bill Geissele的妻子Amy Lynn Geissele所开设的公司，为Geissele Automatics的姊妹公司。 </p><p>亚伯拉罕和摩西生存用品（英语：Abraham &amp; Moses Survival Equipment）则为Geissele创办人Bill Geissele因为其儿子Abraham表达他想制作刀具，而基于其儿子Abraham及Moses来命名的公司。 </p> <h2>已知客户</h2> <ul><li> <a>美国</a> <ul><li><a>美国陆军</a>（采用<a title=\"HK G28狙击步枪\">M110A1 CASS</a>专用的SDMR护木）</li> <li><a>美国特种作战司令部</a>（采用URG-I上机匣组件和Geissele MRGG-S；后者命名为“Mk 1 Mod 0”） <ul><li><a>美国陆军特种作战司令部</a></li> <li><a>美国空军特种作战司令部</a></li> <li><a>美国海军特殊战司令部</a></li> <li><a>美国海军陆战队特种作战司令部</a></li> <li><a>美国联合特种作战司令部</a>（采用<a>HK416突击步枪</a>专用的SMR护木及Geissele GFR）</li></ul></li> <li><a>美国海岸防卫队</a>（采用URG-I上机匣组件和Super Duty下机匣） <ul><li><a title=\"执法分队（页面不存在）\">执法分队</a></li> <li><a>海上保安应变队</a></li></ul></li> <li><a>美国边境巡逻队</a> <ul><li><a>边境巡逻队战术单位</a>（采用Super Duty，黑色枪身及卡其色Mk16护木）</li></ul></li> <li><a>联邦调查局</a> <ul><li><a title=\"联邦调查局特种武器和战术部队\">特种武器和战术队</a>（采用军绿色Mk4 SMR 10寸护木）</li> <li><a title=\"联邦调查局人质救援队\">人质救援队</a>（采用黑色涂装Super Duty 11.5及14.5）</li></ul></li> <li><a>美国烟酒枪炮及爆裂物管理局</a> <ul><li>特别应变队（采用军绿色Mk4 SMR护木）</li></ul></li> <li>部分地方警察局 <ul><li><a>洛杉矶警察局</a>大都会分部<a title=\"特种武器和战术部队\">特种武器和战术队</a>（采用黑色涂装Super Duty 11.5）</li></ul></li></ul></li> <li> <a title=\"大韩民国\">韩国</a> <ul><li><a>大韩民国海洋警察厅</a> <ul><li><a>海洋警察特攻队</a>（采用Super Duty，黑色枪身及卡其色Mk16护木）</li></ul></li></ul></li> <li> <a>乌克兰</a>（获得一批由Geissele Automatics生产，无刻字的黑色涂装军用版11.5寸AR-15样式卡宾枪） <ul><li><a>乌克兰武装部队</a> <ul><li><a>乌克兰特种作战部队</a>（获美国军援的<a title=\"M4卡宾枪\">M4A1</a> URG-I型或定制改装版本）</li></ul></li> <li><a>乌克兰安全局</a> <ul><li><a title=\"阿尔法特种部队 (乌克兰)\">阿尔法特种部队</a></li></ul></li></ul></li></ul> <h2>资料来源</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "射界",
+    "keyword": "射界",
+    "qid": "Q3744583"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Field of fire",
+    "article_title": "Field of fire",
+    "page_id": 1718475,
+    "revision_id": 1295102823,
+    "revision_time": "2025-06-11T18:39:17Z",
+    "revision_sha1": "d2b83de5ff655c8a63315553977fb87f2ae5233a",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1295102823",
+    "collected_at": "2026-08-20T08:23:35+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Field of fire</span></span>",
+    "html": "<p>The <b>field of fire</b> or <b>zone of fire</b> (<b>ZF</b>) of a <a title=\"Weapon\">weapon</a>, or group of weapons, is the area around it that can easily and effectively be reached by <a title=\"Projectiles\">projectiles</a> from a given position. </p> <h2>Field of fire</h2> <p>The term originally came from the <i>field of fire</i> in front of <a title=\"Fort\">forts</a> (and similar defensive positions), cleared so there was no shelter for an approaching enemy. </p> <h2>Sector of fire</h2> <p>A similar term <b>sector of fire</b> is used to describe the area into which each gunner or group are <i>allowed</i> to fire. The boundaries are assigned by the commanding officer and thus can be arbitrary, even three-dimensional (a rifleman attacking a building might be assigned a set of windows to target). </p> <h2>Arc of fire</h2> <p>The <b>arc of fire</b> of a <a title=\"Mounted gun\">mounted gun</a> is a horizontal (\"<a title=\"Traverse (gunnery)\">traverse</a>\") angle range within which the gun (or guns) can be fired. It can be limited by the construction of the <a title=\"Gun mount\">gun mount</a> or obstacles (for example, <a title=\"Superstructure\">superstructure</a> of a ship). If there are no restrictions, the term <i>all-round arc of fire</i> is sometimes used. Overlapping arcs of fire create a <a title=\"Crossfire\">crossfire</a>. </p> <h2>Cone of fire</h2> <figure><figcaption>Cone of fire and beaten zone of a machine gun</figcaption></figure> <p>The <b>cone of fire</b> describes a cone-like pattern formed by the projectiles with the gun not being moved. It is mostly used in reference to <a title=\"Machine gun\">machine guns</a>. The spread of rounds is due to vibration of the gun, tolerances of the ammunition and weapon, and the gunner's posture. For a typical machine gun, the spread between bullets is proportional to the distance (for example, the width of the cone for <a>M240G</a> is 2⁄1000 of the distance). The cone of fire makes impact in an elliptical pattern called the <b>beaten zone</b>. </p> <h2>Danger space</h2> <figure><figcaption>Danger space of the machine gun fire</figcaption></figure> <p>When firing over terrain, any space up to 1.8 m above the ground (the height of an average man) is considered <b>danger space</b>; that is, within the effects of the rounds. For small arms fire, when the distance to the beaten zone is up to approximately 700 m, on a flat terrain the danger zone is contiguous (the trajectory of the round is never above the height of a man). The area that cannot be seen or aimed at within the gun's range (usually due to the terrain) is referred to as <a title=\"Dead space (gunfire)\">dead space</a>. It is sometimes possible to send projectiles into the dead space using the <a title=\"Indirect fire\">indirect fire</a>. </p> <h2>See also</h2> <ul><li><a>Kill box</a></li></ul> <h2>References</h2> <h2>Sources</h2> <ul><li><cite>Bond, P.S.; Garey, E.B.; Ellis, O.O.; McMurray, T.L.; Crouch, E.H. (1922). <a href=\"https://books.google.com/books?id=u19CAAAAYAAJ&amp;pg=PA10\"><i>Field Engineering: A Practical Exposition of the Organization of the Ground for Defense as Developed by the U. S. Army in the World War</i></a>. New military library. New military library. Retrieved 2024-12-16.</cite></li> <li><cite><a href=\"https://www.tradoc.army.mil/wp-content/uploads/2020/10/AD1029823-DOD-Dictionary-of-Military-and-Associated-Terms-2017.pdf\"><i>DOD Dictionary of Military and Associated Terms</i></a> (PDF). Department of Defense. 2017.</cite></li> <li><cite>Heal, S. (2005). <a href=\"https://books.google.com/books?id=DmWgxZJx_30C&amp;pg=PA14\"><i>An Illustrated Guide to Tactical Diagramming: How to Determine Floor Plans from Outside Architectural Features</i></a>. Lantern Books. <a title=\"ISBN (identifier)\">ISBN</a> <a title=\"Special:BookSources/978-1-59056-096-9\">978-1-59056-096-9</a>. Retrieved 2024-12-15.</cite></li> <li><cite>McLean, R.; Van der Veer, N.R. (1918). <a href=\"https://books.google.com/books?id=ZSFFAQAAMAAJ&amp;pg=PA604\"><i>The Bluejackets' Manual: United States Navy, 1918</i></a>. Military Publishing Company. Retrieved 2024-12-16.</cite></li> <li><cite>United States. Joint Chiefs of Staff (1987). <a href=\"https://books.google.com/books?id=nUlhGT3BZwwC&amp;pg=PA143\">\"field of fire\"</a>. <i>Department of Defense Dictionary of Military and Associated Terms</i>. JCS pub. Joint Chiefs of Staff. Retrieved 2024-12-16.</cite></li> <li><cite>USMC. <a href=\"https://www.trngcmd.marines.mil/Portals/207/Docs/TBS/B3N4478%20Machine%20Gun%20Employment.pdf\"><i>B3N4478 Machine Gun Employment</i></a> (PDF). US Marine Corps.</cite></li></ul>",
+    "navboxes": []
+  }
+}

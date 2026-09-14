@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "集团军 (中国人民解放军)",
+    "keyword": "集团军 (中国人民解放军)",
+    "qid": "Q5611124"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "集团军 (中国人民解放军)",
+    "article_title": "集团军 (中国人民解放军)",
+    "page_id": 8575211,
+    "revision_id": 92763465,
+    "revision_time": "2026-05-23T09:45:12Z",
+    "revision_sha1": "f3274942150555cd99b298ba87dda5eb6b61f80a",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92763465&variant=zh-cn",
+    "collected_at": "2026-08-20T16:01:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">集团军 (中国人民解放军)</span></span>",
+    "html": "<p>中国人民解放军的<b>集团军</b>（<a>美国陆军训练与准则司令部</a>译为<b>Group Army</b>），也被称为<b>合成集团军</b>，西方部分学者翻译为<b>合成军</b> (英语：Combined Corps），是<a>中国人民解放军陆军</a>的<a title=\"军 (编制单位)\">军级</a>（英语：Corps）<a title=\"军事组织\">军事编制</a>。 </p> <h2>来源与历史</h2> <p><a>抗日战争</a>期间，陕北的<a>中国工农红军</a>部队曾被统一整编为<a title=\"八路军\">国民革命军第十八集团军</a>。在这一时期，集团军的编制级别不是军级，而是比军高一级。冷战时期，西方和苏联也有过不同大小的集团军编制。冷战时期美国的“<a title=\"军团\">集团军</a>”（英语：Field Army）由数个军（英语：Corps）组合而成。 </p><p>解放军成立初期并没有集团军这一编制，直至1985年<a>百万大裁军</a>后，“集团军”编制才在<a>中国人民解放军陆军</a>重新出现。新的集团军规模为军级，远小于抗日战争时期的集团军。和以前单一功能的军不同，集团军虽然作为军级单位，但下属了更多兵种以达到多兵种<a title=\"合成 (军事)\">合成化</a>，这也是部分西方学者将中国人民解放军陆军的集团军称之为“合成军”（英语：Combined Corps）的原因。 </p><p>1985年起，中国人民解放军把保留的陆军军全部整编为集团军，将原军区所属的装甲兵、炮兵和工程兵大部编入集团军。集团军下属步兵师、坦克师、炮兵旅、高炮旅、工兵团、通信团等，并含有扩编的防化、运输分队，有的还增配了陆军航空兵部队和电子对抗分队。1997和2003年的裁军中，原先的步兵师和坦克师进一步缩编为旅。 </p><p>2016年后，解放军陆军原有的师大多拆分为合成旅或撤销，<b>集团军</b>作为陆军战略单位，辖数个合成旅和其他支援旅。 </p> <h2>编制与作战序列</h2> <p><a>中国人民解放军陆军</a>的集团军（合成军）下辖合成旅（CA-BDE）和其他支援旅。通常，一个集团军包括六个机动合成旅以及六到八个支援旅 。 </p> <ul><li>集团军部</li> <li>火力支援/炮兵旅</li> <li>防空旅</li> <li>陆军航空旅</li> <li>特种作战旅</li> <li>工程防化旅</li> <li>勤务保障旅</li> <li>六个机动合成旅（CA-BDE），包括： <ul><li>空中突击合成旅</li> <li>轻型高机动合成旅</li> <li>山地合成旅</li> <li>中型合成旅</li> <li>两栖合成旅</li> <li>重型合成旅，以重型合成旅为例，每个旅通常包括： <ul><li>旅部</li> <li>火力支援/炮兵营</li> <li>防空营</li> <li>侦察营</li> <li>工程防化营</li> <li>勤务保障营</li> <li>四个合成营 (CA-BN)，以重型旅的合成营为例，其中包括： <ul><li>营部</li> <li>两个坦克连</li> <li>两个机械化步兵连</li> <li>火力支援/炮兵连</li> <li>工程/保障</li></ul></li></ul></li></ul></li></ul> <p>注：不同类型的合成旅会根据人员、任务和装备特性变更编制与战斗序列。 </p> <h2>参考</h2> <h3>脚注</h3> <h3>来源</h3> <ul><li><cite>Blasko, Dennis J. <a href=\"https://archive.org/details/chinesearmytoday0000blas\">The Chinese Army Today: Tradition and Transformation for the 21st Century</a>. London, England; New York, NY: Routledge. 2006. <a title=\"Special:BookSources/0-415-77003-3\">ISBN 0-415-77003-3</a>.</cite> xvii, 228 pp. Paperback, $34.95. Hardcover $125.00, <a title=\"国际标准书号\">ISBN</a> <a title=\"Special:BookSources/0-415-77002-5\">0-415-77002-5</a>.</li></ul>",
+    "navboxes": [
+      {
+        "title": "中国人民解放军陆军集团军",
+        "format": "text/html",
+        "sha256": "626a9eca82a58f90f6c74879433b60163199c5950bd0ce7c98dbaa64901f5218",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>中国人民解放军陆军</a><a>集团军</a></th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\">（括注为军部驻地）</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"中国人民解放军东部战区陆军\">东部战区</a></th><td class=\"navbox-list\"> <ul><li><a title=\"中国人民解放军陆军第七十一集团军\">第71集团军</a><small>（<a title=\"徐州市\">徐州</a>）</small></li> <li><a title=\"中国人民解放军陆军第七十二集团军\">第72集团军</a><small>（<a title=\"湖州市\">湖州</a>）</small></li> <li><a title=\"中国人民解放军陆军第七十三集团军\">第73集团军</a><small>（<a title=\"厦门市\">厦门</a>）</small></li></ul> </td><td rowspan=\"6\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"中国人民解放军南部战区陆军\">南部战区</a></th><td class=\"navbox-list\"> <ul><li><a title=\"中国人民解放军陆军第七十四集团军\">第74集团军</a><small>（<a title=\"惠州市\">惠州</a>）</small></li> <li><a title=\"中国人民解放军陆军第七十五集团军\">第75集团军</a><small>（<a title=\"昆明市\">昆明</a>）</small></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"中国人民解放军西部战区陆军\">西部战区</a></th><td class=\"navbox-list\"> <ul><li><a title=\"中国人民解放军陆军第七十六集团军\">第76集团军</a><small>（<a title=\"西宁市\">西宁</a>）</small></li> <li><a title=\"中国人民解放军陆军第七十七集团军\">第77集团军</a><small>（<a title=\"成都市\">成都</a>）</small></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"中国人民解放军北部战区陆军\">北部战区</a></th><td class=\"navbox-list\"> <ul><li><a title=\"中国人民解放军陆军第七十八集团军\">第78集团军</a><small>（<a title=\"哈尔滨市\">哈尔滨</a>）</small></li> <li><a title=\"中国人民解放军陆军第七十九集团军\">第79集团军</a><small>（<a title=\"辽阳市\">辽阳</a>）</small></li> <li><a title=\"中国人民解放军陆军第八十集团军\">第80集团军</a><small>（<a title=\"潍坊市\">潍坊</a>）</small></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"中国人民解放军中部战区陆军\">中部战区</a></th><td class=\"navbox-list\"> <ul><li><a title=\"中国人民解放军陆军第八十一集团军\">第81集团军</a><small>（<a title=\"张家口市\">张家口</a>）</small></li> <li><a title=\"中国人民解放军陆军第八十二集团军\">第82集团军</a><small>（<a title=\"保定市\">保定</a>）</small></li> <li><a title=\"中国人民解放军陆军第八十三集团军\">第83集团军</a><small>（<a title=\"新乡市\">新乡</a>）</small></li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">已撤销的集团军</th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"八路军\">国民革命军第18集团军</a></li> <li><a title=\"中国人民解放军陆军第十四集团军\">第14集团军</a><small>（<a title=\"昆明市\">昆明</a>）</small></li> <li><a title=\"中国人民解放军陆军第二十集团军\">第20集团军</a><small>（<a title=\"开封市\">开封</a>）</small></li> <li><a title=\"中国人民解放军陆军第二十三集团军\">第23集团军</a><small>（<a title=\"哈尔滨市\">哈尔滨</a>）</small></li> <li><a title=\"中国人民解放军陆军第二十四集团军\">第24集团军</a><small>（<a title=\"承德市\">承德</a>）</small></li> <li><a title=\"中国人民解放军陆军第二十七集团军\">第27集团军</a><small>（<a title=\"太原市\">太原</a>）</small></li> <li><a title=\"中国人民解放军陆军第二十八集团军\">第28集团军</a><small>（<a title=\"大同市\">大同</a>）</small></li> <li><a title=\"中国人民解放军陆军第四十集团军\">第40集团军</a><small>（<a title=\"锦州市\">锦州</a>）</small></li> <li><a title=\"中国人民解放军陆军第四十七集团军\">第47集团军</a><small>（<a title=\"临潼区\">临潼</a>）</small></li> <li><a title=\"中国人民解放军陆军第六十三集团军\">第63集团军</a><small>（<a title=\"太原市\">太原</a>）</small></li> <li><a title=\"中国人民解放军陆军第六十四集团军\">第64集团军</a><small>（<a title=\"大连市\">大连</a>）</small></li> <li><a title=\"中国人民解放军陆军第六十七集团军\">第67集团军</a><small>（<a title=\"淄博市\">淄博</a>）</small></li></ul> </td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

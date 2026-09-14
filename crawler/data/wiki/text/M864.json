@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M864 155毫米炮弹",
+    "keyword": "M864 155毫米炮弹",
+    "qid": "Q6713948"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "M864",
+    "article_title": "M864",
+    "page_id": 9156717,
+    "revision_id": 1369764538,
+    "revision_time": "2026-08-17T00:58:33Z",
+    "revision_sha1": "aaee5cc110d8871e2107c859cd906cd7c15016c8",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369764538",
+    "collected_at": "2026-08-20T16:00:43+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">M864</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> M864 DPICM </th></tr><tr><td colspan=\"2\">Russian language diagram</td></tr><tr><th scope=\"row\">Type</th><td><a>Base bleed</a>, extended-range, base-ejection cargo artillery projectile</td></tr><tr><th scope=\"row\">Place of origin</th><td><a>United States</a></td></tr><tr><th colspan=\"2\">Service history</th></tr><tr><th scope=\"row\">In service</th><td>Since 1987</td></tr><tr><th colspan=\"2\">Production history</th></tr><tr><th scope=\"row\">Designed</th><td>1980s</td></tr><tr><th scope=\"row\">Manufacturer</th><td><a>General Dynamics Ordnance and Tactical Systems</a></td></tr><tr><th scope=\"row\">Variants</th><td>M864A1</td></tr><tr><th colspan=\"2\">Specifications</th></tr><tr><th scope=\"row\">Mass</th><td>102 lb (46.3 kg) unfuzed</td></tr><tr><th scope=\"row\">Length</th><td>36 in (920 mm) fused</td></tr><tr><th scope=\"row\">Diameter</th><td><a title=\"155 mm caliber\">155 mm (6.1 in)</a></td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\"><a>Muzzle velocity</a></th><td>2,700 ft/s (830 m/s)</td></tr><tr><th scope=\"row\">Maximum firing range</th><td>18.3 mi (29.4 km)</td></tr><tr><th scope=\"row\">Filling</th><td><ul><li>48 x M42 dual‐purpose grenades</li><li>24 x M46 dual‐purpose grenades</li></ul></td></tr><tr><th scope=\"row\">Filling weight</th><td><ul><li>M42 – 7.3 oz (208 g) each</li><li>M46 – 7.5 oz (213 g) each</li></ul></td></tr><tr><th scope=\"row\">References</th><td><a title=\"Janes Information Services\">Janes</a></td></tr></tbody></table> <p>The <b>M864</b> is an American made <a title=\"155 mm calibre\">155 mm</a> artillery shell. It carries a <a title=\"Dual-purpose improved conventional munition\">DPICM</a> warhead and incorporates <a title=\"Base bleed\">base bleed</a> technology to increase its range. The projectile is capable of delivering 24 M46 and 48 M42 dual-purpose anti-materiel/anti-personnel sub-munitions at ranges out to 29 kilometers. Base bleed technology was developed to reduce the amount of base drag on a projectile, thereby increasing the achieved range. The drag is reduced by a gas generator located on the base of the projectile. Once ignited, the gas generator bleeds hot gas into the projectile's wake, which causes the flow of air at the base to be less turbulent. The decrease in turbulence reduces base drag, which typically accounts for 50 percent of total drag. The amount of thrust produced by the base burner unit is negligible and does not serve the same function as the rocket motor on a <a title=\"Rocket-assisted projectile\">rocket-assisted projectile</a> (RAP). </p><p>The M864 projectile is not ballistically matched to any projectile currently in the inventory, but because of the similarity of the trajectories, firing data for the M864 can be determined from <a title=\"M549\">M549A1</a> firing data. </p> <h2>See also</h2> <ul><li><a>Dual-Purpose Improved Conventional Munition</a></li> <li><a>Lists of artillery</a></li> <li><a>List of crew-served weapons of the U.S. Armed Forces</a></li></ul> <h2>Footnotes</h2> <h2>References</h2> <ul></ul>",
+    "navboxes": []
+  }
+}

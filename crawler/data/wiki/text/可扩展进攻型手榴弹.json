@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "可扩展进攻型手榴弹",
+    "keyword": "可扩展进攻型手榴弹",
+    "qid": "Q136659562"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "可扩展进攻型手榴弹",
+    "article_title": "可扩展进攻型手榴弹",
+    "page_id": 9315560,
+    "revision_id": 93538596,
+    "revision_time": "2026-07-19T01:57:28Z",
+    "revision_sha1": "35bde45bea3a6558743f9f14903f052bc208da61",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93538596&variant=zh-cn",
+    "collected_at": "2026-08-20T23:03:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">可扩展进攻型手榴弹</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> 可扩展进攻型手榴弹 </th></tr><tr><th scope=\"row\">类型</th><td><a>手榴弹</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>芬兰</a><br> <a>挪威</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">生产商</th><td>Nammo公司</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>230克（如配备引信）<br>190克（如不配备引信）</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">填充</th><td><a>B炸药</a><br>PBXN-110</td></tr><tr><th scope=\"row\">填充量</th><td>115 克 (如使用B炸药)<br>130克 (如使用PBXN-110)</td></tr></tbody></table> <p><b>可扩展进攻型手榴弹</b>（英语：Scalable Offensive Hand Grenade）是芬兰和挪威的军工业Nammo公司生产的<a>手榴弹</a>，可以攻防两用。 </p> <h2>设计</h2> <p>可扩展进攻型手榴弹由Nammo公司的HGO-115型号衍生出来。 </p><p>可扩展进攻型手榴弹的其中一个亮点是其模组化设计，容许使用者以同一个引信结合最多三个手榴弹，成为更大火力的爆破工具使用。 </p> <h2>采用</h2> <p>从2010年起，<a>美国特种作战司令部</a>开始以<b>Mk 21 Mod 0</b>名义使用可扩展进攻型手榴弹，并在2024年伸延至<a>海军陆战队</a>。 </p><p>在2026年，挪威向乌克兰提供数量不明的SOHG手榴弹；有报导指出，俄军缴获了部分SOHG手榴弹。 </p> <h2>使用国</h2> <ul><li> <a>俄罗斯</a></li> <li> <a>乌克兰</a></li> <li> <a>美国</a></li></ul> <h2>参见</h2> <ul><li><a>柄式手榴弹</a></li> <li><a>67式木柄手榴弹</a></li> <li><a>77式木柄手榴弹</a></li> <li><a>82式手榴弹</a></li> <li><a>86式手榴弹</a></li> <li><a>RGD-33手榴弹</a></li> <li><a>RGD-5手榴弹</a></li> <li><a>M26手榴弹</a></li> <li><a>M67手榴弹</a></li> <li><a>SFG 87手榴弹</a></li> <li><a>M26IM手榴弹</a></li> <li><a>DM51手榴弹</a></li> <li><a>HG 85手榴弹</a></li> <li><a>DSS161手榴弹</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

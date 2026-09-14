@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "战术",
+    "keyword": "战术",
+    "qid": "Q2000344"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "战术",
+    "article_title": "战术",
+    "page_id": 27596,
+    "revision_id": 91229793,
+    "revision_time": "2026-01-24T04:38:22Z",
+    "revision_sha1": "02f135e220f302ba04e3e502c8c36e36d6ada252",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91229793&variant=zh-cn",
+    "collected_at": "2026-08-20T08:21:34+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">战术</span></span>",
+    "html": "<p><b>战术</b>是指取得小规模胜利或实现小规模优化的技术。在战争、经济、贸易、游戏和协商中战术经常被使用。具体而言战术就是<a>战略</a>的过程，即执行战略的方法。单纯的战术上胜利往往未必能够令战争成功，如<a>姜维</a>的剑阁山之战中就是明显的例子。即使能够对敌阵造成大量伤亡，仍然无法逆转战略的失败。 </p> <figure><figcaption>现代小型运输班防御战术，用车辆形成防御圈</figcaption></figure> <figure><figcaption>充气假战车</figcaption></figure> <p>不仅仅人类的军事有战术，部分哺乳动物的捕猎行为亦有战术，如包围战术。 </p> <h2>相关</h2> <ul><li><a>车轮战</a></li> <li><a>游击战</a></li> <li><a>闪电战</a></li> <li><a>钳形攻势</a></li> <li><a>跳岛战术</a></li> <li><a>战术数位资讯链路</a></li> <li><a>军事战术列表</a></li> <li>韬略：用兵的计谋</li></ul> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

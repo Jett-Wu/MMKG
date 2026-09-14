@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "埃德勒营",
+    "keyword": "埃德勒营",
+    "qid": "Q3661698"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "埃德勒營",
+    "article_title": "埃德勒營",
+    "page_id": 8432836,
+    "revision_id": 85145870,
+    "revision_time": "2024-11-30T09:25:24Z",
+    "revision_sha1": "40445216449463ab4bf24f65dfd579e10f88ead6",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=85145870&variant=zh-cn",
+    "collected_at": "2026-08-21T03:22:41+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">埃德勒营</span></span>",
+    "html": "<p><b>埃德勒营</b>（Caserma Ederle）是位于<a>意大利</a><a>维琴察</a>的一个军事设施，有一支<a>美国陆军</a><a>部队</a>驻扎于此。埃德勒营受意大利军方控制，可以随时由<a title=\"意大利政治\">意大利政府</a>管理。埃德勒营由<a>美军</a>及其家属和退休人员组成，还有少量<a>飞行员</a>和<a>水手</a>驻扎在那里。该营是<a>美国非洲陆军</a>和<a>美国陆军第173空降旅</a>的总部。 </p> <h2>驻军</h2> <p>目前驻扎于埃德勒营的美军部队包括： </p> <ul><li><a>美国非洲陆军</a></li> <li><a title=\"第509通讯营（页面不存在）\">第509通讯营</a></li> <li><a title=\"第3/529宪兵连（页面不存在）\">第3/529宪兵连</a></li> <li><a>美国陆军第173空降旅</a></li> <li><a title=\"第14运输营（页面不存在）\">第14运输营</a></li> <li><a title=\"第106财务管理连E支队（页面不存在）\">第106财务管理连E支队</a></li> <li><a title=\"美国陆军健康诊所/牙科诊所（页面不存在）\">美国陆军健康诊所/牙科诊所</a></li></ul> <h2>营区的生活</h2> <p>被分配埃德勒营执行任务的士兵在驻扎到营区时，通常被允许携带家人。尽管如此，许多被派往埃德勒营的<a>军事</a>人员仍然无人陪伴。 </p><p>埃德勒营提供了大多数美国军事设施中所有的标准便利设施，例如<a>邮局</a>、<a>小卖部</a>、<a>剧院</a>等。单身或无人陪伴的初级士兵主要居住在埃德勒营的营区中，或在当地<a>社区</a>租屋。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

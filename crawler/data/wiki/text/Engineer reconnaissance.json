@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "工兵侦察",
+    "keyword": "工兵侦察",
+    "qid": "Q5377787"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Engineer reconnaissance",
+    "article_title": "Engineer reconnaissance",
+    "page_id": 19336418,
+    "revision_id": 1187811723,
+    "revision_time": "2023-12-01T15:43:52Z",
+    "revision_sha1": "6d633d14bfce43fef31c5602be45ae3cccc3e0be",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1187811723",
+    "collected_at": "2026-08-20T09:08:17+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Engineer reconnaissance</span></span>",
+    "html": "<p><b>Engineer reconnaissance</b> is the <a title=\"Reconnaissance\">reconnaissance</a> operations performed by <a title=\"Combat engineers\">combat engineers</a> to enable forward movement of own troops, in war usually over territory previously occupied by the enemy. The activity includes provision of reconnaissance instructions on the intended route for which a commander needs an engineer reconnaissance report, identification of <a title=\"Traffic sign\">road</a> and <a title=\"Glossary of contract bridge terms\">bridge symbols</a>, posting of safe transit notices for identified <a title=\"Bridge\">bridge capacities</a>, estimation for time and materials required to effect <a title=\"Road\">route repair</a>, and performance of <a title=\"Demolition\">demolition reconnaissance</a> to identify intended enemy demolitions. </p><p>Consequence of little or no <a title=\"Route reconnaissance\">route reconnaissance</a> and engineer reconnaissance leads to hurdles in <a title=\"Operational mobility\">operational mobility</a> and tactical <a title=\"Frontal assault\">frontal assault</a>, leading to defeat or wipe out as it happened to Pakistan in the <a>Battle of Longewala</a> against India. </p> <h2>See also</h2> <ul><li><a>Route reconnaissance</a></li> <li><a>Military tactics</a></li> <li><a>Obstacles to troop movement</a></li> <li><a title=\"List of military tactics\">Types of military tactics</a></li> <li><a title=\"Military operation\">Types of military operations</a></li> <li><a title=\"List of military strategies and concepts\">Types of military strategies</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

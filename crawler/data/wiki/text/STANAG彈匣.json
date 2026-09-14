@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "STANAG弹匣",
+    "keyword": "STANAG弹匣",
+    "qid": "Q2756163"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "STANAG彈匣",
+    "article_title": "STANAG彈匣",
+    "page_id": 665516,
+    "revision_id": 90983534,
+    "revision_time": "2026-01-04T11:07:22Z",
+    "revision_sha1": "cc2ad7fb9f7894b0331bf120422e8912f43fdd45",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90983534&variant=zh-cn",
+    "collected_at": "2026-08-20T15:31:12+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">STANAG弹匣</span></span>",
+    "html": "<figure><figcaption><a>柯尔特</a>（Colt）生产的30发STANAG弹匣，常见于美军的M16及M4上。</figcaption></figure> <figure><figcaption>两个STANAG弹匣，左为柯尔特生产的20发弹匣，右为<a>黑克勒-科赫</a>（Heckler &amp; Koch）生产的30发弹匣。</figcaption></figure> <p><b>STANAG弹匣</b>（STANAG magazine）是指<a>北约</a>（NATO）制式<a title=\"5.56×45mm NATO\">5.56×45毫米</a><a>口径</a>标准<a>步枪</a>弹匣，这种标准是因为1980年10月北约提出4179号<a>标准化协议</a>（STANAG 4179），统一口径以易于各成员国间弹药及弹匣共用及降低后勤工作量。当时北约决定采用<a>M16突击步枪</a>的弹匣作标准，其后大部分成员国跟随采用，但亦有小数成员国认为可靠性不足而采用其他弹匣。然而，可靠性问题仍然持续出现，有些步枪因其设计不能完全配合而发生卡弹等故障。近年这些军用弹匣生产商亦不断改良设计以提高可靠性，例如<a>黑克勒-科赫</a>设计的新型30发钢制弹匣，而且仍然可与旧式铝制弹匣通用。 </p> <figure><figcaption>T91的30发可视式STANAG弹匣</figcaption></figure> <figure><figcaption>STANAG弹匣可装入26发<a title=\"6.5mm Grendel\">6.5mm Grendel子弹</a></figcaption></figure> <p>STANAG弹匣在成为制式后变成5.56×45毫米枪械的一种设计标准，相容STANAG弹匣的步枪可对应20、30、40发弹匣，亦可对应90发弹鼓或<a title=\"C-Mag弹鼓\">Beta C-Mag 100发弹鼓</a>。除了成为军用制式标准外，STANAG弹匣亦成为民用步枪如<a title=\"柯尔特AR-15半自动步枪\">AR-15</a>等采用的弹匣，民间厂商亦有生产一些特别设计的弹匣以达到快速装填的效果。 </p> <h2>STANAG弹匣特点</h2> <p>STANAG弹匣普遍采用铝合金制造，结构非常简单且轻便。设计之初曾有将此弹匣作为用后即抛的一次性消耗品的想法（不过成本还是没有那么低所以依旧被重复使用），所以使其结构略显单薄，反复使用或者磕碰变形经常会导致可靠性问题。目前有一种趋势，即用钢制或合成材料质弹匣取代旧式铝合金弹匣。 </p><p>STANAG弹匣采用的是“直—弯—直”型的设计，即中间有一处明显的弧度变化。这个设计虽然比纯弯弹匣体积要小（如AK系列），但是也带来了可靠性隐患（尤其是5.56mm弹药锥度较小，对弧度变化较大锥度的枪弹如7.62mm M43弹敏感）。所以一些新生产的弹匣对这个设计进行了修改，采用了更加自然的弧度同时保证通用性（比如<a>马盖普工业公司</a>的产品）。 </p> <h2>对应STANAG弹匣的枪械</h2> <h3>AR-15系列步枪</h3> <ul><li><a>阿玛莱特AR-15步枪</a></li> <li><a title=\"柯尔特AR-15半自动步枪\">AR-15自动步枪</a></li> <li><a>M16突击步枪</a></li> <li><a>CAR-15卡宾枪</a></li> <li><a>M4卡宾枪</a></li> <li><a>CQBR卡宾枪</a></li> <li><a>Mk 12特别用途步枪</a></li> <li><a>C7突击步枪</a></li> <li><a>C8卡宾枪</a></li> <li><a>柯尔特ACR突击步枪</a></li> <li><a>CAR 816突击步枪</a></li> <li><a>大毒蛇M4型卡宾枪</a></li> <li><a>HK416突击步枪</a></li> <li><a title=\"HK M27步兵自动步枪\">M27步兵自动步枪</a></li> <li><a title=\"特种作战突击步枪\">SOAR突击步枪</a></li> <li><a title=\"SIG SG 516突击步枪\">SIG 516突击步枪</a></li> <li><a>SIG M400突击步枪</a></li> <li><a>T65突击步枪</a></li> <li><a>T86战斗步枪</a></li> <li><a>T91战斗步枪</a></li> <li><a>T112战斗步枪</a></li></ul> <h3>非AR-15系列步枪</h3> <ul><li><a>Ak 5突击步枪</a></li> <li><a>AR-18突击步枪</a></li> <li><a title=\"贝雷塔AR70突击步枪\">AR70突击步枪</a></li> <li><a title=\"贝雷塔ARX-160突击步枪\">ARX-160突击步枪</a></li> <li><a>CETME L型突击步枪</a></li> <li><a>CZ 805布伦突击步枪</a></li> <li><a>K1卡宾枪</a></li> <li><a>K2突击步枪</a></li> <li><a>K11多用途步枪</a></li> <li><a>FAMAS突击步枪</a></li> <li><a title=\"FN FNC突击步枪\">FNC突击步枪</a></li> <li><a>Fort-221突击步枪</a></li> <li><a title=\"FN F2000突击步枪\">F2000突击步枪</a></li> <li><a title=\"FN SCAR突击步枪\">SCAR突击步枪</a></li> <li><a title=\"丰和89式5.56毫米突击步枪\">丰和89式步枪</a></li> <li><a title=\"IMBEL MD97突击步枪\">MD97突击步枪</a></li> <li><a title=\"IMBEL IA2突击步枪\">IA2突击步枪</a></li> <li><a title=\"IMI TAR-21突击步枪\">TAR-21突击步枪</a></li> <li><a title=\"IWI加利尔ACE突击步枪\">Galil ACE突击步枪</a></li> <li><a>MSBS Grot突击步枪</a></li> <li><a title=\"海白尔KH2002突击步枪\">KH2002突击步枪</a></li> <li><a title=\"Pindad SS1突击步枪\">SS1突击步枪</a></li> <li><a>SA80枪族</a></li> <li><a>SAR 80突击步枪</a></li> <li><a>VHS突击步枪</a></li> <li><a>97式自动步枪</a></li></ul> <p>有些步枪原本设计不能采用STANAG弹匣，但可通过转换部件作配合，如<a title=\"HK G36突击步枪\">HK G36</a>、<a title=\"施泰尔AUG突击步枪\">施泰尔AUG</a>。而除了5.56毫米口径外，STANAG弹匣亦可对应如<a title=\"6.8 SPC（页面不存在）\">6.8 SPC</a>、6.5 Grendel及其他口径。 </p> <h2>参考资料</h2> <h2>外部链接</h2> <ul><li>（中文）—<a href=\"http://pewpewpew.work/usa/m16/acces/mags.htm\">D Boy Gun World（枪炮世界）—AR-15/M16专辑—4179标准弹匣</a>（<a href=\"//web.archive.org/web/20200222010514/http://pewpewpew.work/usa/m16/acces/mags.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "T32重型坦克",
+    "keyword": "T32重型坦克",
+    "qid": "Q4050556"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "T32重型坦克",
+    "article_title": "T32重型坦克",
+    "page_id": 3932399,
+    "revision_id": 83741171,
+    "revision_time": "2024-08-09T10:00:22Z",
+    "revision_sha1": "6ae18eb08eb239b22c58e0c659246d8773b2632c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=83741171&variant=zh-cn",
+    "collected_at": "2026-08-21T00:05:18+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">T32重型坦克</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> T32重型坦克 </th></tr><tr><td colspan=\"2\">T32重型坦克</td></tr><tr><th scope=\"row\">类型</th><td><a>重型坦克</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发日期</th><td>1945年2月</td></tr><tr><th scope=\"row\">生产日期</th><td>1945年~1946年</td></tr><tr><th scope=\"row\">制造数量</th><td>4辆原型车</td></tr><tr><th scope=\"row\">衍生型</th><td>T32E1</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>54.4t</td></tr><tr><th scope=\"row\">长度</th><td>7.07米</td></tr><tr><th scope=\"row\">宽度</th><td>3.51米</td></tr><tr><th scope=\"row\">高度</th><td>2.78米</td></tr><tr><th scope=\"row\">操作人数</th><td>6人（车长、炮手、装填手x2、驾驶、通讯员）</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">装甲</th><td>炮塔114/76/76(前/侧/后)(mm)<br>车身127/76/51(前/侧/后)</td></tr><tr><th scope=\"row\">主武器</th><td>90mm T15E2</td></tr><tr><th scope=\"row\">副武器</th><td>1x12.7mm机枪<br>2x7.62mm机枪</td></tr><tr><th scope=\"row\">发动机</th><td>FORD GAC<br>770马力@2800转/分</td></tr><tr><th scope=\"row\">功率/重量</th><td>14.15 hp/t</td></tr><tr><th scope=\"row\">变速</th><td>CD-850变速器</td></tr><tr><th scope=\"row\">悬挂</th><td>扭力杆</td></tr><tr><th scope=\"row\">作战范围</th><td>161公里</td></tr><tr><th scope=\"row\">速度</th><td>35km/h</td></tr></tbody></table> <p>T32重型坦克是一款由<a>美国陆军</a>于<a>第二次世界大战</a>末期设计制造的<a>重型坦克</a>，目的在于验证突破用重型坦克能否用中型坦克直接放大而成。它在<a title=\"M26潘兴坦克\">M26潘兴中型坦克</a>基础上增强了火力和装甲，并采用了<a>T29重型坦克</a>的一些零件，从1945年至1946年间共生产原型车四辆。T32错过了二战，但为美国重型坦克设计提供了宝贵的经验。 </p> <h2>开发历史</h2> <p>1944年12月，<a title=\"M26潘兴坦克\">M26潘兴中型坦克</a>（当时称重型坦克）尚未投入<a title=\"第二次世界大战欧洲战场\">欧洲战场</a>，但<a>美国陆军司令部</a>已开始担心这款46吨级的坦克是否有足够的火力和装甲对付德国最重量级的坦克，如70吨的<a title=\"虎II坦克\">虎II型重型坦克</a>和65吨的<a title=\"象式重驱逐战车\">象式自行反坦克炮</a>。与此同时，在<a>M4中型坦克</a>基础上加厚装甲的M4A3E2“巨无霸”突击坦克在1944年夏季的攻势中表现优秀，深受部队好评。因此，陆军司令部责成<a title=\"美国陆军军械兵\">陆军军械部</a>设计一款以M26坦克为基础的突击坦克，具有更厚的装甲和更强的火力。 </p><p>军械部提出了两种方案。第一种仅仅加强了M26中型坦克的正面装甲和火炮，即T26E5坦克。第二种则是一款全新设计的坦克，尽可能采用M26的零部件以简化生产和后勤。后者的设计方案于1945年2月8日定型，代号T32重型坦克，3月批准生产。整个T32项目在当时拥有高优先度，4月中旬即完成了全尺寸模型验证。 </p><p>T32整体结构以M26潘兴为基础，大幅加强了装甲。正面首上增厚至127毫米，炮盾厚达298毫米。为了弥补M26机动性不足的问题，T32安装了T29重型坦克使用的<a title=\"福特汽车\">福特</a>GAC V-12汽油发动机，输出功率770马力，比潘兴的福特GAF发动机提高了54%。主武器为一门73倍身径90毫米T15E2坦克炮，发射标准的T33穿甲弹时，可在2,600码的距离上击穿<a>豹式战车</a>的正面装甲。由于火炮增重、身管加长，炮塔后部需焊接一块铁质配重，并扩大了炮塔的座圈直径。各种改进使坦克全重上升至54吨，为分担额外的重量，T32拉长了底盘，增加了一对负重轮，每侧共七个负重轮和六个托带轮。T32重型坦克和M26中型坦克有大量通用零部件，包括58厘米宽的T80E1<a>履带</a>。 </p> <h2>生产运用</h2> <p>1946年1月15日，第一辆T32坦克原型车出厂，大幅领先于<a title=\"T29重型坦克\">T29系列实验重型坦克</a>的进度，但同样因二战结束而大幅放缓。至同年6月19日，全部两个批次四辆原型车生产完毕。前两辆派往<a>阿伯丁试验场</a>，第三辆派往<a>诺克斯堡</a>陆军装甲中心，而最后一辆留在<a>底特律</a>兵工厂供机械测试。 </p><p> 由于战后国防预算急剧削减，T32重型坦克未批准量产，所有原型车都被拆毁。尽管如此，T32重型坦克的开发为积累了大量技术经验，在发动机、传动装置、悬挂等方面为战后的<a>M103重型坦克</a>设计打下了基础。</p> <h2>衍生型号</h2> <ul><li>T32：前两辆原型车，首上装甲为铸造结构，带有车前机枪。</li> <li>T32E1：后两辆原型车，首上装甲改为焊接，并取消车前机枪以提高装甲强度。</li></ul> <h2>使用国家</h2> <ul><li> <a>美国</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "美国二战装甲战斗车辆",
+        "format": "text/html",
+        "sha256": "73f521bb0db95cc3be0bf93065918ca2194e58a4f8086716687475da2173639f",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>美国</a>二战装甲战斗车辆</th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"><a>美国陆军</a> · <a>美国海军陆战队</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>轻型坦克</a></th><td class=\"navbox-list\"><a>M2轻型战车</a> · <a title=\"M3/M5斯图亚特坦克\">M3/M5斯图亚特</a> · <a title=\"M22蝗虫式轻型坦克\">M22 “蝗虫”</a> · <a title=\"M24霞飞坦克\">M24霞飞</a> · <a title=\"玛蒙-赫林顿CTLS轻型坦克\">玛蒙-赫林顿CTLS</a></td><td rowspan=\"8\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>中型坦克</a>及<a>重型坦克</a></th><td class=\"navbox-list\"><a>M2中型坦克</a> · <a>M3李战车</a> · <a title=\"M4雪曼战车\">M4雪曼</a> · <a title=\"M26潘兴坦克\">M26潘兴</a> · <a title=\"T20中型战车\">M27蚱蜢</a> · <a title=\"M7中战车\">M28螳螂</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自走炮</a></th><td class=\"navbox-list\"><a title=\"M2半履带车\">M4自走迫击炮车</a> · <a title=\"M21式自行迫击炮\">M21自走迫击炮车</a> · <a>T30自走榴弹炮</a> · <a title=\"M7牧师式自走炮\">M7牧师自行火炮</a> · <a>M8自走炮</a> · <a>M12自走炮</a> · <a title=\"M37自走炮（页面不存在）\">M37自走炮</a> · <a>M40自走炮</a> · <a>M41自行榴弹炮</a> · <a title=\"M43自行火炮（页面不存在）\">M43自行火炮</a> · <a title=\"M44自行火炮（页面不存在）\">M44自行火炮</a> · <a title=\"M3半履带车\">M3自走炮</a> · <a title=\"M3半履带车\">M16自行火炮</a> · <a>T34风琴多管火箭炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"驱逐战车\">自行反坦克炮</a></th><td class=\"navbox-list\"><a title=\"M10驱逐战车\">M10自行反坦克炮</a> · <a title=\"M18驱逐战车\">M18自行反坦克炮</a> · <a title=\"M36驱逐战车\">M36自行反坦克炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>装甲车</a></th><td class=\"navbox-list\"><a title=\"M8装甲车\">M8灰狗</a> · <a>M3侦察车</a> · <a title=\"M8装甲车\">M20通用装甲车</a> · <a>T17猎鹿犬</a> · <a>T18猎猪犬</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>半履带车</a></th><td class=\"navbox-list\"><a>M2半履带车</a> · <a title=\"M3半履带车\">M3人员运输半履带车</a> · <a title=\"M2半履带车\">M4迫击炮运输半履带车</a> · <a title=\"M3半履带车\">M5人员运输半履带车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>两栖车辆</a></th><td class=\"navbox-list\"><a>履带登陆车</a> · <a>DUKW</a> · <a>福特GPA两栖吉普车</a> · <a>M29装甲车</a> · <a>DD战车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">实验性车辆</th><td class=\"navbox-list\"><a title=\"T1轻战车（页面不存在）\">T1轻战车</a> · <a title=\"M38猎狼犬\">M38猎狼犬装甲车</a> · <a title=\"T18自走炮\">T18HMC</a> · <a title=\"M6重型坦克\">T1/M6重型坦克</a> · <a title=\"T28超重型坦克\">T28/T95 GMC坦克</a> · <a>T14突击坦克</a> · <a>T29重型坦克</a> · <a>T30重型坦克</a> · <a>T32重型坦克</a> · <a title=\"T57自走炮\">T56/57GMC</a> · <a title=\"T20中型战车\">T20中型坦克</a> · <a title=\"通用载具\">T16装甲运兵车</a> · <a title=\"M3半履带车\">T54自走炮</a> · <a title=\"T40/M9驱逐战车\">T40/M9自行反坦克炮</a> · <a title=\"T82自走炮（页面不存在）\">T82自走炮</a> · <a title=\"T92自走炮\">T84HMC</a> · <a title=\"T92自走炮\">T92/93HMC</a> · <a title=\"M7中战车\">M7中型坦克</a> · <a title=\"M8自走炮\">T88自走炮</a> · <a>T27装甲车</a> · <a>T55E1自走炮</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

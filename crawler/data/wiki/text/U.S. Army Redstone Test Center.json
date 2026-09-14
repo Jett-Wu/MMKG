@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "U.S. Army Redstone Test Center",
+    "keyword": "U.S. Army Redstone Test Center",
+    "qid": "Q18394898"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "U.S. Army Redstone Test Center",
+    "article_title": "U.S. Army Redstone Test Center",
+    "page_id": 43432011,
+    "revision_id": 1346284714,
+    "revision_time": "2026-03-31T01:07:05Z",
+    "revision_sha1": "633510bf9d67362d19eecebbe014e489c2b0e36b",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1346284714",
+    "collected_at": "2026-08-21T03:48:42+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">U.S. Army Redstone Test Center</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Redstone Test Center</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Active</th><td>Oct 1, 2010 – present</td></tr><tr><th scope=\"row\">Country</th><td> <a>United States</a></td></tr><tr><th scope=\"row\">Branch</th><td> <a>United States Army</a></td></tr><tr><th scope=\"row\">Part of</th><td> <a>United States Army Test and Evaluation Command</a></td></tr><tr><th scope=\"row\">Garrison/HQ</th><td>HQ - <a title=\"Redstone Arsenal, Alabama\">Redstone Arsenal, AL</a></td></tr><tr><th scope=\"row\">Motto</th><td>Truth</td></tr><tr><th colspan=\"2\">Commanders</th></tr><tr><th scope=\"row\">Current<br>commander</th><td><a title=\"Colonel (United States)\">Colonel</a> Steven Braddom</td></tr></tbody></table> <p><b>U.S. Army Redstone Test Center</b>, or <b>RTC</b>, is subordinate organization to the <a>United States Army Test and Evaluation Command</a>, a direct reporting unit of the <a>United States Army</a> responsible for developmental testing, independent evaluations, assessments, and experiments of Army aviation, missiles and sensor equipment. </p><p>RTC is a tenant organization in <a>Redstone Arsenal</a>, AL. </p> <h2>History</h2> <p>The 2005 <a>Base Realignment and Closure</a> directed that the Aviation Technical Test Center in <a>Fort Rucker</a> move to <a>Redstone Arsenal</a> and combine with the <a>Redstone Technical Test Center</a>. RTC was stood up in October 2010. </p> <h2>Operations</h2> <p>RTC's largest customers are Program Executive Office Aviation, and Program Executive Office Missiles and Space along with Program Manager Aircraft Survivability Equipment and the <a>Aviation and Missile Research, Development, and Engineering Center</a>. In addition to supporting Army acquisition efforts, RTC conducts testing with all branches of the military and maintains an extended customer base that includes the department of homeland security, allied foreign countries, industry, and <a>NASA</a>. RTC employs approximately 1,100 military, civilian and contract employees that are skilled test officers, flight test engineers, engineers, scientists, technicians, researchers and experimental test pilots. RTC is a highly reimbursable organization, meaning that the majority of its operating budget comes from direct charges to its customers. </p> <h2>See also</h2> <ul><li><a>Redstone Arsenal</a></li> <li><a>United States Army Test and Evaluation Command</a></li> <li><a>United States Army</a></li> <li><a>List of aerospace flight test centres</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://www.atec.army.mil/\">ATEC Official Website</a></li> <li><a href=\"https://web.archive.org/web/20100523041621/http://www.rtc.army.mil/\">Redstone Test Center</a></li> <li>ATEC History <a href=\"https://www.atec.army.mil/history.html\">https://www.atec.army.mil/history.html</a></li> <li>ATEC Organization <a href=\"https://www.atec.army.mil/organization.html\">https://www.atec.army.mil/organization.html</a></li> <li>RTC <a href=\"http://www.rtc.army.mil/\">http://www.rtc.army.mil/</a></li> <li>RTC History <a href=\"https://archive.today/20140806032920/http://www.rtc.army.mil/rttc.html\">[1]</a></li> <li>Federal Labs Listing <a href=\"http://www.federallabs.org/labs/profile/?id=1332\">http://www.federallabs.org/labs/profile/?id=1332</a></li> <li>Command Change <a href=\"http://blog.al.com/breaking/2013/08/col_patrick_mason_takes_comman.html\">http://blog.al.com/breaking/2013/08/col_patrick_mason_takes_comman.html</a>, Megan Davidson, nasa.gov, 4 April 2014</li></ul> <p><a href=\"https://geohack.toolforge.org/geohack.php?pagename=U.S._Army_Redstone_Test_Center&amp;params=34.6457_N_86.6627_W_\">34°38′45″N 86°39′46″W / 34.6457°N 86.6627°W / 34.6457; -86.6627</a> </p>",
+    "navboxes": []
+  }
+}

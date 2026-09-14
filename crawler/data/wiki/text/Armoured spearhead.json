@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "装甲矛头战术",
+    "keyword": "装甲矛头战术",
+    "qid": "Q3068457"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Armoured spearhead",
+    "article_title": "Armoured spearhead",
+    "page_id": 32302348,
+    "revision_id": 1331480780,
+    "revision_time": "2026-01-06T14:34:34Z",
+    "revision_sha1": "38171858265e5e9013753a9360df8e05a3c34b9c",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1331480780",
+    "collected_at": "2026-08-20T06:13:01+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Armoured spearhead</span></span>",
+    "html": "<p>An <b>armoured spearhead</b> (American English: <b>armored spearhead</b>) is a formation of <a title=\"Armoured fighting vehicle\">armoured fighting vehicles</a>, mostly <a title=\"Tank\">tanks</a>, that form the front of an offensive thrust during a battle. The idea is to concentrate as much firepower into a small front as possible so that any defenders in front of them will be overwhelmed. As the spearhead moves forward, infantry units following in the gap behind them form up on both sides of the line of advance to protect the flanks. </p><p>The tactic is quite risky. A determined enemy can counterattack against the rear guard on the flanks and behind, which cuts the spearhead from resupply and quickly brings it to a halt. Thus, the spearhead must move as fast as possible to keep the enemy from attacking in that fashion. </p><p>The first use of an armored spearhead was during <a>World War II</a> in the 1940 <a>Battle of France</a> and the <a title=\"German Army (Wehrmacht)\">German Army</a>'s invasion of the <a>Low Countries</a> against the <a title=\"British Army\">British</a> and the <a title=\"French Army\">French</a> Armies . Surprising them out of the <a>Ardennes</a>, where the <a title=\"Allies of World War II\">Allies</a> believed that no armoured force could operate, the German spearhead quickly started running for the coast at <a title=\"Dunkirk, France\">Dunkirk</a>. The French and British Armies were split on both sides of the German forces and at one point attempted to cut the line with an armored attack on both sides. The resulting <a title=\"Battle of Arras (1940)\">Battle of Arras</a> was very close to an Allied success, but a lack of radios or other methods of communication slowed the attack. </p><p>Only a few years later new tactics had been developed to effectively counter the armored spearhead. By attacking with small units just at the \"corners\" of the spearhead, a defender could maneuver the corner armored units to avoid combat instead of slowing down to engage. By repeating this maneuver a defender can narrow the front of the spearhead until it no longer commands enough width for the following infantry to effectively move. When the Germans tried the same tactic again in 1944 during the <a>Battle of the Bulge</a>, the <a>US Army</a> could quickly \"pick the corners\" in that fashion and brought the spearhead to a halt within a few days. The tactics of the German <i><a>Blitzkrieg</a></i> breakthrough were to spearhead the attack with massed armour, sometimes a whole <a>Panzer division</a> of 240 tanks moving in \"combat echelon\", but was intimately supported by mechanized artillery and infantry formations. </p> <h2>See also</h2> <ul><li><a>Flying wedge</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

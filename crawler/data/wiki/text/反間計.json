@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "反间计",
+    "keyword": "反间计",
+    "qid": "Q837725"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "反間計",
+    "article_title": "反間計",
+    "page_id": 120532,
+    "revision_id": 89447882,
+    "revision_time": "2025-10-08T11:38:49Z",
+    "revision_sha1": "5f018cc2a67dc7d689cfbb6bd150512a1fcac086",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89447882&variant=zh-cn",
+    "collected_at": "2026-08-20T08:25:53+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">反间计</span></span>",
+    "html": "<p><b>反间计</b>，也称<b>离间计</b>，是<a>三十六计</a>之三十三计，利用<a>间谍</a>传播<a>假情报</a>让自己的敌人之间互相猜疑而坐收其利。 </p> <h2>浅释</h2> <p>利用敌谍施展反间计的办法千变万化，概括起来，大致有两种：一、用厚礼重贿去收买他，反为我用。二、是诈傻扮懵，故意提供他假情报，使他间接为我服务。 </p> <h3>注解</h3> <ul><li>《<a>孙子兵法</a>》按照<a>间谍</a>的类型，总结出五种使用间谍的手法，分别为：因间、内间、反间、死间、生间；收买或利用敌方派来的间谍为我所用叫“反间”。</li> <li><a>杜牧</a>在《十一家注孙子》中解释反间：“敌有间来窥我，我必先知之，或厚赂诱之，反为我用；或佯为不觉，以示伪情而纵之，则敌人之间反为我用也。”</li></ul> <h2>原文</h2> <p>疑中之疑。比之自内，不自失也。 </p> <h3>译文</h3> <p>在欺骗敌人的手段中，又布置一层“迷雾”，顺势利用敌垒内的间谍辅助我工作，就可以有效地保全自己，争取胜利。 </p> <h2>历史上出现过的例子</h2> <p>从有人类以来，此计便不断地出现在历史记载上，许多名臣、名将等都因此蒙上不白之冤。以下是根据<a>二十四史</a>因中了反间计而受害的人物名单： </p> <ul><li>战国时期：</li></ul> <p><a>李牧</a>、<a>廉颇</a>、<a>乐毅</a> </p> <ul><li>秦汉之间：</li></ul> <p><a>范增</a>、<a>马超</a> </p> <ul><li>魏晋南北朝：</li></ul> <p><a>王僧辩</a>、<a>慕容垂</a>（<a title=\"金刀计（页面不存在）\">金刀计</a>） </p> <ul><li>明朝：</li></ul> <p><a>袁崇焕</a>（是否真因此遇害学界无共识） </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

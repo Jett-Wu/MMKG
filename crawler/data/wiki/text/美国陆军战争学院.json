@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "美国陆军战争学院",
+    "keyword": "美国陆军战争学院",
+    "qid": "Q635078"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "美国陆军战争学院",
+    "article_title": "美国陆军战争学院",
+    "page_id": 8290589,
+    "revision_id": 90720203,
+    "revision_time": "2025-12-17T02:17:52Z",
+    "revision_sha1": "494c4fea6219daa09fb906f1fdfbbf7e9ced10e6",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90720203&variant=zh-cn",
+    "collected_at": "2026-08-20T06:06:23+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国陆军战争学院</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">美国陆军战争学院</th></tr><tr><td colspan=\"2\">United States Army War College</td></tr><tr><td colspan=\"2\">学院的肩袖徽章</td></tr><tr><th scope=\"row\"><a>校训</a></th><td>Prudens futuri</td></tr><tr><th scope=\"row\">创办时间</th><td>1901年（1901）</td></tr><tr><th scope=\"row\">学校类型</th><td>军事学院</td></tr><tr><th scope=\"row\">学生人数</th><td>800</td></tr><tr><th scope=\"row\">校址</th><td><a>美国</a><a>宾夕法尼亚州</a><a title=\"卡莱尔 (宾夕法尼亚州)\">卡莱尔</a><br><a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E7%BE%8E%E5%9B%BD%E9%99%86%E5%86%9B%E6%88%98%E4%BA%89%E5%AD%A6%E9%99%A2&amp;params=40.211_N_77.173_W_region:US-PA_type:edu\">40°12′40″N 77°10′23″W / 40.211°N 77.173°W / 40.211; -77.173</a></td></tr><tr><th scope=\"row\">网站</th><td><a href=\"http://www.armywarcollege.edu/\">www.armywarcollege.edu</a></td></tr><tr><td colspan=\"2\"></td></tr><tr><td colspan=\"2\"><table> <tbody><tr><th>位置</th></tr><tr><td> </td></tr> </tbody></table></td></tr></tbody></table> <p><b>美国陆军战争学院</b>（英语：United States Army War College；缩写为：USAWC）是一所位于<a>美国</a><a>宾夕法尼亚州</a><a title=\"卡莱尔 (宾夕法尼亚州)\">卡莱尔</a><a title=\"卡莱尔军营（页面不存在）\">卡莱尔军营</a>的<a>美国陆军</a>教育机构，提供研究生水平的军事教育。它每年招收约800名陆军军官，一半参加为期两年的远程学习课程，另一半参加为期十个月的校内全日制课程。完成学业后，毕业生将获得<a title=\"战略研究（页面不存在）\">战略研究</a>硕士学位。 </p> <h2>参考文献</h2> <h2>外部链接</h2> <ul><li><a href=\"https://www.armywarcollege.edu/\">官方网站</a> </li></ul>",
+    "navboxes": [
+      {
+        "title": "美国陆军训练与准则司令部（TRADOC）",
+        "format": "text/html",
+        "sha256": "673eb784063c41a171e637aa199f8f2a1df27668b3bef9ed3de51bfe892c6b12",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>美国陆军训练与准则司令部</a>（TRADOC）</th></tr><tr><th scope=\"row\" class=\"navbox-group\">附属司令部</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军参军司令部（页面不存在）\">参军司令部</a></li> <li><a title=\"美国陆军军事训练中心（页面不存在）\">军事训练中心</a></li> <li><a title=\"美国陆军联合兵种司令部\">联合兵种中心</a></li> <li><a title=\"美国陆军联合兵种支援司令部（页面不存在）\">联合兵种支援司令部</a> / <a title=\"支援中心（页面不存在）\">支援中心</a></li> <li><a title=\"美国陆军训练与条令司令部分析中心（页面不存在）\">分析中心</a></li></ul> </td><td rowspan=\"3\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">基地</th><td class=\"navbox-list\"> <ul><li><a>阿伯丁试验场</a></li> <li><a title=\"卡莱尔兵营（页面不存在）\">卡莱尔兵营</a></li> <li><a title=\"贝尔堡 (美国)（页面不存在）\">贝尔堡</a></li> <li><a>班宁堡</a></li> <li><a title=\"尤斯蒂斯堡（页面不存在）\">尤斯蒂斯堡</a></li> <li><a>戈登堡</a></li> <li><a title=\"瓦丘卡堡（页面不存在）\">瓦丘卡堡</a></li> <li><a title=\"杰克逊堡基地\">杰克逊堡</a></li> <li><a>欧文堡国家训练中心</a></li> <li><a>诺克斯堡</a></li> <li><a>莱文沃思堡</a></li> <li><a title=\"李堡（页面不存在）\">李堡</a></li> <li><a>伦纳德伍德堡</a></li> <li><a>鲁克尔堡</a></li> <li><a>锡尔堡</a></li> <li><a title=\"蒙特利堡（页面不存在）\">蒙特利堡</a></li> <li><a>红石兵工厂</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">学校</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军空中突击学校（页面不存在）\">空中突击学校</a></li> <li><a title=\"美国陆军防空炮兵学校（页面不存在）\">防空炮兵学校</a></li> <li><a title=\"美国陆军空降兵学校（页面不存在）\">空降兵学校</a></li> <li><a title=\"美国陆军装甲兵学校（页面不存在）\">装甲兵学校</a></li> <li><a title=\"美国陆军航空兵训练中心（页面不存在）\">航空兵学校</a></li> <li><a title=\"美国陆军基础训练\">新兵训练</a></li> <li><a title=\"美国陆军生化兵学校（页面不存在）\">生化兵学校</a></li> <li><a>美国陆军狙击兵学校</a></li> <li>格斗学校</li> <li><a title=\"美国陆军指挥参谋学院\">指挥参谋学院</a></li> <li><a title=\"美国国防语言学院\">国防语言学院</a></li> <li><a title=\"美国陆军工程兵学校（页面不存在）\">工程兵学校</a></li> <li><a title=\"美国陆军炮兵学校（页面不存在）\">炮兵学校</a></li> <li><a title=\"美国陆军步兵学校\">步兵学校</a></li> <li><a title=\"美国陆军情报中心（页面不存在）\">情报中心</a></li> <li><a title=\"美国陆军高级空降兵学校（页面不存在）\">高级空降兵学校</a></li> <li><a title=\"美国陆军后勤大学\">后勤大学</a></li> <li><a title=\"陆军山地作战学校（页面不存在）\">山地作战学校</a></li> <li><a title=\"陆军军官候选学校（页面不存在）\">军官候选学校</a></li> <li><a title=\"美国陆军探路者学校（页面不存在）\">探路者学校</a></li> <li><a title=\"美国陆军电力学校（页面不存在）\">电力学校</a></li> <li><a title=\"美国陆军军需学校（页面不存在）\">军需学校</a></li> <li><a>游骑兵学校</a></li> <li><a title=\"高级军事研修学校（页面不存在）\">高级军事研修学校</a></li> <li><a title=\"美国陆军军士长学院（页面不存在）\">军士长学院</a></li> <li><a title=\"美国陆军特种部队选拔与训练课程（页面不存在）\">特种部队选拔课程</a></li> <li><a title=\"士兵支援学院（页面不存在）\">士兵支援学院</a></li> <li><a>战争学院</a></li> <li><a title=\"美国陆军准尉候选学校（页面不存在）\">准尉候选学校</a></li></ul> </td></tr></tbody></table>"
+      },
+      {
+        "title": "美国联邦军事院校",
+        "format": "text/html",
+        "sha256": "51aa55f76d1fe9c9328b5df06b446ebe3acda91cdea420d15a0453bba4f0dd92",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>美国联邦军事院校</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国联邦军事院校\">联邦军校</a></th><td class=\"navbox-list\"> <ul><li><a title=\"西点军校\">陆军学院</a></li> <li><a title=\"美国海军学院\">海军学院</a></li> <li><a title=\"美国空军学院\">空军学院</a></li> <li><a title=\"美国海岸警卫队学院\">海岸警卫队学院</a></li> <li><a>美国商船学院</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">学院</th><td class=\"navbox-list\"> <ul><li><a title=\"美国空军技术学院\">空军技术学院</a></li> <li><a title=\"美国空军社区学院（页面不存在）\">美国空军社区学院</a></li> <li><a title=\"美国国防语言学院\">国防语言学院</a></li> <li><a title=\"海军研究生院\">美国海军研究院</a></li> <li><a title=\"制服部队健康科学大学（页面不存在）\">制服部队健康科学大学</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">参谋学院</th><td class=\"navbox-list\"> <ul><li><a title=\"联合部队参谋学院（页面不存在）\">联合部队参谋学院</a></li> <li><a title=\"美国陆军指挥参谋学院\">陆军指挥参谋学院</a></li> <li><a>陆军战争学院</a></li> <li><a title=\"美国陆军准尉生涯学院（页面不存在）\">准尉生涯学院</a></li> <li><a title=\"美国海军陆战队大学\">海军陆战队大学</a></li> <li><a title=\"海军陆战队战争学院（页面不存在）\">海军陆战队战争学院</a></li> <li><a title=\"国防大学 (美国)\">国防大学</a></li> <li><a>海军战争学院</a></li> <li><a title=\"高级军事研修学校（页面不存在）\">高级军事研修学校</a></li> <li><a title=\"美国空军指挥参谋学院（页面不存在）\">空军指挥参谋学院</a></li> <li><a title=\"美国空军大学\">空军大学</a></li> <li><a title=\"空军战争学院（页面不存在）\">空军战争学院</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">预科</th><td class=\"navbox-list\"> <ul><li><a title=\"西点军校预科（页面不存在）\">陆军学院预科</a></li> <li><a title=\"美国海军学院预科（页面不存在）\">海军学院预科</a></li> <li><a title=\"美国空军学院预科（页面不存在）\">空军学院预科</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

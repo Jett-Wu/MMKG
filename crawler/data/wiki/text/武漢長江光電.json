@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "武汉长江光电有限公司",
+    "keyword": "武汉长江光电有限公司",
+    "qid": "Q10368304"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "武漢長江光電",
+    "article_title": "武漢長江光電",
+    "page_id": 1687693,
+    "revision_id": 89719542,
+    "revision_time": "2025-10-28T17:47:25Z",
+    "revision_sha1": "a251500caecb29fac5ed5e3c6e3c97b63705cd63",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89719542&variant=zh-cn",
+    "collected_at": "2026-08-21T03:41:23+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">武汉长江光电</span></span>",
+    "html": "<p><b>武汉长江光电有限公司</b>，简称<b>武汉长江光电</b>，<a>中国兵器装备集团</a>旗下公司，位于<a>中国</a><a>湖北省</a><a>武汉市</a>。 </p> <h2>历史</h2> <p>是在1966年成立，现任董事长及总经理为<a title=\"曾时雨（页面不存在）\">曾时雨</a>。主要业务产民用枪瞄准镜、观靶镜、望远镜、光通信元器件、光学元件和DLP、LCOS、3LCD等微显示背投电视机和前投影机投影镜头等系列产品以及具备观、测、瞄一体化功能的反恐产品。 </p> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20181216071319/http://www.whcjgd.com/\">武汉长江光电有限公司</a></li></ul>",
+    "navboxes": []
+  }
+}

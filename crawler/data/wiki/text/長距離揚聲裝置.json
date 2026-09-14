@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "音波炮",
+    "keyword": "音波炮",
+    "qid": "Q1927571"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "長距離揚聲裝置",
+    "article_title": "長距離揚聲裝置",
+    "page_id": 3122523,
+    "revision_id": 89179077,
+    "revision_time": "2025-09-17T15:25:17Z",
+    "revision_sha1": "260b8d972c88ee97f8e0104a576ef8d90b15389a",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89179077&variant=zh-cn",
+    "collected_at": "2026-08-20T23:42:48+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">长距离扬声装置</span></span>",
+    "html": "<figure><figcaption><a>纽约市警察局</a>的人站在LRAD上</figcaption></figure> <p><b>长距离扬声装置</b>（俗称<b>音波炮</b>；<a>英文</a>：<b>Long Range Acoustic Device</b>，<a>缩写</a>：<b>LRAD</b>）为<a>声波武器</a>的一种，能够发出比较一般<a>扬声器</a>长距离，而且可以具有伤害性的大音量<a>声波</a>，被<a>执法机构</a>用于向群众发出警告，以至作为<a>防暴</a>用途，于<a>军事</a>上亦有被作为长距离<a>通讯</a>、驱逐及干扰等。 </p><p>长距离扬声装置由<a>美国</a><a title=\"LRAD公司（页面不存在）\">LRAD公司</a>于2004年<a>研究</a>及成功制造，运作犹如一般扬声器，因应型号不同，其所能够发出的<a title=\"声浪（页面不存在）\">声浪</a>及传送距离不同，范围介乎500米至3公里，声量介乎135至152<a>分贝</a>。多个<a>军事</a>及<a>警察</a><a>单位</a>均有配备长距离扬声装置配件，作为广播或防暴用途。 </p> <h2>采用</h2> <dl><dd> <a>巴西</a></dd> <dd> <a>加拿大</a>：警察单位</dd> <dd> <a>智利</a></dd> <dd> <a>格鲁吉亚</a></dd> <dd> <a>洪都拉斯</a></dd> <dd> <a>香港</a>：<a title=\"香港警务处\">警务处</a><a title=\"警察机动部队\">机动部队</a>及<a title=\"警察谈判组\">谈判组</a></dd> <dd> <a>印度</a>：德里警察</dd> <dd> <a>以色列</a>：国防部</dd> <dd> <a>日本</a></dd> <dd> <a>波兰</a>：警察单位</dd> <dd> <a>新加坡</a>：<a title=\"新加坡武装部队\">武装部队</a></dd> <dd> <a>西班牙</a>：加泰罗尼亚警队</dd> <dd> <a>泰国</a></dd> <dd> <a>英国</a>：<a title=\"英国国防部\">国防部</a></dd> <dd> <a>美国</a>：<a>美国海军</a>、<a>美国警察</a></dd> <dd> <a>越南</a></dd></dl> <h2>参考注释</h2> <h2>外部链接</h2> <ul><li><a href=\"http://www.lradx.com/\">官方网站</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "定向能量武器",
+        "format": "text/html",
+        "sha256": "aeacec60ae30e4d2510739d97cb8ca01d849607ae3d053b7a485da4e6ddc3533",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"能量武器\">定向能量武器</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>电磁武器</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"电激光器（页面不存在）\">电激光诱导器</a></th><td class=\"navbox-list\"><a title=\"激光诱导等离子体通道（页面不存在）\">LIPC</a><sup>o</sup> · <a title=\"激光制导能量（页面不存在）\">LGE</a><sup>o</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\">射频/微波武器</th><td class=\"navbox-list\"><a title=\"主动拒止系统（页面不存在）\">ADS</a> · <a title=\"战术高功率作战响应器（页面不存在）\">THOR</a><sup>o</sup> · <a title=\"Vigilant Eagle（页面不存在）\">Vigilant Eagle</a> · <a title=\"博福斯HPM Blackout（页面不存在）\">Blackout</a> · <a title=\"反电子高功率微波先进导弹项目（页面不存在）\">CHAMP</a> · <a title=\"FK-4000高功率微波武器\">FK-4000</a> · <a title=\"Epirus Leonidas（页面不存在）\">Epirus Leonidas</a> · <a title=\"射频定向能武器(英国)（页面不存在）\">RFDEW</a><sup>o</sup> · <a title=\"雷神相位器（页面不存在）\">Raytheon Phaser</a><sup>o</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\">定向<a>电磁脉冲</a></th><td class=\"navbox-list\"><a title=\"反电子高功率微波先进导弹项目（页面不存在）\">CHAMP</a> · <a title=\"ALKA（页面不存在）\">ALKA</a> · HiJENKS<sup>o</sup> · <a title=\"EDM4S（页面不存在）\">EDM4S</a></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>激光武器</a></th><td class=\"navbox-list\"><a title=\"天顶星（页面不存在）\">ALI</a><sup>c</sup> · <a title=\"地球-3（页面不存在）\">Terra-3</a><sup>c</sup> · <a title=\"中红外先进化学激光器（页面不存在）\">MIRACL</a><sup>c</sup> · <a title=\"1K17激光坦克\">1K17</a><sup>x</sup> · <a title=\"ZM-87便携式激光干扰器（页面不存在）\">ZM-87</a> · <a title=\"Zeus-HLONS（页面不存在）\">Zeus-HLONS</a> · <a title=\"先进战术激光（页面不存在）\">ATL</a><sup>c</sup> · <a title=\"战术高能激光（页面不存在）\">THEL</a><sup>c</sup>（<a title=\"HELRAM（页面不存在）\">HELRAM</a>） · <a title=\"YAL-1机载激光系统\">YAL-1</a><sup>c</sup> · <a title=\"AN/SEQ-3激光武器系统\">AN/SEQ-3</a><sup>c</sup> · <a title=\"ALKA（页面不存在）\">ALKA</a> · <a title=\"激光光学炫目暨监视整合系统\">HELIOS</a><sup>o</sup> · <a title=\"铁束激光导弹防御系统\">铁束</a> · <a>沉默猎手</a> · <a title=\"燎原-1激光武器系统\">LY-1</a> · <a title=\"OW5（页面不存在）\">OW5</a> · <a title=\"龙火激光武器（页面不存在）\">龙火</a><sup>o</sup> · <a title=\"HELLADS（页面不存在）\">HELLADS</a><sup>o</sup> · <a title=\"脉冲能量弹丸（页面不存在）\">PEP</a><sup>o</sup> · <a title=\"光刃（页面不存在）\">光刃</a> · <a title=\"激光武器\">天光</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>粒子束武器</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"等离子武器\">离子束</a></th><td class=\"navbox-list\"><a title=\"磁加速环实现超高定向能量和辐射项目（页面不存在）\">MARAUDER</a><sup>c</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\">中性粒子束</th><td class=\"navbox-list\"><a title=\"火箭载束试验（页面不存在）\">BEAR</a><sup>c</sup></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>声波武器</a></th><td class=\"navbox-list\"><a>LRAD</a></td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><sup>x</sup>：未量产 · <sup>c</sup>：试验武器或装置 · <sup>o</sup>：测试或研发中</td></tr></tbody></table>"
+      }
+    ]
+  }
+}

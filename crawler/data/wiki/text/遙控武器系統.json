@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "遥控武器系统",
+    "keyword": "遥控武器系统",
+    "qid": "Q1406909"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "遙控武器系統",
+    "article_title": "遙控武器系統",
+    "page_id": 847043,
+    "revision_id": 86066752,
+    "revision_time": "2025-02-12T07:57:49Z",
+    "revision_sha1": "0478f03cee60af982df383709ab7ee78df383970",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86066752&variant=zh-cn",
+    "collected_at": "2026-08-20T15:32:44+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">遥控武器系统</span></span>",
+    "html": "<figure><figcaption><a>史崔克装甲车</a>上的<a title=\"防御者M151遥控武器站\">防御者M151</a>，采用一挺<a>勃朗宁M2重机枪</a></figcaption></figure> <figure><figcaption><a>国家中山科学研究院</a>研发之近程自动化防御武器系统，采用两门<a>T-75 20毫米机炮</a></figcaption></figure> <figure><figcaption><a title=\"CROWS（页面不存在）\">CROWS</a>遥控武器系统，采用一挺<a>M240通用机枪</a></figcaption></figure> <p><b>遥控武器系统</b>又称<b>遥控武器站</b>（remote weapon system，简称RWS）是一种车载、遥控操作的<a>武器</a>系统，经由车内人员操作，除装填外大部时间无须暴露车外，提高人员安全性。遥控武器系统可配备多种武器，包括<a>机枪</a>、<a>榴弹发射器</a>甚至<a>反坦克导弹</a>，由于固定在车体顶部及具有<a>火控系统</a>，武器更为稳定，准确度亦更高。 </p> <h2>著名的遥控武器系统</h2> <ul><li><a title=\"防御者M151遥控武器站\">防御者M151</a>（PROTECTOR M151）</li> <li><a>拉斐尔车顶武器站</a>（Rafael Overhead Weapon Station）</li> <li><a>拉斐尔参孙遥控武器站</a></li> <li><a>拉斐尔台风武器站</a></li> <li><a>重拳炮塔</a></li> <li><a title=\"Hitrole遥控武器站（页面不存在）\">Hitrole遥控武器站</a></li> <li><a title=\"FLW遥控武器站（页面不存在）\">FLW遥控武器站</a></li> <li><a title=\"Raven Srws（页面不存在）\">Raven Srws</a></li> <li><a title=\"SWARM（页面不存在）\">SWARM</a>（Stabilised Weapon And Reconnaissance Mount）</li> <li><a title=\"Mk 38 25毫米遥控机炮系统（页面不存在）\">Mk 38 25毫米遥控机炮系统</a></li> <li><a>TRT-25遥控武器站</a></li> <li><a>MLG 27遥控机炮</a></li> <li><a>30毫米DS30M Mk 2小口径机炮</a>（30mm DS30M Mark 2 Automated Small Calibre Gun）</li> <li><a title=\"波佛斯40毫米高射炮\">波佛斯40毫米70倍径高射炮/机炮/舰炮</a></li> <li><a title=\"CROWS（页面不存在）\">CROWS</a>（Common Remotely Operated Weapon System）</li> <li><a title=\"NANUK（页面不存在）\">NANUK</a></li> <li><a title=\"AMAROK（页面不存在）\">AMAROK</a></li> <li><a title=\"LEMUR（页面不存在）\">LEMUR</a></li> <li><a>ARROWS</a></li> <li><a title=\"DeFNder Light（页面不存在）\">deFNder Light</a></li> <li><a title=\"DeFNder Medium（页面不存在）\">deFNder Medium</a></li> <li><a title=\"ZSSW-30遥控武器系统（页面不存在）\">ZSSW-30遥控武器系统</a></li> <li><a>暴风遥控武器系统</a></li> <li><a>短剑遥控武器系统</a></li> <li><a>长矛遥控武器系统</a></li> <li><a title=\"巴赫斯-U遥控武器站（页面不存在）\">巴赫斯-U遥控武器站</a></li> <li><a>“回旋镖”-BM遥控炮塔</a></li> <li><a>DP-65A反蛙人榴弹发射器</a></li> <li><a title=\"泰瑞克斯装甲车\">RWS遥控武器平台</a></li> <li><a title=\"云豹装甲车族\">TS-96遥控武器站</a></li> <li><a>近程自动化防御武器系统</a></li> <li><a>镇海火箭弹系统</a></li> <li><a>H/PJ-15型单管30毫米舰炮</a></li> <li><a>H/PJ-17型单管30毫米舰炮</a></li> <li>88式遥控武器站（武器为<a>88式通用机枪</a>）</li> <li>FML-10遥控武器站（武器为<a>QJC-88车载机枪</a>）</li> <li><a>CS/LK4型近区防御遥控武器系统</a></li> <li><a>CS/AR1型反蛙人火箭炮</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

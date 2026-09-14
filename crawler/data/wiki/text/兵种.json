@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "运输兵",
+    "keyword": "运输兵",
+    "qid": "Q690109"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "兵种",
+    "article_title": "兵种",
+    "page_id": 1840551,
+    "revision_id": 89643242,
+    "revision_time": "2025-10-23T18:23:11Z",
+    "revision_sha1": "20494d49ca586dc90fce753aa495c2fb43261825",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89643242&variant=zh-cn",
+    "collected_at": "2026-08-21T00:39:59+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">兵种</span></span>",
+    "html": "<p><b>兵种</b>，是<a>军种</a>内部依据主战装备、作战任务和战术技术特性所划分的部队的基本专业类型。凡是负责战斗的类型，称作<b>兵科</b>。<a>中华民国国军</a>依照《<a href=\"https://zh.wikisource.org/wiki/%E9%99%B8%E6%B5%B7%E7%A9%BA%E8%BB%8D%E8%BB%8D%E5%AE%98%E5%A3%AB%E5%AE%98%E4%BB%BB%E5%AE%98%E6%A2%9D%E4%BE%8B\">陆海空军军官士官任官条例</a>》规定，将兵种称作“官科”。兵种按战斗中的任务性质可分为三大类别：战斗（Combat Arms）兵种、战斗支援（Combat support）兵种和战斗勤务支援（Combat service support）兵种，或者分为作战（Combat）兵种和勤务保障（Service Support，或译为“勤务支援”） 兵种两类。中华民国国军区分为“战斗官科”、“战斗勤务官科”、“技术（一般）勤务官科”三类。 </p> <h2>中华民国国军</h2> <h3>陆军战斗官科</h3> <ul><li>步兵</li> <li>炮兵</li> <li>装甲兵</li> <li>政战（一般）</li></ul> <h3>陆军战斗勤务官科</h3> <ul><li>工兵</li> <li>资通电</li> <li>航空兵</li> <li>运输兵</li> <li>化学兵</li> <li>宪兵</li></ul> <h3>陆军技术（一般）勤务官科</h3> <h4>技术勤务</h4> <ul><li>兵工</li> <li>测量</li> <li>军医</li></ul> <h4>一般勤务</h4> <ul><li>政战（专业）</li> <li>军法</li> <li>行政</li> <li>财务</li> <li>经理</li></ul> <h3>海军战斗官科</h3> <ul><li>海军</li> <li>海军陆战队</li> <li>政战（一般）</li></ul> <h3>海军战斗勤务官科</h3> <ul><li>航空</li></ul> <h3>海军技术及勤务官科</h3> <ul><li>补给</li> <li>军医、军医兵</li> <li>工程</li> <li>通资电</li> <li>测量</li> <li>行政</li> <li>军法</li> <li>财务</li> <li>政战（专业）</li></ul> <h3>空军战斗专长</h3> <ul><li>飞行</li> <li>领航</li> <li>步兵</li> <li>炮兵</li> <li>政战（一般）</li></ul> <h3>空军技术及勤务专长</h3> <ul><li>战斗专长以外的其他专长</li></ul> <p><br> </p> <h2>中国人民解放军</h2> <h3>中央直属兵种</h3> <ul><li><a title=\"中国人民解放军联勤保障部队\">联勤保障部队</a></li> <li><a title=\"中国人民解放军信息支援部队\">信息支援部队</a></li> <li><a title=\"中国人民解放军军事航天部队\">军事航天部队</a></li> <li><a title=\"中国人民解放军网络空间部队\">网络空间部队</a></li></ul> <h3>陆军作战兵种</h3> <ul><li><a>步兵</a></li> <li><a>装甲兵</a></li> <li><a>炮兵</a></li> <li><a title=\"防空兵（页面不存在）\">防空兵</a></li> <li><a>陆军航空兵</a></li> <li><a title=\"防化兵（页面不存在）\">防化兵</a>的喷火分队</li></ul> <h3>海军作战兵种</h3> <ul><li><a title=\"水面舰艇兵（页面不存在）\">水面舰艇兵</a></li> <li><a title=\"潜艇兵（页面不存在）\">潜艇兵</a></li> <li><a>海军航空兵</a></li> <li><a title=\"岸防兵（页面不存在）\">岸防兵</a></li> <li><a>海军陆战队</a></li></ul> <h3>空军作战兵种</h3> <ul><li><a>航空兵</a>（可细分为<a title=\"歼击航空兵（页面不存在）\">歼击航空兵</a>、<a title=\"轰炸航空兵（页面不存在）\">轰炸航空兵</a>、<a title=\"强击航空兵（页面不存在）\">强击航空兵</a>、<a title=\"歼击轰炸航空兵（页面不存在）\">歼击轰炸航空兵</a>、</li></ul> <p><a title=\"运输航空兵（页面不存在）\">运输航空兵</a>、<a title=\"侦察航空兵（页面不存在）\">侦察航空兵</a>、<a title=\"直升机航空兵（页面不存在）\">直升机航空兵</a>，以及空中预警、空中加油、空中电子干扰对抗 </p><p>等专业航空分队） </p> <ul><li><a>高射炮兵</a></li> <li><a title=\"地空导弹兵（页面不存在）\">地空导弹兵</a></li> <li><a>空降兵</a></li> <li><a title=\"雷达兵（页面不存在）\">雷达兵</a></li> <li><a title=\"探照灯兵（页面不存在）\">探照灯兵</a></li></ul> <h3>各军种都有的勤务保障兵种</h3> <ul><li><a>通信兵</a></li> <li><a title=\"防化兵（页面不存在）\">防化兵</a></li> <li><a>工程兵</a></li> <li><a title=\"电子干扰对抗兵（页面不存在）\">电子干扰对抗兵</a></li> <li><a title=\"卫生勤务（页面不存在）\">医疗卫生兵</a></li> <li><a title=\"军事后勤（页面不存在）\">后勤辎重兵</a></li> <li><a title=\"军事交通运输（页面不存在）\">军事交通运输部队</a></li> <li><a title=\"汽车兵（页面不存在）\">汽车兵</a></li></ul> <h3>已裁撤的兵种</h3> <ul><li><a>骑兵</a></li> <li><a title=\"中国人民解放军铁道兵\">铁道兵</a></li> <li><a>基本建设工程兵</a></li> <li><a>第二炮兵</a></li> <li><a title=\"中国人民解放军战略支援部队\">战略支援部队</a></li></ul> <h2>特殊兵种</h2> <ul><li><a title=\"苏联军事建筑部队（页面不存在）\">军事建筑部队</a>（苏联）</li> <li><a title=\"军事航天兵（页面不存在）\">军事航天兵</a></li> <li><a>内务部队</a>或<a title=\"中国人民武装警察部队\">武装警察部队中的内卫警种</a></li> <li><a title=\"苏联国家安全部队（页面不存在）\">国家安全部队</a></li> <li><a title=\"俄罗斯紧急情况部\">紧急情况部队</a></li> <li><a title=\"边防军\">边防部队</a></li></ul> <h2>注释</h2>",
+    "navboxes": []
+  }
+}

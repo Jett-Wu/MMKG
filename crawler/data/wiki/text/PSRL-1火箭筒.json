@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "PSRL-1",
+    "keyword": "PSRL-1",
+    "qid": "Q48800704"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "PSRL-1火箭筒",
+    "article_title": "PSRL-1火箭筒",
+    "page_id": 9379011,
+    "revision_id": 93617400,
+    "revision_time": "2026-07-23T10:36:39Z",
+    "revision_sha1": "7a44e3da6266a2f0b05fdbf91a29152bea6f60b4",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93617400&variant=zh-cn",
+    "collected_at": "2026-08-20T23:32:00+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">PSRL-1火箭筒</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> PSRL-1 </th></tr><tr><td colspan=\"2\">PSRL-1</td></tr><tr><th scope=\"row\">类型</th><td><a>火箭推进榴弹</a><a title=\"榴弹发射器\">发射器</a></td></tr><tr><th scope=\"row\">原产地</th><td><a>美国</a></td></tr></tbody></table> <p><b>PSRL-1</b>（英语：Precision Shoulder-fired Rocket Launcher-1；前称RPG-7USA）为<a>美国</a><a title=\"Airtronic USA（页面不存在）\">AirTronic USA</a>公司的<a>RPG-7</a>改型，主要向美国的盟友销售。 </p> <h2>设计</h2> <p>PSRL-1为现代化的<a>RPG-7</a>，改用沿自<a>M4卡宾枪</a>的手枪握把、垂直式<a>辅助握把</a>和伸缩式<a>枪托</a>，并设有<a>北约</a>标准的Mil-Std-1913<a>皮卡汀尼导轨</a>，可以追加其他配件。 </p> <h2>使用国</h2> <ul><li> <a>秘鲁</a></li> <li> <a>土耳其</a></li> <li> <a>乌克兰</a></li> <li> <a>美国</a></li></ul> <h2>参见</h2> <ul><li><a>火箭推进榴弹</a></li> <li><a>AT4反坦克火箭筒</a></li> <li><a>卡尔·古斯塔夫无后座力炮</a>，美军版本命名为<b>M3多用途反装甲反战车武器系统</b></li> <li><a>M72轻型反装甲武器</a></li> <li><a>铁拳三型火箭筒</a></li> <li><a>RPG-16</a></li> <li><a>RPG-18</a></li> <li><a>RPG-29</a></li> <li><a>RPG-32</a></li> <li><a>RPO-A大黄蜂火箭筒</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "苏联及俄罗斯RPG系列",
+        "format": "text/html",
+        "sha256": "75ae342f3042c1c3065b546849328851278955d6cec8e02003606b6e1ca1220c",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">苏联及俄罗斯<a title=\"火箭推进榴弹\">RPG</a>系列</th></tr><tr><th scope=\"row\" class=\"navbox-group\">可重新装填</th><td class=\"navbox-list\"> <ul><li><a title=\"RPG-1（页面不存在）\">RPG-1</a></li> <li><a>RPG-2</a></li> <li><a title=\"RPG-4（页面不存在）\">RPG-4</a></li> <li><a>RPG-7</a></li> <li><a>RPG-16</a></li> <li><a>RPG-29</a></li> <li><a>RPG-32</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">一次性</th><td class=\"navbox-list\"> <ul><li><a>RPG-18</a></li> <li><a>RPG-22</a></li> <li><a>RPG-26</a></li> <li><a>RPG-27</a></li> <li><a>RPG-28</a></li> <li><a>RPG-30</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">燃料空气炸弹装药</th><td class=\"navbox-list\"> <ul><li><a title=\"RPO短尾猫火箭筒（页面不存在）\">RPO短尾猫</a></li> <li><a title=\"RPO-A大黄蜂火箭筒\">RPO-A大黄蜂</a> <ul><li><a title=\"RPO PDM-A火箭筒（页面不存在）\">RPO PDM-A</a></li> <li><a title=\"MGK螺旋钻火箭筒（页面不存在）\">MGK螺旋钻</a></li></ul></li> <li><a title=\"MRO-A火箭筒（页面不存在）\">MRO-A</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">衍生型号</th><td class=\"navbox-list\"> <ul><li><a>PSRL-1</a></li> <li><a title=\"RPG-76蚊式火箭筒（页面不存在）\">RPG-76蚊式</a></li> <li><a title=\"RPV-16火箭筒（页面不存在）\">RPV-16</a></li> <li><a>56式火箭筒</a></li> <li><a>69式火箭筒</a></li> <li><a title=\"雅辛火箭筒（页面不存在）\">雅辛火箭筒</a></li></ul> </td></tr></tbody></table>"
+      },
+      {
+        "title": "现代乌克兰武装部队单兵武器及弹药",
+        "format": "text/html",
+        "sha256": "18935b838837b2eb402502b8f43762545dc21eadebf46b69b8f81150c0fb7d5c",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> 现代<a>乌克兰武装部队</a>单兵武器及弹药</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>手枪</a></th><td class=\"navbox-list\"><a title=\"马卡洛夫手枪\">PM</a> • <a title=\"PB消音手枪\">PB</a><sup>S</sup> • <a title=\"斯捷奇金自动手枪\">APS</a> • <a title=\"斯捷奇金自动手枪\">APB</a><sup>S</sup> • <a title=\"Fort-12手枪\">Fort-12</a><sup>L</sup> • Fort-14P<sup>S</sup> • Fort-17 <sup>S</sup> • <a title=\"SPP-1水下手枪\">SPP-1</a><sup>S</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>突击步枪</a>／<a>战斗步枪</a></th><td class=\"navbox-list\"><a title=\"AK-74突击步枪\">AK-74</a> • <a title=\"AK-74突击步枪\">AKS-74</a> • <a title=\"AKS-74U卡宾枪\">AKS-74U</a> • <a title=\"AKM突击步枪\">AKM</a> • <a title=\"AKM突击步枪\">AKMS</a> • <a title=\"马柳克突击步枪\">火山-M</a><sup>S</sup> • <a title=\"Fort-221突击步枪\">Fort-221</a><sup>L</sup>• <a title=\"Fort-221突击步枪\">Fort-222</a><sup>L</sup>• <a title=\"IWI塔沃尔X95突击步枪\">Fort-223</a><sup>L</sup>• <a title=\"IWI塔沃尔X95突击步枪\">Fort-224</a><sup>L</sup>• <a title=\"SIG MCX突击步枪\">SIG MCX VIRTUS</a><sup>S</sup> • <a title=\"APS水下突击步枪\">APS</a><sup>S</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>狙击步枪</a></th><td class=\"navbox-list\"><a title=\"SVD狙击步枪\">SVD</a> • <a title=\"IMI加利尔狙击型步枪\">Fort-301</a><sup>L</sup> • UAR-10 • <a title=\"莫辛-纳甘步枪\">M1891/30</a><sup>L</sup>• <a title=\"SIG SG 716战斗步枪\">SIG 716</a><sup>S</sup> • <a title=\"巴雷特M82狙击步枪\">巴雷特M107A1</a> • <a title=\"巴雷特M82狙击步枪\">巴雷特M82A3</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>冲锋枪</a></th><td class=\"navbox-list\"><a title=\"PPSh-41冲锋枪\">PPSh-41</a><sup>L</sup> • <a title=\"PPS冲锋枪\">PPS-43</a><sup>L</sup> • <a title=\"FN P90冲锋枪\">FN P90</a><sup>S</sup> • <a title=\"B&amp;T APC冲锋枪\">B&amp;T APC9K PRO</a><sup>S</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>霰弹枪</a></th><td class=\"navbox-list\"><a title=\"Saiga-12半自动霰弹枪\">Saiga-12K</a><sup>L</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>机枪</a></th><td class=\"navbox-list\"><a title=\"PK通用机枪\">PKM、PKT</a> • <a title=\"KM通用机枪\">KM</a> • <a title=\"KT重机枪\">KT</a> • <a title=\"DP轻机枪\">DP-27</a><sup>L</sup> • <a title=\"RPD轻机枪\">RPD</a><sup>L</sup> • <a title=\"RPK轻机枪\">RPK</a> • <a title=\"RPK-74轻机枪\">RPK-74</a> • <a title=\"内盖夫轻机枪\">Fort-401</a><sup>L</sup> • <a title=\"马克沁1910型重机枪\">马克沁M1910</a><sup>L</sup> • <a title=\"DShK重机枪\">DShK／DShKM</a> • <a title=\"NSV重机枪\">NSV、NSVT</a> • <a title=\"KPV重机枪\">KPV、KPVT</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>榴弹发射器</a></th><td class=\"navbox-list\"><a title=\"GP-25榴弹发射器\">GP-25</a> • <a title=\"KBA-117自动榴弹发射器\">KBA-117</a> • <a title=\"AGS-17烈火自动榴弹发射器\">AGS-17</a> • UAG-40<sup>L</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>手榴弹</a></th><td class=\"navbox-list\"><a title=\"RGD-5手榴弹\">RGD-5</a> • <a title=\"苏联F-1手榴弹\">F-1</a> • <a title=\"RGN手榴弹\">RGN</a> • <a title=\"RGO手榴弹\">RGO</a> • <a title=\"RKG-3反坦克手雷\">RKG-3</a> • RDG-2</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>火箭推进榴弹</a>及<a>反坦克武器</a></th><td class=\"navbox-list\"><a>RPG-7</a> • <a>RPG-16</a> • <a>RPG-18</a> • <a>RPG-22</a> • <a>RPG-26</a> • <a>RPG-29</a> • <a title=\"SPG-9无后座力炮\">SPG-9</a> • <a>PSRG-1</a><sup>L</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>火箭发射器</a></th><td class=\"navbox-list\"><a title=\"RPO-A大黄蜂火箭筒\">RPO-A</a> • RPV-16</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>导弹</a></th><td class=\"navbox-list\"><a>9K111反坦克导弹</a> • 9K11 Malyutka • 9K115 Metis • <a title=\"9K115-2麦士蒂索人-M反坦克导弹\">9K115-2麦士蒂索人-M反战车导弹</a> • <a title=\"9K116指节套环反坦克导弹\">9K117堡垒反坦克导弹</a> • <a>9M133短号反坦克导弹</a> • <a title=\"RK-3海盗船反坦克导弹\">海盗船反战车导弹</a> • Skif • <a title=\"R-2障碍反坦克导弹\">障碍反战车导弹</a> • <a title=\"战斗反坦克导弹\">战斗反战车导弹</a> • <a title=\"斯图格纳-P反坦克导弹\">斯图格纳-P反战车导弹</a> • <a title=\"9K32便携式防空导弹\">9K32箭-2防空导弹</a> • <a title=\"9K34箭-3便携式防空导弹\">9K34箭-3防空导弹</a> • <a>9K38针式防空导弹</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>弹药</a></th><td class=\"navbox-list\"><a>5.45×39mm</a> • <a>5.56×45mm NATO</a> • <a>5.7×28mm</a> • <a>7.62×39mm</a> • <a>.300 AAC Blackout</a> • <a>7.62×54mmR</a> • <a>7.62×51mm NATO</a> • <a title=\"7.62×25mm托卡列夫手枪弹\">7.62×25mm托卡列夫</a> • <a title=\"9×18mm马可洛夫（页面不存在）\">9×18mm马可洛夫</a> • <a title=\"9×19毫米帕拉贝伦弹\">9×19mm帕拉贝伦</a> • <a>12.7×99mm NATO</a> • <a>12.7×108mm</a> • <a>14.5×114mm</a> • <a title=\"霰弹\">12铅径霰弹</a> • 30×29mm • <a title=\"40毫米榴弹\">40×53mm</a></td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><sup>L</sup>少量列装 <sup>S</sup>特种部队使用为主</td></tr></tbody></table>"
+      }
+    ]
+  }
+}

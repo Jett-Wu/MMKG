@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "陕西飞机工业集团",
+    "keyword": "陕西飞机工业集团",
+    "qid": "Q7459931"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "陕西飞机工业集团",
+    "article_title": "陕西飞机工业集团",
+    "page_id": 814474,
+    "revision_id": 91659486,
+    "revision_time": "2026-02-24T23:56:20Z",
+    "revision_sha1": "cc76c9ed9d183a543ce9e87c36f6e0db8760e0e1",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91659486&variant=zh-cn",
+    "collected_at": "2026-08-21T00:31:21+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">陕西飞机工业集团</span></span>",
+    "html": "<p><a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E9%99%95%E8%A5%BF%E9%A3%9E%E6%9C%BA%E5%B7%A5%E4%B8%9A%E9%9B%86%E5%9B%A2&amp;params=33.141791_N_107.198925_E_type:landmark_scale:15000\">33°08′30″N 107°11′56″E / 33.141791°N 107.198925°E / 33.141791; 107.198925</a> </p> <table class=\"infobox\"><tbody><tr><th colspan=\"2\">陕西飞机工业集团<br>Shaanxi Aircraft Corporation</th></tr><tr><th scope=\"row\"><a title=\"Category:公司\">公司类型</a></th><td><a>国有企业</a></td></tr><tr><th scope=\"row\">公司结局</th><td>与<a>西安飞机工业集团</a>合并</td></tr><tr><th scope=\"row\">后继机构</th><td>西安飞机工业集团</td></tr><tr><th scope=\"row\">成立</th><td>1969年（1969）</td></tr><tr><th scope=\"row\">代表人物</th><td>李广兴<small>（<a>董事长</a>、<a>总经理</a>）</small><br>姚建国<small>（<a>党委书记</a>）</small></td></tr><tr><th scope=\"row\">总部</th><td>中国<a>陕西省</a><a>汉中市</a></td></tr><tr><th scope=\"row\"><a>产业</a></th><td><a>国防工业</a></td></tr><tr><th scope=\"row\">产品</th><td><a>军用飞机</a>、<a>运输机</a></td></tr><tr><th scope=\"row\">总<a>资产</a></th><td><a title=\"Chinese yuan（页面不存在）\">CN￥</a>5 billion</td></tr><tr><th scope=\"row\">所有权者</th><td><a>中国航空工业集团</a> </td></tr><tr><th scope=\"row\">员工人数</th><td>10000</td></tr><tr><th scope=\"row\"><a title=\"控股公司\">母公司</a></th><td><a title=\"中航西飞\">中航西安飞机工业集团股份有限公司</a></td></tr><tr><th scope=\"row\">网站</th><td><a href=\"http://www.shanfei.com/\">www.shanfei.com</a></td></tr></tbody></table> <p><b>陕西飞机工业（集团）有限公司</b>（英语：Shaanxi Aircraft Corporation，简称<b>陕飞</b>）位于<a>中国</a><a>陕西省</a><a>汉中市</a><a>城固县</a>，隶属<a>中国航空工业集团</a>（原三机部、航空工业部、航空航天工业部），创建于1969年<a>三线建设</a>时期，主厂区代号 182，因此也称“182厂”。1969年11月由中共中央批准在原歼击机制造厂基础上建设。是目前中国唯一研制、生产大中型军民用运输机的大型国有军工企业。 </p><p>2001年，经过全面的公司化改造，陕飞成为涉及飞机制造、汽车制造、大型工艺装备制造、建筑安装、交通运输、商贸服务等多领域的大型集团公司。主导产品有<a>运-8</a>、<a>运-9</a>系列飞机、汽车系列工装及夹具、模具、刀具、量具、标准件等多项民用产品。 </p> <h2>图片</h2> <ul> <li> Y-8 </li> <li> Y-9 </li> <li> KJ-200 </li> <li> KJ-500 </li> <li> KJ-2000 </li> </ul> <h2>参见</h2> <ul><li><a>〇一二基地</a></li> <li><a>汉中城固机场</a></li></ul> <h2>参考文献</h2> <h2>外部链接</h2> <ul><li><a href=\"http://www.saic.avic.com/index.html\">中航工业陕西飞机工业（集团）有限公司</a> （<a href=\"//web.archive.org/web/20180627183419/http://www.saic.avic.com/index.html\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": [
+      {
+        "title": "中华人民共和国军工集团",
+        "format": "text/html",
+        "sha256": "bfe3e0939556d72af4c59dfe510d804cbe7902c33f581764f49bab48919f5276",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a>中华人民共和国</a><a title=\"国防工业\">军工</a>集团</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"中华人民共和国核工业\">核工业</a></th><td class=\"navbox-list\"> <ul><li><a>中国核工业集团</a> <ul><li><a>中国核工业建设集团</a></li> <li><a>中国原子能科学研究院</a></li></ul></li> <li><a>中国工程物理研究院</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">航天工业</th><td class=\"navbox-list\"> <ul><li><a>中国航天科技集团</a></li> <li><a>中国航天科工集团</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">航空工业</th><td class=\"navbox-list\"> <ul><li><a>中国航空工业集团</a> <ul><li><a title=\"沈阳飞机工业集团\">沈飞</a></li> <li><a title=\"成都飞机工业集团\">成飞</a></li> <li><a title=\"西安飞机工业集团\">西飞</a></li> <li><a title=\"哈尔滨飞机工业集团\">哈飞</a></li> <li><a>陕飞</a></li> <li><a title=\"昌河飞机工业集团\">昌飞</a></li></ul></li> <li><a>中国航空发动机集团</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">船舶工业</th><td class=\"navbox-list\"> <ul><li><a>中国船舶集团</a> <ul><li><a title=\"中国船舶工业股份\">中船工业</a></li> <li><a>中船防务</a></li> <li><a title=\"沪东中华造船\">沪东中华</a></li> <li><a>江南造船</a></li> <li><a title=\"上海外高桥造船\">上海外高桥</a></li> <li><a title=\"中国船舶重工集团\">中船重工</a></li> <li><a title=\"大连船舶重工集团\">大船重工</a></li> <li><a title=\"渤海船舶重工\">渤船重工</a></li> <li><a>中国舰船研究院</a></li></ul></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">电子工业</th><td class=\"navbox-list\"> <ul><li><a>中国电子科技集团</a></li> <li><a>中国电子信息产业集团</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">兵器工业</th><td class=\"navbox-list\"> <ul><li><a>中国兵器工业集团</a></li> <li><a>中国兵器装备集团</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

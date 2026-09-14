@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Armor Holdings",
+    "keyword": "Armor Holdings",
+    "qid": "Q4793700"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Armor Holdings",
+    "article_title": "Armor Holdings",
+    "page_id": 6217656,
+    "revision_id": 1356306044,
+    "revision_time": "2026-05-27T00:14:10Z",
+    "revision_sha1": "d79f921c03808f0dd2b3693b211ac10f3dbc0623",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1356306044",
+    "collected_at": "2026-08-21T03:49:30+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Armor Holdings</span></span>",
+    "html": "<table class=\"infobox\"><caption>Armor Holdings, Inc.</caption><tbody><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Type</th><td>Subsidiary</td></tr><tr><th scope=\"row\">Industry</th><td><a title=\"Defense (military)\">Defense</a></td></tr><tr><th scope=\"row\">Founded</th><td>January 1, 1996</td></tr><tr><th scope=\"row\">Headquarters</th><td> <a>Jacksonville, Florida</a>, United States</td></tr><tr><th scope=\"row\">Owner</th><td><a>BAE Systems</a></td></tr><tr><th scope=\"row\"><a title=\"Parent company\">Parent</a></th><td><a>BAE Systems Land and Armaments</a></td></tr><tr><th scope=\"row\"><a title=\"Division (business)\">Divisions</a></th><td>acquired vehicle division of <a>Stewart &amp; Stevenson</a></td></tr><tr><th scope=\"row\">Website</th><td><a href=\"http://www.armorholdings.com\">www.armorholdings.com</a></td></tr></tbody></table> <p><b>Armor Holdings, Inc.</b> was an American manufacturer of military, law enforcement, and personnel safety equipment. It was acquired by <a>BAE Systems</a> on July 31, 2007 and renamed <b>BAE Systems Mobility &amp; Protection Systems</b>. The divisions have been reorganised within <a>BAE Systems Land and Armaments</a>. </p> <h2>History</h2> <p>Armor Holdings was founded in 1969 as <b>American Body Armor and Equipment, Inc.</b> at Jacksonville, Florida. In January 1996 the company underwent a change in control; Kanders Florida Holdings, Inc. and others purchased the stock held by the company's two largest shareholders. The Armor Holdings, Inc. name was adopted on August 21, 1996. </p><p>It acquired Fairfield, Ohio-based <a>O'Gara-Hess &amp; Eisenhardt</a> in 2001 and renamed it <a title=\"Centigon (company)\">Centigon</a>. </p><p>In 2003, it acquired Simula, Inc. a developer and producer of <a title=\"Military\">military</a> seating systems, the Cockpit <a title=\"Airbag\">Air Bag</a> System (CABS) for US Army helicopters, the Small Arms Protective Insert (SAPI) armor system, and parachutes. Simula developed and produced the first <a title=\"Crashworthiness\">crashworthy</a> armored crew seats for the <a>US Army</a> <a>UH-60 Black Hawk</a> and <a>AH-64 Apache</a> <a title=\"Helicopter\">helicopters</a>. </p><p>On August 2, 2005, Armor Holdings acquired <a title=\"Second Chance (body armor)\">Second Chance</a>, a <a title=\"Bulletproof vest\">body armor</a> manufacturing company, for $45 million. </p><p>In 2006, Armor Holdings obtained a $649 million order for the U.S. Army to manufacture tactical vehicle trucks. In this same year it acquired the vehicle division of <a>Stewart &amp; Stevenson</a>, which originally built the tactical vehicle truck for the Army. </p> <h3>BAE acquisition</h3> <p>On May 7, 2007 <a>BAE Systems</a> announced its subsidiary <a>BAE Systems Inc.</a> was to purchase Armor Holdings for <a title=\"United States dollar\">US$</a>4.1 billion (US$4.5 billion including net debt). The acquisition was completed on July 31, 2007. </p><p>Armor Holdings' three business units; Aerospace &amp; Defense Group, the Products Group and the Mobile Security Division were merged into BAE Systems as Mobility &amp; Protection Systems, BAE Systems Products Group, and BAE Systems Mobile Security respectively. </p> <h2>Products</h2> <p>Its products include the <a title=\"BAE Caiman (armored vehicle)\">Caiman MRAP vehicle</a>, <a>Family of Medium Tactical Vehicles</a> (FMTV), the <a>Pinzgauer High Mobility All-Terrain Vehicle</a>, as well as armor kits and components for the <a>HMMWV</a> and <a>Medium Tactical Vehicle Replacement</a> (MTVR) (through subcontractor, <a>Plasan Sasa</a>). It also produces the majority of the <a>US Army</a>'s <a title=\"MOLLE (military)\">MOLLE</a> equipment. </p><p>It delivered its Maneuver Sustainment Vehicle (MSV) to US Army for evaluation in <a title=\"Joint Light Tactical Vehicle\">Future Tactical Truck System</a> competition, along with <a>Navistar International</a> and <a>Lockheed Martin</a>. </p> <h2>Zylon body armor settlement</h2> <p>On October 7, 2008, the US Department of Justice announced a $30 million settlement with Armor Holdings Products LLC over claims that Armor Holdings knowingly violated the Federal False Claims Act by selling defective <a>Zylon</a> body armor to the government. This is part of a larger investigation of Zylon armor by the DOJ and the military. </p> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"http://www.armorholdings.com/home/\">Official Website</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Mk 46",
+    "keyword": "Mk 46",
+    "qid": "Q9369469"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "Mk46",
+    "article_title": "Mk46",
+    "page_id": 716854,
+    "revision_id": 73006850,
+    "revision_time": "2022-08-01T01:00:41Z",
+    "revision_sha1": "ebbe0c352f6d15a7167a28e1ca61813a643c7a19",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=73006850&variant=zh-cn",
+    "collected_at": "2026-08-21T01:59:30+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">Mk46</span></span>",
+    "html": "<p><b>Mk46</b>，<b>Mk 46</b>或者是<b>Mk-46</b>可以指： </p> <ul><li><a>美国海军</a>现役<a>Mk 46型鱼雷</a>。</li> <li><a>M249班用自动武器</a>的衍生型<b><a title=\"M249班用自动武器\">Mk 46 Mod 0</a></b>和改进型<b>Mk 46 Mod 1</b>。</li> <li><a>美国海军</a>新型<a title=\"Mk 46型武器系统（页面不存在）\">Mk 46型武器系统</a>。</li> <li><a>美国海军</a>的Mk 46光电指向。</li> <li><a>美国海军</a>用来发射<a title=\"三叉戟导弹\">三叉戟弹道导弹</a>的<a title=\"Mk 46导弹发射器（页面不存在）\">Mk 46导弹发射器</a>。</li></ul>",
+    "navboxes": []
+  }
+}

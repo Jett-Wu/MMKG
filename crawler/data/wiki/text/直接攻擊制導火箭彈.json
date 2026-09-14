@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "直接攻击制导火箭弹",
+    "keyword": "直接攻击制导火箭弹",
+    "qid": "Q576163"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "直接攻擊制導火箭彈",
+    "article_title": "直接攻擊制導火箭彈",
+    "page_id": 5488334,
+    "revision_id": 89887767,
+    "revision_time": "2025-11-09T22:36:32Z",
+    "revision_sha1": "c7d84eb9ac90bd141355e0853c6b83c02b08d0d7",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89887767&variant=zh-cn",
+    "collected_at": "2026-08-21T00:39:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">直接攻击制导火箭弹</span></span>",
+    "html": "<figure><figcaption>在埃格林空军基地上飞越的直接攻击制导火箭弹（DAGR）。</figcaption></figure> <p><b>直接攻击制导火箭弹</b>（<b>D</b>irect <b>A</b>ttack <b>G</b>uided <b>R</b>ocket，简称：<b>DAGR</b>）是目前正由<a>洛克希德·马丁</a>公司开发的武器系统。计划的目标是提供一种与现役中拥有的<a title=\"AGM-114地狱火导弹\">地狱火II</a>系统和其发射器兼容的低成本2.75英寸（70毫米）<a title=\"精确制导武器\">精确制导</a><a>火箭</a>。系统将会使用来自现有的<a>九头蛇70航空火箭弹</a>的部件，但是与火蛇70的其他升级型号，比如<a title=\"先进精确杀伤武器系统\">APKWS</a>和<a title=\"低成本影像导引火箭弹（页面不存在）\">LOGIR</a>不同之处在于，它被设计为可与地狱火导弹达到即插即用的兼容程度并可使用M299地狱火导弹发射器，使载弹量增加多达四倍。DAGR还提供了在发射前锁定的能力，与现有的火蛇70火箭弹发射器的电子元件并不兼容。 </p> <h2>规格</h2> <ul><li>直径：2.75英寸（70毫米）</li> <li>长度：75英寸（1.9米）</li> <li>翼展：8.75英寸（222毫米）</li> <li>重量：35.0磅（15.8千克）</li> <li>制导：半主动激光寻的（SALH）</li> <li>从海平面发射的射程： <ul><li>最小值：1.5公里</li> <li>最大值：5公里</li></ul></li> <li>从20,000英尺发射的射程：12公里</li> <li>发动机：现有的火蛇70发动机</li> <li>弹头：M151弹头与M423引信</li></ul> <h2>计划状态</h2> <ul><li>2005年3月—计划开始。</li> <li>2006年2月—第1次飞行测试。</li> <li>2008年10月—第8次飞行测试和有史以来第1次2.75英寸制导火箭弹弹头实弹飞行测试。</li> <li>2009年3月—第1次发射平台上飞行测试—<a title=\"AH-64阿帕契直升机\">AH-64D“长弓阿帕契”</a><a>攻击直升机</a>。</li> <li>2009年7月—第2次发射平台上飞行测试—<a title=\"AH-6直升机（页面不存在）\">“AH-6小鸟”</a>：成功击中目标在两个独立的试验。</li> <li>2010年3月—第3次发射平台上飞行测试—<a>洛克希德·马丁</a>公司DAGR制导火箭弹成功从<a title=\"OH-58奇奥瓦侦察直升机\">OH-58D“奇奥瓦战士”</a>侦察直升机上发射。</li> <li>2012年5月—由AH-64D“长弓阿帕契”发射的DAGR击中一辆以时速25英里每小时行驶距离达3.5公里的卡车目标。</li> <li>2012年9月—DAGR成功从地面发射架上发射而且击中固定目标。两枚导弹飞行3.5公里并且在一英尺的激光点照射之内击中目标。</li> <li>2013年2月—DAGR从<a title=\"洛克希德·马丁JLTV（页面不存在）\">洛克希德·马丁JLTV</a>以上发射。它在发射后两秒钟锁定到激光点，飞行5千米（3.1英里）以下的距离并击中1米激光点以内的目标。</li> <li>2014年3月—DAGR完成了从AH-64D“长弓阿帕契”上发射的适航性测试，从1.5到5.1千米（0.93到3.17英里）的距离击中全部16个1米激光点以内的目标。自计划开始至今，已经发射了40枚DAGR。</li> <li>2014年6月—DAGR及地狱火II从洛克希德·马丁长程监视及攻击车辆（LRSAV）炮塔武器系统发射，这使得地面发射平台可瞄准和选用导弹。地狱火II及DAGR导弹分别在6.4公里（4英里）和3.5公里（2.2英里）击中目标，同时展示了在发射前锁定和在发射后锁定的能力，而其中一枚是由一架AH-64D“长弓阿帕契”所指定。</li></ul> <h2>出口</h2> <p><a>约旦皇家空军</a>购入<a>波音</a><a title=\"AH-6直升机（页面不存在）\">“AH-6小鸟”</a>之后，洛克希德·马丁随即提供DAGR装备这些直升机。 </p> <h2>流行文化</h2> <p>直接攻击制导火箭弹在2013年<a>第一人称射击游戏</a>《<a>战地风云4</a>》中以智慧型火箭之姿出现，其中除了<a>美国海军陆战队</a>以外，也被其他阵营所使用。 </p> <h2>参见</h2> <ul><li><a>九头蛇70航空火箭弹</a></li> <li><a>先进精确杀伤武器系统</a></li> <li><a title=\"低成本影像导引火箭弹（页面不存在）\">低成本影像导引火箭弹</a></li> <li><a title=\"激光导引先进战术火箭弹（页面不存在）\">激光导引先进战术火箭弹</a></li> <li><a title=\"Roketsan Cirit（页面不存在）\">Roketsan Cirit</a></li> <li><a title=\"威胁式导引火箭弹（页面不存在）\">威胁式导引火箭弹</a></li></ul> <h2>资料来源</h2> <h2>外部链接</h2> <ul><li>（英文）—<a href=\"http://www.defenseindustrydaily.com/guided-hydra-rockets-program-halts-new-entries-03157/\">Others &amp; History</a> （<a href=\"//web.archive.org/web/20171227170822/http://www.defenseindustrydaily.com/guided-hydra-rockets-program-halts-new-entries-03157/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": [
+      {
+        "title": "美国军用火箭 (依据1963年三军统一命名法命名)",
+        "format": "text/html",
+        "sha256": "30cefa2702b9bc27070e1f90f366634accd09de9eee77afad453cb5e7aed507a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">美国军用火箭 <small>(依据<a title=\"1963年美国三军导弹及无人机命名系统\">1963年三军统一命名法</a>命名)</small></th></tr><tr><th scope=\"row\" class=\"navbox-group\">编号</th><td class=\"navbox-list\"> <ul><li><a title=\"MGR-1诚实约翰火箭（页面不存在）\">MGR-1</a></li> <li><a title=\"AIR-2妖精火箭（页面不存在）\">AIR-2</a></li> <li><a title=\"MGR-3小约翰火箭（页面不存在）\">MGR-3</a></li> <li><a title=\"RUR-4阿尔法武器反潜火箭发射器（页面不存在）\">RUR-4</a></li> <li><a title=\"RUR-5阿斯洛克反潜导弹\">RUR-5</a></li> <li><a title=\"斥候火箭家族（页面不存在）\">MER-6</a></li> <li><a title=\"ADR-7火箭（页面不存在）\">ADR-7</a></li> <li><a title=\"ADR-8火箭（页面不存在）\">ADR-8</a></li> <li><a title=\"ADR-9火箭（页面不存在）\">ADR-9</a></li> <li><a title=\"ADR-10火箭（页面不存在）\">ADR-10</a></li> <li><a title=\"ADR-11火箭（页面不存在）\">ADR-11</a></li> <li><a title=\"ADR-12火箭（页面不存在）\">ADR-12</a></li> <li><a title=\"MQR-13 BMTS靶火箭（页面不存在）\">MQR-13</a></li> <li><a title=\"AGR-14 ZAP火箭（页面不存在）\">AGR-14</a></li> <li><a title=\"MTR-15 BATS火箭（页面不存在）\">MTR-15</a></li> <li><a title=\"MQR-16枪械走私者火箭（页面不存在）\">MQR-16</a></li> <li><a title=\"FGR-17蝰蛇火箭（页面不存在）\">FGR-17</a></li> <li><a title=\"GTR-18烟山姆火箭（页面不存在）\">GTR-18</a></li> <li><a title=\"先进精确杀伤武器系统\">AGR-19</a></li> <li><a title=\"先进精确杀伤武器系统\">AGR-20</a></li> <li><a title=\"先进精确杀伤武器系统\">AGR-21</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">无编号</th><td class=\"navbox-list\"> <ul><li><a title=\"九头蛇70航空火箭弹\">九头蛇70</a> <ul><li><a title=\"激光导引先进战术火箭弹（页面不存在）\">GATR</a></li> <li><a>DAGR</a></li></ul></li> <li><a title=\"LOCAT靶火箭（页面不存在）\">LOCAT</a></li> <li><a title=\"低成本影像导引火箭弹（页面不存在）\">LOGIR</a></li> <li><a title=\"折叠尾翼式航空火箭弹（页面不存在）\">FFAR</a></li> <li><a title=\"祖尼火箭\">祖尼</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li>参见：<a>美国导弹与无人机</a></li> <li><a>美国探空火箭</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

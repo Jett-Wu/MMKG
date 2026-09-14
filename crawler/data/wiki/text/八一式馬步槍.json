@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "八一式马步枪",
+    "keyword": "八一式马步枪",
+    "qid": "Q24835214"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "八一式馬步槍",
+    "article_title": "八一式馬步槍",
+    "page_id": 5361025,
+    "revision_id": 76109551,
+    "revision_time": "2023-02-25T06:20:54Z",
+    "revision_sha1": "4cf1bc28ccea29d944ccbde8293bca786f70f6a5",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=76109551&variant=zh-cn",
+    "collected_at": "2026-08-21T03:45:48+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">八一式马步枪</span></span>",
+    "html": "<p><b>八一式马步枪，</b>是1940年<a>八路军</a>晋冀豫抗日根据地兵工厂工程师刘贵福设计的一种<a title=\"栓式枪机\">栓式步枪</a>。该枪口径7.92毫米，全重3.36千克，其外表好像是<a>三八式卡宾枪</a>一样加上一枝可折叠起来的长刺钉，此种长刺钉的横切面呈三棱形，而其后<a>中华人民共和国</a>所生产的枪械当中也有出现此种长刺钉，例如<a>63式自动步枪</a>。 </p><p>原本被称为“无名式步枪”但因呈上给中共高层时正好是8月1日而改称为“八一式马步枪”，同年9月开始把设计图发放到各抗日根据地的兵工厂生产，总共生产了约8700枝，其原料是拿取在日军占领区的铁轨，初时遇上击针品质不良的问题，由铁轨造的击针不是太脆易折断就是太软易变形，后来找来民间造篆刻刀的工匠才把问题解决。 </p> <h2>相关条目</h2> <figure><figcaption>八一式马步枪的外表很像是一枝三八式卡宾枪加上一枝长针形刺刀，图为三八式卡宾枪</figcaption></figure> <ul><li><a>81式自动步枪</a></li> <li><a>中正式步枪</a></li> <li><a>汉阳八八式步枪</a></li> <li><a>三八式卡宾枪</a></li></ul> <h2>参考资料</h2> <ul><li>抗战时期国军轻兵器手册，老战友文化事业，ISBN986-80605-3-3</li></ul> <h2>外部链接</h2> <p><a href=\"https://www.youtube.com/watch?v=Nvgho0rQRcc\">八一式马步枪的诞生</a> （<a href=\"//web.archive.org/web/20221101093711/https://www.youtube.com/watch?v=Nvgho0rQRcc\">页面存档备份</a>，存于<a>互联网档案馆</a>） </p><p>（<a href=\"//web.archive.org/web/20170221021825/http://bbs.tiexue.net/post_6952240_1.html\">页面存档备份</a>，存于<a>互联网档案馆</a>） </p>",
+    "navboxes": [
+      {
+        "title": "中华民国北伐至抗战之步兵武器装备",
+        "format": "text/html",
+        "sha256": "3276d9934bca17ae28df535916a34846a5ece023c50d14d965778e45aa4fa1ea",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a>中华民国</a><a title=\"国民党北伐\">北伐</a>至<a>抗战</a>之<a>步兵</a><a>武器</a><a>装备</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>手枪</a></th><td class=\"navbox-list\"><a>毛瑟C96手枪</a>·<a>鲁格手枪</a>·<a>M1911手枪</a>·<a title=\"勃朗宁大威力半自动手枪\">勃朗宁P35半自动手枪</a>·<a>阿斯特拉M900手枪</a>·<a>M1917转轮手枪</a>·<a>史密夫韦森3型转轮手枪</a>·<a title=\"史密夫韦森军警型转轮手枪\">史密夫韦森10型转轮手枪</a>·<a>MAS 1873转轮手枪</a>·<a>M1892转轮手枪</a>·<a>纳甘M1895转轮手枪</a>·<a title=\"南部手枪\">南部大型</a>·<a title=\"南部手枪\">南部小型</a>·<a title=\"杉浦式自动手枪\">杉浦式手枪</a>·<a title=\"南部手枪\">十四年式手枪</a>·<a>二六式手枪</a>·<a>九四式手枪</a>·<a>单打一</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"步枪\">仿制步枪</a></th><td class=\"navbox-list\"><a title=\"汉阳八八式步枪\">汉阳造步枪</a>·<a>快利步枪</a>·<a>元年式步枪</a>·<a>宣统三年式步枪</a>·<a title=\"韩麟春造步枪\">辽造十三式步枪</a>·<a title=\"中正式步枪\">中正式步骑枪</a> ·<a title=\"三八式步枪\">晋造六五式步枪</a>· <a title=\"毛瑟M24步枪\">粤造二一式步枪</a>· <a title=\"Gewehr 98步枪\">巩造九八式步枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"步枪\">外国步枪</a></th><td class=\"navbox-list\"><a title=\"曼利夏M1888步枪（页面不存在）\">曼利夏M1888步枪</a>· <a>曼利夏1895型步枪</a>·<a>Gewehr 88步枪</a>·<a>Gewehr 98步枪</a>·<a>勒贝尔M1886步枪</a>·<a>毛瑟Kar98k步枪</a>·<a>毛瑟M24步枪</a>·<a>李-恩菲尔德步枪</a>·<a title=\"莫辛步枪\">莫辛-纳甘步枪</a>·<a>三十年式步枪</a>·<a>三八式步枪</a>·<a>恩菲尔德M1917步枪</a>·<a>M1903斯普林菲尔德步枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"卡宾枪\">卡宾枪／骑枪</a></th><td class=\"navbox-list\"><a title=\"中正式步枪\">中正式步骑枪</a>·<a title=\"三十年式步枪\">三十年式骑枪</a>·<a>八一式马步枪</a>·<a>三八式卡宾枪</a>·<a>四四式卡宾枪</a>·<a>M1卡宾枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>半自动步枪</a></th><td class=\"navbox-list\"><a>蒙德拉贡步枪</a>·<a title=\"ZH-29步枪\">ZH-29/32半自动步枪</a>·<a>向应式半自动步枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自动步枪</a></th><td class=\"navbox-list\"><a>勃朗宁自动步枪</a>·<a>勃朗宁Wz. 1928自动步枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>冲锋枪</a></th><td class=\"navbox-list\"><a>埃尔马EMP冲锋枪</a>·<a>MP18冲锋枪</a>·<a title=\"MP18冲锋枪\">SIG20冲锋枪</a>·<a>MP28冲锋枪</a>·<a>汤普森冲锋枪</a>·<a>M3冲锋枪</a>·<a>斯登冲锋枪</a>·<a>PPD-40冲锋枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>轻机枪</a></th><td class=\"navbox-list\"><a>麦德森轻机枪</a>·<a>启拉利轻机枪</a> ·<a>大正十一年式轻机枪</a>·<a>ZB26式轻机枪</a>·<a>FM-24/29轻机枪</a>·<a>刘易斯机枪</a> ·<a>DP轻机枪</a>·<a>拉赫蒂M26轻机枪</a> ·<a>霍奇克斯M1922轻机枪</a>·<a>哈奇开斯M1909轻机枪</a>·<a>赖贝尔机枪</a>·<a>绍沙轻机枪</a>· <a title=\"马克沁—托卡列夫轻机枪\">马克沁-托卡诺夫M1925轻机枪</a> ·<a title=\"布伦轻机枪\">七九勃然</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>中型机枪</a></th><td class=\"navbox-list\"><a>维克斯机枪</a>·<a title=\"勃朗宁M1919中型机枪\">M1919机枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>重机枪</a></th><td class=\"navbox-list\"><a>MG08重机枪</a>·<a>维克斯.50重机枪</a>·<a>三年式重机枪</a>· <a>二四式重机枪</a>·<a>三十节式重机枪</a>·<a title=\"马克沁1910型重机枪\">马克沁M1910重机枪</a>· <a>霍奇克斯M1914重机枪</a>·<a>ZB37式重机枪</a>·<a>勃朗宁M1917重机枪</a>·<a title=\"勃朗宁M2重机枪\">M2重机枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>通用机枪</a></th><td class=\"navbox-list\"><a>MG13通用机枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>手榴弹</a></th><td class=\"navbox-list\"><a title=\"柄式手榴弹\">巩式木柄手榴弹</a> ·<a>Mk 2手榴弹</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>榴弹发射器</a></th><td class=\"navbox-list\"><a>二八式枪榴弹筒</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>迫击炮</a></th><td class=\"navbox-list\"><a title=\"布朗德M1930 81毫米迫击炮（页面不存在）\">布朗德M1930 81毫米迫击炮</a>·<a>二十式82毫米迫击炮</a>·<a>二九式150毫米迫击炮</a>·<a>三一式60毫米迫击炮</a>·<a title=\"三三式120毫米迫击炮（页面不存在）\">三三式120毫米迫击炮</a>·<a>M2迫击炮</a> ·<a>M2型4.2寸迫击炮</a>·<a>十年式掷弹筒</a>·<a>二七式掷弹筒</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>反坦克武器</a></th><td class=\"navbox-list\"><a>巴祖卡火箭筒</a>·<a>博斯反坦克步枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"火焰喷射器\">火焰喷气器</a></th><td class=\"navbox-list\"><a>M2火焰喷气器</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"手枪子弹\">手枪、冲锋枪弹药</a></th><td class=\"navbox-list\"><a title=\"7.63×25毫米毛瑟弹\">7.63×25mm毛瑟弹</a>·<a title=\"9×19毫米帕拉贝鲁姆弹\">9×19mm鲁格弹</a>·<a title=\"二十六年式手枪弹（页面不存在）\">9×22mmR二十六年式弹</a>·<a title=\"7×20mm南部弹（页面不存在）\">7×20mm南部弹</a>·<a>8×22mm南部弹</a>·<a>.45 ACP</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"步枪子弹\">步枪、机枪弹药</a></th><td class=\"navbox-list\"><a title=\"7.92×57毫米毛瑟弹\">7.92×57mm毛瑟弹</a>·<a>7.62×54mmR</a>·<a title=\"英式.303弹\">.303 British</a>·<a title=\".30-06斯普林菲尔德步枪弹\">.30-06 BMG</a>·<a title=\"12.7×99mm NATO\">.50 BMG</a>·<a>.30卡宾枪弹</a>·<a>6.5×50mm有坂</a> ·<a title=\".55博斯反坦克弹（页面不存在）\">.55博斯反坦克弹</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>冷兵器</a></th><td class=\"navbox-list\"><a title=\"大刀 (冷兵器)\">大刀</a>·<a>汉阳1935年式刺刀</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>钢盔</a></th><td class=\"navbox-list\"><a title=\"德式钢盔\">M35钢盔</a>·<a title=\"布洛迪钢盔\">M1917钢盔</a>·<a title=\"Adrian M15钢盔（页面不存在）\">M15钢盔</a>·<a>M1钢盔</a> ·<a>九〇式钢盔</a></td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\">参见模板：<a>Template:中华民国大陆时期坦克与装甲车</a>·<a>Template:抗战时期中华民国火炮</a>·<a>Template:北伐至抗战时期中华民国步兵武器</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

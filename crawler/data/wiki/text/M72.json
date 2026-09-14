@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "黑森东方公司",
+    "keyword": "黑森东方公司",
+    "qid": "Q403490"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M72",
+    "article_title": "M72",
+    "page_id": 8275368,
+    "revision_id": 75916077,
+    "revision_time": "2023-02-10T14:11:05Z",
+    "revision_sha1": "7eade6371ca460e962479540a7aa5d109965cd77",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=75916077&variant=zh-cn",
+    "collected_at": "2026-08-20T16:17:26+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M72</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"3\">导航 </th></tr> <tr> <td> </td> <td><a title=\"L72（页面不存在）\">L72</a> </td> <td> </td></tr> <tr> <td><a>M71</a> </td> <td><b>M72</b> </td> <td><a>M73</a> </td></tr> <tr> <td> </td> <td><a title=\"N72（页面不存在）\">N72</a> </td> <td> </td></tr> <tr> <td><b>M72</b> </td> <td>- </td> <td><a title=\"72M（页面不存在）\">72M</a><b></b> </td></tr></tbody></table> <p><b>M72</b>可以指： </p> <ul><li><a>M72 (球状星团)</a>，位于宝瓶座内的球状星团</li> <li><a>M72轻型反装甲武器</a>，美国黑森东方公司研制的火箭筒</li> <li><a>扎斯塔瓦M72轻机枪</a>，前南斯拉夫武器生产商扎斯塔瓦武器公司所研制和生产的轻机枪</li></ul>",
+    "navboxes": []
+  }
+}

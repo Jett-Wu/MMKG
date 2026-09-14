@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "臼炮",
+    "keyword": "臼炮",
+    "qid": "Q11464003"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "臼炮",
+    "article_title": "臼炮",
+    "page_id": 459679,
+    "revision_id": 86222288,
+    "revision_time": "2025-02-24T06:17:52Z",
+    "revision_sha1": "dc32747faee36780c9cc1ecf89363f93ac38b597",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86222288&variant=zh-cn",
+    "collected_at": "2026-08-20T23:06:52+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">臼炮</span></span>",
+    "html": "<figure><figcaption>大沽口炮台遗址博物馆内出土臼炮</figcaption></figure> <figure><figcaption>英国帝国战争博物馆所藏之大口径臼炮</figcaption></figure> <figure><figcaption>1377年中国所铸的Bombard，摄于1945年太原</figcaption></figure> <figure><figcaption><a>卡尔臼炮</a></figcaption></figure> <p><b>臼炮</b>（Mortar）是一种炮身短（<a>口径</a>与炮管长度之比通常在1：12到1：13以下）、<a title=\"射角（页面不存在）\">射角</a>大、初速低、高弧线弹道的滑膛<a>火炮</a>。因其炮身短粗，外形类似中国的石<a>臼</a>，因此在<a>汉语</a>中被称为“臼炮”。小口径、方便携带的臼炮后来发展为<a>迫击炮</a>。 </p><p>臼炮最初出现于13世纪，发射<a title=\"石弹（页面不存在）\">石弹</a>。中国明清时的<a title=\"将军炮（页面不存在）\">将军炮</a>有很多为臼炮，例如造于1377年的大口径<a title=\"轰城炮（页面不存在）\">轰城炮</a>以及1690年所制的<a title=\"威远将军炮（页面不存在）\">威远将军炮</a>。 </p><p>在1453年<a title=\"君士坦丁堡之陷落\">君士坦丁堡攻城战</a>、1489年<a>苏格兰</a>的Dumberton攻城战等战役中，攻城一方都使用了大口径臼炮。由于<a>金属</a>铸造工艺不精湛，无法铸造长身管火炮，因此就其弹道特性和身径比来说，19世纪50年代以前的大口径火炮很多都是臼炮，其中最著名的火炮为1832年<a>法国</a>制造的“Monster Mortar”。 </p><p>由于臼炮的射角大、弹道弧线高，因此多被用来轰击距离较近、中间隔有<a>山脉</a>等障碍物、无法平射的目标。<a>日俄战争</a>中，<a>日军</a>曾用280毫米臼炮对<a>旅顺</a>展开地毯式轰击，击沉俄国<a>太平洋舰队</a>多艘战列舰。 </p><p>在第一次世界大战中，交战双方军队在<a>欧洲</a>的壕堑战地区广泛使用臼炮轰击对方阵地。至<a>第二次世界大战</a>中，仍有美军的<a>小大卫</a>（[Little David，口径为914毫米）、德军的<a>卡尔臼炮</a>（Mörser Karl，口径为540毫米）等大口径臼炮，其中“卡尔”臼炮曾经用于<a>塞瓦斯托波尔</a>攻城战和1944年镇压<a>华沙起义</a>、<a>斯大林格勒战役</a>。 </p> <h2>参见</h2> <ul><li><a>迫击炮</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "火炮",
+        "format": "text/html",
+        "sha256": "94bfc5cd4333e539846d46bd0251569457fa963429b496512ba7889b33f59884",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"大炮\">火炮</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">弹道形状分类</th><td class=\"navbox-list\"> <ul><li><a>高射炮</a></li> <li><a>加农炮</a></li> <li><a>榴弹炮</a></li> <li><a>迫击炮</a> <ul><li><a>臼炮</a></li></ul></li> <li><a title=\"曲射炮（页面不存在）\">曲射炮</a></li> <li><a>平射炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">使用目的分类</th><td class=\"navbox-list\"> <ul><li><a title=\"攻城炮（页面不存在）\">攻城炮</a></li> <li><a title=\"野战炮\">野炮</a></li> <li><a>山炮</a></li> <li><a>步兵炮</a></li> <li><a>反坦克炮</a></li> <li><a title=\"高射炮\">防空炮</a></li> <li><a title=\"原子炮（页面不存在）\">原子炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">平台分类</th><td class=\"navbox-list\"> <ul><li><a title=\"要塞炮（页面不存在）\">要塞炮</a> <ul><li><a title=\"沿岸炮（页面不存在）\">沿岸炮</a></li></ul></li> <li><a>列车炮</a></li> <li><a>自行火炮</a></li> <li><a>坦克炮</a></li> <li><a>舰炮</a> <ul><li><a title=\"旋回炮（页面不存在）\">旋回炮</a></li> <li><a title=\"舷侧\">舷侧炮</a></li></ul></li> <li><a>航空机关炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">结构分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">炮身部分</th><td class=\"navbox-list\"> <ul><li><a title=\"滑膛枪炮\">滑膛炮</a></li> <li><a>线膛炮</a></li> <li><a title=\"格尔利希炮（页面不存在）\">格尔利希炮</a></li> <li><a title=\"多药室炮（页面不存在）\">多药室炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">炮尾部分</th><td class=\"navbox-list\"> <ul><li><a>速射炮</a></li> <li><a title=\"机炮\">机关炮</a></li> <li><a>无后座力炮</a></li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>火箭炮</a> <ul><li><a>多管火箭炮</a></li></ul></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">时代分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>中世纪</a></th><td class=\"navbox-list\"> <ul><li><a title=\"中世纪火炮（页面不存在）\">中世纪火炮</a> <ul><li><a>射石炮</a></li> <li><a>风琴炮</a></li> <li><a>隼炮</a></li> <li><a title=\"铸造炮（页面不存在）\">铸造炮</a> <ul><li><a title=\"青铜炮（页面不存在）\">青铜炮</a></li></ul></li> <li><a>佛郎机炮</a></li></ul></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>日本</a></th><td class=\"navbox-list\"> <ul><li><a title=\"石火矢（页面不存在）\">石火矢</a></li> <li><a>大筒</a></li> <li><a title=\"和制火炮（页面不存在）\">和制火炮</a></li></ul> </td></tr></tbody></table> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>近世</a></th><td class=\"navbox-list\"> <ul><li><a>蛇炮</a></li> <li><a title=\"卡隆炮（页面不存在）\">卡隆炮</a></li> <li><a title=\"哥伦比亚炮（页面不存在）\">哥伦比亚炮</a></li> <li><a>猎隼炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>近代</a></th><td class=\"navbox-list\"> <ul><li><a title=\"骆驼炮（页面不存在）\">骆驼炮</a></li> <li><a title=\"白克森炮（页面不存在）\">白克森炮</a></li> <li><a>阿姆斯特朗大炮</a></li> <li><a title=\"达尔格伦炮（页面不存在）\">达尔格伦炮</a></li> <li><a>帕洛特炮</a></li> <li><a>布鲁克炮</a></li></ul> </td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>弹道</a></li> <li><a>弹道学</a></li> <li><a>炮弹</a></li> <li><a title=\"主舰炮\">主炮</a></li> <li><a>炮台</a></li> <li><a>炮塔</a></li> <li><a>炮廓</a></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">仪式用途</th><td class=\"navbox-list\"> <ul><li><a>礼炮</a></li> <li><a title=\"祝炮（页面不存在）\">祝炮</a></li> <li><a title=\"鸣枪礼\">吊炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"报时\">报时用途</a></th><td class=\"navbox-list\"> <ul><li><a title=\"怡和午炮\">午炮</a></li> <li><a title=\"午炮台（页面不存在）\">午炮台</a></li></ul> </td></tr></tbody></table> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <a title=\"Category:火炮\">分类</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

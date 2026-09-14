@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "韩美联合司令部",
+    "keyword": "韩美联合司令部",
+    "qid": "Q5150856"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "韓美聯合軍司令部",
+    "article_title": "韓美聯合軍司令部",
+    "page_id": 3342168,
+    "revision_id": 93269198,
+    "revision_time": "2026-07-01T05:37:25Z",
+    "revision_sha1": "83872faa668d4e2e6843000d3d6a834a06a8c648",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93269198&variant=zh-cn",
+    "collected_at": "2026-08-21T00:14:47+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">韩美联合军司令部</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">韩美联合军司令部<br>ROK/US Combined Forces Command<br>한미연합군사령부</th></tr><tr><td colspan=\"2\">韩美联合军司令部徽章</td></tr><tr><th scope=\"row\">存在时期</th><td>1978年至今</td></tr><tr><th scope=\"row\">国家／地区</th><td> <a>美国</a><br> <a>大韩民国</a></td></tr><tr><th scope=\"row\">种类</th><td>多国联合司令部</td></tr><tr><th scope=\"row\">司令部</th><td> <a>大韩民国</a><a>京畿道</a><a>平泽市</a><a>汉弗莱营</a></td></tr><tr><th scope=\"row\">网站</th><td><a href=\"https://www.usfk.mil/About/CFC/\">www.usfk.mil/About/CFC/</a></td></tr><tr><th colspan=\"2\">指挥官</th></tr><tr><th scope=\"row\">司令</th><td> <a title=\"泽维尔·布伦森（页面不存在）\">泽维尔·布伦森 </a>（<a>美国陆军</a>上将）</td></tr><tr><th scope=\"row\">副司令</th><td> <a title=\"姜信哲 (士兵)（页面不存在）\">姜信哲</a>（<a>韩国陆军</a>上将）</td></tr><tr><th scope=\"row\">参谋长</th><td> <a title=\"克里斯多福·拉尼夫（页面不存在）\">克里斯多福·拉尼夫</a>（<a>美国陆军</a>中将）</td></tr><tr><th scope=\"row\">副参谋长</th><td>（<a>韩国陆军</a>中将）</td></tr></tbody></table> <p><b>韩美联合军司令部</b>（英语：ROK/US Combined Forces Command；韩语：한미연합군사령부），简称<b>联合司</b>（CFC；연합사），是<a>韩国</a>与<a>美国</a>联合编成的司令部。该司令部于1978年成立，将<a title=\"大韩民国国军\">韩国国军</a>前线部队的任务从<a title=\"联合国军\">联合国军司令部</a>移交给韩美联合司令部管辖。依据法律，韩美联合司令部的司令由<a>驻韩美军</a>司令兼任，副司令则为<a>韩国陆军</a>四星上将。 </p> <h2>参见</h2> <ul><li><a title=\"韩国战时作战权转换（页面不存在）\">韩国战时作战权转换</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

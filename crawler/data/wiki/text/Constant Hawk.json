@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Constant Hawk",
+    "keyword": "Constant Hawk",
+    "qid": "Q5163625"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Constant Hawk",
+    "article_title": "Constant Hawk",
+    "page_id": 35861320,
+    "revision_id": 1328984937,
+    "revision_time": "2025-12-22T23:45:42Z",
+    "revision_sha1": "23e1f0811a23b0082528323af74df1c920bbd879",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1328984937",
+    "collected_at": "2026-08-21T04:06:56+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Constant Hawk</span></span>",
+    "html": "<p><b>Constant Hawk</b> is a <a>United States Army</a> <a title=\"Wide-area motion imagery\">wide-area motion imagery</a> system flown on crewed <a title=\"Reconnaissance aircraft\">reconnaissance aircraft</a> in <a title=\"Iraq War\">Iraq</a> and <a title=\"War in Afghanistan (2001–present)\">Afghanistan</a>. </p><p>Constant Hawk was the first airborne Wide Area Persistent Sensor developed and deployed by the United States. It flew over 66 thousand flight hours in Iraq on five aircraft and is directly and indirectly credited with producing the intelligence data that dramatically reduced IED production and deployment. </p><p>Like similar wide-area surveillance systems, such as <a>Gorgon Stare</a>, <a>ARGUS-IS</a> or the <a title=\"Aerostat\">aerostat</a>-mounted <a title=\"Kestrel (surveillance system)\">Kestrel</a>, Constant Hawk was designed to give operators a fuller view of an area (such as a battlefield or operating base) than they would normally get from standard full-motion <a title=\"Video camera\">video cameras</a>. </p><p>The Army first deployed Constant Hawk in 2006 as part of a Quick Reaction Capability to help combat enemy <a title=\"Ambush\">ambushes</a> and <a title=\"Improvised explosive device\">improvised explosive devices</a> (IEDs) in Afghanistan and Iraq. </p><p>Constant Hawk flew on <a>Short 360</a>-300s in Iraq under the command of <a>Task Force ODIN</a>. The system was introduced to Afghanistan in 2009, where it is still in use aboard <a title=\"Beechcraft C-12 Huron\">MC-12W Liberty</a> aircraft. </p> <h2>Development</h2> <p>Initial work on Constant Hawk began in the early 2000s (decade) at <a>Lawrence Livermore National Laboratory</a> as part of the Sonoma Persistent Surveillance Program, a <a>U.S. Department of Energy</a> effort to monitor <a title=\"Nuclear proliferation\">nuclear proliferation</a>. </p><p>In 2005, Constant Hawk was passed to the <a>U.S. Department of Defense</a>, which led to its development under the <a>Army Research Laboratory</a> in Aberdeen, MD. </p><p>Since 2005, MIT has been developing processing algorithms enabling efficient formation, exploitation and dissemination of Constant Hawk imagery. </p><p>In 2009, <a>BAE Systems</a> provided an additional, <a title=\"Infrared\">infrared</a> payload for Constant Hawk called the Airborne Wide Area Persistent Surveillance Sensor (AWAPSS). </p><p>In 2013, the MIT sensor MASIVS was deployed by Constant Hawk increasing pixel counts by an order of magnitude and providing full color imagery processed in real-time on board the aircraft. </p> <h2>Features</h2> <p>Constant Hawk includes a 96-<a title=\"Megapixel\">megapixel</a> camera as part of its sensor suite and software that detects changes and patterns in collected imagery. </p><p>This allows intelligence analysts to detect roadside bombs and prepared ambushes. </p> <h2>Upgrades and similar systems</h2> <p>In 2007, the <a title=\"United States Marine Corps\">U.S. Marine Corps</a> developed an upgrade to Constant Hawk called Angel Fire. In 2011, a Constant Hawk spinoff called Kestrel began deployment on <a title=\"Aerostat\">aerostats</a> in Afghanistan. </p><p>Additionally, many of Constant Hawk's capabilities have been miniaturized or improved in newer wide-area persistent surveillance systems such as Logos Technologies' <a title=\"Kestrel (surveillance system)\">Kestrel</a>. Kestrel reduces size and weight, while increasing image resolution and adding a day/night surveillance capability. </p><p>In addition, the <a title=\"United States Air Force\">U.S. Air Force</a> is working on <a>Gorgon Stare</a>, a wide-area persistence surveillance system designed for the <a>MQ-9 Reaper</a>. Gorgon Stare was initially scheduled for deployment in 2010. </p><p>Another system still in development by <a>DARPA</a> is <a>ARGUS-IS</a>. </p> <h2>See also</h2> <ul><li><a>Wide-area motion imagery</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

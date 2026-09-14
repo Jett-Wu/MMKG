@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/SPS-49雷达",
+    "keyword": "AN/SPS-49雷达",
+    "qid": "Q1150366"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "AN/SPS-49雷達",
+    "article_title": "AN/SPS-49雷達",
+    "page_id": 8725125,
+    "revision_id": 93523615,
+    "revision_time": "2026-07-17T15:29:24Z",
+    "revision_sha1": "614863ad1ace8642c0cb153a43e90221b62eedc9",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93523615&variant=zh-cn",
+    "collected_at": "2026-08-21T04:05:24+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/SPS-49雷达</span></span>",
+    "html": "<table class=\"infobox\"><caption>AN/SPS-49雷达</caption><tbody><tr><td colspan=\"2\"><a>亚伯拉罕·林肯号航空母舰</a>的AN/SPS-49雷达</td></tr><tr><th scope=\"row\">研发国家</th><td><a>美国</a></td></tr><tr><th scope=\"row\">类型</th><td>2D 对空搜索雷达</td></tr><tr><th scope=\"row\">首次使用</th><td>1975</td></tr><tr><th scope=\"row\">制造数量</th><td>200+</td></tr><tr><th scope=\"row\">波段</th><td><a>L波段</a> 851–942 MHz</td></tr><tr><th scope=\"row\">探测距离</th><td>3 nmi（5.6 km） 到256 nmi（474 km） (AN/SPS-49A(V)1)</td></tr><tr><th scope=\"row\">探测高度</th><td>150,000呎<br>(45,720 米)</td></tr><tr><th scope=\"row\"><a>方位角</a></th><td>0 to 360°</td></tr><tr><th scope=\"row\">功率</th><td>360kW，平均13kW (AN/SPS-49A(V)1)</td></tr></tbody></table> <p><b>AN/SPS-49</b>是由雷神公司制造的二维远程空中搜索<a>雷达</a>，可以提供目标方位和测距。 它是<a>美国海军</a>众多舰艇以及<a title=\"西班牙海军\">西班牙</a>、<a title=\"波兰海军\">波兰</a>、<a title=\"中华民国海军\">中华民国</a><a>成功级</a>、<a title=\"皇家加拿大海军\">加拿大</a>的<a title=\"哈利法克斯级巡防舰\">哈利法克斯级</a>和新西兰的<a title=\"纽澳军团级巡防舰\">纽澳军团级</a>的空中搜索雷达。 曾经与<a title=\"AN/SPY-1 3D相位阵列雷达\">AN/SPY-1</a>一起在<a title=\"神盾战斗系统\">神盾</a>巡洋舰上共同操作，但该雷达在例行升级期间被拆除。 </p> <h2>变体</h2> <p>截至2014年，AN/SPS-49雷达有11种衍生型。 </p> <ul><li>AN/SPS-49(V)1：基线雷达（装备航空母舰及两栖舰艇）</li> <li>AN/SPS-49(V)2：没有相干旁瓣消除功能的(V)1雷达（<a>奥利弗·哈泽德·派里级巡防舰</a>）</li> <li>AN/SPS-49(V)3：(V)1雷达，附有雷达视讯处理器(RVP)界面</li> <li>AN/SPS-49(V)4：附RVP界面的(V)2雷达（<a>奥利弗·哈泽德·派里级巡防舰</a>）</li> <li>AN/SPS-49(V)5：(V)1雷达具有自动目标侦测功能（新威胁升级(NTU)舰艇）</li> <li>AN/SPS-49(V)6：具有双遮蔽电缆和改进了冷却系统的(V)3雷达（提康德罗加级导弹巡洋舰）</li> <li>AN/SPS-49(V)7：具有(V)6冷却系统的(V)5雷达</li> <li>AN/SPS-49(V)8：(V)5雷达增强型，增加了 AEGIS追踪器改装套件</li> <li>AN/SPS-49(V)8 ANZ：(V)8雷达经过修改，可与 CelesteTech 9LV-453战斗系统连接（<a>纽澳军团级巡防舰</a>）</li> <li>AN/SPS-49(V)9：(V)5雷达，具有中期PRF升级(MPU)</li> <li>AN/SPS-49A(V)1：1990年代中期研发。增加每次扫描时对每个目标的径向速度确认，并改善杂波抑制。</li></ul> <h2>参考</h2> <h2>连结</h2> <ul><li><a href=\"https://web.archive.org/web/20060527212458/http://www.tpub.com/content/et/14089/css/14089_26.htm\">Electronics Technician Volume 4-Radar Systems</a></li></ul>",
+    "navboxes": []
+  }
+}

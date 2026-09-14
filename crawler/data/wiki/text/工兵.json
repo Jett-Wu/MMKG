@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M1132工兵车",
+    "keyword": "M1132工兵车",
+    "qid": "Q1324245"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "工兵",
+    "article_title": "工兵",
+    "page_id": 293693,
+    "revision_id": 89787603,
+    "revision_time": "2025-11-03T05:36:06Z",
+    "revision_sha1": "2569fba04e8e5592f5237982f52d777c1b47a994",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89787603&variant=zh-cn",
+    "collected_at": "2026-08-20T09:05:52+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "工程兵",
+    "html": "<p><b>工程兵</b>（英语：Sapper、Pioneer或Combat engineer），是为<a title=\"陆军\">地面作战部队</a>提供支援的<a>军事工程</a>部队。 </p><p>主要负责开路、架桥、布雷、排雷、障碍排除、设置、地形分析、地图制作、水利防洪、供水、水坝管理及灾害抢修等<a>工程</a>性质任务，亦会参与民间维修及建设，是军队中的必需部队。 </p><p>现代化军事战术部队中，有部分国家将工程兵列为特种部队或是特种技能，如<a>英国</a>、<a>澳大利亚</a>将<a>战斗工程兵</a>作为部队前锋并配置<a>反坦克导弹</a>；<a>美国</a>将工程兵技能作为特种技能训练，结训后可以获得工程兵特种勋章。 </p> <h2>不同国家的工程兵部队例子</h2> <ul><li><a>英国皇家工程兵部队</a></li> <li><a>美国陆军工程兵部队</a></li> <li><a>美国海军工程营</a></li> <li><a>中华民国陆军工程兵第五四群</a></li> <li><a>中国人民解放军基本建设工程兵</a></li></ul> <ul> <li> 正在设置<a>艾斯科防爆墙</a>的美国陆军工程兵部队。 </li> <li> 参与<a>2005年巴基斯坦地震</a>灾后救援的波兰军队工程兵。 </li> <li> 参与<a>2014年高雄气爆事故</a>灾后救援的中华民国海军陆战队工程兵。 </li> <li> <a>史崔克装甲车</a>的工程兵车型<a>M1132工程兵车</a>。 </li> </ul> <h2>参考文献</h2> <p><br> </p>",
+    "navboxes": []
+  }
+}

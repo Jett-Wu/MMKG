@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "抛砖引玉",
+    "keyword": "抛砖引玉",
+    "qid": "Q4921056"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "抛砖引玉",
+    "article_title": "抛砖引玉",
+    "page_id": 599756,
+    "revision_id": 86907443,
+    "revision_time": "2025-04-20T03:42:01Z",
+    "revision_sha1": "62db199c089775c1bd5d3bfa6b1beb4e55580f8b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86907443&variant=zh-cn",
+    "collected_at": "2026-08-20T08:25:06+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">抛砖引玉</span></span>",
+    "html": "<p><b>抛砖引玉</b>是<a>兵法</a><a>三十六计</a>的第十七计。 </p><p>原文为：“类以诱之，击蒙也。”（用极类似的东西去迷惑敌人，使敌人懵懂上当。） </p> <h2>按语</h2> <p>诱敌必先迷敌，两者密切联系。 抛砖引玉，“抛砖”是手段，“引玉”是目的。“抛砖”贵在所抛之“砖”要像“玉”，是一种示形于敌的伪装；“引玉”关键在于所“引”至“玉”确实是比“砖”价值要高的“玉”。 用相似的东西去迷惑对方，使其做出错误的判断，以假为真，然后再试图消灭，是这一计谋要害所在。 </p> <h2>典故</h2> <p><a>唐朝</a>诗人<a>常建</a>听说<a>赵嘏</a>来到<a>苏州</a>，断定他一定要去游<a>灵岩寺</a>，就先在寺前写了两句诗，赵嘏看到后便在后面续了两句，从而完成了<a>绝句</a>一首，而且后续的比前两句好。但常建与赵嘏不是同个时期的人，此典故疑为误传。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

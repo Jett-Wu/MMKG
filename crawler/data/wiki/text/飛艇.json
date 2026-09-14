@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "飞艇",
+    "keyword": "飞艇",
+    "qid": "Q191419"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "飛艇",
+    "article_title": "飛艇",
+    "page_id": 1716297,
+    "revision_id": 90513732,
+    "revision_time": "2025-12-05T20:09:50Z",
+    "revision_sha1": "b76c874dd8eef2795c02088def889dbf51111527",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90513732&variant=zh-cn",
+    "collected_at": "2026-08-20T16:12:20+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">飞艇</span></span>",
+    "html": "<p><b>飞艇</b>可能意指下列事物： </p> <ul><li><a>飞艇 (船只)</a>（Flyboat）：16至17世纪的欧洲轻型货船类型。</li> <li><a>飞艇 (轻航空器)</a>（Airship）：或又称为“飞行船”，一种利用填充比空气轻的气体以产生浮力的飞行器。</li> <li><a>飞行艇</a>（Flying Boat）：<a>水上飞机</a>的一种，但特别专指利用机舱本身产生产生的浮力而得以漂浮在水面，因而能在水上起降的飞机。</li></ul> <h2>相关条目</h2> <ul><li><a>飞船</a></li></ul>",
+    "navboxes": []
+  }
+}

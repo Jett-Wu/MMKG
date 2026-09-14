@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "长治军分区",
+    "keyword": "长治军分区",
+    "qid": "Q8328664"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "苏鲁 (少将)",
+    "article_title": "苏鲁 (少将)",
+    "page_id": 2859090,
+    "revision_id": 69330151,
+    "revision_time": "2021-12-28T14:16:19Z",
+    "revision_sha1": "c3d5df7773fa5581441b494f4396f3d4d481fd9b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=69330151&variant=zh-cn",
+    "collected_at": "2026-08-21T01:51:36+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">苏鲁 (少将)</span></span>",
+    "html": "<p><b>苏鲁</b>（1902年—1976年），<a>中国人民解放军</a>将领、<a>中国人民解放军开国少将</a>。 </p><p>曾任山西军区长治军分区司令员。1955年，授予<a>中国人民解放军少将</a>。 </p> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

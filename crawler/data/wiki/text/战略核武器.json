@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "战略核武器",
+    "keyword": "战略核武器",
+    "qid": "Q1359863"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "战略核武器",
+    "article_title": "战略核武器",
+    "page_id": 7851027,
+    "revision_id": 70332319,
+    "revision_time": "2022-02-24T21:54:52Z",
+    "revision_sha1": "a32979aa753f9ac760d7859c34619d5125efe930",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=70332319&variant=zh-cn",
+    "collected_at": "2026-08-21T00:08:39+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">战略核武器</span></span>",
+    "html": "<p><b>战略核武器</b>是指用于<a title=\"军事战略计划（页面不存在）\">军事战略计划</a>中的核武器，它被设计用于攻击远离战场的有人定居的目标，例如<a>军事基地</a>、军事<a title=\"指挥中心（页面不存在）\">指挥中心</a>、<a>国防工业</a>基地、交通<a>运输</a>要道、<a>经济</a>中心和能源基础设施以及人口稠密的地区，如城市和城镇。与战术核武器不同的是，后者往往在战斗中近距离直接使用。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

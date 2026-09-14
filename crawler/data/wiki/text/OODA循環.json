@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "OODA循环",
+    "keyword": "OODA循环",
+    "qid": "Q2007835"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "OODA循環",
+    "article_title": "OODA循環",
+    "page_id": 5298616,
+    "revision_id": 90463940,
+    "revision_time": "2025-12-03T23:05:57Z",
+    "revision_sha1": "ae41ba3e8490effd645ddc011d9ef6c30d96c4f7",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90463940&variant=zh-cn",
+    "collected_at": "2026-08-20T08:22:54+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">OODA循环</span></span>",
+    "html": "<p><b>OODA循环</b>（英语：OODA loop），也称<b>柏伊德循环</b>（Boyd cycle），由美国空军上校<a title=\"约翰.柏伊德（页面不存在）\">约翰.柏伊德</a>提出的<a>决策</a>方法。这个方法是一个循环，由观察（Observe），调整（Orient），决定（Decide），与行动（Act）组成，反复进行。这个方法最早应用于<a>战斗机</a>飞行员的训练，作为交战程序之一，进而成为<a>军事战略</a>的一部分。后来也应用于诉讼、商业等领域。 </p> <figure><figcaption>OODA循环</figcaption></figure> <h2>概论</h2> <p>OODA循环的理论，来自于美国空军在<a>朝鲜战争</a>中的经验。在朝鲜战争中担任战斗机飞行员的博伊德上校认为，美国空军过于注重速度，在越战的早期空战中，这一点就已凸显出来。而与之形成鲜明对比的是，过时的苏联制米格战斗机却在战场上如鱼得水，原因是因为米格机相对容易操作。在对于竞争型战斗机进行了一番详细分析之后，博伊德的结论是，飞机在空战中最关键的性能并非绝对速度，而是敏捷度。在混战中反应能力最强的战斗机能够绕到敌人身后，随时准备置敌于死地。博伊德将其想法总结形成“OODA理论”。 </p> <h2>注释</h2> <h2>延伸阅读</h2> <ul><li><cite>Boyd, John R. <a href=\"http://www.goalsys.com/books/documents/DESTRUCTION_AND_CREATION.pdf\">Destruction and Creation</a> (PDF). U.S. Army Command and General Staff College. 3 September 1976 [2019-11-17]. （原始内容<a href=\"https://web.archive.org/web/20191104074600/https://www.goalsys.com/books/documents/DESTRUCTION_AND_CREATION.pdf\">存档</a> (PDF)于2019-11-04）.</cite> </li> <li>Boyd, John, R., <a href=\"https://web.archive.org/web/20110324054054/http://www.danford.net/boyd/essence.htm\">The Essence of Winning and Losing, 28 June 1995</a> a five slide set by Boyd.</li> <li><cite>Dreier, A.S. Strategy, Planning &amp; Litigating to Win. Boston, MA: Conatus Press. 2012. <a title=\"Special:BookSources/9780615676951\">ISBN 9780615676951</a>. <a href=\"//www.worldcat.org/oclc/917563752\">OCLC 917563752</a>.</cite> </li> <li><a title=\"Robert Greene (American author)（页面不存在）\">Greene, Robert</a>, <a href=\"https://web.archive.org/web/20150222130058/http://powerseductionandwar.com/ooda-and-you/\"><i>OODA and You</i></a></li> <li>Hillaker, Harry, <i>Code one magazine</i>, <a href=\"https://web.archive.org/web/20070917232626/http://www.codeonemagazine.com/archives/1997/articles/jul_97/july2a_97.html\">\"John Boyd, </a><a title=\"United States Air Force\">USAF</a> Retired, Father of the F16\", July 1997.</li> <li>Linger, Henry, <i>Constructing The Infrastructure for the Knowledge Economy: Methods and Tools, Theory and Practice</i>, p. 449</li> <li>Metayer, Estelle, <a href=\"http://competia.com/decision-making-it-s-all-about-taking-off-and-landing-safely/\"><i>Decision making: It's all about taking off – and landing safely…</i></a>（<a href=\"//web.archive.org/web/20171201030628/http://competia.com/decision-making-it-s-all-about-taking-off-and-landing-safely/\">页面存档备份</a>，存于<a>互联网档案馆</a>）, Competia, December 2011</li> <li>Osinga, Frans, \"<a href=\"http://www.projectwhitehorse.com/pdfs/ScienceStrategyWar_Osinga.pdf\">Science, Strategy and War The Strategic Theory of John Boyd</a>（<a href=\"//web.archive.org/web/20180516130943/http://www.projectwhitehorse.com/pdfs/ScienceStrategyWar_Osinga.pdf\">页面存档备份</a>，存于<a>互联网档案馆</a>）\"</li> <li>Richards, Chet, <i>Certain to Win: the Strategy of John Boyd, Applied to Business</i> (2004) <a title=\"国际标准书号\">ISBN</a> <a title=\"Special:BookSources/1-4134-5377-5\">1-4134-5377-5</a></li> <li>Ullman, David G., <a href=\"https://docs.wixstatic.com/ugd/20f020_65b20dec99cb45d0bd1456ed526c09b8.pdf\"><i>“OO-OO-OO!” The Sound of a Broken OODA Loop</i></a>（<a href=\"//web.archive.org/web/20200712043900/https://docs.wixstatic.com/ugd/20f020_65b20dec99cb45d0bd1456ed526c09b8.pdf\">页面存档备份</a>，存于<a>互联网档案馆</a>）, Crosstalk, April 2007</li></ul> <h2>相关条目</h2> <ul><li><a>PDCA</a></li> <li><a title=\"行动后检讨\">AAR</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "第650军事情报群",
+    "keyword": "第650军事情报群",
+    "qid": "Q56295190"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "650th Military Intelligence Group",
+    "article_title": "650th Military Intelligence Group",
+    "page_id": 80465145,
+    "revision_id": 1360368792,
+    "revision_time": "2026-06-21T01:49:30Z",
+    "revision_sha1": "135f8ffd652a0634f94a3a020d1ad1fce6a8c4d6",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1360368792",
+    "collected_at": "2026-08-20T23:36:23+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">650th Military Intelligence Group</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">650th Military Intelligence Group</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Active</th><td>1944-present</td></tr><tr><th scope=\"row\">Country</th><td> <a>United States</a></td></tr><tr><th scope=\"row\">Branch</th><td> <a>United States Army Reserve</a></td></tr><tr><th scope=\"row\">Type</th><td>Military Intelligence</td></tr><tr><th scope=\"row\">Size</th><td>Group (Brigade)</td></tr><tr><th scope=\"row\">Part of</th><td> <a>Supreme Headquarters Allied Powers Europe</a></td></tr><tr><th scope=\"row\">Garrison/HQ</th><td>Mons, Belgium</td></tr><tr><th scope=\"row\">Motto</th><td>Security Truth Alliance</td></tr><tr><th colspan=\"2\">Commanders</th></tr><tr><th scope=\"row\">Current<br>commander</th><td>Capt. Bryan Adams</td></tr><tr><th colspan=\"2\">Insignia</th></tr><tr><th scope=\"row\">650th Military Intelligence Group DUI</th><td></td></tr><tr><th scope=\"row\">650th Military Intelligence Group Flag</th><td></td></tr></tbody></table> <p>The <b>650th Military Intelligence Group/Allied Command Counterintelligence</b> is a unit of the <a title=\"United States Army\">US Army</a> under the <a>Supreme Headquarters Allied Powers Europe</a> in <a>Mons, Belgium</a>. The unit was created in 1944 as a part of the <a>Army of the United States</a> as the 450th Counter Intelligence Corps Detachment in <a>New Guinea</a> and was deactivated in 1945. It earned two World War II campaign streamers for New Guinea and Luzon as well as a <a title=\"Philippine Republic Presidential Unit Citation\">Philippine Presidential Unit Citation</a>. </p><p>The unit was redesignated in the organized reserve in 1948 in <a>Puerto Rico</a>. It was again deactivated in 1949 and redesignated in the <a title=\"Regular Army (United States)\">Regular Army</a> at <a>Fort Holabird</a>, Maryland in 1951. It would be redesignated twice more before being reorganized as the 650th Military Intelligence Group in 1970. </p><p>The group has been stationed in Mons, Belgium as a part of SHAPE HQ since at least 1990. </p><p>The 650th MI Group/ACCI built and runs a Military Operations in Urban Terrain (MOUT) at <a>Chièvres Air Base</a> along with the <a title=\"Joint Multinational Training Command\">Joint Multi-National Training Command</a> (JMTC). During the <a title=\"War in Afghanistan\">Afghanistan War</a> it helped train soldiers before deploying there with concepts like IED Lane. </p> <h2>Subordinate Units</h2> <ul><li>Region I - Naples, Italy</li> <li>Region II - High Wycombe, United Kingdom</li> <li>Region IV - Brunssum, Netherlands</li> <li>Region V - SHAPE, Belgium</li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

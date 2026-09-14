@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "卡森堡",
+    "keyword": "卡森堡",
+    "qid": "Q602739"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "卡森堡",
+    "article_title": "卡森堡",
+    "page_id": 6550888,
+    "revision_id": 87911277,
+    "revision_time": "2025-06-25T06:49:04Z",
+    "revision_sha1": "2a9f5c2ef7556815786e1f82510b1bd5064aa3a1",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87911277&variant=zh-cn",
+    "collected_at": "2026-08-20T16:00:24+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">卡森堡</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">卡森堡</th></tr><tr><td colspan=\"2\"><a>人口普查指定地区</a></td></tr><tr><td colspan=\"2\"></td></tr><tr><td colspan=\"2\">卡森堡<small>卡森堡在科罗拉多州的位置</small></td></tr><tr><td colspan=\"2\">坐标：<a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E5%8D%A1%E6%A3%AE%E5%A0%A1&amp;params=38_33_20_N_104_50_33_W_type:city_region:US-AL_source:GNS-enwiki\">38°33′20″N 104°50′33″W / 38.55556°N 104.84250°W / 38.55556; -104.84250</a></td></tr><tr><th scope=\"row\"><a title=\"世界政区索引\">国家</a></th><td><a>美国</a></td></tr><tr><th scope=\"row\"><a title=\"美国州份\">州份</a></th><td><a>科罗拉多州</a></td></tr><tr><th scope=\"row\"><a title=\"科罗拉多州行政区划\">县</a></th><td><a title=\"艾尔帕索县 (科罗拉多州)\">艾尔帕索县</a></td></tr><tr><th colspan=\"2\">面积</th></tr><tr><th scope=\"row\">• 总计</th><td>22.53平方公里（8.70平方英里）</td></tr><tr><th scope=\"row\">• 陆地</th><td>22.53平方公里（8.70平方英里）</td></tr><tr><th scope=\"row\">• 水域</th><td>0.00平方公里（0.00平方英里）</td></tr><tr><th scope=\"row\">海拔</th><td>1,780米（5,840英尺）</td></tr><tr><th colspan=\"2\">人口（<a>2010年美国人口普查</a>）</th></tr><tr><th scope=\"row\">• 总计</th><td>13,815人</td></tr><tr><th scope=\"row\">• <a title=\"人口密度\">密度</a></th><td>613人/平方公里（1,588人/平方英里）</td></tr><tr><th scope=\"row\"><a>时区</a></th><td><a>北美山区时区</a>（<a>UTC-8</a>）</td></tr><tr><th scope=\"row\">• <a>夏时制</a></th><td>MDT（<a>UTC-6</a>）</td></tr><tr><th scope=\"row\"><a title=\"国际电话区号列表\">电话区号</a></th><td><a title=\"电话区号719（页面不存在）\">719</a></td></tr><tr><th scope=\"row\"><a>地名信息系统</a>ID</th><td>2408234</td></tr></tbody></table> <p><b>卡森堡</b>（英语：Fort Carson）是位于<a>美国</a><a>科罗拉多州</a><a title=\"艾尔帕索县 (科罗拉多州)\">艾尔帕索县</a>的一个<a>人口普查指定地区</a>。 </p> <h2>地理</h2> <p>卡森堡的坐标为<a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E5%8D%A1%E6%A3%AE%E5%A0%A1&amp;params=38_33_20_N_104_50_33_W_type:city_region:US-AL_source:GNS-enwiki\">38°33′20″N 104°50′33″W / 38.55556°N 104.84250°W / 38.55556; -104.84250</a>，而该地最高点为海拔高度1780米（即5840英尺）。 </p> <h2>人口</h2> <p>根据<a>2010年美国人口普查</a>的数据，卡森堡的面积为22.53平方千米，均为陆地。当地共有人口13815人，而人口密度为每平方千米613人。 </p> <h2>参考文献</h2> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "艾尔帕索县行政区划",
+        "format": "text/html",
+        "sha256": "8c244c5ae361e668fdb0ea60f7852602b8721da994885eff6e5045874395ee41",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a title=\"艾尔帕索县 (科罗拉多州)\">艾尔帕索县</a>行政区划</th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\">县治：<b><a title=\"科罗拉多斯普林斯 (科罗拉多州)\">科罗拉多斯普林斯</a></b></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>都市</a></th><td class=\"navbox-list\"> <ul><li><a>科罗拉多斯普林斯</a></li> <li><a title=\"喷泉 (科罗拉多州)\">喷泉</a></li> <li><a title=\"马尼图斯普林斯 (科罗拉多州)\">马尼图斯普林斯</a></li></ul> </td><td rowspan=\"6\"><figure><figcaption></figcaption></figure></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"镇\">市镇</a></th><td class=\"navbox-list\"> <ul><li><a title=\"卡尔汉 (科罗拉多州)\">卡尔汉</a></li> <li><a title=\"绿山瀑布 (科罗拉多州)\">绿山瀑布</a>‡</li> <li><a title=\"莫纽门特 (科罗拉多州)\">莫纽门特</a></li> <li><a title=\"帕尔默湖 (科罗拉多州)\">帕尔默湖</a></li> <li><a title=\"拉玛 (科罗拉多州)\">拉玛</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>人口普查指定地区</a></th><td class=\"navbox-list\"> <ul><li><a title=\"空军学院 (科罗拉多州)\">空军学院</a></li> <li><a title=\"黑森林 (科罗拉多州)\">黑森林</a></li> <li><a title=\"喀斯喀特-奇皮塔公园 (科罗拉多州)\">喀斯喀特-奇皮塔公园</a></li> <li><a title=\"西马隆丘陵 (科罗拉多州)\">西马隆丘陵</a></li> <li><a title=\"埃利科特 (科罗拉多州)\">埃利科特</a></li> <li><a>卡森堡</a></li> <li><a title=\"格伦伊格尔 (科罗拉多州)\">格伦伊格尔</a></li> <li><a title=\"佩顿 (科罗拉多州)\">佩顿</a></li> <li><a title=\"石溪公园 (科罗拉多州)\">石溪公园</a></li> <li><a title=\"塞基尤里蒂-怀德菲尔德 (科罗拉多州)\">塞基尤里蒂-怀德菲尔德</a></li> <li><a title=\"斯特拉特穆尔 (科罗拉多州)\">斯特拉特穆尔</a></li> <li><a title=\"伍德穆尔 (科罗拉多州)\">伍德穆尔</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>非建制地区</a></th><td class=\"navbox-list\"> <ul><li><a title=\"阿尔塔维斯塔 (科罗拉多州)\">阿尔塔维斯塔</a></li> <li><a title=\"喀斯喀特 (科罗拉多州)\">喀斯喀特</a></li> <li><a title=\"奇皮塔公园 (科罗拉多州)\">奇皮塔公园</a></li> <li><a title=\"克雷格莫尔 (科罗拉多州)\">克雷格莫尔</a></li> <li><a title=\"克里斯托拉 (科罗拉多州)\">克里斯托拉</a>‡</li> <li><a title=\"埃尔斯米尔 (科罗拉多州)\">埃尔斯米尔</a></li> <li><a>法尔孔</a></li> <li><a title=\"艾维怀尔德 (科罗拉多州)\">艾维怀尔德</a></li> <li><a title=\"米德韦 (科罗拉多州)\">米德韦</a></li> <li><a title=\"明尼哈哈 (科罗拉多州)\">明尼哈哈</a></li> <li><a>旧科罗拉多城</a></li> <li><a title=\"拉什 (科罗拉多州)\">拉什</a></li> <li><a title=\"雪莉 (科罗拉多州)\">雪莉</a></li> <li><a title=\"特拉克顿 (科罗拉多州)\">特拉克顿</a></li> <li><a title=\"佩普顿 (科罗拉多州)\">威尼斯村（曾名为佩普顿）</a></li> <li><a title=\"帐篷 (科罗拉多州)\">帐篷</a></li> <li><a title=\"约德尔 (科罗拉多州)\">约德尔</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>鬼镇</a></th><td class=\"navbox-list\"> <ul><li><a title=\"比尤盆地 (科罗拉多州)（页面不存在）\">比尤盆地</a></li> <li><a title=\"伊斯顿维尔 (科罗拉多州)（页面不存在）\">伊斯顿维尔</a></li> <li><a title=\"埃杰顿 (科罗拉多州)（页面不存在）\">埃杰顿</a></li> <li><a title=\"弗兰斯维尔 (科罗拉多州)（页面不存在）\">弗兰斯维尔</a></li> <li><a title=\"格威利姆斯维尔 (科罗拉多州)（页面不存在）\">格威利姆斯维尔</a></li> <li><a title=\"哈斯特 (科罗拉多州)（页面不存在）\">哈斯特</a></li> <li><a title=\"吉米的营地 (科罗拉多州)（页面不存在）\">吉米的营地</a></li> <li><a title=\"利特尔 (科罗拉多州)（页面不存在）\">利特尔</a></li> <li><a title=\"桌石 (科罗拉多州)（页面不存在）\">桌石</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">备注</th><td class=\"navbox-list\"> <p>‡该聚居地有部分隶属其他县份 </p> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

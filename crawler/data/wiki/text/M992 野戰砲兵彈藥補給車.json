@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M992A3弹药补给车",
+    "keyword": "M992A3弹药补给车",
+    "qid": "Q3841193"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M992 野戰砲兵彈藥補給車",
+    "article_title": "M992 野戰砲兵彈藥補給車",
+    "page_id": 9373759,
+    "revision_id": 93590087,
+    "revision_time": "2026-07-21T12:45:17Z",
+    "revision_sha1": "41fb8e5d02555cf99ea40931f5c7b1ab8700be7f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93590087&variant=zh-cn",
+    "collected_at": "2026-08-20T16:01:44+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M992 野战炮兵弹药补给车</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> M992 野战炮兵弹药补给车 </th></tr><tr><td colspan=\"2\">M992A2 野战炮兵弹药补给车</td></tr><tr><th scope=\"row\">类型</th><td>弹药补给车</td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>1982年－至今</td></tr><tr><th scope=\"row\">使用方</th><td>见<a>使用国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td><a>联合防务工业</a></td></tr><tr><th scope=\"row\">研发日期</th><td>1979－1982年</td></tr><tr><th scope=\"row\">生产商</th><td><a>英国航空航天系统公司</a></td></tr><tr><th scope=\"row\">衍生型</th><td><ul><li>M992</li><li>M992A1</li><li>M992A2</li><li>M992A3</li><li>M1050</li></ul></td></tr><tr><th colspan=\"2\">基本规格 （M992A2 FAASV）</th></tr><tr><th scope=\"row\">长度</th><td>21英尺8英寸（6.6米）</td></tr><tr><th scope=\"row\">宽度</th><td>10英尺4英寸（3.15米）</td></tr><tr><th scope=\"row\">高度</th><td>10英尺9英寸（3.28米）</td></tr><tr><th scope=\"row\">操作人数</th><td>4人</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">装甲</th><td><a title=\"5083铝合金（页面不存在）\">5083铝合金</a></td></tr><tr><th scope=\"row\">主武器</th><td><a title=\"勃朗宁M2重机枪\">M2HB 12.7mm重机枪</a></td></tr><tr><th scope=\"row\">发动机</th><td><a>底特律柴油</a> 8V-71T LHR，9.3升，8汽缸，涡轮增压，二行程柴油引擎<br>440 hp（330 kW）（2,350转/分）</td></tr><tr><th scope=\"row\">有效负载</th><td>95发155毫米口径炮弹、发射药与引信</td></tr><tr><th scope=\"row\">变速</th><td><a>艾里逊变速箱公司</a> XTG-411-4 交叉传动，4 前进档、2 倒退档</td></tr><tr><th scope=\"row\">悬挂</th><td><a title=\"扭力杆（页面不存在）\">扭力杆</a></td></tr><tr><th scope=\"row\">燃料容量</th><td>135 US gal（511 L）</td></tr><tr><th scope=\"row\">作战范围</th><td>220 mi（354 km）</td></tr><tr><th scope=\"row\">速度</th><td>40 mph（64 km/h）</td></tr></tbody></table> <p><b>M992 野战炮兵弹药补给车</b>（<b>FAASV</b>）为建立于<a>M109自走炮</a>底盘上的弹药补给车辆。其口语上亦常被称为“cat”（源自其分类代码 CAT：Carrier, Ammunition, Tracked，即“履带式弹药运输车”）。该车辆用以取代M548补给车；与M548不同之处在于，M992具备装甲防护。 </p> <h2>设计</h2> <figure><figcaption>自后方观看的M992内部及其装填装置</figcaption></figure> <p>本型弹药车未设炮塔，但拥有较高的上部结构，用以储存90至95发弹药（依型号而异），并搭配相应数量的发射药与雷管。对于M992与M992A1，其最大载弹量90发传统炮弹，分置于两个弹架中（各45发），另可携带3发M712铜头蛇精准导引炮弹。直到近期，大部分剩余的内部空间仍由液压驱动的输送系统占据，该系统设计用于快速装填弹药或将弹药转移至M109系列自走炮。 </p><p>多数早期型号另设有称为X-Y输送器的机构，用以将炮弹提升并放入前方上部结构内呈蜂巢状排列的弹架中。位于两个弹架上方的顶板可拆卸并开启，以便将弹架以绞盘方式拉出车外。本车配备<a title=\"海龙 (化学品)\">哈龙灭火系统</a>，并设有类似M109炮塔的武器架，通常安装<a>Mk 19自动榴弹发射器</a>，用于对抗步兵及轻型装甲车辆的近距离防卫。最新型号另设有可安装两部加密无线电的固定座。 </p><p>由于液压输送系统的作业速度反而慢于人工搬运，该系统通常会被乘员移除。近期，美军亦正式移除该输送系统，并将原本的两扇水平开启式舱门改为自中央向外开启的两扇垂直舱门，以在弹药转运过程中为乘员提供更佳防护。 </p><p>该车另配备一具由<a title=\"两冲程循环\">二行程柴油引擎</a>驱动的辅助动力单元，可为野战炮兵弹药补给车及透过电缆连接的榴弹炮提供所有非行驶所需的电力，从而在不需机动时降低燃料消耗。 </p><p>1995年12月至1996年12期间，三星航空工业对<a>驻韩美军</a>所使用的M992进行升级，包括将引擎马力由400匹提升至440匹。 </p> <figure><figcaption>M992A3 野战炮兵弹药支援车</figcaption></figure> <h2>型号</h2> <ul><li><b>M992</b>：原始生产型，作为<a>M109自走炮</a>的履带式弹药补给车，具备装甲防护并可随炮兵单位伴随行动。</li></ul> <ul><li><b>M992A1</b>：早期改良型，针对内部弹药配置与系统可靠度进行修正，以改善操作效率与维护性。</li></ul> <ul><li><b>M992A2</b>：配合M109A6帕拉丁自走炮推出的升级型，包含动力、电力与通讯系统改良，使其性能与可靠度与 Paladin 系列自走炮相容。</li></ul> <ul><li><b>M992A3</b>：最新现役型，属于与M109A7共同现代化计划的一部分，采用更新的车体与系统配置，并已投入美国陆军及援助乌克兰的作战运用。</li></ul> <h2>使用国</h2> <ul><li> <a>巴西</a>－40辆（前美国陆军）</li> <li> <a>智利</a>－48辆（前瑞士，经RUAG与FAMAE升级）</li> <li> <a>埃及</a>－275辆</li> <li> <a>希腊</a></li> <li> <a>印度尼西亚</a>－4辆M992A2（前比利时陆军）</li> <li> <a>黎巴嫩</a></li> <li> <a>摩洛哥</a>－2016年为85辆</li> <li> <a>西班牙</a></li> <li> <a>瑞士</a></li> <li> <a>中华民国</a>－预计60辆M992A3</li> <li> <a>泰国</a></li> <li> <a>美国</a>－231辆M992A3</li> <li> <a>乌克兰</a></li></ul> <h2>参见</h2> <p><b>相关发展</b> </p> <ul><li><a>M109自走炮</a></li></ul> <p><b>同类用途与配置车辆</b> </p> <ul><li><a title=\"K10 弹药补给车（页面不存在）\">K10弹药补给车</a></li></ul> <h2>参考资料</h2> <h2>外部链接</h2> <p> <a>维基共享资源</a>上的相关多媒体资源：<a href=\"https://commons.wikimedia.org/wiki/Category:M992_Field_Artillery_Ammunition_Support_Vehicle\">M992 野战炮兵弹药补给车</a> </p>",
+    "navboxes": []
+  }
+}

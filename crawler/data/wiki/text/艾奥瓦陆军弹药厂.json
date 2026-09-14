@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Iowa Army Ammunition Plant",
+    "keyword": "Iowa Army Ammunition Plant",
+    "qid": "Q14689074"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "艾奥瓦陆军弹药厂",
+    "article_title": "艾奥瓦陆军弹药厂",
+    "page_id": 8679177,
+    "revision_id": 90589778,
+    "revision_time": "2025-12-08T16:35:09Z",
+    "revision_sha1": "b8cdf0bbe100bcce6b1a9ed59e4b772d9384acb3",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90589778&variant=zh-cn",
+    "collected_at": "2026-08-21T00:17:57+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">艾奥瓦陆军弹药厂</span></span>",
+    "html": "<p><b>艾奥瓦陆军弹药厂</b>（英语：Iowa Army Ammunition Plant，简称IAAAP）是<a>美国</a><a>艾奥瓦州</a>东南部<a>得梅因县</a><a title=\"伯灵顿 (艾奥瓦州)\">伯灵顿</a>附近隶属于<a>美国国防部</a>的大型弹药生产设施。该弹药厂始建于1940年11月，次年投产。 </p> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

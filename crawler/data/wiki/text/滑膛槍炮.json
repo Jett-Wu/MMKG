@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "滑膛炮",
+    "keyword": "滑膛炮",
+    "qid": "Q1064392"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "滑膛槍炮",
+    "article_title": "滑膛槍炮",
+    "page_id": 366197,
+    "revision_id": 93611411,
+    "revision_time": "2026-07-23T00:13:34Z",
+    "revision_sha1": "f13391697a4715a46d7d84b103447fcd419d29f9",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93611411&variant=zh-cn",
+    "collected_at": "2026-08-20T23:20:41+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">滑膛枪炮</span></span>",
+    "html": "<figure><figcaption>前装滑膛<a>火绳枪</a></figcaption></figure> <figure><figcaption>19世纪<a>圣哈辛托战役</a>中的滑膛加农炮</figcaption></figure> <p><b>滑膛枪炮</b>（smoothbore gun）是指身管内壁没有<a>膛线</a>的<a>火器</a>。人类最早期发明的火器都是<a title=\"前装炮\">前装</a>滑膛枪械，也就是不具有膛线、并需于枪炮口方向装填弹药的火器设计。由于早期的滑膛炮弹与炮膛间密合不平整，造成火药燃气外泄而大大降低火药推力，导致其射程近、精度低、杀伤力弱，因此在<a>膛线</a>问世后逐渐被线膛枪炮取代。但随着近代机械制造工艺不断进步解决了弹膛密合问题，滑膛炮反而因炮弹不会自旋可保存更大动能、与发射时炮管损耗较低而开始被重新广泛应用于坦克炮上，重新回到历史的舞台中。 </p> <h2>早期设计</h2> <p>早期火器拥有光滑的膛管，发射炮弹时几乎不带旋转。炮弹（抛射物）必须拥有稳定的外形，比如带尾翼的箭状物或球体，以此减小发射时的震动。然而，球体炮弹在飞行中会因<a>马格纳斯效应</a>随机转动。 </p><p>之后人类发明了线膛炮，其炮管内壁刻有膛线（Rifling，又称为来福线），炮弹发射时会受到膛线的制导而产生具有稳定功能的自旋效果，并进而提升枪炮的精准度。因此缘故线膛枪炮逐渐取代滑膛炮，并成为今日枪械类武器的主流设计。然而，线膛枪炮并不是完全没有缺点，其火药爆炸时部分<a>动能</a>会被用于产生自旋，无法完全利用在炮弹初速的产生上，而稍微减弱了破坏力。经过加工的枪管本身也有发射次数的寿命极限。 </p> <h2>现代滑膛炮</h2> <figure><figcaption>德国<a>莱茵金属</a><a title=\"Rh-120滑膛炮\">Rh-120坦克炮</a>的炮管内视，可以见到其并无刻上膛线的光滑内壁。</figcaption></figure> <p>在一度因为膛线枪炮的普及而式微之后，在近代滑膛炮因被用于反坦克火炮等用途，而重新获得重视和发展。现代主战坦克也大多使用滑膛炮，特别是所搭载的主炮为反坦克专用的无后座力炮之场合。采用滑膛炮发射的炮弹因飞行中不需旋转，在离开炮口前不会承受巨大的旋转力，因此不易磨损炮管。原本<a>坦克</a>在使用滑膛炮时射程可能较小，后来随着<a title=\"尾翼稳定脱壳穿甲弹\">翼稳脱壳穿甲弹</a>等改良式的弹药出现才得到解决；一般来说这种炮的口径不会很大，但是造价较低，且可以发射如<a>以色列</a>制的<a>拉哈特反坦克导弹</a>（LAHAT）之类、以火炮而非<a>火箭发射器</a>作为发射载台的制导导弹。 </p><p><a>苏联</a>是近代最早致力于把滑膛炮复活的国家，其于1960年代前所研制<a>T-62主战坦克</a>，就装备了<a title=\"U-5TS坦克炮\">115毫米口径的滑膛主炮</a>。此型坦克炮采用由弹翼稳定的炮弹，好处是能把炮弹动能几乎全都用于弹道和穿甲，而且对于<a>高爆反坦克弹</a>（HEAT）来说，若由会令炮弹自旋的线膛炮发射，会因其穿甲喷流消散而减弱穿甲威力。至于<a>动能穿甲弹</a>方面，由于要追求高长径比以增强穿甲威力，若长径比大于1:7的话则会很难自旋，再加上线膛炮由于炮弹和炮管内壁之间剧裂磨擦而令其寿命较短。诸多原因的考量下，滑膛炮成为一种比线膛炮更适合用于坦克主炮的设计，而重新成为今日主要的火炮设计型式。 </p> <h2>参见</h2> <ul><li><a>鸟铳</a></li> <li><a>步枪</a></li> <li><a>线膛炮</a></li> <li><a>先锋号大炮</a></li></ul> <h2>注释</h2>",
+    "navboxes": [
+      {
+        "title": "火炮",
+        "format": "text/html",
+        "sha256": "89b83db1bf223b98b2d32f0c532ae862114d14cd350f0c3ec1964932a3653231",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"大炮\">火炮</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">弹道形状分类</th><td class=\"navbox-list\"> <ul><li><a>高射炮</a></li> <li><a>加农炮</a></li> <li><a>榴弹炮</a></li> <li><a>迫击炮</a> <ul><li><a>臼炮</a></li></ul></li> <li><a title=\"曲射炮（页面不存在）\">曲射炮</a></li> <li><a>平射炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">使用目的分类</th><td class=\"navbox-list\"> <ul><li><a title=\"攻城炮（页面不存在）\">攻城炮</a></li> <li><a title=\"野战炮\">野炮</a></li> <li><a>山炮</a></li> <li><a>步兵炮</a></li> <li><a>反坦克炮</a></li> <li><a title=\"高射炮\">防空炮</a></li> <li><a title=\"原子炮（页面不存在）\">原子炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">平台分类</th><td class=\"navbox-list\"> <ul><li><a title=\"要塞炮（页面不存在）\">要塞炮</a> <ul><li><a title=\"沿岸炮（页面不存在）\">沿岸炮</a></li></ul></li> <li><a>列车炮</a></li> <li><a>自行火炮</a></li> <li><a>坦克炮</a></li> <li><a>舰炮</a> <ul><li><a title=\"旋回炮（页面不存在）\">旋回炮</a></li> <li><a title=\"舷侧\">舷侧炮</a></li></ul></li> <li><a>航空机关炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">结构分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">炮身部分</th><td class=\"navbox-list\"> <ul><li><a>滑膛炮</a></li> <li><a>线膛炮</a></li> <li><a title=\"格尔利希炮（页面不存在）\">格尔利希炮</a></li> <li><a title=\"多药室炮（页面不存在）\">多药室炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">炮尾部分</th><td class=\"navbox-list\"> <ul><li><a>速射炮</a></li> <li><a title=\"机炮\">机关炮</a></li> <li><a>无后座力炮</a></li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>火箭炮</a> <ul><li><a>多管火箭炮</a></li></ul></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">时代分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>中世纪</a></th><td class=\"navbox-list\"> <ul><li><a title=\"中世纪火炮（页面不存在）\">中世纪火炮</a> <ul><li><a>射石炮</a></li> <li><a>风琴炮</a></li> <li><a>隼炮</a></li> <li><a title=\"铸造炮（页面不存在）\">铸造炮</a> <ul><li><a title=\"青铜炮（页面不存在）\">青铜炮</a></li></ul></li> <li><a>佛郎机炮</a></li></ul></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>日本</a></th><td class=\"navbox-list\"> <ul><li><a title=\"石火矢（页面不存在）\">石火矢</a></li> <li><a>大筒</a></li> <li><a title=\"和制火炮（页面不存在）\">和制火炮</a></li></ul> </td></tr></tbody></table> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>近世</a></th><td class=\"navbox-list\"> <ul><li><a>蛇炮</a></li> <li><a title=\"卡隆炮（页面不存在）\">卡隆炮</a></li> <li><a title=\"哥伦比亚炮（页面不存在）\">哥伦比亚炮</a></li> <li><a>猎隼炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>近代</a></th><td class=\"navbox-list\"> <ul><li><a title=\"骆驼炮（页面不存在）\">骆驼炮</a></li> <li><a title=\"白克森炮（页面不存在）\">白克森炮</a></li> <li><a>阿姆斯特朗大炮</a></li> <li><a title=\"达尔格伦炮（页面不存在）\">达尔格伦炮</a></li> <li><a>帕洛特炮</a></li> <li><a>布鲁克炮</a></li></ul> </td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>弹道</a></li> <li><a>弹道学</a></li> <li><a>炮弹</a></li> <li><a title=\"主舰炮\">主炮</a></li> <li><a>炮台</a></li> <li><a>炮塔</a></li> <li><a>炮廓</a></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">仪式用途</th><td class=\"navbox-list\"> <ul><li><a>礼炮</a></li> <li><a title=\"祝炮（页面不存在）\">祝炮</a></li> <li><a title=\"鸣枪礼\">吊炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"报时\">报时用途</a></th><td class=\"navbox-list\"> <ul><li><a title=\"怡和午炮\">午炮</a></li> <li><a title=\"午炮台（页面不存在）\">午炮台</a></li></ul> </td></tr></tbody></table> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <a title=\"Category:火炮\">分类</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

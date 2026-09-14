@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "弹药库",
+    "keyword": "弹药库",
+    "qid": "Q2153495"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "彈藥庫",
+    "article_title": "彈藥庫",
+    "page_id": 7780031,
+    "revision_id": 92979670,
+    "revision_time": "2026-06-07T10:56:08Z",
+    "revision_sha1": "f67a4c06466f8cfa3bf20e1ce6f68ae678ea3c29",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92979670&variant=zh-cn",
+    "collected_at": "2026-08-20T23:11:15+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">弹药库</span></span>",
+    "html": "<p><b>弹药库</b>是专门存放<a>弹药</a>和<a>爆炸物</a>的设施。<a>弹药</a>和爆炸物由于非常危险，所以在弹药的包装和搬运过程中可能会发生事故。处理这些危险爆炸物时要格外小心，以免伤害到附近的人员或引燃周围的弹药。尽管人们采取了不少预防措施，但世界各地的弹药库仍会发生非战斗性火灾和爆炸。虽然这种情况很少发生，但一旦发生，就会带来毁灭性的后果。如果弹药库内存放的是重型<a>炮弹</a>，则受影响的整个仓库通常都会被夷为平地。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

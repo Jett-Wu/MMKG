@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "军事袭击",
+    "keyword": "军事袭击",
+    "qid": "Q6857862"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Military strike",
+    "article_title": "Military strike",
+    "page_id": 897238,
+    "revision_id": 1334640111,
+    "revision_time": "2026-01-24T20:13:09Z",
+    "revision_sha1": "d9ddfc45734eae3d7d64552c70294dc344932973",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1334640111",
+    "collected_at": "2026-08-20T08:28:31+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Military strike</span></span>",
+    "html": "<figure><figcaption><a>Operation El Dorado Canyon</a> had among its goals the destruction of 3-5 <a>Ilyushin Il-76</a>. No regime change was sought, nor any land occupied.</figcaption></figure> <p>In the <a title=\"United States Armed Forces\">military of the United States</a>, <b>strikes and raids</b> are a group of military operations that, alongside quite a number of others, come under the formal umbrella of <a title=\"Military operations other than war (US)\">military operations other than war</a> (MOOTW). What the definition of a military strike is depends on which particular branch of the military is using them. However, they do have formal, general, definitions in the <a>United States Department of Defense</a>'s <i>Joint Publication 1-02</i>: </p> <dl><dd><dl><dd><dl><dt>strike</dt> <dd>An attack to damage or destroy an objective or a capability.</dd> <dt>raid</dt> <dd>An operation to temporarily seize an area in order to secure information, confuse an adversary, capture personnel or equipment, or to destroy a capability culminating with a planned withdrawal.</dd></dl></dd></dl></dd></dl> <p>For the <a>United States Air Force</a>, strikes and raids are the least common types of MOOTW, there only having been eight of them in the period from 1947 to 1997, including <a>Operation Just Cause</a>, <a>Operation Urgent Fury</a>, and <a>Operation El Dorado Canyon</a>. For the <a>United States Marine Corps</a>, the latter was also a raid, and <a>Operation Praying Mantis</a> was a strike. </p> <h2>See also</h2> <ul><li><a>Airstrike</a></li> <li><a>International sanctions</a></li> <li><a>Raid (military)</a></li></ul> <h2>References</h2> <h3>Reference bibliography</h3> <ul><li><cite>Bonn, Keith E.; Baker, Anthony E. (2000). <i>Guide to Military Operations Other Than War: Tactics, Techniques, and Procedures for Stability and Support Operations : Domestic and International</i>. Stackpole Books. <a title=\"ISBN (identifier)\">ISBN</a> <a title=\"Special:BookSources/9780811729390\">9780811729390</a>.</cite></li> <li><cite>Vego, Milan N. (2009). <i>Joint Operational Warfare Theory and Practice and V. 2, Historical Companion</i>. U.S. Naval War College Press. <a title=\"ISBN (identifier)\">ISBN</a> <a title=\"Special:BookSources/9781884733628\">9781884733628</a>.</cite></li> <li><cite>Johnson, David E.; Mueller, Karl P.; Taft, William H. (2002). <i>Conventional Coercion Across the Spectrum of Operations: The Utility of U.S. Military Forces in the Emerging Security Environment</i>. Rand Corporation. <a title=\"ISBN (identifier)\">ISBN</a> <a title=\"Special:BookSources/9780833032201\">9780833032201</a>.</cite></li> <li><cite>Vick, Alan (1997). <i>Preparing the U.S. Air Force for Military Operations Other Than War</i>. Rand Corporation. <a title=\"ISBN (identifier)\">ISBN</a> <a title=\"Special:BookSources/9780833024923\">9780833024923</a>.</cite></li> <li><cite><a href=\"https://web.archive.org/web/20200218033724/https://www.jcs.mil/Portals/36/Documents/Doctrine/pubs/dictionary.pdf\"><i>Joint Publication 1-02: DOD Dictionary of Military and Associated Terms</i></a> (PDF). <a>United States Department of Defense</a>. JP 1—02. Archived from <a href=\"https://www.jcs.mil/Portals/36/Documents/Doctrine/pubs/dictionary.pdf\">the original</a> (PDF) on 2020-02-18. Retrieved 2019-06-06.</cite></li> <li><cite><i>Marine Corps Operations</i>. <a>United States Marine Corps</a>. 2007. <a title=\"ISBN (identifier)\">ISBN</a> <a title=\"Special:BookSources/9781602060623\">9781602060623</a>.</cite></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "水网",
+    "keyword": "水网",
+    "qid": "Q15932562"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "里下河水网",
+    "article_title": "里下河水网",
+    "page_id": 3403008,
+    "revision_id": 84638622,
+    "revision_time": "2024-10-19T03:54:10Z",
+    "revision_sha1": "f82f5330127253e8ade7595d484d31db7a0f98c2",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=84638622&variant=zh-cn",
+    "collected_at": "2026-08-20T08:42:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">里下河水网</span></span>",
+    "html": "<p><b>里下河水网</b>位于<a>中国</a><a>江苏省</a>北部，是<a>淮河</a>下游<a>里运河</a>以东较独立的引排水系，水网区域范围西起里运河，东至<a>黄海</a>海岸，北至<a>苏北灌溉总渠</a>，南抵<a>通扬运河</a>及<a>如泰运河</a>。总面积23022平方公里。以<a>通榆河</a>为界，划分为里下河腹部和沿海垦区两部分。 </p> <h2>地貌</h2> <p>里下河腹部地区是河网区，总面积11722平方公里，原为古<a>潟湖</a>区，由<a>长江</a>、<a>淮河</a>及<a>黄河</a>泥沙长期堆积而成，四周高，中间低，呈碟形，中部俗称“锅底洼”。 </p><p>沿海垦区总面积11300平方公里，是在江淮平原东侧的岸外沙堤形成以后逐步淤积而成。<a>射阳河</a>口以北属于<a>废黄河</a>三角洲，射阳河至<a title=\"北凌河（页面不存在）\">北凌河</a>口为滨海平原，北凌河至<a>如泰运河</a>口东安闸属<a>长江三角洲平原</a>。这个沿海垦区以<a>斗龙港</a>为界，分为斗南垦区和斗北垦区。 </p> <h2>气候水文</h2> <p>里下河地区属于<a>亚热带</a>向<a>暖温带</a>过渡地带，<a>季风气候</a>显著，日照充足，四季分明。年平均气温14～15℃，无霜期210～220天。多年平均年降水量1000毫米。年均蒸发量约为960毫米。6月左右的<a>梅雨</a>和7～9月的<a>台风</a>常常在本地区引起<a>洪水</a>灾害。 </p> <h2>水系</h2> <p>里下河地区在<a>黄河夺淮</a>期间，是黄、淮洪水走廊。经过多年治理，里下河地区逐渐成为相对独立封闭的水系。里下河腹部地区老河网纵横交错，通过改造，如今形成了以射阳河、<a>新洋港</a>、<a>黄沙港</a>和<a>斗龙港</a>四港自排入海为主的自流排水体系。 </p> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "淮河流域",
+        "format": "text/html",
+        "sha256": "9c93767d9318a796831d901e9c06d0fd866ed70b68032e2aa932bd0750fdd68b",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"淮河\">淮河流域</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"淮河\">淮河水系</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">左岸支流</th><td class=\"navbox-list\"> <ul><li><a>洪河</a></li> <li><a>濛河分洪道</a></li> <li><a>润河</a></li> <li><a>颍河</a></li> <li><a>西淝河</a></li> <li><a>茨淮新河</a></li> <li><a>涡河</a></li> <li><a>怀洪新河</a></li> <li><a>濉河</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">右岸支流</th><td class=\"navbox-list\"> <ul><li><a title=\"浉河 (河流)\">浉河</a></li> <li><a>竹竿河</a></li> <li><a>寨河</a></li> <li><a title=\"潢河 (淮河)\">潢河</a></li> <li><a>白露河</a></li> <li><a>史灌河</a></li> <li><a>汲河</a></li> <li><a>淠河</a></li> <li><a>东淝河</a></li> <li><a>窑河</a></li> <li><a title=\"池河 (淮河)\">池河</a></li> <li><a title=\"白塔河 (高邮湖)\">白塔河</a></li> <li><a>川桥河</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>里下河水网</a></th><td class=\"navbox-list\"> <ul><li><a>里运河</a></li> <li><a>苏北灌溉总渠</a></li> <li><a title=\"通扬运河\">新通扬运河</a></li> <li><a>通榆河</a></li> <li><a>卤汀河</a></li> <li><a>射阳河</a></li> <li><a>新洋港</a></li> <li><a>黄沙港</a></li> <li><a>斗龙港</a></li> <li><a>川东港</a> <ul><li><a>车路河</a></li></ul></li> <li><a>串场河</a></li> <li><a>运棉河</a></li> <li><a>王港河</a></li> <li><a>东台河</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">淮河下游河道</th><td class=\"navbox-list\"> <ul><li><a>淮河入江水道</a></li> <li><a>淮河入海水道</a></li></ul> </td></tr></tbody></table></td></tr><tr><td colspan=\"2\" class=\"navbox-list\"><a>废黄河</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>沂沭泗河水系</a></th><td class=\"navbox-list\"> <ul><li><a>沂河</a></li> <li><a>沭河</a></li> <li><a title=\"泗河\">泗水</a></li> <li><a>东鱼河</a></li> <li><a>万福河</a></li> <li><a>洙赵新河</a></li> <li><a>梁济运河</a></li> <li><a>新沂河</a></li> <li><a>新沭河</a></li> <li><a>淮沭河</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">管理机构</th><td class=\"navbox-list\"> <ul><li><a>淮河水利委员会</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">桥梁</th><td class=\"navbox-list\"> <ul><li><a>蚌埠淮河铁路老桥</a></li> <li>蚌埠淮河铁路新桥</li> <li>淮南淮上淮河大桥</li> <li>淮南淮河公铁两用桥</li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

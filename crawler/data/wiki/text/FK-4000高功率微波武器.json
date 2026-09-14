@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "FK-4000高功率微波武器",
+    "keyword": "FK-4000高功率微波武器",
+    "qid": "Q136335150"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "FK-4000高功率微波武器",
+    "article_title": "FK-4000高功率微波武器",
+    "page_id": 9260713,
+    "revision_id": 93458333,
+    "revision_time": "2026-07-14T12:14:55Z",
+    "revision_sha1": "ccdd55780f0a4fa9339150b01a86003454dae3aa",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93458333&variant=zh-cn",
+    "collected_at": "2026-08-20T23:19:24+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">FK-4000高功率微波武器</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> FK-4000高功率微波武器 </th></tr><tr><th scope=\"row\">类型</th><td><a title=\"能量武器\">定向能武器</a><br><a title=\"电磁武器\">微波武器</a><br><a title=\"近迫武器系统\">近迫防空</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a title=\"中华人民共和国\">中国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>不晚于2025年</td></tr><tr><th scope=\"row\">使用方</th><td> <a>中国人民解放军陆军</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">生产商</th><td><a>中国航天科工集团</a><br><a>陕西汽车控股集团</a>（底盘）</td></tr><tr><th scope=\"row\">生产日期</th><td>2024年</td></tr><tr><th scope=\"row\">制造数量</th><td>至少3套</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">宽度</th><td>约8米</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\"><a>枪口初速</a></th><td><a>光速</a></td></tr><tr><th scope=\"row\"><a>有效射程</a></th><td>2-3公里</td></tr><tr><th scope=\"row\"><a title=\"照准器\">瞄具</a></th><td>集成光电探测系统</td></tr></tbody></table> <p><b>FK-4000高功率微波武器</b>（也称<b>防空-4000</b>）是<a>中国航天科工集团</a>研制的车载机动式高功率微波<a title=\"无人航空载具\">反无人机</a>武器系统。于2024年11月举办的<a title=\"中国国际航空航天博览会\">珠海航展</a>首次对外展出，是中国推进非动能电子战装备发展的重要代表作之一。 </p> <h2>背景与发展</h2> <p>2024年的珠海航展上，中国航天科技集团公司除了展出<a>重型运载火箭</a>和<a>空间站</a>等航天技术应用产品外，还展出了<a title=\"红旗-9中远程防空导弹\">红旗-9BE导弹</a>、<a title=\"鹰击12反舰导弹\">鹰击-12E导弹</a>和<a title=\"红旗-17地对空导弹系统\">红旗-17AE防空系统</a>等一系列防务装备。其中还包括两款<a title=\"电磁武器\">微波武器</a>，分别是PLB-625E车载微波武器，和FK-4000车载大型高功率微波武器。根据公开的产品报告，FK-4000结合了“点杀伤”与“面杀伤”的能力，通过向指定方向释放特定频率的高能<a>电磁波</a>，能超视距、大面积地烧毁小型无人机组成的蜂群。 </p> <h2>设计</h2> <p>FK-4000高功率微波武器使用<a title=\"陕西汽车控股集团\">陕西汽车</a>制造配套的<a title=\"陕汽HMV3重型卡车\">SX2306通用8×8军用卡车底盘</a>。该车配备装甲式驾驶舱，并采用模块化设计。能根据搭载不同类型的装备，装备不同长度的底盘。 </p><p>FK-4000的主要设备是一块大型平面<a title=\"相控阵\">阵列天线</a>，其顶部宽约8米，作用距离约2-3公里。其主要任务是<a title=\"防空作战\">要地防空</a>和城市安防，通过发射高功率微波，大面积烧毁敌方的轻小型、微型无人机蜂群。FK-4000可以单车独立作战，也可配合其他车载<a title=\"近迫武器系统\">近迫防空</a>武器组建多层防空网，实现多车协同组网作战。这类联合组网的作战方式，体现了<a title=\"中国人民解放军陆军\">解放军陆军</a>提升非动能电子战，<a title=\"电子作战\">信息化电磁战</a>能力等陆战理念的进化。 </p> <h2>另见</h2> <ul><li><a title=\"PLB-625弹炮合一系统（页面不存在）\">PLB-625弹炮合一系统</a></li> <li><a title=\"FK-3000防空系统\">FK-3000弹炮合一系统</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "定向能量武器",
+        "format": "text/html",
+        "sha256": "d83ecede99ac88c73abcf5335fffa67e8fad77283a1299baefb73cf25cd89b03",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"能量武器\">定向能量武器</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>电磁武器</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"电激光器（页面不存在）\">电激光诱导器</a></th><td class=\"navbox-list\"><a title=\"激光诱导等离子体通道（页面不存在）\">LIPC</a><sup>o</sup> · <a title=\"激光制导能量（页面不存在）\">LGE</a><sup>o</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\">射频/微波武器</th><td class=\"navbox-list\"><a title=\"主动拒止系统（页面不存在）\">ADS</a> · <a title=\"战术高功率作战响应器（页面不存在）\">THOR</a><sup>o</sup> · <a title=\"Vigilant Eagle（页面不存在）\">Vigilant Eagle</a> · <a title=\"博福斯HPM Blackout（页面不存在）\">Blackout</a> · <a title=\"反电子高功率微波先进导弹项目（页面不存在）\">CHAMP</a> · <a>FK-4000</a> · <a title=\"Epirus Leonidas（页面不存在）\">Epirus Leonidas</a> · <a title=\"射频定向能武器(英国)（页面不存在）\">RFDEW</a><sup>o</sup> · <a title=\"雷神相位器（页面不存在）\">Raytheon Phaser</a><sup>o</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\">定向<a>电磁脉冲</a></th><td class=\"navbox-list\"><a title=\"反电子高功率微波先进导弹项目（页面不存在）\">CHAMP</a> · <a title=\"ALKA（页面不存在）\">ALKA</a> · HiJENKS<sup>o</sup> · <a title=\"EDM4S（页面不存在）\">EDM4S</a></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>激光武器</a></th><td class=\"navbox-list\"><a title=\"天顶星（页面不存在）\">ALI</a><sup>c</sup> · <a title=\"地球-3（页面不存在）\">Terra-3</a><sup>c</sup> · <a title=\"中红外先进化学激光器（页面不存在）\">MIRACL</a><sup>c</sup> · <a title=\"1K17激光坦克\">1K17</a><sup>x</sup> · <a title=\"ZM-87便携式激光干扰器（页面不存在）\">ZM-87</a> · <a title=\"Zeus-HLONS（页面不存在）\">Zeus-HLONS</a> · <a title=\"先进战术激光（页面不存在）\">ATL</a><sup>c</sup> · <a title=\"战术高能激光（页面不存在）\">THEL</a><sup>c</sup>（<a title=\"HELRAM（页面不存在）\">HELRAM</a>） · <a title=\"YAL-1机载激光系统\">YAL-1</a><sup>c</sup> · <a title=\"AN/SEQ-3激光武器系统\">AN/SEQ-3</a><sup>c</sup> · <a title=\"ALKA（页面不存在）\">ALKA</a> · <a title=\"激光光学炫目暨监视整合系统\">HELIOS</a><sup>o</sup> · <a title=\"铁束激光导弹防御系统\">铁束</a> · <a>沉默猎手</a> · <a title=\"燎原-1激光武器系统\">LY-1</a> · <a title=\"OW5（页面不存在）\">OW5</a> · <a title=\"龙火激光武器（页面不存在）\">龙火</a><sup>o</sup> · <a title=\"HELLADS（页面不存在）\">HELLADS</a><sup>o</sup> · <a title=\"脉冲能量弹丸（页面不存在）\">PEP</a><sup>o</sup> · <a title=\"光刃（页面不存在）\">光刃</a> · <a title=\"激光武器\">天光</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>粒子束武器</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"等离子武器\">离子束</a></th><td class=\"navbox-list\"><a title=\"磁加速环实现超高定向能量和辐射项目（页面不存在）\">MARAUDER</a><sup>c</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\">中性粒子束</th><td class=\"navbox-list\"><a title=\"火箭载束试验（页面不存在）\">BEAR</a><sup>c</sup></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>声波武器</a></th><td class=\"navbox-list\"><a title=\"长距离扬声装置\">LRAD</a></td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><sup>x</sup>：未量产 · <sup>c</sup>：试验武器或装置 · <sup>o</sup>：测试或研发中</td></tr></tbody></table>"
+      }
+    ]
+  }
+}

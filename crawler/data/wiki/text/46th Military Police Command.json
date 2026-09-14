@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "第46宪兵司令部",
+    "keyword": "第46宪兵司令部",
+    "qid": "Q4638378"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "46th Military Police Command",
+    "article_title": "46th Military Police Command",
+    "page_id": 29810451,
+    "revision_id": 1362197594,
+    "revision_time": "2026-07-02T13:15:22Z",
+    "revision_sha1": "49cf3eefa00e2da640ce24addbf30e5b06722b47",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1362197594",
+    "collected_at": "2026-08-20T16:14:54+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">46th Military Police Command</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">46th Military Police Command</th></tr><tr><td colspan=\"2\">Shoulder sleeve insignia</td></tr><tr><th scope=\"row\">Active</th><td>2005 - present</td></tr><tr><th scope=\"row\">Country</th><td> <a>United States</a></td></tr><tr><th scope=\"row\">Branch</th><td> <a>United States Army National Guard</a></td></tr><tr><th scope=\"row\">Type</th><td><a>Military Police</a> <a title=\"Command (military formation)\">command</a></td></tr><tr><th scope=\"row\">Role</th><td><a>Military Police</a></td></tr><tr><th scope=\"row\">Size</th><td><a>Command (military formation)</a></td></tr><tr><th scope=\"row\">Part of</th><td> <a>Michigan Army National Guard</a></td></tr><tr><th scope=\"row\">Garrison/HQ</th><td><a>Lansing, Michigan</a></td></tr><tr><th scope=\"row\">Nickname</th><td>Peacekeepers</td></tr><tr><th scope=\"row\">Motto</th><td><i>Securing Freedom Worldwide</i></td></tr><tr><th scope=\"row\">Colors</th><td>Green and gold</td></tr><tr><th colspan=\"2\">Commanders</th></tr><tr><th scope=\"row\">Commander</th><td>MG Scott Hiipakka</td></tr><tr><th scope=\"row\">Deputy Commander</th><td>BG Scott House</td></tr><tr><th scope=\"row\">Command Sergeant Major</th><td>CSM James R. Taylor</td></tr><tr><th colspan=\"2\">Insignia</th></tr><tr><th scope=\"row\">Distinctive unit insignia</th><td></td></tr><tr><th scope=\"row\">46th Military Police Command Flag</th><td></td></tr></tbody></table> <p>The <b>46th Military Police Command</b> is a <a title=\"Command (military formation)\">command</a> level <a title=\"Military police\">military police</a> headquarters element within the <a>Michigan Army National Guard</a> capable of training, deploying, and providing <a title=\"Command and control\">command and control</a> for military police, corrections, and criminal investigation division (<a title=\"United States Army Criminal Investigation Command\">CID</a>) units. Its mission is to provide command and control for the operational/tactical planning, supervision, coordination and integration of assigned or attached military police combat support and internment/resettlement <a title=\"Brigade\">brigades</a> and other military police units engaged in <a title=\"United States Army\">Army</a>, joint, and multinational military police operations in support of the Army/combatant commander's priorities. The 46th Military Police Command was activated in 2006 after a major restructuring of <a>Army National Guard</a> assets. </p> <h2>C2CRE-B</h2> <p>The 46th Military Police Command currently carries the mission as the Command and Control element for the CBRN-E Response Element (C2CRE) for <a title=\"United States Army North\">U.S. Army North</a>. The mission requires the 46th to be ready to respond to a Chemical, Biological, Radiological or Nuclear attack or disaster within the United States in support of local, state, and other federal emergency responders. </p> <h2>References</h2>",
+    "navboxes": []
+  }
+}

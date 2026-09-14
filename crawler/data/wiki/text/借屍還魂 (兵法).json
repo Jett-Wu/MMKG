@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "借尸还魂",
+    "keyword": "借尸还魂",
+    "qid": "Q4922493"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "借屍還魂 (兵法)",
+    "article_title": "借屍還魂 (兵法)",
+    "page_id": 536405,
+    "revision_id": 87361049,
+    "revision_time": "2025-05-20T01:13:12Z",
+    "revision_sha1": "183bfa98ccad86b6bafef46ebd4aa4584539e2eb",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87361049&variant=zh-cn",
+    "collected_at": "2026-08-20T08:25:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">借尸还魂 (兵法)</span></span>",
+    "html": "<p><b>借尸还魂</b>是<a>兵法</a><a>三十六计</a>的第十四计。 </p><p>原文为：“有用者，不可借；不能用者，求借。借不能用者而用之，匪我求童蒙，童蒙求我。”（凡有作为的，难以驾驭和控制，不能加以利用；凡没有作为的，往往要依附别人以强立，这就会来求助于我。利用没有作为的并顺势控制它，这不是我受别人支配，而是我支配别人。） </p> <h2>按语</h2> <p>借尸还魂，本来是一种<a>法术</a>，原意是指使已死的灵魂，借用另一种外表<a>复活</a>，即<a>夺舍</a>。 </p><p>在作为计谋运用时，它的实质是利用没有作为或不能有作为的加以控制，例如历史上众多势力都曾拥立傀儡或虚奉名号以图扩张。 </p><p>它和“假途伐虢”之计有所不同：借尸还魂，借的对象是不确定的；而假途伐虢，“假途伐虢”借的对象是相对确定的。 </p> <h2>例子</h2> <p><a>东汉</a>末年，<a>周瑜</a>同<a>刘备</a>互争<a>荆州</a>统治权。周瑜以<a>吴国</a>于<a>赤壁之战</a>中出力最多为由，企图占领荆州全域。刘备拥立已故州牧<a>刘表</a>之子<a>刘琦</a>，占领<a>江陵</a>和<a>荆南</a>四郡（<a>长沙</a>、<a>武陵</a>、<a>桂阳</a>、<a>零陵</a>），而后刘琦病死，刘备成了名副其实的荆州之主。 </p><p>同时期<a>曹操</a>在北方拥立<a>汉献帝</a>，把持朝政，所谓“挟天子以令诸侯”，也是此计的应用之一。 </p> <h2>参见</h2> <ul><li><a>朱秀华借尸还魂</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "41c445d85a170a613240af4af0fc664ce2f3880dec90236d8ea16e6917d30d0e",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a>借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

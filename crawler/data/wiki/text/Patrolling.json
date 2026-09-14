@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "军事巡逻",
+    "keyword": "军事巡逻",
+    "qid": "Q651389"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Patrolling",
+    "article_title": "Patrolling",
+    "page_id": 576232,
+    "revision_id": 1357014391,
+    "revision_time": "2026-05-31T07:17:28Z",
+    "revision_sha1": "8552760dc8ef6d7b3928bafc0c7fc55395a01f79",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1357014391",
+    "collected_at": "2026-08-20T06:12:17+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Patrolling</span></span>",
+    "html": "<figure><figcaption>Irish <a>Army Ranger Wing</a> soldiers on patrol in <a>Chad</a>, May 2008</figcaption></figure> <p><b>Patrolling</b> is a <a title=\"Military tactic\">military tactic</a>. Small groups or individual units are deployed from a larger formation to achieve a specific objective and then return. The tactic of patrolling may be applied to ground troops, armored units, naval units, and combat <a title=\"Aircraft\">aircraft</a>. The duration of a patrol will vary from a few hours to several weeks depending on the nature of the objective and the type of units involved. </p><p>There are several different types of patrol each with a different objective. The most common is to collect information by carrying out a <a title=\"Reconnaissance\">reconnaissance</a> patrol. Such a patrol may try to remain clandestine and observe an enemy without themselves being detected. Other reconnaissance patrols are overt, especially those that interact with the civilian population. </p> <h2>Ground patrol types</h2> <p>A <b>combat patrol</b> is a group with sufficient size (usually platoon or company) and resources to raid or ambush a specific enemy. It primarily differs from an attack in that the aim is not to <i>hold ground</i>. </p><p>A <b>clearing patrol</b> is a brief patrol around a newly occupied defensive position in order to ensure that the immediate area is secure. Clearing patrols are often undertaken on the occupation of a location, and during stand to in the transition from night to day routine and vice versa. </p><p>A <b>standing patrol</b> is a static patrol, probably known as an OP/LP(Observation Post/Listening post) in US and NATO terminology. Standing patrols are usually small (half section/section) static patrols intended to provide early warning, security or to guard some geographical feature, such as dead ground. </p><p>A <b>reconnaissance (recce) patrol</b> is a patrol, usually small whose main mission is the gathering of information. Generally speaking recce patrols tend to avoid contact, although it is not unknown for recon patrols to \"fight for information\". </p><p>A <b>screening patrol</b> combines a number of patrols to 'screen' a large area. This type of patrol is used by armored formations in desert theaters, and also by ground troops operating in urban areas. A screen is generally composed of a number of static <a title=\"Observation post\">observation posts</a>. </p><p>A <b>contact patrol</b> is similar in many ways to a reconnaissance (recce) patrol in that it both locates the position of an enemy force, and/or then maintains contact with that force. As stated above, a reconnaissance patrol generally avoids disclosing its own position if possible, whereas a contact patrol is more likely to maintain contact with enemy forces through direct and/or indirect fire. </p> <h2>Aviation patrol types</h2> <p>A <b><a title=\"Combat air patrol\">combat air patrol</a></b> (CAP) involves fighter aircraft flying a defensive screen over a critical area, for instance a <a title=\"Carrier battle group\">carrier battle group</a>, for the purpose of intercepting and destroying hostile aircraft before they reach their target. There are numerous specific variations of the basic CAP, for instance HVAACAP or \"High Value Airborne Asset CAP\", designed to protect highly vulnerable <a>E-3 AWACS</a> or <a title=\"Northrop Grumman E-8 Joint STARS\">E-8 J-STARS</a> aircraft whilst airborne. </p><p>A <b>contact patrol</b> in aviation terms, was a term used by British and French forces around 1915–18 during <a>World War I</a>. Aircraft would fly low over the battlefield searching for the position of friendly ground units that had advanced to where they were no longer in direct contact with their own HQ. These ground units would identify themselves to the aircraft by means of flares, mirrors, signalling lamps, strips of cloth and signalling panels. In some cases infantry wore shiny tin discs on the back of their equipment, designed to be visible from the air. Contact patrol aircraft found that the infantry was much more willing to light flares when called forth by klaxon and observers found that they could identify troops at 700 feet (210 m). Messages from the signalling panels could be read up to a height of 6,000 feet (1,800 m). In turn these aircraft would relay updated positions and any messages back to Brigade HQ, sometimes using early wireless equipment (morse), but also by dropping hand-written notes or maps to pre-arranged report centres on the ground. </p> <h2>See also</h2> <ul><li><a>List of military tactics</a></li> <li><a>Observation post</a></li> <li><a>Maritime patrol</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"http://www.75thrra.com/patrol_01.html\"><i>Patrolling</i> magazine, 75th Ranger Regiment Association</a></li></ul>",
+    "navboxes": []
+  }
+}

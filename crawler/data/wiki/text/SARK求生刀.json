@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "SARK求生刀",
+    "keyword": "SARK求生刀",
+    "qid": "Q7388753"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "SARK求生刀",
+    "article_title": "SARK求生刀",
+    "page_id": 9390672,
+    "revision_id": 91352999,
+    "revision_time": "2026-02-01T11:00:46Z",
+    "revision_sha1": "e0a056a7c75b6562fc724b06e0ea6fdca0c9bb5b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91352999&variant=zh-cn",
+    "collected_at": "2026-08-20T23:49:30+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">SARK求生刀</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> SARK </th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">类型</th><td><a>求生刀</a></td></tr><tr><th scope=\"row\">原产地</th><td><a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td>Emerson Knives, Inc.</td></tr><tr><th scope=\"row\">研发日期</th><td>1999</td></tr><tr><th scope=\"row\">生产商</th><td>Emerson Knives, Inc.</td></tr><tr><th scope=\"row\">生产日期</th><td>1999 - 至今</td></tr></tbody></table> <p><b>SARK求生刀</b> （英语：Search and Rescue Knife）是美国的Emerson Knives, Inc.专门研发的<a>折叠刀</a>。 </p> <h2>历史</h2> <p>在1999年，<a>美国海军</a>在一次直升机意外后，意识到<a>卡巴刀</a>无法有效作为求生刀使用，于是接触Emerson Knives, Inc.，并在24小时内获得令其满意的设计。 </p> <h2>设计</h2> <p>SARK作为求生用具，有能力切断网丝和安全带等物品，亦可以当作战斗刀，安全地配合<a>MOLLE</a>等战术装备使用。 </p> <h2>衍生型</h2> <h3>P-SARK</h3> <p>警用型。 </p> <h3>NSAR</h3> <p>美国海军专用版。 </p> <h2>使用国</h2> <ul><li> <a>美国</a></li></ul> <h2>参见</h2> <ul><li><a>刺刀</a></li> <li><a>M9刺刀</a></li> <li><a>OKC-3S刺刀</a></li> <li><a>95式刺刀</a></li> <li><a>06式水下刺刀</a></li> <li><a>KCB77刺刀</a></li> <li><a>格洛克刺刀</a></li> <li><a>Strider SMF</a></li> <li><a>费赛二氏战斗刀</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "中国海军",
+    "keyword": "中国海军",
+    "qid": "Q1305889"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "中国海军",
+    "article_title": "中国海军",
+    "page_id": 666678,
+    "revision_id": 89858056,
+    "revision_time": "2025-11-08T02:41:45Z",
+    "revision_sha1": "c1f6cb8d90e7fe4dc29160307190cb63710a8709",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89858056&variant=zh-cn",
+    "collected_at": "2026-08-21T02:39:33+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国海军</span></span>",
+    "html": "<p><b>中国海军</b>可以指： </p> <ul><li><a>中国人民解放军海军</a></li> <li><a>中华民国海军</a></li> <li>清朝末年成立的<a>北洋水师</a>、<a>南洋水师</a>、<a>广东水师</a>、<a>福建水师</a>、<a>福建船政水师</a>等海军舰队之总称，参见<a>中国水军史</a>。</li></ul>",
+    "navboxes": []
+  }
+}

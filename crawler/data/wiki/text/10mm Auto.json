@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "10mm Auto",
+    "keyword": "10mm Auto",
+    "qid": "Q169130"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "10mm Auto",
+    "article_title": "10mm Auto",
+    "page_id": 1170450,
+    "revision_id": 93358985,
+    "revision_time": "2026-07-07T21:27:06Z",
+    "revision_sha1": "d9e550b9965ff5444db8408d142f3c482ebd49bb",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93358985&variant=zh-cn",
+    "collected_at": "2026-08-20T16:24:22+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">10mm Auto</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">10mm Auto</th></tr><tr><td colspan=\"2\">10mm Auto FMJ子弹</td></tr><tr><th scope=\"row\">类型</th><td>手枪</td></tr><tr><th scope=\"row\">原产地</th><td> <a>瑞典</a><br> <a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td><a title=\"诺玛公司（页面不存在）\">诺玛公司</a></td></tr><tr><th scope=\"row\">研发日期</th><td>1984年</td></tr><tr><th scope=\"row\">生产日期</th><td>1984年—</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">前代弹系</th><td><a title=\".30 Remington（页面不存在）\">.30 Remington</a></td></tr><tr><th scope=\"row\"><a>弹壳</a>类型</th><td>无底缘，直筒</td></tr><tr><th scope=\"row\"><a>弹头</a>直径</th><td>10.16 mm（0.400寸）</td></tr><tr><th scope=\"row\">弹颈直径</th><td>10.70 mm（0.421寸）</td></tr><tr><th scope=\"row\">壳底直径</th><td>10.81 mm（0.426寸）</td></tr><tr><th scope=\"row\">底缘直径</th><td>10.85 mm（0.427寸）</td></tr><tr><th scope=\"row\">底缘厚度</th><td>1.40 mm（0.055寸）</td></tr><tr><th scope=\"row\">弹壳长度</th><td>25.20 mm（0.992寸）</td></tr><tr><th scope=\"row\">全长</th><td>32.00 mm（1.260寸）</td></tr><tr><th scope=\"row\">弹壳容量</th><td>1.53 cm<sup>3</sup>（23.6 <a title=\"格令\">gr H<sub>2</sub>O</a>）</td></tr><tr><th scope=\"row\">底火种类</th><td>Large Pistol</td></tr><tr><th scope=\"row\">最大压力（）</th><td>258.55 MPa（37,500 psi）</td></tr><tr><th colspan=\"2\">弹道表现</th></tr><tr><td colspan=\"2\"><table> <tbody><tr> <th scope=\"col\">弹头重量／种类</th> <th scope=\"col\">枪口初速</th> <th scope=\"col\">能量</th> </tr><tr> <td>150 gr（10 g） Nosler JHP</td> <td>1,475 ft/s（450 m/s）</td> <td colspan=\"2\">725 ft·lbf（983 J）</td> </tr><tr> <td>165 gr（11 g） Golden Saber HP</td> <td>1,425 ft/s（434 m/s）</td> <td colspan=\"2\">744 ft·lbf（1,009 J）</td> </tr><tr> <td>180 gr（12 g） Hornady XTP</td> <td>1,350 ft/s（410 m/s）</td> <td colspan=\"2\">728 ft·lbf（987 J）</td> </tr><tr> <td>200 gr（13 g） WFNGC HC</td> <td>1,300 ft/s（400 m/s）</td> <td colspan=\"2\">750 ft·lbf（1,020 J）</td> </tr><tr> <td>230 gr（15 g） WFNGC HC</td> <td>1,120 ft/s（340 m/s）</td> <td colspan=\"2\">641 ft·lbf（869 J）</td> </tr></tbody></table></td></tr><tr><td colspan=\"2\">测试枪管长度：4.6 in. For 6 inch barrel, add ~100 FPS<br>来源：<a href=\"https://web.archive.org/web/20120303204817/http://www.doubletapammo.com/php/catalog/index.php?cPath=21_25&amp;osCsid=4247aea4b1f350771eb9f36599ac1766%3D\">DoubleTap Ammunition</a> <a title=\"Commission Internationale Permanente pour l&#x27;Epreuve des Armes à Feu Portatives（页面不存在）\">C.I.P.</a><a title=\"Sporting Arms and Ammunition Manufacturers&#x27; Institute（页面不存在）\">S.A.A.M.I.</a></td></tr></tbody></table> <p><b>10mm Auto</b>（10×25mm）是一种<a>半自动手枪</a><a>子弹</a>，由<a title=\"杰夫·库柏（页面不存在）\">杰夫·库柏</a>研发，于1983年进入量产。曾被美国<a title=\"联邦调查局\">FBI</a>使用一段时间。 </p> <h2>历史</h2> <p>由著名的火器专家杰夫·库柏研发，它被<a title=\"诺玛精密（页面不存在）\">诺玛公司</a>设计为一种中口径规格子弹，有着比<a>.45 ACP</a>更佳的弹道（更远的射程）以及比<a title=\"9×19毫米帕拉贝鲁姆弹\">9×19毫米子弹</a>更大的<a>停止作用</a>，第一个使用该口径子弹的手枪为<a title=\"布伦十式半自动手枪\">Bren Ten</a>，即10 mm口径的<a>CZ 75手枪</a>；诺玛打算增加杰夫原本构思子弹的威力，改良过的10mm Auto，于1983年生产，有着很高的威力及能量 </p><p>F.B.I.在1980年晚期使用原本适用.45 ACP的枪械例如<a title=\"汤普森冲锋枪\">汤普森M1928冲锋枪</a>以及S&amp;W Model 1076来测试10mm Auto，经过实际后，他们认为装入所有的火药发射将会招致很大的<a>后座力</a>，因此他们减少10mm Auto的火药量，称为<b>10 Lite</b>或<b>10mm F.B.I.</b>。<a>史密夫韦森</a>于后来减弱10mm Auto，并将此型弹药命名为<a>.40 S&amp;W</a>。 </p> <h2>使用</h2> <p>普遍使用于<a>狩猎</a>运动中和自卫；在美国，10mm Auto也是少数合法用于猎杀<a>白尾鹿</a>的半自动手枪子弹。 </p><p>尽管F.B.I.最后选择<a>.40 S&amp;W</a>手枪子弹，但部分执法单位仍有使用10mm Auto。 </p> <h2>通同字</h2> <ul><li>10 mm Bren Ten</li> <li>10 mm Norma</li> <li>10x25mm</li></ul> <h2>相关条目</h2> <ul><li><a>手枪子弹列表</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

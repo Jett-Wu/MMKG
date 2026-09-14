@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "小大卫",
+    "keyword": "小大卫",
+    "qid": "Q1326273"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "小大衛",
+    "article_title": "小大衛",
+    "page_id": 378911,
+    "revision_id": 88060934,
+    "revision_time": "2025-07-03T15:46:57Z",
+    "revision_sha1": "602f2ef80cbcb2f6bb30f8e6745b113579aebd26",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88060934&variant=zh-cn",
+    "collected_at": "2026-08-21T00:28:58+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">小大卫</span></span>",
+    "html": "<figure><figcaption>小大卫迫击炮</figcaption></figure> <figure><figcaption>一段1945年7月装弹与试射的影像</figcaption></figure> <p><b>小大卫</b>（英语：Little David）是<a>美国</a>在<a>二战</a>时使用来测试飞射炸弹的36吋（914 mm）口径的<a>迫击炮</a>戏称。射程约为9~10公里，弹体重量约为1.6吨。在战争后期，美国预期会在<a>日本</a>本土遇到极强的<a>防御工事</a>，所以小大卫被改造成为攻击用迫击炮。美国军队因<a>日本投降</a>而并未需要进攻日本本土，所以小大卫从来没有实战纪录。在历史上，小大卫还是口径最大的<a>大炮</a>，比起德国的800 mm<a>古斯塔夫超重型铁道炮</a>还要大上114 mm。此迫击炮使用两部<a title=\"M25战车运输车\">M25拖拉车</a>运送，因此比起古斯塔夫列车炮有着更高的机动性。小大卫只需要12小时就能够进入发射状态，远比古斯塔夫铁道炮所需的三天为短。不过因为发射时需要安装在一个<a>三合土</a>战壕里面，因此并不属于可移动大炮。 </p> <h2>参见</h2> <ul><li><a>古斯塔夫超重型铁道炮</a>，史上最大口径的可移动大炮。</li> <li><a title=\"马莱特迫击炮（页面不存在）\">马莱特迫击炮</a>，口径与其并列的大炮。</li></ul> <h2>外部链接</h2> <ul><li><a href=\"http://www.globalsecurity.org/military/systems/ground/little-david.htm\">globalsecurity.org - 36-inch Little David</a> （<a href=\"//web.archive.org/web/20180629201744/http://www.globalsecurity.org/military/systems/ground/little-david.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"https://www.youtube.com/watch?v=3NoiO8z8mVc\">WORLDS LARGEST &amp; POWERFUL Artillery Mortar US Military historic footage</a> （<a href=\"//web.archive.org/web/20201109145533/https://www.youtube.com/watch?v=3NoiO8z8mVc\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

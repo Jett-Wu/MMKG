@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "112th Aviation Regiment",
+    "keyword": "112th Aviation Regiment",
+    "qid": "Q28453100"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "112th Aviation Regiment",
+    "article_title": "112th Aviation Regiment",
+    "page_id": 52639191,
+    "revision_id": 1354379834,
+    "revision_time": "2026-05-16T01:45:28Z",
+    "revision_sha1": "53b2ca91f713744e4019cbb3cc49315c03503add",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1354379834",
+    "collected_at": "2026-08-21T03:07:07+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">112th Aviation Regiment</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">112th Aviation Regiment</th></tr><tr><td colspan=\"2\">coat of arms</td></tr><tr><th scope=\"row\">Country</th><td>USA</td></tr><tr><th scope=\"row\">Branch</th><td><a>United States Army Aviation Branch</a></td></tr><tr><th scope=\"row\">Type</th><td>Aviation</td></tr><tr><th colspan=\"2\">Aircraft flown</th></tr><tr><th scope=\"row\"><a>Utility helicopter</a></th><td><a title=\"Eurocopter UH-72 Lakota\">UH-72A Lakota</a></td></tr></tbody></table> <p>The <b>112th Aviation Regiment</b> is an aviation regiment of the U.S. Army. </p> <h2>Structure</h2> <ul><li>1st Battalion (Security &amp; Support) <ul><li>Headquarters and Headquarters Company</li> <li>Company A at Army Aviation Support Facility #1, <a>Bismarck Municipal Airport</a> (<a title=\"North Dakota Army National Guard\">ND ARNG</a>).</li> <li>Company B at Grand Ledge (<a title=\"Michigan Army National Guard\">MI ARNG</a>). <ul><li>Detachment 2 at Army Aviation Support Facility, <a>South Valley Regional Airport</a>, (<a title=\"Utah Army National Guard\">UT ARNG</a>).</li></ul></li> <li>Company D (UH-72A) at Army Aviation Support Facility #2, <a>Fargo Air National Guard Base</a>, (ND ARNG). <ul><li>Detachment 1 (<a>Idaho Army National Guard</a>).</li> <li>Detachment 2 (<a>Wisconsin Army National Guard</a>).</li></ul></li> <li>Company H at Army Aviation Support Facility #1, Bismarck Municipal Airport (ND ARNG).</li></ul></li></ul> <p>The regiment also includes Detachment 1, Company C, from the <a title=\"Oregon Army National Guard\">OR ARNG</a> </p> <h2>References</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "防弹衣",
+    "keyword": "防弹衣",
+    "qid": "Q391752"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "防彈背心",
+    "article_title": "防彈背心",
+    "page_id": 548893,
+    "revision_id": 90363977,
+    "revision_time": "2025-11-29T14:38:01Z",
+    "revision_sha1": "cc42cd27419f0c9d0a8f7a8e353924a8bf02748f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90363977&variant=zh-cn",
+    "collected_at": "2026-08-20T23:14:20+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">防弹背心</span></span>",
+    "html": "<figure><figcaption><a>美国海军陆战队</a>使用的模组化战术背心(MTV)全套包含ESAPI IV级防弹陶瓷插板。</figcaption></figure> <figure><figcaption>穿着<a>可跳伞携板背心</a>的成年男性</figcaption></figure> <p><b>防弹衣</b>，又称<b>防弹护甲</b>、<b>防弹背心</b>，而在<a>香港</a>、<a>澳门</a>和<a>广东</a>则称之为<b>避弹衣</b>。 </p> <h2>功用</h2> <p>与古代<a>盔甲</a>相似，都是用作防御武器的攻击。 </p><p>防弹背心是用来吸收枪支发射的<a>子弹</a>或破片的冲击力量的个人身体护具，不同种类有不同的运行原理，分为全软质及加强/复合式。 </p><p>防弹背心也会搭载模块化系统，称为<a title=\"模块化防弹背心（页面不存在）\">模块化防弹背心</a>，可挂载<a>弹匣</a>、通讯设备等物品。 </p> <h2>防弹原理</h2> <p>1970年代初后使用的如金属、陶瓷、高性能复合材料板等硬质材料防弹背心，其防弹机理主要是在受弹击时材料发生破碎、裂纹、冲塞以及多层复合板出现分层等现象，从而吸收射击弹大量的冲击能。当材料的硬度超过射击物的冲击能时，即可发生射击弹弹回现象而不贯穿。 </p><p>若防弹背心采用高性能纤维如<a>尼龙</a>、<a>芳香聚酰胺</a>（例如著名的<a>凯芙拉</a>和<a title=\"特威龙（页面不存在）\">特威龙</a>）或者 <a title=\"超高分子量聚乙烯（页面不存在）\">超高分子量聚乙烯</a>（例如<a title=\"大力马（页面不存在）\">大力马</a>和<a title=\"光谱盾（页面不存在）\">光谱盾</a>）等软质材料时，其防弹机理主要是<a>子弹</a>对纤维进行拉伸和剪切，同时，纤维将冲击能向冲击点以外的区域进行传播，子弹初速被吸收掉而将破片或弹头裹在防弹层里。 </p><p>试验表明，软质防弹背心有5种吸收能量的方式： </p> <ol><li>纤维的拉伸变形：是指子弹入射方向的变形和入射点临近区域的拉伸变形；</li> <li>纤维的毁坏：包括纤维的原纤化、纤维的断裂、纱线结构的结体以及织物结构的解体；</li> <li>热能：子弹的能量通过摩擦以热能方式散发；</li> <li>声能：子弹撞击防弹层后发出的声音所消耗的能量；</li> <li>弹体的形变。</li></ol> <p>应当指出的是，软式防弹背心无法阻止具有足够初速或较重的直射弹头侵入人体，因此有必要附加坚硬<a>金属</a>或<a>陶瓷</a>，即软、硬质材料结合，将两种护层集成在一起，才能起到对<a>人体</a>的保护作用从而达到防弹的目的。这种复合式防弹背心的防弹机理是这样的：当子弹击中防弹背心时，首先与防弹背心中第一道防线的防弹钢板或增强陶瓷板或复合板接触，在这接触的瞬间，子弹和硬质防弹材料都可能龟裂，于是消耗了<a>子弹</a>大部分<a>能量</a>。而软质防弹材料作为第二道防线，吸收并扩散<a>子弹</a>剩余部分的能量，并达到缓冲作用，从而阻止并降低了贯穿性损伤。陶瓷插板会在后方加上一层防弹纤维以避免陶瓷块破碎产生的碎片对人体造成伤害，而这也更适合使用于携板背心这类本身没有软式防弹内衬的背心，金属插板因具有延展性不易产生碎片则多没有这层。 </p><p>由于<a>手榴弹</a>、<a>炸弹</a>爆炸时产生的破片和弹片形状不规则，边缘锋利、体积小、质量轻，在击中防弹材料后特别是软质防弹材料后不变形，且量大密集，这时爆裂物攻击防弹织物的纤维并使其断裂；破片也使织物内部纤维之间和织物不同层面之间相互作用，造成多层紧密<a>纤维</a>整体形变，在破片破坏防弹背心时，就消耗了自身的能量。同时，破片也有一小部分能量通过摩擦转化为<a>热能</a>，通过撞击转化为<a>声能</a>。于是防弹背心就阻止了手榴弹和炸弹的破片对胸腹部乃至颈部（高领防弹背心）的伤害。 </p> <h2>种类</h2> <ul><li><b>全软质防弹背心</b> <ul><li>由许多层紧密编织的<a>芳香聚酰胺</a>或者<a title=\"超高分子聚乙烯（页面不存在）\">超高分子聚乙烯</a>所制成，能抵挡<a>手枪</a>、<a>霰弹枪</a>的子弹或来自<a>手榴弹</a>等爆裂物的破片攻击，以及较远距离的<a>自动步枪</a>攻击</li> <li>用户可灵活活动，轻便又舒适</li></ul></li> <li><b>加强/复合防弹背心</b> <ul><li>加上了<a>金属</a>或<a>陶瓷</a>(常见材料为<a>氧化铝</a>、<a>碳化硅</a>及<a>碳化硼</a>)护层</li> <li>能够抵挡<a>步枪</a>子弹的近距离射击，但容易龟裂</li> <li>能抵挡比手枪等更强大的武器</li></ul></li></ul> <p>通常<a>执法</a>人员或<a>保安</a>人员等会使用全软质防弹背心，而战场上的<a>士兵</a>或需近距离面对武器攻击的<a>特种警察</a>，则较常使用加强／复合防弹背心。21世纪后流行可附载防弹板的携板背心（Plate Carrier），背心上通常附有<a>MOLLE</a>附件安装平台，让穿着者可透过携板背心携带备用弹匣、急救套件、通讯器材等装备。 </p> <h2>等级</h2> <p>关于防弹背心（及防弹插板）的防护能力有多种衡量尺度，但最通用一种衡量尺度为美国的<a title=\"司法国家研究院标准（页面不存在）\">NIJ标准</a>，其按防护能力的高低分为五级: </p> <ul><li>NIJ I：可抵挡初速320m/s左右及弹头重2.6克的<a>.22 LR</a>圆头全铅弹（LRN），或者初速312m/s左右及弹头重6.2克的<a title=\".38 ACP（页面不存在）\">.38 ACP</a><a title=\"子弹\">圆头全铜被甲弹（FMJ RN）</a>。(0101.04旧标准，在0101.06已被删除)</li> <li>NIJ IIA：全新状态可抵挡初速373±9.1m/s及弹头重8克的<a title=\"9×19毫米帕拉贝鲁姆弹\">9×19毫米帕拉贝鲁</a><a title=\"子弹\">圆头全铜被甲弹（FMJ RN）</a>，以及初速352±9.1m/s弹头重11.7克的<a>.40 S&amp;W</a><a title=\"子弹\">全铜被甲弹（FMJ）</a>。</li> <li>NIJ II：全新状态可抵挡初速398±9.1m/s及弹头重8克的<a title=\"9×19毫米帕拉贝鲁姆弹\">9×19毫米帕拉贝鲁</a><a title=\"子弹\">全铜被甲弹（FMJ）</a>，以及初速436±9.1m/s及弹头重10.2克的<a>.357马格南</a><a title=\"子弹\">软尖弹（JSP）</a>。</li> <li>NIJ IIIA：全新状态可抵挡初速448±9.1m/s及弹头重8.1克的<a>.357 SIG</a><a title=\"子弹\">平头全铜被甲弹（FMJ FN）</a>，以及初速436±9.1m/s及弹头重15.6克的<a>.44马格南</a><a title=\"中空弹\">半被甲空尖弹（SJHP）</a>。</li> <li>NIJ III：可抵挡至初速847±9.1m/s及弹头重9.6克的<a title=\"7.62×51mm NATO\">7.62×51毫米NATO M80全铜被甲弹</a>。此为防弹插板的等级。</li> <li>NIJ III+:可抵挡至初速961±9.1m/s及弹头重6.2克的<a title=\"5.56×45mm NATO\">5.56×45毫米NATO M855钢蕊弹</a>。此为防弹插板的等级。</li> <li>NIJ IV: 可抵挡至初速878±9.1m/s及弹头重10.8克的<a title=\".30-06斯普林菲尔德步枪弹\">.30-06斯普林菲尔德M2钢芯穿甲弹</a>。此为防弹插板的等级。</li></ul> <h2>参见</h2> <ul><li><a>盔甲</a></li> <li><a>背心</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "盔甲类型",
+        "format": "text/html",
+        "sha256": "d2ae5cd7af87ea60efd2ee6f89e849fd695b2b0368c9c650d9fbd408d8b0a6b9",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>盔甲</a>类型</th></tr><tr><th scope=\"row\" class=\"navbox-group\">历史盔甲</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">按种类划分</th><td class=\"navbox-list\"> <ul><li><a>肌肉胸甲</a></li> <li><a>札甲</a></li> <li><a>层甲</a> <ul><li><a title=\"薄片甲（页面不存在）\">薄片甲</a></li></ul></li> <li><a>鳞甲</a></li> <li><a>锁子甲</a></li> <li><a>板链甲</a></li> <li><a>板甲</a></li> <li><a title=\"皮甲（页面不存在）\">皮甲</a></li> <li><a>环甲</a></li> <li><a>条板甲</a></li> <li><a>护心镜</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">中国盔甲</th><td class=\"navbox-list\"> <ul><li><a>商周甲胄</a></li> <li><a>髹漆甲</a></li> <li><a>玄甲</a></li> <li><a>筒袖铠</a></li> <li><a>两当甲</a></li> <li><a>明光铠</a></li> <li><a title=\"中国锁子甲\">环锁铠</a></li> <li><a>绢甲</a></li> <li><a title=\"山文甲（页面不存在）\">山文甲</a></li> <li><a>步人甲</a></li> <li><a>罩甲</a></li> <li><a>布面甲</a></li> <li><a>纸甲</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">日本盔甲</th><td class=\"navbox-list\"> <ul><li><a>短甲</a></li> <li><a>挂甲</a></li> <li><a>大铠</a></li> <li><a>胴丸</a></li> <li><a>腹卷</a></li> <li><a>母衣</a></li> <li><a title=\"卡鲁塔（页面不存在）\">卡鲁塔</a></li> <li><a title=\"龟甲 (盔甲)（页面不存在）\">龟甲</a></li> <li><a title=\"锁帷子（页面不存在）\">锁帷子</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">现代盔甲</th><td class=\"navbox-list\"> <ul><li><a title=\"Ceramic plate（页面不存在）\">Ceramic plate</a></li> <li><a title=\"Doron Plate（页面不存在）\">Doron Plate</a></li> <li><a>凯芙拉</a></li> <li><a title=\"Kevlar KM2（页面不存在）\">Kevlar KM2</a></li> <li><a title=\"Gold Flex（页面不存在）\">Gold Flex</a></li> <li><a title=\"Ballistic nylon（页面不存在）\">Ballistic nylon</a></li> <li><a>防弹背心</a></li> <li><a>防弹胸甲</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">虚构盔甲</th><td class=\"navbox-list\"> <ul><li><a>带链甲</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

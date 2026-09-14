@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "国防政策",
+    "keyword": "国防政策",
+    "qid": "Q1667082"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "國防政策",
+    "article_title": "國防政策",
+    "page_id": 8177573,
+    "revision_id": 93235020,
+    "revision_time": "2026-06-28T14:52:25Z",
+    "revision_sha1": "7082752735f7a426a4c7a0c79358cf1442c0a326",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93235020&variant=zh-cn",
+    "collected_at": "2026-08-21T04:14:29+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">国防政策</span></span>",
+    "html": "<p><b>军事政策</b>（英语：Military policy）又称<b>国防政策</b>（英语：Defense policy）是涉及<a title=\"军队\">军事</a>的<a>公共政策</a>，包括政府采取或不采取某些措施以达成<a title=\"战略目标（页面不存在）\">战略目标</a>，<a>国防部</a>或其同等机构是国家军事政策的主要决策者。 </p> <h2>发展</h2> <p>国防政策会透过明确说明以下军队能力来达成其<a title=\"战略目标（页面不存在）\">战略目标</a>： </p> <ul><li><a title=\"军事组织\">组织</a></li> <li><a title=\"军事教育\">训练</a></li> <li><a>战备</a></li> <li>战力（<a>后勤</a>、<a>军需</a>、<a title=\"军事技术\">军备</a>、<a title=\"机动性 (军事)\">机动性</a>）</li> <li>文武关系（<a>军队国家化</a>、<a>军政府</a>、<a>文人领军</a>）</li> <li><a>指挥控制</a></li> <li><a>军事情报</a>与<a>反间谍</a></li> <li><a>常备军</a>与<a>预备役</a></li> <li><a>征兵</a>与<a>募兵</a></li> <li><a>国防外交</a></li></ul> <h2>参考文献</h2> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "公共政策",
+        "format": "text/html",
+        "sha256": "ba255c80ad4ab8d6cdb686df454811f0bd063cc95f5d2207382cda6b070daade",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>公共政策</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">领域</th><td class=\"navbox-list\"> <ul><li><a title=\"数字技术政策（页面不存在）\">数字技术</a></li> <li><a title=\"国内政策（页面不存在）\">国内</a> <ul><li><a title=\"劳动力市场政策（页面不存在）\">劳工市场</a></li></ul></li> <li><b><a title=\"经济政策\">经济</a></b> <ul><li><a title=\"宏观经济政策（页面不存在）\">宏观经济</a></li> <li><a title=\"农业政策\">农业</a></li> <li><a title=\"财政政策\">财政</a> <ul><li><a title=\"税收政策\">税收</a></li></ul></li> <li><a title=\"收入政策（页面不存在）\">收入</a></li> <li><a title=\"产业政策\">产业</a></li> <li><a title=\"金融政策（页面不存在）\">金融</a> <ul><li><a title=\"货币政策\">货币</a> <ul><li><a title=\"汇率制度\">汇率</a></li></ul></li> <li><a title=\"投资政策（页面不存在）\">投资</a></li></ul></li> <li><a title=\"贸易政策（页面不存在）\">贸易及商务</a></li></ul></li> <li><b><a title=\"能源政策\">能源</a></b> <ul><li><a title=\"核能政策（页面不存在）\">核能</a></li> <li><a title=\"可再生能源商业化\">可再生能源</a></li></ul></li> <li><b><a title=\"环境政策\">环境</a></b> <ul><li><a title=\"全球变暖的政治学（页面不存在）\">气候变化</a></li></ul></li> <li><b><a title=\"外交政策\">外交</a> </b></li> <li><b><a title=\"卫生政策\">健康</a></b> <ul><li><a title=\"感染控制（页面不存在）\">感染控制</a> <ul><li><a title=\"疫苗接种政策（页面不存在）\">疫苗接种</a></li></ul></li> <li><a title=\"药品政策（页面不存在）\">药品政策</a> <ul><li><a title=\"毒品禁制政策\">毒品禁制</a></li> <li><a title=\"基本药物政策（页面不存在）\">基本药物</a></li></ul></li> <li><a title=\"食品政策（页面不存在）\">食品</a></li></ul></li> <li><b><a>军事</a></b></li> <li><b><a title=\"科学政策（页面不存在）\">科学</a></b> <ul><li><b><a title=\"科技政策（页面不存在）\">技术</a></b></li> <li><a title=\"Stem cell research policy（页面不存在）\">干细胞</a></li> <li><a title=\"空间政策（页面不存在）\">空间</a></li> <li><a title=\"科技政策（页面不存在）\">技术</a></li> <li><a title=\"知识政策（页面不存在）\">知识</a></li></ul></li> <li><a title=\"安全政策（页面不存在）\">安全</a></li> <li><b><a title=\"社会政策\">社会</a></b> <ul><li><a title=\"文化政策（页面不存在）\">文化</a></li> <li><a title=\"教育政策\">教育</a></li> <li><a title=\"毒品禁制政策\">毒品</a></li> <li><a title=\"公共住房\">住房</a></li> <li><a title=\"移民政策（页面不存在）\">移民</a></li> <li><a title=\"语言政策\">语言</a></li> <li><a title=\"人口控制\">人口</a></li> <li><a>社会问题</a></li> <li><a>社会保障</a></li> <li><a>社会服务</a></li></ul></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他主题</th><td class=\"navbox-list\"> <ul><li><a>公众利益</a></li> <li><a>循证政策</a></li> <li><a title=\"公共政策学校（页面不存在）\">公共政策学校</a></li> <li><a>公共预算</a></li> <li><a>政策分析</a> <ul><li><a title=\"政策选择（页面不存在）\">政策选择</a></li> <li><a title=\"政策试点（页面不存在）\">政策试点</a></li> <li><a title=\"政策学习（页面不存在）\">政策学习</a></li> <li><a title=\"政策监控（页面不存在）\">政策监控</a></li></ul></li> <li><a>政策研究</a> <ul><li><a title=\"政策类型（页面不存在）\">政策类型</a></li></ul></li> <li><a title=\"行政法规\">行政法规‎</a></li> <li><a title=\"公共行政学\">公共行政</a></li> <li><a>公共工程</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

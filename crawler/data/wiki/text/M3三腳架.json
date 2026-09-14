@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M3三脚架",
+    "keyword": "M3三脚架",
+    "qid": "Q4043354"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M3三腳架",
+    "article_title": "M3三腳架",
+    "page_id": 1331275,
+    "revision_id": 88078445,
+    "revision_time": "2025-07-04T08:16:24Z",
+    "revision_sha1": "804c95ade43757c712c988464001e68a52a4d8aa",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88078445&variant=zh-cn",
+    "collected_at": "2026-08-20T16:20:35+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M3三脚架</span></span>",
+    "html": "<figure><figcaption>装上M3三脚架的<a title=\"勃朗宁M2重机枪\">勃朗宁M2HB重机枪</a>。</figcaption></figure> <figure><figcaption>装上M3三脚架的<a>Mk 19自动榴弹发射器</a>。</figcaption></figure> <p><b>M3三脚架</b>（英语：M3 Tripod）是美国军方为<a>重机枪</a>而设计的<a title=\"三脚架\">三脚式</a><a title=\"枪架（页面不存在）\">枪架</a>，是<a>M2三脚架</a>的<a title=\"12.7×99 NATO\">12.7×99毫米</a><a title=\"北大西洋公约组织\">北约</a><a>口径</a>（.50 BMG）<a>勃朗宁M2重机枪</a>及40×53毫米<a>Mk 19自动榴弹发射器</a>采用的放大型版本。 </p> <h2>设计</h2> <p>M3三脚架的总重量（当中包括连接机枪的接口和上下调整装置）是19.96<a>千克</a>（44<a>磅</a>）。其三条支架都是可伸缩式设计。在每一根支架的末端都有金属的楔形切口，以便使其更加稳固的插入地面。向着后方（即射手）方向的两条支架亦有横梁连接，是为了可以交叉的方式装上附加的横夸式上下调整机构（英文：traversing and elevating，简称：T&amp;E）亦且支撑机枪背后的位置。 </p><p>当把三脚架放在一个平面上，所形成的角度和前支架表面等于30<a title=\"度 (角)\">°</a>，装在三脚架上的机枪和地面之间的距离是304<a>毫米</a>（11.97<a>英寸</a>）。如果需要调高到更高的话，两者的距离极有可能再延长。 </p> <h2>取代</h2> <p>M3三脚架将会被全新的<a title=\"M205三脚架（页面不存在）\">M205三脚架</a>（英语：M205 Tripod）所取代。M205三脚架的重量比起M3三脚架减轻了18<a>磅</a>（36％），大约为11.79千克（26磅），它比起M3三脚架更为坚固和更为平稳（散布的范围更小）。 </p> <h2>资料来源</h2> <h2>参见</h2> <ul><li><a>重机枪</a></li> <li><a title=\"榴弹发射器\">自动榴弹发射器</a></li> <li><a title=\"枪架（页面不存在）\">枪架</a></li> <li><a>M2三脚架</a></li> <li><a>M45防空机枪塔</a></li> <li><a>M63防空枪架</a></li> <li><a>M192轻型地面枪架</a></li> <li><a title=\"M205三脚架（页面不存在）\">M205三脚架</a></li> <li><a title=\"枪架（页面不存在）\">枪架</a></li> <li><a title=\"ZPU系列防空枪架（页面不存在）\">ZPU系列防空枪架</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M40 recoilless rifle",
+    "keyword": "M40 recoilless rifle",
+    "qid": "Q1323988"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M40無後座力炮",
+    "article_title": "M40無後座力炮",
+    "page_id": 6016516,
+    "revision_id": 88808102,
+    "revision_time": "2025-08-20T02:07:48Z",
+    "revision_sha1": "a137cb5ce3e6f2981d3ed088e9b3899f71d2db6b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88808102&variant=zh-cn",
+    "collected_at": "2026-08-21T03:30:09+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M40无后座力炮</span></span>",
+    "html": "<figure><figcaption>M40无后座力炮</figcaption></figure> <p><b>M40无后座力炮</b>（M40 recoilless rifle）是一款由美国<a title=\"沃特夫利特兵工厂\">沃特弗利特兵工厂</a>研发的<a>无后座力炮</a>。该炮标注口径为106毫米，但实际口径是105毫米，这是为了便于区分M40的弹药和口径同为105毫米的M27无后座力炮的弹药（两种无后座力炮弹药不兼容）。M40的重量较轻（重约210千克），易于步兵携带，也可以装配在军用载具上。 </p> <h2>历史</h2> <p>在M40无后座力炮研发前，美军曾装备过M27无后座力炮。但M27在实战中的表现令人失望。1955年，美军在M27的基础上研发了M40无后座力炮。后来，<a title=\"BGM-71拖式导弹\">BGM-71反坦克导弹</a>取代了M40无后座力炮的角色。但M40无后座力炮至今仍未退役，在<a title=\"第一次利比亚内战\">利比亚内战</a>和<a>叙利亚内战</a>中均有M40无后座力炮的服役记录。 </p> <figure><figcaption>中华民国海军陆战队搭载106毫米无后座力炮的M38A1C</figcaption></figure> <h2>性能</h2> <p>M40无后座力炮可以发射<a>破甲弹</a>（HEAT）、<a>黏着榴弹</a>（HEP-T）及<a title=\"蜂窝反人员弹（页面不存在）\">蜂窝反人员弹</a>，可以进行反人员和反装甲作战，美军初期使用的破甲弹可以击穿400毫米的装甲，而后期由奥地利和瑞典开发的破甲弹可以击穿超过700毫米的装甲。 </p> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

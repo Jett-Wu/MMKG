@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/PVS-5夜视仪",
+    "keyword": "AN/PVS-5夜视仪",
+    "qid": "Q16002916"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "AN/PVS-5",
+    "article_title": "AN/PVS-5",
+    "page_id": 38801009,
+    "revision_id": 1362811761,
+    "revision_time": "2026-07-06T10:21:25Z",
+    "revision_sha1": "8f0289db5ee1a95aef6282f827dfee5e8acdf057",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1362811761",
+    "collected_at": "2026-08-20T22:52:35+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/PVS-5</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">AN/PVS-5</th></tr><tr><td colspan=\"2\">AN/PVS-5A night vision goggle worn by a US soldier in 1988.</td></tr><tr><th scope=\"row\">Type</th><td>Passive</td></tr><tr><th scope=\"row\">Place of origin</th><td>United States</td></tr><tr><th scope=\"row\">Category</th><td>Head/helmet mountable</td></tr><tr><th colspan=\"2\">Service history</th></tr><tr><th scope=\"row\">In service</th><td>1972–present</td></tr><tr><th scope=\"row\">Used by</th><td><a>United States Armed Forces</a></td></tr><tr><th scope=\"row\">Wars</th><td><a>Vietnam War</a><br><a>Operation Eagle Claw</a><br><a title=\"Gulf War\">Persian Gulf War</a><br><a title=\"War in Afghanistan (2001–14)\">War in Afghanistan</a><br><a>Iraq War</a></td></tr><tr><th colspan=\"2\">Production history</th></tr><tr><th scope=\"row\">Designed</th><td>1971</td></tr><tr><th scope=\"row\">Manufacturer</th><td><a>ITT Industries</a><br><a>Litton Industries</a></td></tr><tr><th scope=\"row\">Variants</th><td>AN/PVS-5, AN/PVS-5A, AN/PVS-5B, AN/PVS-5C</td></tr><tr><th colspan=\"2\">Specifications</th></tr><tr><th scope=\"row\">Weight</th><td>850 <a title=\"Gram\">grams</a></td></tr><tr><th scope=\"row\">Dimensions (L×H×W)</th><td>6.5\" x 6.8\" x 4.7\"</td></tr><tr><th scope=\"row\">Resolution (lp/mm)</th><td>&gt;32 lp/mm</td></tr><tr><th scope=\"row\">Mode of Operation</th><td>Passive</td></tr><tr><th scope=\"row\">II tube</th><td><a title=\"MX-9916 (page does not exist)\">MX-9916</a></td></tr><tr><th scope=\"row\">Field of vision (<a title=\"Degree (angle)\">°</a>)</th><td>40 degrees</td></tr><tr><th scope=\"row\">Range of detection</th><td>50m (Starlight) 150m (Moonlight)</td></tr><tr><th scope=\"row\">System zoom</th><td>1×</td></tr><tr><th scope=\"row\">Generation</th><td>2</td></tr></tbody></table> <p><br> The <b>AN/PVS-5</b> is a dual-tube <a title=\"Night-vision\">night-vision</a> goggle used for aviation and ground support. It uses second-generation image-intensifier tubes. The <a>United States Army</a> still has PVS-5 on supply but are very rarely used. The AN/PVS-5 is based on the SU-50 which was a first-generation night-vision goggle adapted by the <a>United States Air Force</a> in 1971. From 1972 until 1990 the AN/PVS-5 was the mainstay in US Army night vision for aviation. The AN/PVS-5C was not approved for flight because of its high-light cut off feature causing the goggle to shut off in bright light. For ground troops the AN/PVS-5 was the sole night-vision goggle until the adaptation of the improved <a>AN/PVS-7</a>. </p><p>By today's standards, the PVS-5 was a safety risk for pilots. Issues such as a limited field of view, poor light amplification, inability to read maps, and its excessive weight made it difficult to fly while operating them. In 1982, tests were being made for a suitable replacement for the AN/PVS-5 specifically for aviation. This led to the adaptation of the AN/AVS-6 ANVIS in 1989. The ANVIS was the first night-vision goggle used by the United States Army specifically designed for aviation. </p><p>In accordance with the <a>Joint Electronics Type Designation System</a> (JETDS), the \"<i>AN/PVS-5</i>\" designation represents the 5th design of an Army-Navy electronic device for portable visual detection equipment. The JETDS system also now is used to name all <a>Department of Defense</a> electronic systems. </p> <h2>History</h2> <p>Photographic evidence from <a>Operation Eagle Claw</a> shows US military personnel at staging area Desert One in Iran using in the AN/PVS-5 NVGs. </p> <h2>References</h2> <h2>See also</h2> <ul><li><a>List of military electronics of the United States</a></li></ul>",
+    "navboxes": []
+  }
+}

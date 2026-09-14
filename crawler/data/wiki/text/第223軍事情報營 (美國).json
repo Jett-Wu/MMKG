@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "223rd Military Intelligence Battalion (Linguist)",
+    "keyword": "223rd Military Intelligence Battalion (Linguist)",
+    "qid": "Q4631236"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "第223軍事情報營 (美國)",
+    "article_title": "第223軍事情報營 (美國)",
+    "page_id": 6562699,
+    "revision_id": 90576955,
+    "revision_time": "2025-12-08T03:49:37Z",
+    "revision_sha1": "f138239a39951dfa6cc9963c70f6b0f77c0a9a7a",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90576955&variant=zh-cn",
+    "collected_at": "2026-08-21T02:45:17+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">第223军事情报营 (美国)</span></span>",
+    "html": "<p><b>第223军事情报营</b>（英语：223rd Military Intelligence Battalion） 是一个<a>美国陆军</a>的<a>军事情报部队</a>，它隶属于<a>加利福尼亚州</a><a>国民警卫队</a>。 </p> <h2>任务</h2> <p>该营的主要任务是提供<a>反情报</a>语言支持、<a>审讯</a>和<a>信号情报</a>的支持，下辖有一个语言训练和发展中心。像所有国民警卫队单位一样，该部队会被州长使命召唤，参与<a title=\"缉毒（页面不存在）\">缉毒</a>和提供<a>口译</a>和<a>翻译</a>。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

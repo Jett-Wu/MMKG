@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "苦肉计",
+    "keyword": "苦肉计",
+    "qid": "Q4923382"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "苦肉計",
+    "article_title": "苦肉計",
+    "page_id": 413589,
+    "revision_id": 86805936,
+    "revision_time": "2025-04-13T01:35:26Z",
+    "revision_sha1": "4cfb2d731dad52a6f292af21578516c38d50102c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86805936&variant=zh-cn",
+    "collected_at": "2026-08-20T08:25:54+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">苦肉计</span></span>",
+    "html": "<p><b>苦肉计</b>是<a>三十六计</a>里的第三十四计，败战计的其中之一。这是一种特殊做法的离间计，己方故意伤害自己，然后利用血泪换取敌人的信任，再行反间颠覆敌人。原文为：“人不自害，受害必真；假真真假，间以得行。童蒙之吉，顺以巽也。”。 </p> <h2>按语</h2> <p>间者，使敌人相疑也；反间者，因敌人之疑，而实其疑也；苦肉计者，盖假作自间以间人也。凡遣与己有隙者以诱敌人，约为响应，或约为共力者，皆苦肉计之类也。如：郑武公伐胡而先以女妻胡君，并戮关其思；韩信下齐而<a title=\"郦食其\">骊生</a>遭烹。 </p> <h3>典故</h3> <p>自《<a>三国演义</a>》故事，<a>赤壁之战</a>前，<a>曹操</a>与<a>孙权</a>、<a>刘备</a>联军对峙多日，孙氏三代老将<a>黄盖</a>向<a>周瑜</a>献苦肉计，又使<a>阚泽</a>至曹操处献诈降书，更利用曹军间谍<a>蔡中</a>、<a>蔡和</a>等互通声息，于多重计谋配合之下，终于一举战胜曹操，使其无法在有生之年完成统一大业。 </p> <h2>原文</h2> <p>人不自害，受害必真；假真真假，间已得行。童蒙之吉，顺以巽也。 </p> <h3>译文</h3> <p>人们一般不会自我伤害，遭受伤害必然是真实情况；我以假做真使敌方信而不疑，离间计就可以实现了。抓住敌人“幼稚朴素”的心理进行欺弄，就能应着他那柔弱的性情达到目的。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "防弹盾",
+    "keyword": "防弹盾",
+    "qid": "Q3953160"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "防彈盾",
+    "article_title": "防彈盾",
+    "page_id": 1606304,
+    "revision_id": 74037642,
+    "revision_time": "2022-10-11T02:45:33Z",
+    "revision_sha1": "ff6c52e1502f316858741160ee86eb7ff7fcbcb1",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=74037642&variant=zh-cn",
+    "collected_at": "2026-08-21T02:08:31+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">防弹盾</span></span>",
+    "html": "<figure><figcaption><a>美国海军陆战队</a><a title=\"特别应变队 (美军)\">SRT</a>队员手持着具有照明功能的<a>防弹盾</a>。</figcaption></figure> <figure><figcaption><a>俄罗斯内卫部队</a>（现在是<a title=\"俄罗斯国家近卫军\">俄罗斯联邦国家近卫军</a>）<a>第604特别用途中心</a>的干员于演习中使用Vant-VM<a>防弹盾</a>掩护自己和队友前进。</figcaption></figure> <p><b>防弹盾</b>（英语：Ballistic shield）是用作阻挡<a>子弹</a>穿透的<a>盾</a>，通常以高级的合成物料制成，如<a>凯芙拉</a>。旨在阻止或偏离射向其载体的子弹和其他射弹。防弹盾还能保护用户免受不太严重的伤害，如投掷物。 </p> <h2>背景</h2> <p>尺寸小的防弹盾小到可以由个人携带的<a>盾牌</a>可以被称为<b>个人盾牌</b>，在<a>美国</a>可以作为标准装备在警车上携带。能否使用盾牌将取决于政策和个人情况。一个警察部队的政策可能是只在防御性情况下使用<a>盾牌</a>，如建立一个周边地区和等待增援，而其他警察部队可能允许在进攻性情况下使用<a>盾牌</a>，如被认为是高风险的车辆拦截或接近被认为是危险的嫌疑人。 </p><p>为警察推荐的<a>防弹盾</a>的特点包括：允许长期持有而不感疲劳的携带系统，以及在持有<a>盾牌</a>时既能给<a>手枪</a>装弹，又能用一只手准确射击的能力。用一只手携带<a>防弹盾</a>将限制另一只手可以使用的枪支类型以及某些射击方法。 </p> <h2>构成</h2> <p><a>防弹盾</a>的结构与<a title=\"防弹板（页面不存在）\">防弹板</a>相似，通常由超高分子量聚乙烯或芳纶的纤维增强塑料<a>复合材料</a>制成。<a>防弹盾</a>可能像<a>陶瓷装甲</a>一样，在其外表面加入一个陶瓷层，以使其能够抵御<a>穿甲弹</a>。防弹盾有具有透明的装甲窗、和灵巧的手柄和夜间使用的聚光灯等特征，并或是手持式或安装在轮式框架上，<a>防弹盾</a>的尺寸各不相同，有些被设计成只保护上半身，有些被设计成保护全身。<a>防弹盾</a>与<a>防弹背心</a>不同，被<a>防弹盾</a>成功阻挡的子弹不会将创伤或疼痛传给携带者。 </p> <h2>参看</h2> <ul><li><a>防暴盾</a></li> <li><a>防弹背心</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "防区外武器",
+    "keyword": "防区外武器",
+    "qid": "Q110104549"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "防区外武器",
+    "article_title": "防区外武器",
+    "page_id": 3956838,
+    "revision_id": 93516285,
+    "revision_time": "2026-07-17T09:43:36Z",
+    "revision_sha1": "856ff2187f2fd8b7d2477fa01edfb69bef549573",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93516285&variant=zh-cn",
+    "collected_at": "2026-08-21T03:42:16+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">防区外武器</span></span>",
+    "html": "<p><br> <b>防区外武器</b>（英语：<i>Standoff weapons</i>）如<a>导弹</a>或<a>炸弹</a>，可从足以让攻击人员逃脱目标区域防御性火力的距离发射。通常，它们在进攻行动中用于打击陆基和海基目标。该名称源于他们在防守者可能与攻击者交战的范围之外站立时与目标交战的能力。典型的防区外武器包括<a>巡航导弹</a>、<a>滑翔炸弹</a>和<a>短程弹道导弹</a>。 </p> <h2>导弹型号</h2> <ul><li><a title=\"ASMP导弹（页面不存在）\">Air-Sol Moyenne Portée</a></li> <li><a title=\"AGM-28猎犬巡航导弹\">AGM-28 Hound Dog</a></li> <li><a title=\"AGM-69A空对地导弹\">AGM-69 SRAM</a></li> <li><a title=\"AGM-86导弹\">AGM-86B</a></li> <li><a title=\"AGM-129先进巡航导弹\">AGM-129 ACM</a></li> <li><a title=\"AGM-154联合战区外武器\">AGM-154 JSOW</a></li> <li><a title=\"AGM-158联合空面导弹\">AGM-158 JASSM</a></li> <li><a title=\"布拉莫斯导弹\">BrahMos</a></li> <li><a title=\"无畏巡航导弹\">Nirbhay</a></li> <li><a title=\"Kh-15导弹（页面不存在）\">Raduga Kh-15</a></li> <li><a title=\"Kh-22导弹\">Raduga Kh-22</a></li> <li><a title=\"暴风影导弹\">Storm Shadow</a></li> <li><a>YJ-18</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "各种类型导弹",
+        "format": "text/html",
+        "sha256": "e2e269ad92f4f49dd402e15c5abd489b21814033dc94bc6e4e00f037b8d93f73",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">各种类型<a>导弹</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">依发射平台<br>分类</th><td class=\"navbox-list\"> <ul><li><a>巡航导弹</a> <ul><li><a title=\"陆射巡航导弹（页面不存在）\">陆射巡航导弹</a>（GLCM）</li></ul></li> <li><a>面对空导弹</a>（SAM） <ul><li><a>便携式防空导弹</a></li></ul></li> <li><a>面对面导弹</a>（SSM） <ul><li><a>舰对舰导弹</a></li> <li><a>战术弹道导弹</a>（TBM）</li> <li><a>弹道导弹</a> <ul><li><a>战区弹道导弹</a>（TBM）</li></ul></li> <li><a>洲际弹道导弹</a>（ICBM）</li> <li><a>远程弹道导弹</a>（IRBM）</li> <li><a>中程弹道导弹</a>（MRBM）</li> <li><a>短程弹道导弹</a>（SRBM）</li></ul></li> <li><a>空对空导弹</a>（AAM） <ul><li><a title=\"超视距作战\">超视距导弹</a></li></ul></li> <li><a>空对面导弹</a>（ASM） <ul><li><a>空射弹道导弹</a>（ALBM）</li> <li><a>空射巡航导弹</a>（ALCM）</li> <li><a>空对舰导弹</a></li></ul></li> <li><a>潜射弹道导弹</a>（SLBM）</li> <li><a>潜射巡航导弹</a>（SLCM）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依攻击目标<br>分类</th><td class=\"navbox-list\"> <ul><li><a>反弹道导弹</a>（ABM）</li> <li><a>反辐射导弹</a>（ARM）</li> <li><a>反卫星武器</a>（ASAT）</li> <li><a>反舰弹道导弹</a>（ASBM）</li> <li><a>反舰导弹</a>（AShM）</li> <li><a>反潜导弹</a>（ASuM）</li> <li><a title=\"反坦克导弹\">反战车导弹</a>（ATGM）</li> <li><a title=\"对地攻击导弹（页面不存在）\">对地攻击导弹</a>（LAM）</li> <li><a title=\"便携式防空导弹\">人携式防空导弹系统</a>（MANPADS）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依<a>导弹制导</a><br>方式分类</th><td class=\"navbox-list\"> <ul><li><a title=\"火箭弹\">无导引</a></li> <li><a>雷达导引</a> <ul><li><a>雷达高度计</a></li> <li><a>主动雷达导引</a>（ARH）</li> <li><a title=\"半主动雷达制导\">半主动雷达导引</a>（SARH）</li> <li><a title=\"被动雷达（页面不存在）\">被动雷达</a></li></ul></li> <li><a title=\"导弹制导\">被动导引</a></li> <li><a title=\"经导弹中继导引（页面不存在）\">经导弹中继导引</a>（TVM）</li> <li><a title=\"反辐射导弹\">反辐射导引</a></li> <li><a title=\"指令导引（页面不存在）\">指令导引</a></li> <li><a title=\"视线内指令导引（页面不存在）\">视线内指令导引</a>（CLOS）</li> <li><a title=\"视线外指令导引（页面不存在）\">视线外指令导引</a>（COLOS）</li> <li><a title=\"手动瞄准线指令\">人工视线内指令导引</a>（MCLOS）</li> <li><a title=\"瞄准线半自动指令\">半自动视线内指令导引</a>（SACLOS）</li> <li><a title=\"全自动视线内指令导引（页面不存在）\">全自动视线内指令导引</a>（ACLOS）</li> <li><a>比例导引</a></li> <li><a>追踪导引</a></li> <li><a title=\"乘波导引\">波束导引</a>（LOSBR）</li> <li><a>红外线导引</a></li> <li><a title=\"激光导引（页面不存在）\">激光导引</a></li> <li><a title=\"有线导引导弹\">有线导引</a></li> <li><a title=\"导引炸弹\">卫星导引</a> <ul><li><a>全球定位系统</a>（GPS）</li> <li><a>格洛纳斯系统</a></li></ul></li> <li><a title=\"惯性导航系统\">惯性导引</a></li> <li><a title=\"星光-惯性导引（页面不存在）\">星光-惯性导引</a></li> <li>地形导引 <ul><li><a title=\"地形比对导航（页面不存在）\">地形比对导航</a></li> <li><a title=\"数位场景比对相关（页面不存在）\">数位场景比对相关</a></li></ul></li> <li><a title=\"自动目标识别\">自动目标辨识</a>（ATR）</li> <li><a>无线电导引</a></li> <li><a>电视导引</a></li> <li><a title=\"对比导引头（页面不存在）\">对比导引头</a></li> <li><a>预测视线导引</a>（PLOS）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">相关列表</th><td class=\"navbox-list\"> <ul><li><a title=\"军用火箭列表（页面不存在）\">军用火箭列表</a></li> <li><a title=\"导弹列表（页面不存在）\">导弹列表</a></li> <li><a title=\"各国导弹列表（页面不存在）\">各国导弹列表</a></li> <li><a title=\"反舰导弹列表（页面不存在）\">反舰导弹列表</a></li> <li><a title=\"反战车导弹列表（页面不存在）\">反战车导弹列表</a></li> <li><a title=\"洲际弹道导弹列表（页面不存在）\">洲际弹道导弹列表</a></li> <li><a title=\"地对空导弹列表（页面不存在）\">地对空导弹列表</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><i>另见：</i> <a>探空火箭</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

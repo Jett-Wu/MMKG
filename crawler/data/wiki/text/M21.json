@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M21自行迫击炮",
+    "keyword": "M21自行迫击炮",
+    "qid": "Q297282"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M21",
+    "article_title": "M21",
+    "page_id": 478475,
+    "revision_id": 83587868,
+    "revision_time": "2024-07-28T11:05:54Z",
+    "revision_sha1": "0699dd7400bab074ab1c45eb45ec42652646a9e9",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=83587868&variant=zh-cn",
+    "collected_at": "2026-08-21T03:56:27+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M21</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"3\">导航 </th></tr> <tr> <td> </td> <td><a title=\"L21（页面不存在）\">L21</a> </td> <td> </td></tr> <tr> <td><a>M20</a> </td> <td><b>M21</b> </td> <td><a>M22</a> </td></tr> <tr> <td> </td> <td><a title=\"N21（页面不存在）\">N21</a> </td> <td> </td></tr> <tr> <td><b>M21</b> </td> <td>- </td> <td><a title=\"21M（页面不存在）\">21M</a><b></b> </td></tr></tbody></table> <p><b>M21</b>可以指： </p> <ul><li><a>美国</a><a>M21狙击手武器系统</a></li> <li><a>塞尔维亚</a><a title=\"扎斯塔瓦M21突击步枪\">Zastava M21突击步枪</a></li> <li><a title=\"M21 (疏散星团)\">M21</a>，一个<a>疏散星团</a></li> <li><a>M21式自行迫击炮</a></li></ul>",
+    "navboxes": []
+  }
+}

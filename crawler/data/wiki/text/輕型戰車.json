@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "轻型战车",
+    "keyword": "轻型战车",
+    "qid": "Q875583"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "輕型戰車",
+    "article_title": "輕型戰車",
+    "page_id": 3260572,
+    "revision_id": 79292713,
+    "revision_time": "2023-10-09T13:31:11Z",
+    "revision_sha1": "ce78ca9f12f2e067997c9560670118c5111f1f15",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=79292713&variant=zh-cn",
+    "collected_at": "2026-08-21T04:00:47+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">轻型坦克</span></span>",
+    "html": "<figure><figcaption>M-551谢里登轻型坦克</figcaption></figure> <p><b>轻型坦克</b>（简称<b>轻坦</b>）在<a>第二次世界大战</a>时期是指车重在10至20<a>吨</a>和使用轻型<a>坦克炮</a>的坦克，当时的主要的轻型坦克举例有: </p> <ul><li> <a>苏联</a><a>T-18坦克</a></li> <li> <a>苏联</a><a>T-26坦克</a></li> <li> <a>苏联</a><a>BT坦克</a></li> <li> <a>纳粹德国</a><a>二号坦克</a></li> <li> <a>美国</a><a>M3/M5斯图亚特坦克</a></li> <li> <a>美国</a><a>M24霞飞坦克</a></li> <li> <a>日本</a><a>九五式轻型坦克</a></li></ul> <p>在二战后轻型坦克的重量和火力都得到强化甚至直迫以往的中型坦克，举例有: </p> <ul><li> <a>苏联</a><a>PT-76两栖坦克</a></li> <li> <a>美国</a><a>M551谢里登轻型坦克</a></li> <li> <a>美国</a><a>M41轻型坦克</a></li> <li> <a>中华民国</a><a>六四式轻型坦克</a></li> <li> <a>中华民国</a><a>M41D轻型坦克</a></li> <li> <a>中华人民共和国</a><a>62式轻型坦克</a></li> <li> <a>中华人民共和国</a><a>VT-5轻型坦克</a></li> <li> <a>中华人民共和国</a><a>15式轻型坦克</a></li></ul> <p>轻型坦克的作用是侦察和空降作战，但有着装甲薄弱的缺点，在现今各种反坦克武器之下生存率低，再加上<a title=\"步兵战车\">步兵坦克</a>的出现，故轻型坦克的发展已式微，只有中国因为高原与丘陵地多，还保有一定数量的轻型坦克。 </p><p>不过近年美国在全球各地介入冲突，所以除了传统的步兵师与装甲师，还需要不同的兵种，如<a>美国陆军第10山地师</a>或<a>美国陆军第82空降师</a>。山地师负责<a>山地战</a>，崎岖的山地不适合重型主战坦克运动，轮型装甲车的越野能力还是略逊于履带型车辆，山区很多时候也会限制<a>直升机</a>的活动，但轻型坦克却符合所有的需求，可伴随山地师在山区作战。<a>空降部队</a>是由方便伞降的轻装步兵组成，因此极需火力支援，但重型主战坦克不易运输，更不可能伞降，难以在第一时间配合空降师作战。所以<a>美国陆军</a>面对现实，选择一款防护力较差，火力有限的支援系统即“机动防护火力系统（Mobile Protected Firepower , MPF）”。即<a>M8-AGS</a>与正式服役的<a>M10布克坦克</a>。。 </p>",
+    "navboxes": [
+      {
+        "title": "装甲战斗车辆列表",
+        "format": "text/html",
+        "sha256": "be133d1b3b2b3fb83aaa25f38c66b312a2c69de45a429caa30816e0b44abd12c",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>装甲战斗车辆</a>列表</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>坦克</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>巡航坦克</a></li> <li><a title=\"步兵坦克\">步兵战车</a></li> <li><a>坦克歼击车</a></li> <li><a>主战坦克</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">吨重分级</th><td class=\"navbox-list\"> <ul><li><a>小坦克</a></li> <li><a>轻型坦克</a></li> <li><a>中型坦克</a></li> <li><a>重型坦克</a></li> <li><a>超重型坦克</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特殊</th><td class=\"navbox-list\"> <ul><li><a title=\"Mark I 坦克\">菱形坦克</a></li> <li><a>防空坦克</a></li> <li><a>两栖坦克</a></li> <li><a>空降坦克</a></li> <li><a>多炮塔坦克</a></li> <li><a>火焰喷气坦克</a></li> <li><a title=\"地雷处理坦克（页面不存在）\">地雷处理坦克</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自行火炮</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"自行防空武器\">自走式防空炮</a></li> <li><a title=\"榴弹炮\">自行榴弹炮</a></li> <li>自行<a>无后座力炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>突击炮</a></li> <li>自走式<a title=\"反坦克炮\">战防炮</a></li> <li><a>列车炮</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>装甲车</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>半履带车</a></li> <li><a title=\"装甲输送车\">装甲运兵车</a></li> <li><a>火炮牵引车</a></li> <li><a title=\"步兵战车\">步兵战斗车</a></li> <li><a title=\"侦察车（页面不存在）\">侦察车</a></li> <li><a>两栖车辆</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"轮式装甲车\">轮式</a></th><td class=\"navbox-list\"> <ul><li><a>步兵机动车辆</a></li> <li><a>防地雷反伏击车</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a title=\"装甲架桥车\">架桥坦克</a></li> <li><a>装甲救济车</a></li> <li><a title=\"战斗工程车（页面不存在）\">战斗工程车</a></li> <li><a title=\"核生化侦察车（页面不存在）\">核生化侦察车</a></li> <li><a>装甲列车</a></li> <li><a title=\"武装改装车\">枪卡车</a></li> <li><a>导弹发射车</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">列表</th><td class=\"navbox-list\"> <ul><li>坦克 <ul><li><a title=\"坦克列表\">按年代</a></li> <li><a title=\"依世代划分的主战坦克列表\">按世代</a></li></ul></li> <li><a>火炮列表</a></li> <li>装甲车 <ul><li><a title=\"履带式装甲车列表（页面不存在）\">履带式</a></li> <li><a title=\"轮式（页面不存在）\">轮式</a></li></ul></li> <li><a title=\"非装甲坦克（页面不存在）\">非装甲坦克</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li><a>Category:装甲战斗车辆</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

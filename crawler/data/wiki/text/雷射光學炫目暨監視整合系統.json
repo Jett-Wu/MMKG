@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "远程监视",
+    "keyword": "远程监视",
+    "qid": "Q124391478"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "雷射光學炫目暨監視整合系統",
+    "article_title": "雷射光學炫目暨監視整合系統",
+    "page_id": 9009315,
+    "revision_id": 92776100,
+    "revision_time": "2026-05-24T08:56:58Z",
+    "revision_sha1": "3704a0ca971a153ea57666187c85b2d5c84b8f74",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92776100&variant=zh-cn",
+    "collected_at": "2026-08-20T23:11:38+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "激光光学眩目暨监视整合系统",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> 激光光学眩目暨监视整合系统 </th></tr><tr><td colspan=\"2\">阿利·伯克级驱逐舰<a title=\"普雷贝尔号驱逐舰 (DDG-88)\">普雷贝尔号</a>上的HELIOS系统发射激光，摄于2024年</td></tr><tr><th scope=\"row\">类型</th><td>高能<a>激光武器</a><br><a title=\"近迫武器系统\">近迫防空</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>2022年起</td></tr><tr><th scope=\"row\">使用方</th><td><a>美国海军</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发日期</th><td>2018年</td></tr><tr><th scope=\"row\">生产商</th><td><a>洛克希德·马丁</a></td></tr><tr><th scope=\"row\">制造数量</th><td>2套（1套舰载，1套地面测试）</td></tr></tbody></table> <p><b>激光光学眩目暨监视整合系统</b>（英语：<b>H</b>igh <b>E</b>nergy <b>L</b>aser with <b>I</b>ntegrated <b>O</b>ptical-dazzler and <b>S</b>urveillance，简称<b>HELIOS</b>）是由<a>洛克希德·马丁</a>公司从2018年起研发的60<a>千瓦</a>级高能<a>激光武器</a>。能执行反<a title=\"无人航空载具\">无人机</a>，反导弹，反<a title=\"快速攻击艇（页面不存在）\">快速攻击艇</a>和长距离侦测任务，并已经整合到<a>宙斯盾战斗系统</a>中。。 </p> <h2>设计</h2> <p>HELIOS系统采用模块化供电与光纤配置，其功率约60至120千瓦。除打击无人机和<a title=\"导弹防御\">反导</a>外，该系统还执行远程监视及传感器致盲任务。其优势包括高精度打击、相对低廉的作战成本，以及最远可达6英里的多目标打击能力。截至2024年，<a>洛克希德·马丁</a>正在开发功率更高的新一代高能激光武器，预计功率达到150至300千瓦。 </p> <h2>使用</h2> <p>2022年，美国海军在<a title=\"阿利·伯克级驱逐舰\">伯克级</a><a title=\"普雷贝尔号驱逐舰 (DDG-88)\">普雷贝尔号</a>驱逐舰上安装首台HELIOS系统。2024年，这台HELIOS成功进行了首次反无人机测试，标志着美国海军使用激光武器应对空中威胁方面取得重大进展。 </p><p>截至2024年底，HELIOS系统共交付使用了2套，除<a title=\"普雷贝尔号驱逐舰 (DDG-88)\">普雷贝尔号</a>驱逐舰上安装的一套以外，还有一套用于地面测试。美国海军计划将HELIOS作为海军舰载<a>激光武器</a>的初步集成化试验平台，并基于测试结果，发展使用激光对抗<a>反舰导弹</a>和<a>巡航导弹</a>的战术理论。 </p> <h2>参见</h2> <ul><li> <a>AN/SEQ-3激光武器系统</a></li> <li> <a>沉默猎手</a></li> <li> <a>LY-1激光武器系统</a></li> <li> <a>铁束激光导弹防御系统</a></li> <li> <a title=\"龙火激光武器（页面不存在）\">龙火激光武器</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "定向能量武器",
+        "format": "text/html",
+        "sha256": "4ee81f367617053ea36eacc906bf1f26c170b07fa98309e07ba2ca2fcb900923",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"能量武器\">定向能量武器</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>电磁武器</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"电激光器（页面不存在）\">电激光诱导器</a></th><td class=\"navbox-list\"><a title=\"激光诱导等离子体通道（页面不存在）\">LIPC</a><sup>o</sup> · <a title=\"激光制导能量（页面不存在）\">LGE</a><sup>o</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\">射频/微波武器</th><td class=\"navbox-list\"><a title=\"主动拒止系统（页面不存在）\">ADS</a> · <a title=\"战术高功率作战响应器（页面不存在）\">THOR</a><sup>o</sup> · <a title=\"Vigilant Eagle（页面不存在）\">Vigilant Eagle</a> · <a title=\"博福斯HPM Blackout（页面不存在）\">Blackout</a> · <a title=\"反电子高功率微波先进导弹项目（页面不存在）\">CHAMP</a> · <a title=\"FK-4000高功率微波武器\">FK-4000</a> · <a title=\"Epirus Leonidas（页面不存在）\">Epirus Leonidas</a> · <a title=\"射频定向能武器(英国)（页面不存在）\">RFDEW</a><sup>o</sup> · <a title=\"雷神相位器（页面不存在）\">Raytheon Phaser</a><sup>o</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\">定向<a>电磁脉冲</a></th><td class=\"navbox-list\"><a title=\"反电子高功率微波先进导弹项目（页面不存在）\">CHAMP</a> · <a title=\"ALKA（页面不存在）\">ALKA</a> · HiJENKS<sup>o</sup> · <a title=\"EDM4S（页面不存在）\">EDM4S</a></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>激光武器</a></th><td class=\"navbox-list\"><a title=\"天顶星（页面不存在）\">ALI</a><sup>c</sup> · <a title=\"地球-3（页面不存在）\">Terra-3</a><sup>c</sup> · <a title=\"中红外先进化学激光器（页面不存在）\">MIRACL</a><sup>c</sup> · <a title=\"1K17激光坦克\">1K17</a><sup>x</sup> · <a title=\"ZM-87便携式激光干扰器（页面不存在）\">ZM-87</a> · <a title=\"Zeus-HLONS（页面不存在）\">Zeus-HLONS</a> · <a title=\"先进战术激光（页面不存在）\">ATL</a><sup>c</sup> · <a title=\"战术高能激光（页面不存在）\">THEL</a><sup>c</sup>（<a title=\"HELRAM（页面不存在）\">HELRAM</a>） · <a title=\"YAL-1机载激光系统\">YAL-1</a><sup>c</sup> · <a title=\"AN/SEQ-3激光武器系统\">AN/SEQ-3</a><sup>c</sup> · <a title=\"ALKA（页面不存在）\">ALKA</a> · <a>HELIOS</a><sup>o</sup> · <a title=\"铁束激光导弹防御系统\">铁束</a> · <a>沉默猎手</a> · <a title=\"燎原-1激光武器系统\">LY-1</a> · <a title=\"OW5（页面不存在）\">OW5</a> · <a title=\"龙火激光武器（页面不存在）\">龙火</a><sup>o</sup> · <a title=\"HELLADS（页面不存在）\">HELLADS</a><sup>o</sup> · <a title=\"脉冲能量弹丸（页面不存在）\">PEP</a><sup>o</sup> · <a title=\"光刃（页面不存在）\">光刃</a> · <a title=\"激光武器\">天光</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>粒子束武器</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"等离子武器\">离子束</a></th><td class=\"navbox-list\"><a title=\"磁加速环实现超高定向能量和辐射项目（页面不存在）\">MARAUDER</a><sup>c</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\">中性粒子束</th><td class=\"navbox-list\"><a title=\"火箭载束试验（页面不存在）\">BEAR</a><sup>c</sup></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>声波武器</a></th><td class=\"navbox-list\"><a title=\"长距离扬声装置\">LRAD</a></td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><sup>x</sup>：未量产 · <sup>c</sup>：试验武器或装置 · <sup>o</sup>：测试或研发中</td></tr></tbody></table>"
+      }
+    ]
+  }
+}

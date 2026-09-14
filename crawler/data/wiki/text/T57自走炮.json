@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "T56/57GMC",
+    "keyword": "T56/57GMC",
+    "qid": "Q18226850"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "T57自走炮",
+    "article_title": "T57自走炮",
+    "page_id": 4114211,
+    "revision_id": 92013785,
+    "revision_time": "2026-03-23T14:14:47Z",
+    "revision_sha1": "ace34918ab5247e4fb6f404fc0bf4fa2ea0de186",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92013785&variant=zh-cn",
+    "collected_at": "2026-08-21T00:45:23+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">T57自行火炮</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> T57式3寸火炮载具<br>T57 3-inch gun motor carriage </th></tr><tr><td colspan=\"2\"><figure><figcaption></figcaption></figure>上图为T56，下图为T57</td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发日期</th><td>1942-1943</td></tr><tr><th scope=\"row\">生产商</th><td>美国汽车和铸造厂</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">主武器</th><td>3寸<a title=\"3寸50倍径火炮\">Mk 22 76毫米加农炮</a></td></tr></tbody></table> <p><b>T57式3寸火炮载具</b>是一款美国自行火炮。它使用了<a title=\"M3轻型坦克\">M3A3斯图亚特式轻型坦克</a>的底盘，是之前的T56的改进型。 </p><p>1942年9月，美军开始尝试将3寸火炮装上改装过的M3A3轻型坦克的底盘。这款火炮即T56式3寸火炮载具。这款火炮的发动机被移动到了中部，而火炮和保护乘员的护盾则是后置。但是3寸火炮对于T56来说过重，并对其性能造成了不利影响。T56还有另外一个问题就是乘员太少，炮组人员作业负担极重使得射击速度低下。因此衍生的T57是在T56基础上尝试进一步改良。它使用了一台功率更强的发动机，并且去除了护盾，但测试结果依然不令人满意。最终，美军在1943年2月放弃了T57的研发计划。 </p> <h2>参考</h2>",
+    "navboxes": [
+      {
+        "title": "美国二战装甲战斗车辆",
+        "format": "text/html",
+        "sha256": "0d2d2a61751b48784845eb452f8fe96611e6e975e3d720c7360c39ebb7617a73",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>美国</a>二战装甲战斗车辆</th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"><a>美国陆军</a> · <a>美国海军陆战队</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>轻型坦克</a></th><td class=\"navbox-list\"><a>M2轻型坦克</a> · <a title=\"M3/M5斯图亚特坦克\">M3/M5斯图亚特</a> · <a title=\"M22蝗虫式轻型坦克\">M22 “蝗虫”</a> · <a title=\"M24霞飞坦克\">M24霞飞</a> · <a title=\"玛蒙-赫林顿CTLS轻型坦克\">玛蒙-赫林顿CTLS</a></td><td rowspan=\"8\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>中型坦克</a>及<a>重型坦克</a></th><td class=\"navbox-list\"><a>M2中型坦克</a> · <a>M3李坦克</a> · <a title=\"M4雪曼坦克\">M4雪曼</a> · <a title=\"M26潘兴坦克\">M26潘兴</a> · <a title=\"T20中型坦克\">M27蚱蜢</a> · <a title=\"M7中型坦克\">M28螳螂</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自行火炮</a></th><td class=\"navbox-list\"><a title=\"M2半履带车\">M4自走迫击炮车</a> · <a title=\"M21式自行迫击炮\">M21自走迫击炮车</a> · <a>T30自走榴弹炮</a> · <a title=\"M7牧师式自行火炮\">M7牧师自行火炮</a> · <a>M8自行火炮</a> · <a>M12自行火炮</a> · <a title=\"M37自行火炮（页面不存在）\">M37自行火炮</a> · <a>M40自行火炮</a> · <a>M41自行榴弹炮</a> · <a title=\"M43自行火炮（页面不存在）\">M43自行火炮</a> · <a>M44自行火炮</a> · <a title=\"M3半履带车\">M3自行火炮</a> · <a title=\"M3半履带车\">M16自行火炮</a> · <a>T34风琴多管火箭炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"坦克歼击车\">自行反坦克炮</a></th><td class=\"navbox-list\"><a title=\"M10坦克歼击车\">M10自行反坦克炮</a> · <a title=\"M18坦克歼击车\">M18自行反坦克炮</a> · <a title=\"M36坦克歼击车\">M36自行反坦克炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>装甲车</a></th><td class=\"navbox-list\"><a title=\"M8装甲车\">M8灰狗</a> · <a>M3侦察车</a> · <a title=\"M8装甲车\">M20通用装甲车</a> · <a>T17猎鹿犬</a> · <a>T18猎猪犬</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>半履带车</a></th><td class=\"navbox-list\"><a>M2半履带车</a> · <a title=\"M3半履带车\">M3人员运输半履带车</a> · <a title=\"M2半履带车\">M4迫击炮运输半履带车</a> · <a title=\"M3半履带车\">M5人员运输半履带车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>两栖车辆</a></th><td class=\"navbox-list\"><a>履带登陆车</a> · <a>DUKW</a> · <a>福特GPA两栖吉普车</a> · <a>M29装甲车</a> · <a>DD坦克</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">实验性车辆</th><td class=\"navbox-list\"><a title=\"T1轻型坦克（页面不存在）\">T1轻型坦克</a> · <a title=\"M38猎狼犬\">M38猎狼犬装甲车</a> · <a title=\"T18自行火炮\">T18HMC</a> · <a title=\"M6重型坦克\">T1/M6重型坦克</a> · <a title=\"T28超重型坦克\">T28/T95 GMC坦克</a> · <a>T14突击坦克</a> · <a>T29重型坦克</a> · <a>T30重型坦克</a> · <a>T32重型坦克</a> · <a>T56/57GMC</a> · <a>T20中型坦克</a> · <a title=\"通用载具\">T16装甲运兵车</a> · <a title=\"M3半履带车\">T54自行火炮</a> · <a title=\"T40/M9坦克歼击车\">T40/M9自行反坦克炮</a> · <a title=\"T82自行火炮（页面不存在）\">T82自行火炮</a> · <a title=\"T92自行火炮\">T84HMC</a> · <a title=\"T92自行火炮\">T92/93HMC</a> · <a>M7中型坦克</a> · <a title=\"M8自行火炮\">T88自行火炮</a> · <a>T27装甲车</a> · <a>T55E1自行火炮</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

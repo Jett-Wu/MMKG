@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "军事计划",
+    "keyword": "军事计划",
+    "qid": "Q149377"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Military operation plan",
+    "article_title": "Military operation plan",
+    "page_id": 11499327,
+    "revision_id": 1345360423,
+    "revision_time": "2026-03-25T18:30:35Z",
+    "revision_sha1": "5441f0166362db186f4f08e25beeb3802c1bc903",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1345360423",
+    "collected_at": "2026-08-21T04:14:40+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Military operation plan</span></span>",
+    "html": "<p>A <b>military operation plan</b> (commonly called a <b>war plan</b> before <a>World War II</a>) is a formal <a title=\"Plan\">plan</a> for <a title=\"Military\">military armed forces</a>, their <a title=\"Military organization\">military organizations</a> and units to conduct operations, as drawn up by commanders within the <a title=\"Combat operations process\">combat operations process</a> in achieving objectives before or during a <a title=\"War\">conflict</a>. Military plans are generally produced in accordance with the <a title=\"Military doctrine\">military doctrine</a> of the troops involved. Because planning is a valuable exercise for senior military staff, in peacetime nations generally produce plans (of varying detail) even for very unlikely hypothetical scenarios. </p><p><a>Plan XVII</a> and the <a>Schlieffen Plan</a> are examples of <a>World War I</a> military plans. The <a>United States</a> developed a famous color-coded set of war plans in the early 20th century; see <a>United States color-coded war plans</a>. </p><p>Military plans often have <a title=\"Code name\">code names</a>. </p> <h2>United States</h2> <p>A <a>U.S. Department of Defense</a> Operations Plan (OPLAN) is a complete and detailed plan for conducting <a title=\"Joint warfare\">joint</a> military operations. Such plans are developed by the staff of a <a title=\"Unified combatant command\">unified combatant command</a> in response to actual or potential situations for which military operations may be required. An OPLAN is executed when the commander issues an <a title=\"Operations order\">operations order</a> (OPORD), or when the <a title=\"Chairman of the Joint Chiefs of Staff\">chairman of the Joint Chiefs of Staff</a> (CJCS) issues an execute order (EXORD) at the direction of the <a title=\"United States Secretary of Defense\">United States secretary of defense</a> to implement a decision by the <a title=\"President of the United States\">president</a> to initiate military operations. A concept plan (CONPLAN) is an operation plan in concept form, often lacking the level of details normally found in other military plans. </p><p>Among publicly known U.S. Operations Plans are two which address possible events on the Korean Peninsula, <a>OPLAN 5027</a>, the U.S. general war plan which has been regularly updated since at least the mid-1990s, and <a>OPLAN 5029</a>, a plan catering to a sudden collapse of the <a>Democratic People's Republic of Korea</a>. <a>OPLAN 8044</a> and <a>OPLAN 8010</a> are both successor plans to the <a>Single Integrated Operational Plan</a>, the general plan for nuclear war from 1961 to 2003. <a title=\"U.S. Central Command OPLAN 1003-98\">OPLAN 1003-98</a> was the pre-2002 plan for war with <a>Iraq</a>. As of 2024, the current general plan is OPLAN 8010–12. </p> <h2>North Atlantic Treaty Organization</h2> <p>In the <a title=\"NATO\">North Atlantic Treaty Organization</a> (NATO) the successful planning of multinational military operations requires common doctrine. This doctrine is documented in Allied Joint Publication (AJP) five, which is aimed primarily at those engaged in operational-level planning, specifically commanders and staffs employed in joint force command headquarters and component command headquarters. It describes the fundamental aspects of planning joint operations at the operational level and provides an overarching framework of the key planning principles, considerations and process steps that are followed in operational-level planning. </p> <h2>See also</h2> <ul><li><a>United States color-coded war plans</a></li> <li><a>List of established military terms</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"http://www.globalsecurity.org/military/ops/oplan.htm\">Operation Plans (OPLAN)</a> - from GlobalSecurity.org</li> <li><a href=\"http://www.mod.uk/DefenceInternet/MicroSite/DCDC/OurPublications/JDWP/Jdp500CampaignPlanning.htm\">UK Planning Doctrine JDP 5-00 Campaign Planning</a> <a href=\"https://web.archive.org/web/20121102034650/http://www.mod.uk/DefenceInternet/MicroSite/DCDC/OurPublications/JDWP/Jdp500CampaignPlanning.htm\">Archived</a> 2012-11-02 at the <a>Wayback Machine</a></li></ul>",
+    "navboxes": []
+  }
+}

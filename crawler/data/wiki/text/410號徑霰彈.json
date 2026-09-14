@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": ".410号径霰弹",
+    "keyword": ".410号径霰弹",
+    "qid": "Q782168"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": ".410號徑霰彈",
+    "article_title": ".410號徑霰彈",
+    "page_id": 4058072,
+    "revision_id": 82130917,
+    "revision_time": "2024-04-02T19:46:17Z",
+    "revision_sha1": "bc7d03bf959c41b047c4162c3b8cab65db2ee2de",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=82130917&variant=zh-cn",
+    "collected_at": "2026-08-21T03:45:15+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">.410号径霰弹</span></span>",
+    "html": "<p><b>.410号径霰弹</b>（<b>.410 Bore</b>或<b>.410 Gauge</b>）是常用<a>霰弹</a>中最小的号径。它的粗度跟<a title=\".45柯尔特（页面不存在）\">.45柯尔特</a>弹差不多，但长度明显较长，大概有76毫米（3.0寸）长。所以一些<a>单发枪械</a>与转轮手枪即使没有经过改装也能发射。 </p> <h2>容量比较</h2> <table class=\"wikitable\"> <tbody><tr> <th>长度／装载 </th> <th>#000号<a title=\"霰弹弹丸\">鹿弹</a>（.36\"） </th> <th>#4号鹿弹（.24\"） </th></tr> <tr> <td>2½\"长的410号径霰弹 </td> <td>3或4颗 </td> <td>8颗 </td></tr> <tr> <td>3\"长的410号径霰弹 </td> <td>5颗 </td> <td>9颗 </td></tr> <tr> <td>2¾\"长的12号径霰弹 </td> <td>7颗 </td> <td>34颗 </td></tr> <tr> <td>3\"长的12号径霰弹 </td> <td>9颗 </td> <td>41颗 </td></tr></tbody></table> <p>.410号径霰弹的这个号码是所有霰弹中较独特的，其他定装霰弹的号径号码都有照着一种标号规则来表示，霰弹枪号径代表的是正好能够塞入枪管的铅球重量英磅数的分数分母。例如12号径是代表枪管正好能塞1/12英磅的铅球，20号径代表枪管正好能塞1/20英镑的铅球。.410号霰弹若以此规则来标示大致等于67号径的大小，也就是1/67英磅的铅球。 </p> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

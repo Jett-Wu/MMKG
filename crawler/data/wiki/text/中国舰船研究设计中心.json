@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "中国舰船研究设计中心",
+    "keyword": "中国舰船研究设计中心",
+    "qid": "Q131189724"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "中国舰船研究设计中心",
+    "article_title": "中国舰船研究设计中心",
+    "page_id": 8918523,
+    "revision_id": 87623095,
+    "revision_time": "2025-06-06T15:20:16Z",
+    "revision_sha1": "a9b2dad0ff31cebe07dc8ee0de52128a138b9389",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87623095&variant=zh-cn",
+    "collected_at": "2026-08-21T02:51:47+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国舰船研究设计中心</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">中国舰船研究设计中心</th></tr><tr><th scope=\"row\"><a title=\"Category:公司\">公司类型</a></th><td>国有企业</td></tr><tr><th scope=\"row\">公司前身</th><td>中国船舶集团第七〇一研究所</td></tr><tr><th scope=\"row\">代表人物</th><td><a>朱英富</a></td></tr><tr><th scope=\"row\">总部</th><td> <a title=\"中华人民共和国\">中国</a><a>湖北省</a><a>武汉市</a></td></tr><tr><th scope=\"row\"><a title=\"控股公司\">母公司</a></th><td><a>中国船舶重工集团公司</a></td></tr></tbody></table> <p><b>中国舰船研究设计中心</b>，又称<b>武汉船舶设计研究所</b>、前身为中国船舶集团第七〇一研究所（<b>701所</b>），是隶属于中国船舶重工集团公司，专业从事舰船设计、研究和开发的核心机构之一。该机构总部位于湖北省武汉市，自成立以来承担了许多中国海军舰艇的研发任务，是中国船舶工业的重要组成部分。 </p> <h2>历史背景</h2> <p>中国舰船研究设计中心成立于1950年代末期，伴随着新中国海军建设的起步而成立。最初的主要任务是对当时的苏联舰艇进行逆向工程，以满足中国海军对现代化舰艇的需求，其代表舰艇为<a>051型导弹驱逐舰</a>。而随着中国科技水平的逐步提升，701所也开始独立设计和开发适合本国的各类军、民用舰艇。 </p> <h2>机构组成</h2> <p>中国舰船研究设计中心本部位于武汉市，在上海市亦设有分部。<a title=\"辽宁号航空母舰\">辽宁舰</a>的等比例陆上联合试验设施“水泥航母”便是该中心于<a>黄家湖</a>设立的分所所区其中的建筑。 </p> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

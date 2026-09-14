@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Chalk (military)",
+    "keyword": "Chalk (military)",
+    "qid": "Q5068783"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "完成裝載部隊",
+    "article_title": "完成裝載部隊",
+    "page_id": 8883858,
+    "revision_id": 90543108,
+    "revision_time": "2025-12-06T22:18:13Z",
+    "revision_sha1": "7e17beddf991320fbbd18a272e32fd8e13f96111",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90543108&variant=zh-cn",
+    "collected_at": "2026-08-21T02:26:34+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">完成装载部队</span></span>",
+    "html": "<p><b>完成装载部队</b>（英语：Chalk），又称<b>粉笔</b>，是一个军事术语，指可以用一架飞机进行部署的部队编制，规模取决于飞机装载量和任务性质，在<a>空中突击</a>时大约是<a>排</a>规模，在<a title=\"空降部队\">空降行动</a>中大约是<a>连</a>规模。这术语最初在<a>第二次世界大战</a>期间的<a>霸王行动</a>为了空降部队而创造，当时士兵会用<a>粉笔</a>把飞机编号写在背上，以方便辨识士兵要登上哪架运输机。后来在<a>越南战争</a>期间，时常可见用粉笔在直升机侧面写上编号，完成装载部队一词从此就被用作官方军事术语而不是普通的俚语。 </p><p>在现代的军事术语中，完成装载部队也可以包含飞机运输的乘员和物资，按照到达时的顺序装载，规划人员会用编号来表示飞机载运的情况，例如“你在粉笔五号，但你的装备将由粉笔二号运送”。<a>美国陆军第75游骑兵团</a>经常使用这个术语，一支完成装载部队可以由一个连组成，也可以是一支四人小组，四人是可以完成装载部队的最少人数。 </p> <h2>备注</h2> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "政治协理员",
+    "keyword": "政治协理员",
+    "qid": "Q19852641"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "政治协理员",
+    "article_title": "政治协理员",
+    "page_id": 4714653,
+    "revision_id": 66200942,
+    "revision_time": "2021-06-21T22:41:45Z",
+    "revision_sha1": "cc0ed1b542dfc9dc6d95edca71f4232111361c67",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=66200942&variant=zh-cn",
+    "collected_at": "2026-08-20T23:21:51+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">政治协理员</span></span>",
+    "html": "<p><b>政治协理员</b>，简称<b>协理员</b>，是<a>中国人民解放军</a>、<a title=\"中国人民武装警察部队\">武警部队</a>中的负责政治工作的领导管理职位，目的是确保<a>部队</a>接受中国共产党的领导。 </p><p>政治协理员与<a>政治委员</a>不同。政治委员与同级的军事主官同为部队首长，实行的是<b>双首长制</b>（如同中国各级行政区的行政首长与同级<a>党委书记</a>的关系）。政治委员与军事主官拥有相同的权力，互相制衡，“对所属部队的各项工作共同负责”。而政治协理员是本单位行政首长领导下负责政治工作的副职领导，实行行政首长负责制。 </p> <h2>历史</h2> <p><a>中国人民解放军</a>现行的政治协理员制度，创制于1940年<a>八路军</a>野战政治部制定的《中国国民革命军第十八集团军（第八路军）政治工作条例（草案）》。 </p> <h2>设置</h2> <p>在<a title=\"中华人民共和国军事编制\">团级及以上</a>的机关或部门设立政治协理员。因此，级别最低的是团司令部政治协理员与团后勤处政治协理员，为副营级。 </p> <h2>参考文献</h2> <h2>参见</h2> <ul><li><a>军队政治工作学</a></li> <li><a>政治委员</a></li> <li><a>政治指导员</a></li> <li><a>政治部</a></li> <li><a>党委书记</a></li></ul>",
+    "navboxes": []
+  }
+}

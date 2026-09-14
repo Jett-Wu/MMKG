@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AeroVironment Jump 20",
+    "keyword": "AeroVironment Jump 20",
+    "qid": "Q116937820"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "跳躍20無人機",
+    "article_title": "跳躍20無人機",
+    "page_id": 9070515,
+    "revision_id": 92432649,
+    "revision_time": "2026-04-27T04:40:50Z",
+    "revision_sha1": "58c3de44396a311f2d075fa850c7e36830b060b5",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92432649&variant=zh-cn",
+    "collected_at": "2026-08-21T02:32:11+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">跳跃20无人机</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> 跳跃20无人机<br>JUMP 20 UAS </th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">类型</th><td><a>无人航空载具</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">使用方</th><td> <a>美国陆军</a><br><a>美国海军陆战队</a><br> <a>乌克兰陆军</a><br> <a>中华民国</a><a>海巡署</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">生产商</th><td><a>宇航环境公司</a></td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">作战范围</th><td>185公里</td></tr><tr><th scope=\"row\">速度</th><td>时速92公里</td></tr><tr><th scope=\"row\">制导系统</th><td>自动／手动</td></tr><tr><th scope=\"row\">发射平台</th><td>地面、舰载</td></tr></tbody></table> <p><b>跳跃20无人机</b>（<b>JUMP 20 UAS</b>）是由美国加州空境公司（<a>AeroVironment</a>）研制的中型<a>垂直起降</a>固定翼<a>无人航空载具</a>，属于战术级无人机系统，具备长航时、模组化任务载荷与舰载起降能力，为<a>美国陆军</a>新一代旅级战术无人机系统之一。 </p> <h2>设计与开发</h2> <p>JUMP 20采用“固定翼＋垂直起降”（VTOL）设计，结合直升机的起降弹性与固定翼飞机的航程效率，可在无跑道环境下自动起飞与降落，适用于前线部队、偏远地区与舰载部署。该机以四具垂直升力螺旋桨提供起降能力，并在巡航时由前置螺旋桨推进飞行。 </p><p>JUMP 20的设计重点在于快速部署与高可靠度操作，整套系统可在约60分钟内完成组装与任务设定，并支援全天候运作。 </p> <h2>性能与能力</h2> <p>JUMP 20具备长时间滞空与多任务能力，其主要性能包含： </p> <ul><li>续航能力：可连续执行超过13至14小时的监侦任务</li> <li>作战半径：约185公里</li> <li>最大酬载：约13.6公斤（30磅），支援模组化任务套件</li> <li>飞行速度：最高时速约92公里</li> <li>感测能力：可搭载光电／红外线感测器、中波红外线热影像系统、通信中继设备与其他ISR模组</li> <li>舰载起降：可在高速航行舰艇上自动起降，适合海上监控与巡弋任务。</li></ul> <h2>运用</h2> <p>JUMP 20主要用于情报、监视与侦察（ISR）任务，亦可执行边境巡逻、海域监控、通信中继与战场态势感知等用途。其垂直起降特性使其能在基础设施遭破坏或环境恶劣的地区持续运作。 </p><p>美国陆军已将JUMP 20列为新一代旅级战术无人机系统，用以取代部分既有中型无人机平台。 </p> <h2>使用国</h2> <ul><li> <a>美国</a>（<a>美国陆军</a>、<a>美国海军陆战队</a>）</li> <li> <a>乌克兰</a>（<a>乌克兰陆军</a>）</li> <li> <a>中华民国</a>（<a>海巡署</a>）</li></ul> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

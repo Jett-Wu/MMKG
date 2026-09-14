@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "炮射导弹",
+    "keyword": "炮射导弹",
+    "qid": "Q5032741"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Cannon-launched guided projectile",
+    "article_title": "Cannon-launched guided projectile",
+    "page_id": 30810421,
+    "revision_id": 1292435886,
+    "revision_time": "2025-05-26T23:02:32Z",
+    "revision_sha1": "c209df64fd310a266ac412c04501cc55fbefbf6b",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1292435886",
+    "collected_at": "2026-08-20T08:46:13+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Cannon-launched guided projectile</span></span>",
+    "html": "<p><b>Cannon-launched guided projectiles</b> (<b>CLGP</b>) are <a title=\"Precision-guided munition\">precision-guided munitions</a> launched by <a title=\"Howitzer\">howitzers</a>, <a title=\"Mortar (weapon)\">mortars</a>, <a title=\"Tank gun\">tank guns</a>, and <a title=\"Naval gun\">naval guns</a>. Those projectile main propulsion system is the initial kinetic shoot, directed as much as possible toward the target. A secondary GPS or geocoordinates-based system then corrects the trajectory to increase target accuracy and fall closer to the target. This system relies on electronic guidance and pre-programmed coordinates, submitted to the round before its launch. </p> <h2>Systems capable of firing CLGPs</h2> <ul><li><a>120×570mm NATO</a> <ul><li><a title=\"Arjun (tank)\">Arjun MBT</a> – (India)</li> <li><a>Merkava</a> – (Israel)</li></ul></li> <li>120 mm mortar <ul><li><a>PLL-05</a> – (China)</li></ul></li> <li><a>125 mm smoothbore ammunition</a> <ul><li><a>T-64</a> – (Soviet Union)</li> <li><a>T-72</a> – (Soviet Union)</li> <li><a>T-80</a> – (Soviet Union)</li> <li><a>T-90</a> – (Soviet Union, Russia)</li></ul></li> <li>152 mm <ul><li><a>M60A2</a> – (United States)</li> <li><a>M551 Sheridan</a> – (United States)</li> <li><a>MBT-70</a> – (United States)</li></ul></li> <li>155 mm <ul><li><a>Archer artillery system</a> – (Sweden)</li></ul></li></ul> <h2>List of CLGPs</h2> <h3>Tank</h3> <ul><li><a title=\"105×617mm\">105x617mm NATO</a> <ul><li><a>LAHAT</a> – (Israel)</li> <li><a title=\"Falarick 105 (page does not exist)\">Falarick 105</a> – (Belgium/Ukraine)</li></ul></li> <li><a>120×570mm NATO</a> <ul><li><a>LAHAT</a> – (Israel)</li> <li><a>KSTAM</a> – (South Korea)</li> <li><a title=\"SAMHO (missile)\">SAMHO</a> – (India) (planned to also support 125 mm smoothbore)</li></ul></li> <li><a>125 mm smoothbore ammunition</a> <ul><li><a>9K112 Kobra</a> – (Soviet Union)</li> <li><a>9M119 Svir/Refleks</a> – (Soviet Union)</li></ul></li> <li>152 mm <ul><li><a>MGM-51 Shillelagh</a> – (United States)</li></ul></li></ul> <h3>Naval</h3> <ul><li>5-inch, US naval (mainly <a>Mark 45</a>) <ul><li><a>BTERM</a> – (United States) (abandoned)</li> <li><a>ERGM</a> – (United States) (cancelled)</li> <li>Excalibur N5</li></ul></li> <li><a title=\"Advanced Gun System\">155 mm Advanced Gun System</a> – (United States) <ul><li><a>LRLAP</a> – (United States) (abandoned)</li></ul></li> <li><a>8\"/55 caliber Mark 71 gun</a>) <ul><li><a>SAM-N-8 Zeus</a> – (United States) (abandoned)</li></ul></li></ul> <h3>Howitzer</h3> <ul><li>122 mm <ul><li><a>Kitolov-2M</a> – (Russia) (also in a 120 mm mortar version)</li></ul></li> <li>152 mm <ul><li><a>Krasnopol (Weapon)</a> – (Russia, Soviet Union) semi-automatic laser-guided (also in 155 mm for export)</li></ul></li> <li><a>155 mm</a> <ul><li><a>M1156 precision guidance kit</a> – (United States)</li> <li><a>M712 Copperhead</a> – (United States)</li> <li><a>M982 Excalibur</a> – (United States, Sweden)</li> <li><a>Basir</a> – (Iran)</li> <li><a title=\"Bofors 155 Bonus\">BONUS</a> – (Sweden, France)</li> <li><a>SMArt 155</a> – (Germany)</li> <li><a title=\"Rheinmetall Denel Munitions 155 mm V-LAP (page does not exist)\">Rheinmetall Denel Munitions 155 mm V-LAP</a> </li> <li>GP1 (Chinese Krasnopol clone)</li> <li>GP6 (Improved GP1)</li></ul></li></ul> <h3>Mortar</h3> <ul><li><a>81 mm mortar</a> <ul><li><a title=\"Merlin mortar round (page does not exist)\">Merlin mortar round</a> – millimetric radar guided</li></ul></li> <li>120 mm mortar <ul><li><a>XM395 precision guided mortar munition</a> – (United States)</li> <li><a>Strix mortar round</a> – (Sweden)</li> <li><a>KM-8 Gran</a> – (Russia) guided 120 mm artillery shell with Malakhit fire control system.</li> <li>GP120 (GP4) is a Chinese terminal corrected 120 mm mortar shell.</li> <li><a title=\"GP140 (page does not exist)\">GP140</a> (GP9) is a Chinese semi-active laser (SAL) guidance 120 mm mortar shell.</li></ul></li></ul> <h2>See also</h2> <ul><li><a>Missile tank</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li> Media related to <a href=\"https://commons.wikimedia.org/wiki/Category:Cannon-launched_guided_projectiles\">Cannon-launched guided projectiles</a> at Wikimedia Commons</li></ul>",
+    "navboxes": []
+  }
+}

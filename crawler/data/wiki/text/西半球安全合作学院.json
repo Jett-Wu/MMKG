@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "西半球安全合作研究所",
+    "keyword": "西半球安全合作研究所",
+    "qid": "Q377499"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "西半球安全合作学院",
+    "article_title": "西半球安全合作学院",
+    "page_id": 6514348,
+    "revision_id": 92998688,
+    "revision_time": "2026-06-09T00:58:36Z",
+    "revision_sha1": "fa08d55aace8c46dbab90eeadd56d6f4bdaeca53",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92998688&variant=zh-cn",
+    "collected_at": "2026-08-20T23:23:02+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">西半球安全合作学院</span></span>",
+    "html": "<p><b>西半球安全合作学院</b>（英语：Western Hemisphere Institute for Security Cooperation）是<a>美国国防部</a>下属学院，位于<a>佐治亚州</a><a title=\"哥伦布 (佐治亚州)\">哥伦布</a><a>班宁堡</a>，依照2001年<a title=\"美国国防授权法（页面不存在）\">美国国防授权法</a>建立。该学校原名<b>美国陆军美洲学校</b>（英语：US Army School of the Americas），位于<a>巴拿马</a>。 </p> <h2>知名毕业生</h2> <h3>萨尔瓦多</h3> <ul><li><a title=\"罗伯托·达布松（页面不存在）\">罗伯托·达布松</a>，参与刺杀主教<a>奥斯卡·罗梅罗</a>。</li></ul> <h3>阿根廷</h3> <ul><li><a>罗伯托·爱德华多·比奥拉</a></li> <li><a>莱奥波尔多·加尔铁里</a></li> <li><a>豪尔赫·拉斐尔·魏地拉</a></li></ul> <h3>巴拿马</h3> <ul><li><a>曼努埃尔·诺列加</a></li></ul> <ul><li><a>奥良塔·乌马拉</a></li></ul> <h2>知名教官</h2> <ul><li><a>奥斯汀·米勒</a></li></ul> <h2>评价</h2> <p><a title=\"约瑟夫·肯尼迪二世（页面不存在）\">约瑟夫·肯尼迪二世</a>称本学院培养了太多独裁者。 </p> <h2>参见</h2> <ul><li><a>兀鹰行动</a></li> <li><a>远朋班</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "震撼弹",
+    "keyword": "震撼弹",
+    "qid": "Q153544"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "闪光弹",
+    "article_title": "闪光弹",
+    "page_id": 416056,
+    "revision_id": 92045845,
+    "revision_time": "2026-03-26T06:07:21Z",
+    "revision_sha1": "ab610ee3c8f3843b11f0cc626fbe9269093771e3",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92045845&variant=zh-cn",
+    "collected_at": "2026-08-20T06:11:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">闪光弹</span></span>",
+    "html": "<figure><figcaption>M84闪光弹</figcaption></figure> <p><b>闪光弹</b>（英文：Flash grenade、flashbang和stun grenade），又称<b>震撼弹</b>、<b>震爆弹</b>等，是一种通过强光干扰目标<a>视力</a>的<a title=\"非致命性武器\">非致命性</a><a>手榴弹</a>，常作为<a>战术</a>辅助工具使用。 </p> <h2>工作原理</h2> <p>闪光弹在投掷并<a>爆炸</a>后，会通过燃烧<a>金属</a><a>镁</a>或<a>钾</a>产生强烈的闪光和高分贝噪音，导致目标暂时性<a>失明</a>、<a title=\"聋\">耳聋</a>、<a>耳鸣</a>，甚至可能引发<a title=\"内耳道\">内耳</a>损伤，从而使目标丧失反抗或行动能力。例如，<a>M84闪光弹</a>含有<a>镁</a>和<a title=\"硝酸铵\">硝铵</a>两种物质，能够在半径1.5米范围内产生170至180<a>分贝</a>的<a>噪音</a>，以及高达600万至800万<a>烛光</a>的强光。 </p> <h2>应用场景</h2> <p>由于闪光弹在爆炸时几乎不会产生碎片，且伤害较为有限，因此被广泛地被<a>特种部队</a>和<a>特种警察部队</a>用于<a>拯救人质</a>等行动。除了对人员的暂时性瘫痪效果，闪光弹还可以用于破坏<a>坦克</a>或其他装甲车辆的<a>光学</a>设备，削弱其探测或视距能力。 </p> <h2>种类</h2> <p>闪光弹的种类多样，除了基本款式外，还包括具备连续闪光功能的<b>连环闪光弹</b>，以及朝单一方向定向释放能量的<b>定向辐射性闪光弹</b>等类型，能够根据不同战术需求灵活运用。 </p> <h2>参见</h2> <ul><li><a>非致命性武器</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

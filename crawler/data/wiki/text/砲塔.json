@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "炮塔",
+    "keyword": "炮塔",
+    "qid": "Q558591"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "砲塔",
+    "article_title": "砲塔",
+    "page_id": 626868,
+    "revision_id": 87920255,
+    "revision_time": "2025-06-25T14:23:13Z",
+    "revision_sha1": "97c5d178c8f440a8dd0c4be7add72eabef1bb3a5",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87920255&variant=zh-cn",
+    "collected_at": "2026-08-21T00:11:52+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">炮塔</span></span>",
+    "html": "<figure><figcaption>一个动画显示原理的一个炮塔。</figcaption></figure> <p><b>炮塔</b>（Gun turret），是一固定于<a>船舰</a>、<a>坦克</a>、<a>航空器</a>或地面<a>建筑</a>上的弹丸射击<a>武器</a>装置，主要由装甲炮塔壳、炮塔环（内含旋转制动机构）、火炮和火炮俯仰机构等组成。炮塔上通常会包覆上装甲，用以保护操作人员。 </p> <figure><figcaption><a>马其诺防线</a>中的升降式炮塔，未使用时可降下提高存活性。</figcaption></figure> <h2>军舰</h2> <p><a>军舰</a>中的炮塔是构成舰体重量的一个主要部分。其结构巨大，可以贯通甲板向下伸展。二战的<a>战列舰</a>上就安装有过千吨的炮塔。 </p><p>19世纪晚期，<a>铁甲舰</a>和<a>前无畏舰</a>上的主炮炮塔大多都被限制在特定的回旋角度，以向左或向右射击。 </p><p><a>一战</a>时的<a>无畏舰</a>的<a>舰炮</a>改为安装在舰体中心线上，已经能够大角度回旋（<a>背负式炮塔</a>）。继而，<a>二战</a>前开始在<a title=\"战斗舰\">超级无畏舰</a>和<a>战列巡洋舰</a>上出现配备双联装或三联装大口径舰炮的炮塔。同时，基于火炮口径增加，炮弹重量亦大幅上升的情况下，<a>自动装弹机</a>应运而生。炮塔的发展至此达到巅峰。 </p><p>二战以后，舰炮的主战武器角色逐渐被<a title=\"舰载机\">飞机</a>和<a>导弹</a>所取代。现代军舰上的舰炮主要是用以防御<a>导弹</a>和支援登陆等，所以炮塔会做得较小、装甲较为强化。 </p> <figure><figcaption><a>弗莱彻级驱逐舰</a>的5英寸炮主炮塔</figcaption></figure> <h2>坦克</h2> <p>现代的<a>坦克炮</a>都有<a>装甲</a>来保护人员和炮塔，另外有<a>机枪</a>装备。其他的<a>装甲战斗车辆</a>则是以机枪装备，炮塔装甲也做得较薄。在<a>二次大战</a>末期<a>纳粹德国</a>亦有把坦克的炮塔拆下来，放在<a>水泥</a>或是钢板做的箱子上，再把箱子埋入土里，炮塔露出来，成为另类的防御工事，对付当时负角度很差的苏联坦克有良好效果。 </p> <figure><figcaption> 世界第一台装设炮塔的坦克-<a>雷诺FT-17坦克</a></figcaption></figure> <h2>航空器</h2> <p>在比较大型的军机例如<a>轰炸机</a>上，也使用可旋转式炮塔装设小口径机枪或<a title=\"航空机关炮\">机炮</a>以自卫。早期的这种炮塔是有人操控的，后来逐渐发展成遥控炮塔。由于和<a>战斗机</a>的战斗无法取得优势，后来的轰炸机设计逐渐着重性能（高度和速度）而废弃炮塔设计。 </p> <figure><figcaption><a>B-17轰炸机</a>的机鼻遥控炮塔</figcaption></figure> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "火炮",
+        "format": "text/html",
+        "sha256": "94bfc5cd4333e539846d46bd0251569457fa963429b496512ba7889b33f59884",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"大炮\">火炮</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">弹道形状分类</th><td class=\"navbox-list\"> <ul><li><a>高射炮</a></li> <li><a>加农炮</a></li> <li><a>榴弹炮</a></li> <li><a>迫击炮</a> <ul><li><a>臼炮</a></li></ul></li> <li><a title=\"曲射炮（页面不存在）\">曲射炮</a></li> <li><a>平射炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">使用目的分类</th><td class=\"navbox-list\"> <ul><li><a title=\"攻城炮（页面不存在）\">攻城炮</a></li> <li><a title=\"野战炮\">野炮</a></li> <li><a>山炮</a></li> <li><a>步兵炮</a></li> <li><a>反坦克炮</a></li> <li><a title=\"高射炮\">防空炮</a></li> <li><a title=\"原子炮（页面不存在）\">原子炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">平台分类</th><td class=\"navbox-list\"> <ul><li><a title=\"要塞炮（页面不存在）\">要塞炮</a> <ul><li><a title=\"沿岸炮（页面不存在）\">沿岸炮</a></li></ul></li> <li><a>列车炮</a></li> <li><a>自行火炮</a></li> <li><a>坦克炮</a></li> <li><a>舰炮</a> <ul><li><a title=\"旋回炮（页面不存在）\">旋回炮</a></li> <li><a title=\"舷侧\">舷侧炮</a></li></ul></li> <li><a>航空机关炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">结构分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">炮身部分</th><td class=\"navbox-list\"> <ul><li><a title=\"滑膛枪炮\">滑膛炮</a></li> <li><a>线膛炮</a></li> <li><a title=\"格尔利希炮（页面不存在）\">格尔利希炮</a></li> <li><a title=\"多药室炮（页面不存在）\">多药室炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">炮尾部分</th><td class=\"navbox-list\"> <ul><li><a>速射炮</a></li> <li><a title=\"机炮\">机关炮</a></li> <li><a>无后座力炮</a></li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>火箭炮</a> <ul><li><a>多管火箭炮</a></li></ul></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">时代分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>中世纪</a></th><td class=\"navbox-list\"> <ul><li><a title=\"中世纪火炮（页面不存在）\">中世纪火炮</a> <ul><li><a>射石炮</a></li> <li><a>风琴炮</a></li> <li><a>隼炮</a></li> <li><a title=\"铸造炮（页面不存在）\">铸造炮</a> <ul><li><a title=\"青铜炮（页面不存在）\">青铜炮</a></li></ul></li> <li><a>佛郎机炮</a></li></ul></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>日本</a></th><td class=\"navbox-list\"> <ul><li><a title=\"石火矢（页面不存在）\">石火矢</a></li> <li><a>大筒</a></li> <li><a title=\"和制火炮（页面不存在）\">和制火炮</a></li></ul> </td></tr></tbody></table> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>近世</a></th><td class=\"navbox-list\"> <ul><li><a>蛇炮</a></li> <li><a title=\"卡隆炮（页面不存在）\">卡隆炮</a></li> <li><a title=\"哥伦比亚炮（页面不存在）\">哥伦比亚炮</a></li> <li><a>猎隼炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>近代</a></th><td class=\"navbox-list\"> <ul><li><a title=\"骆驼炮（页面不存在）\">骆驼炮</a></li> <li><a title=\"白克森炮（页面不存在）\">白克森炮</a></li> <li><a>阿姆斯特朗大炮</a></li> <li><a title=\"达尔格伦炮（页面不存在）\">达尔格伦炮</a></li> <li><a>帕洛特炮</a></li> <li><a>布鲁克炮</a></li></ul> </td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>弹道</a></li> <li><a>弹道学</a></li> <li><a>炮弹</a></li> <li><a title=\"主舰炮\">主炮</a></li> <li><a>炮台</a></li> <li><a>炮塔</a></li> <li><a>炮廓</a></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">仪式用途</th><td class=\"navbox-list\"> <ul><li><a>礼炮</a></li> <li><a title=\"祝炮（页面不存在）\">祝炮</a></li> <li><a title=\"鸣枪礼\">吊炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"报时\">报时用途</a></th><td class=\"navbox-list\"> <ul><li><a title=\"怡和午炮\">午炮</a></li> <li><a title=\"午炮台（页面不存在）\">午炮台</a></li></ul> </td></tr></tbody></table> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <a title=\"Category:火炮\">分类</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

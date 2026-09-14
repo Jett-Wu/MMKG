@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "空地一体战",
+    "keyword": "空地一体战",
+    "qid": "Q2876178"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "空地整體戰",
+    "article_title": "空地整體戰",
+    "page_id": 9115429,
+    "revision_id": 90576627,
+    "revision_time": "2025-12-08T03:33:10Z",
+    "revision_sha1": "8eb5170940d2249cd43fddf21884f5671b3f978c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90576627&variant=zh-cn",
+    "collected_at": "2026-08-20T22:50:59+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">空地整体战</span></span>",
+    "html": "<p><b>空地整体战</b>（英语：AirLand Battle，缩写为ALB），又译<b>空地整体作战</b>，<b>地空作战</b>，<b>空地一体战</b>，是<a>美国陆军</a>于1982年提出的作战构想，为了因应在欧洲战场上，<a>北约</a>军队需要对抗<a>华沙公约组织</a>的机械化步兵师的攻击，而采取的防御战略。在这个战略中，陆军的角色是用来作为防御侵入军队的<a>机动战</a>，空军负责攻击在敌军后方留守的战斗增强后援部队。 </p><p>空地整体战被用来取代在1976年提出的主动防御战略，在2001年被<a title=\"全频谱优势（页面不存在）\">全频谱优势</a>取代。 </p> <h2>概论</h2> <p>空地整体战的概念，由第二次世界大战期间，苏联军队对抗德国<a>闪击战</a>的防御战略所启发。 </p> <h2>注释</h2>",
+    "navboxes": []
+  }
+}

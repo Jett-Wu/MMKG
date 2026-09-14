@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Bailey bridge",
+    "keyword": "Bailey bridge",
+    "qid": "Q803818"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "倍力橋",
+    "article_title": "倍力橋",
+    "page_id": 298100,
+    "revision_id": 90651389,
+    "revision_time": "2025-12-12T08:43:00Z",
+    "revision_sha1": "6effff9e74439b62a3ac0f49dc93dcdee711cdaa",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90651389&variant=zh-cn",
+    "collected_at": "2026-08-21T03:38:47+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "贝雷桥",
+    "html": "<figure><figcaption>位于<a>法国</a>，跨越<a>默尔特河</a>的贝雷桥</figcaption></figure> <figure><figcaption>1943年9月，<a>英国皇家工兵部队</a>架设贝雷桥</figcaption></figure> <p><b>活动便桥</b>（英语：Bailey bridge），又称为<b>贝利桥、倍力桥</b>，是<a>英国</a>工程师<a title=\"唐纳德·培力（页面不存在）\">唐纳德·培力</a>于<a>二次大战</a>时期，为解决军队渡河的问题，利用预先设计好之钢<a title=\"桁架 (工程)\">桁架</a>迅速组合而成的<a>桁架桥</a>。 </p> <h2>应用</h2> <p>在水灾或地震后，如果做为主要交通的桥梁因故中断，可使用贝雷桥在短期内快速恢复被中断的交通。例如：2009年<a>八八水灾</a>的<a>台东县</a><a title=\"知本温泉\">知本温泉区</a>。 </p> <h2>注释</h2> <h2>外部链接</h2> <ul><li><a href=\"https://www.youtube.com/watch?v=u1xSFOB-jP8\">〈独家〉工兵搭建倍力桥 整齐动作防夹伤</a> （<a href=\"//web.archive.org/web/20230807074803/https://www.youtube.com/watch?v=u1xSFOB-jP8\">页面存档备份</a>，存于<a>互联网档案馆</a>）TVBS新闻 2011-12-15</li> <li><a href=\"https://www.youtube.com/watch?v=WDVc_UUtZG4\">逢山开路遇水架桥 地面部队先行者工兵部队！</a>中天新闻 2023-06-13</li></ul> <h2>相关条目</h2> <ul><li><a>装甲架桥车</a></li> <li><a>战斗工兵</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "桥梁相关主题",
+        "format": "text/html",
+        "sha256": "924ba332ba976635e1f3b0894cb18d4ef6bdf6423f21e803f2e169d9b7fd51fc",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a title=\"桥\">桥梁</a>相关主题</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"Category:各结构型式桥梁\">桥梁种类</a></th><td class=\"navbox-list\"> <ul><li><a>梁桥</a> <ul><li><a>箱梁桥</a></li> <li><a title=\"钢构桥（页面不存在）\">钢构桥</a></li></ul></li> <li><a>廊桥</a></li> <li><a>拱桥</a> <ul><li><a>眼镜桥</a></li></ul></li> <li><a>悬臂桥</a></li> <li><a>悬索桥</a> <ul><li><a title=\"自锚式悬索桥\">自锚式</a></li></ul></li> <li><a>斜拉桥</a> <ul><li><a title=\"矮塔斜拉桥（页面不存在）\">矮塔</a></li></ul></li> <li><a>桁架桥</a> <ul><li><a>倍力桥</a></li></ul></li> <li><a title=\"开启桥\">活动桥</a> <ul><li><a>上开桥</a></li> <li><a>升降桥</a></li> <li><a>平转桥</a></li> <li><a title=\"潜水桥 (桥梁类型)\">潜水桥</a></li></ul></li> <li><a>隧桥</a></li> <li><a title=\"天悬桥（页面不存在）\">天悬桥</a></li> <li><a title=\"悬臂斜张桥（页面不存在）\">悬臂斜张桥</a></li> <li><a title=\"脊背桥（页面不存在）\">脊背桥</a></li> <li><a title=\"通航渡槽（页面不存在）\">通航渡槽</a></li> <li><a title=\"桩桥（页面不存在）\">桩桥</a></li> <li><a>浮桥</a></li> <li><a>木桥</a> <ul><li><a>独木桥</a></li></ul></li> <li><a>运渡桥</a></li> <li><a title=\"管桁桥（页面不存在）\">管桁桥</a></li> <li><a>高架桥</a></li></ul> </td><td rowspan=\"2\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"Category:桥梁列表\">桥梁列表</a></th><td class=\"navbox-list\"> <ul><li><a title=\"世界大桥列表\">最长桥梁</a></li> <li><a title=\"世界最高桥梁列表\">最高桥梁</a> <ul><li><a title=\"世界最高桥梁列表 (结构高度)\">按结构高度</a></li> <li><a title=\"世界最高桥梁列表 (桥面高度)\">按桥面高度</a></li></ul></li> <li><a title=\"世界悬索桥列表\">悬索桥</a></li> <li><a title=\"世界斜拉桥列表\">斜拉桥</a></li> <li><a title=\"世界拱桥列表\">拱桥</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"> <ul><li> <b><a title=\"Category:桥梁\">分类</a></b></li> <li> <b><a href=\"https://commons.wikimedia.org/wiki/Category:Bridges\">媒体文件</a></b></li> <li><b> <a title=\"Wikipedia:桥梁专题\">专题</a></b></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

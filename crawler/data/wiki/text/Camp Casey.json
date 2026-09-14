@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Camp Casey",
+    "keyword": "Camp Casey",
+    "qid": "Q5027050"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Camp Casey",
+    "article_title": "Camp Casey",
+    "page_id": 2456187,
+    "revision_id": 997683084,
+    "revision_time": "2021-01-01T18:52:41Z",
+    "revision_sha1": "8b5f90fee66ab052c1524ac10341aae4e2ea4a7c",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=997683084",
+    "collected_at": "2026-08-20T23:59:08+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Camp Casey</span></span>",
+    "html": "<p><b>Camp Casey</b> can refer to: </p> <ul><li><a>Camp Casey, South Korea</a>, a U.S. Army base in South Korea</li> <li><a>Camp Casey, Crawford, Texas</a>, an encampment outside the George W. Bush ranch in Crawford, Texas during his five-week vacation there in August 2005</li> <li>Camp Casey, any of several Union Army training camps named for Major General <a>Silas Casey</a> including where \"colored\" troops trained</li></ul>",
+    "navboxes": []
+  }
+}

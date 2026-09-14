@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "58式中型坦克",
+    "keyword": "58式中型坦克",
+    "qid": "Q17157502"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "58式",
+    "article_title": "58式",
+    "page_id": 3969369,
+    "revision_id": 70916279,
+    "revision_time": "2022-03-31T14:29:12Z",
+    "revision_sha1": "de29585b503d1a176a506be8b669b2e6e05ab9c8",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=70916279&variant=zh-cn",
+    "collected_at": "2026-08-21T03:34:01+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">58式</span></span>",
+    "html": "<p><b>58式</b>可能指： </p> <ul><li><a>58式自动步枪</a>，1958年朝鲜仿制AK-47的武器。</li> <li><a title=\"T-34坦克在中华人民共和国\">58式坦克</a>，传闻<a>中国人民解放军</a>对T-34坦克的仿制命名。</li> <li><a>Pz58中型坦克</a>，即Panzer 58。</li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "爆破筒",
+    "keyword": "爆破筒",
+    "qid": "Q806460"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "爆破筒",
+    "article_title": "爆破筒",
+    "page_id": 8827820,
+    "revision_id": 89523256,
+    "revision_time": "2025-10-14T08:39:27Z",
+    "revision_sha1": "f88346182bafa63c185ca4fd40367fa5fb8ec5ae",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89523256&variant=zh-cn",
+    "collected_at": "2026-08-20T08:24:44+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">爆破筒</span></span>",
+    "html": "<p><b>爆破筒</b>也称为<b>班加罗尔鱼雷</b>（Bangalore Torpedo）是一种在钢管内装上炸药和雷管的爆破用火器，是一种多用来摧毁敌方建筑或铁丝网等障碍物的爆破工具。它最早由英国军事工程师麦克林托克（McClintock）于1912年在英属印度设计。 </p> <h2>历史</h2> <figure><figcaption>1916 年，马德拉斯工兵团的工兵和爆破筒</figcaption></figure> <p>班加罗尔鱼雷是由英国皇家工程兵团上尉R.L. 麦克林托克于 1912 年发明的，当时他隶属于驻扎在印度<a>班加罗尔</a>的印度陆军马德拉斯工兵部队。他发明这种鱼雷是为了炸毁第二次布尔战争和日俄战争中遗留的诡雷和路障。班加罗尔鱼雷可以在水雷上方爆炸，而工兵不必靠近水雷 3 米（10 英尺）以内。这种工具由一系列可以连接的金属管组成，每节管内装有爆炸物，能够形成长达15米的爆破线。 </p> <h3>第一次世界大战</h3> <p>在第一次世界大战期间，班加罗尔鱼雷被广泛应用于战场。1917年的<a title=\"康布雷战役 (1917年)\">康布雷战役</a>中，英军首次将其用于实战，帮助步兵在地雷区和铁丝网障碍中开辟通道。这种工具的有效性使其迅速成为战场上的重要装备。 </p> <h3>第二次世界大战</h3> <p>班加罗尔鱼雷在第二次世界大战中再次发挥了重要作用。美军在诺曼底登陆行动中广泛使用这种工具，摧毁了纳粹德国在海岸布置的防御工事，为盟军的登陆提供了关键支持。美军将其命名为M1A1爆破筒，并在战后推出了改进版的M1A2爆破筒。 </p> <h3>战后发展与现代应用</h3> <p>二战结束后，班加罗尔鱼雷作为一种轻便耐用的爆破工具在全球得到了推广。除了美国和英国，加拿大、中国、印度和巴基斯坦等国也采用了这种工具的改进版本。尽管技术不断进步，班加罗尔鱼雷的基本设计和原理并未发生重大变化。 </p> <h2>各国型号</h2> <p>美国： M1A2， M1A3 </p><p>英国和澳大利亚：L26A1 </p><p>日本：称为<b>破壊筒，</b>二战期间有开发九八式爆破筒 </p><p>中国：1959年式、1959-2式、1968年式爆破筒 </p> <h2>参与战争</h2> <ul><li>一次世界大战</li> <li>二次世界大战</li> <li>朝鲜战争</li> <li>越战</li> <li>中东战争</li> <li>俄乌战争</li></ul> <h2>相关文化</h2> <ul><li><figure><figcaption>二战时期位于东京青松寺的肉弹三勇士铜像</figcaption></figure><a>爆弹三勇士</a></li> <li>电影《英雄儿女》1964，电影主角王成手持爆破筒跳向美军。</li></ul> <h2>参考来源</h2> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20121006202620/http://www.popsci.com/archive-viewer?id=oiUDAAAAMBAJ&amp;pg=119&amp;query=Vol.+144\">\"Bangalore Torpedoes\"</a>: <i><a>Popular Science</a></i> February 1944 World War II article</li> <li><a href=\"http://videos.howstuffworks.com/discovery/7231-future-weapons-bangalore-blade-video.htm\">Future Weapons: Bangalore Blade</a> （<a href=\"//web.archive.org/web/20120108194532/http://videos.howstuffworks.com/discovery/7231-future-weapons-bangalore-blade-video.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>） (video)</li></ul>",
+    "navboxes": []
+  }
+}

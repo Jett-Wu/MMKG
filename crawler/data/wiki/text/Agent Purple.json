@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "紫剂",
+    "keyword": "紫剂",
+    "qid": "Q392759"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Agent Purple",
+    "article_title": "Agent Purple",
+    "page_id": 2048040,
+    "revision_id": 1354038234,
+    "revision_time": "2026-05-13T23:13:04Z",
+    "revision_sha1": "952dd0e2c9129a4f65d33a8b9a78ac3691a6e5f9",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1354038234",
+    "collected_at": "2026-08-20T23:12:14+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Agent Purple</span></span>",
+    "html": "<figure><figcaption>Ranch Hand UC-123B spraying defoliant in 1962</figcaption></figure> <p><b>Agent Purple</b> is the code name for a powerful <a title=\"Herbicide\">herbicide</a> and <a title=\"Defoliant\">defoliant</a> used by the <a>U.S. military</a> in their <a title=\"Herbicidal warfare\">herbicidal warfare</a> program during the <a>Vietnam War</a>. The name comes from the purple stripe painted on the barrels to identify the contents. Largely inspired by the British use of <a title=\"Herbicides\">herbicides</a> and <a title=\"Defoliants\">defoliants</a> during the <a>Malayan Emergency</a>, it was one of the so-called \"<a>Rainbow Herbicides</a>\" that included the more infamous <a>Agent Orange</a>. Agent Purple and Orange were also used to clear brush in <a>Canada</a>. </p><p>Agent Purple was chemically similar to the better-known <a>Agent Orange</a>, both of them were consisting of a mixture of the herbicides <a>2,4-D</a> and <a>2,4,5-T</a> and in both cases the 2,4-D and 2,4,5-T constituted equal shares of the Agent. The difference was in the form of 2,4,5-T. While all the 2,4,5-T in Agent Orange was as the <i>n</i>-butyl ester, the 2,4,5-T in Agent Purple was itself mixture of <i>n</i>-butyl and isobutyl ester forms (60%:40% respectively). The Agent Purple had then the following composition: 50% 2,4-D <i>n</i>-butyl ester, 30% 2,4,5-T <i>n</i>-butyl ester, and 20% 2,4,5-T isobutyl ester. </p> Chemical structures of Agent Purple components2,4-D <i>n</i>-butyl ester2,4,5-T <i>n</i>-butyl ester2,4,5-T <i>iso</i>-butyl ester <p>Even prior to <a>Operation Ranch Hand</a> (1962-1971) it was known that 2,4,5-T, and thus Agent Purple, <a>Agent Pink</a>, <a>Agent Green</a>, and <a>Agent Orange</a>, were contaminated with <a title=\"Tetrachlorodibenzodioxin\">tetrachlorodibenzodioxin</a> (TCDD), an extremely toxic and persistent by-product formed during synthesis. <a title=\"Polychlorinated dibenzodioxins\">Dioxin</a>-levels varied considerably from batch to batch, and even within the same batch; generally, agents produced earlier, such as Agent Purple and <a>Agent Pink</a> suffered from higher levels of contamination. A 2003 <i><a title=\"Nature (journal)\">Nature</a></i> paper by Stellman et al., which re-apprised the average TCDD content of Agent Orange from the 3 <a title=\"Parts per million\">ppm</a> that <a>USAF</a> had reported to a level of 13 ppm, also estimated that Agent Purple may have had 32.8 ppm of TCDD on average. A sample of Agent Purple archived at <a>Eglin Air Force Base</a> had an even higher content of 45 ppm TCDD. </p><p>Agent Purple was used only in the earliest stages of the spraying program, between 1962 and 1965 as well as in earlier tests conducted by the US military outside of Vietnam. About 500,000 U.S. gal (1,900,000 L; 420,000 imp gal) were sprayed in Vietnam in total. When the need to clear brush around <a>CFB Gagetown</a> in <a>Canada</a> arose, quantities of Agent Purple and Agent Orange were also sprayed there in a testing program during 1966 and 1967. </p> <h2>References</h2>",
+    "navboxes": [
+      {
+        "title": "Rainbow Herbicides",
+        "format": "text/html",
+        "sha256": "23d5d0ece0c46147b5bb1a051693fb1e22cbb643eb2881a1e88f3fa2bf793cbb",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>Rainbow Herbicides</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>Agent Orange</a></li> <li><a>Agent Purple</a></li> <li><a>Agent Pink</a></li> <li><a>Agent Green</a></li> <li><a>Agent Blue</a></li> <li><a>Agent White</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

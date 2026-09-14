@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "垂直短场起降飞机",
+    "keyword": "垂直短场起降飞机",
+    "qid": "Q320599"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "垂直起降",
+    "article_title": "垂直起降",
+    "page_id": 506832,
+    "revision_id": 90172830,
+    "revision_time": "2025-11-22T08:22:42Z",
+    "revision_sha1": "68eb504229f30bcf171f58b5d5a3e543fe6db0f3",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90172830&variant=zh-cn",
+    "collected_at": "2026-08-21T03:15:54+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">垂直起降</span></span>",
+    "html": "<figure><figcaption>苏联<a title=\"雅克-141战斗机\">雅克141垂直起降战机</a></figcaption></figure> <figure><figcaption>美国可垂直起降战机<a title=\"F-35\">F-35B战机</a></figcaption></figure> <figure><figcaption>装有倾转旋翼的<a title=\"V-22鱼鹰式倾转旋翼机\">V-22</a></figcaption></figure> <p><b>垂直起降</b>(VTOL)是一种飞机无需透过跑道，即能垂直悬停、起飞和降落的功能设计。此设计可见于不同类型的飞机，包含：<a>直升机</a>、<a>固定机翼飞机</a>、<a>自转旋翼机</a>等。部分垂直起降飞机也能在其他模式下运作，如：传统起降(CTOL)、短场起降(STOL)、短场垂直起降(STOVL)等。 </p><p>目前军用垂直起降飞机主要有两种：<a>倾转旋翼机</a>（如：<a>V-22鱼鹰式倾斜旋翼机</a>）、推力换向式飞机（如：<a title=\"猎鹰式战斗机\">鹞式战斗机</a>）；民用垂直起降飞机则主要为直升机。 </p> <h2>类型</h2> <p>垂直起降可能借助4种方法： </p> <ul><li>利用<a title=\"倾转旋翼机\">倾转旋翼</a>，如<a>波音公司</a>的<a title=\"XV-15倾转旋翼机\">XV-15</a>、<a title=\"V-22鱼鹰式倾转旋翼机\">V-22</a>及<a>阿古斯特维斯特兰</a>的<a title=\"奥古斯塔伟士兰AW609倾转旋翼机\">AW609倾转旋翼机</a></li> <li>利用<a>推力向量</a>技术，如<a title=\"AV-8攻击机\">AV-8</a>、<a>雅克-36</a>及<a title=\"F-35闪电II攻击战斗机\">F-35B</a></li> <li>利用<a title=\"额外的举升发动机（页面不存在）\">额外的举升发动机</a>，如<a title=\"雅克-38战斗机\">雅克-38</a>、<a>雅克-141</a></li> <li>利用<a title=\"旋转机翼（页面不存在）\">旋转机翼</a>，如<a>波音公司</a>的<a title=\"波音X-50（页面不存在）\">X-50</a></li></ul> <ul> <li> F-35B（<a>推力向量</a>）垂直起降动力解剖图 </li> <li> Yak-38（额外的举升发动机）垂直起降动力解剖图 </li> <li> F-35垂直起降 </li> <li> F-35垂直降落 </li> </ul> <h2>可垂直起降喷射机</h2> <table class=\"sortable wikitable\"> <tbody><tr> <th>战斗机 </th> <th>开发国家 </th> <th>生产公司 </th> <th>现况 </th> <th>图片 </th></tr> <tr> <td><a title=\"劳斯莱斯推力测量仪（页面不存在）\">劳斯莱斯推力测量仪</a> </td> <td> <a>英国</a> </td> <td><a>劳斯莱斯有限公司</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a title=\"X-13（页面不存在）\">X-13</a> </td> <td> <a>美国</a> </td> <td>瑞安航空 </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a title=\"贝尔65（页面不存在）\">贝尔65</a> </td> <td> <a>美国</a> </td> <td><a title=\"贝尔航空（页面不存在）\">贝尔航空</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a title=\"肖特SC.1（页面不存在）\">肖特SC.1</a> </td> <td> <a>英国</a> </td> <td><a>肖特兄弟</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a title=\"P.1127（页面不存在）\">P.1127</a> </td> <td> <a>英国</a> </td> <td><a>霍克飞机公司</a> </td> <td>退役 </td> <td> </td></tr> <tr> <td><a title=\"XV-4（页面不存在）\">XV-4</a> </td> <td> <a>美国</a> </td> <td><a>洛歇</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a>雅克-36实验机</a> </td> <td> <a>苏联</a> </td> <td><a>雅克列夫</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a title=\"VJ 101（页面不存在）\">VJ 101</a> </td> <td> <a>西德</a> </td> <td><a>EWR</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a title=\"XV-5（页面不存在）\">XV-5</a> </td> <td> <a>美国</a> </td> <td>瑞安航空 </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a title=\"幻象3V（页面不存在）\">幻象3V</a> </td> <td> <a>法国</a> </td> <td><a title=\"达索航太（页面不存在）\">达索航太</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a title=\"Do 31（页面不存在）\">Do 31</a> </td> <td> <a>西德</a> </td> <td><a>多尼尔</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a>霍克西德利鹞式战斗机</a> </td> <td> <a>英国</a> </td> <td><a title=\"霍克·西德利（页面不存在）\">霍克·西德利</a> </td> <td>退役 </td> <td> </td></tr> <tr> <td><a title=\"VAK 191B（页面不存在）\">VAK 191B</a> </td> <td> <a>西德</a> </td> <td><a title=\"VFW（页面不存在）\">VFW</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a>雅克-38战斗机</a> </td> <td> <a>苏联</a> </td> <td><a>雅克列夫</a> </td> <td>退役 </td> <td> </td></tr> <tr> <td><a>海鹞战斗攻击机</a> </td> <td> <a>英国</a> </td> <td><a>英国宇航</a><br><a title=\"霍克·西德利（页面不存在）\">霍克·西德利</a> </td> <td>退役 </td> <td> </td></tr> <tr> <td><a>XFV-12战斗机</a> </td> <td> <a>美国</a> </td> <td><a>洛克威尔</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a>AV-8猎鹰II式攻击机</a> </td> <td> <a>英国</a><br> <a>美国</a> </td> <td><a>英国宇航</a><br><a>麦克唐纳-道格拉斯公司</a><br><a>波音</a><br><a>贝宜系统</a> </td> <td>现役 </td> <td> </td></tr> <tr> <td><a>雅克-141战斗机</a> </td> <td> <a>苏联</a><br> <a>俄罗斯</a> </td> <td><a>雅克列夫</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a title=\"X-32验证机\">X-32B</a> </td> <td> <a>美国</a> </td> <td><a>波音</a> </td> <td>试验机 </td> <td> </td></tr> <tr> <td><a title=\"F-35闪电II攻击战斗机\">F-35B</a> </td> <td> <a>美国</a> <br> <a>英国</a><br>等11国（<a title=\"联合打击战斗机计划\">完整国家列表</a>） </td> <td><a>洛克希德·马丁</a><br> </td> <td>现役 </td> <td> </td></tr></tbody></table> <h2>参见</h2> <ul><li><a title=\"EVTOL\">电动垂直起降</a></li></ul> <h2>参考文献</h2> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "起降类型",
+        "format": "text/html",
+        "sha256": "61c74058ceacc5c4f17378b51cba47242743e49e9faa191b70235fea17462f19",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"起飞和降落（页面不存在）\">起降</a>类型</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>起飞</a></th><td class=\"navbox-list\"> <ul><li><a title=\"辅助起飞（页面不存在）\">辅助起飞</a>（CATO）</li> <li><a title=\"Balanced field takeoff（页面不存在）\">Balanced field takeoff</a></li> <li><a title=\"JATO（页面不存在）\">JATO</a></li> <li><a>非火箭航天发射</a></li> <li><a>中断起飞</a></li> <li><a title=\"火箭\">火箭发射</a></li> <li><a title=\"零距离发射（页面不存在）\">零距离发射</a>（ZLL、ZLTO、ZEL、ZELL）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">起降</th><td class=\"navbox-list\"> <ul><li><a title=\"弹射辅助起飞拦阻回收\">弹射辅助起飞-拦阻回收</a>（CATOBAR）</li> <li><a title=\"常规起降（页面不存在）\">常规起降</a>（CTOL）</li> <li><a title=\"短距起飞阻拦回收\">短距起飞-阻拦回收</a>(STOBAR)</li> <li><a>短距起降</a>（STOL）</li> <li><a title=\"短距起飞与垂直降落机\">短距起飞-垂直降落</a>（STOVL）</li> <li><a>垂直（短距）起降</a>（V/STOL）</li> <li><a title=\"VTHL（页面不存在）\">VTHL</a>/<a title=\"VTOHL（页面不存在）\">VTOHL</a></li> <li><a>垂直起降</a>（VTOL）</li> <li><a title=\"起降循环周期（页面不存在）\">起降循环周期</a></li> <li><a>垂直起降 (火箭)</a>（VTVL）</li> <li><a title=\"HTHL（页面不存在）\">HTHL</a></li> <li><a title=\"HTVL（页面不存在）\">HTVL</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>着陆</a></th><td class=\"navbox-list\"> <ul><li><a>机腹着陆</a></li> <li><a>侧风着陆</a></li> <li><a title=\"滑翔降落（页面不存在）\">滑翔降落</a></li> <li><a>紧急迫降</a></li> <li><a title=\"强行着陆（页面不存在）\">强行着陆</a></li> <li><a>硬着陆</a></li> <li><a title=\"舰载滑跑垂直降落（页面不存在）\">SRVL</a></li> <li><a title=\"短距离着陆（页面不存在）\">短距离着陆</a></li> <li><a title=\"软着陆 (着陆类型)（页面不存在）\">软着陆</a></li> <li><a>溅落</a></li> <li><a>触地重飞</a></li> <li><a title=\"水面着陆（页面不存在）\">水面着陆</a></li> <li><a title=\"浮动着陆平台（页面不存在）\">浮动着陆平台</a></li> <li><a title=\"特性材料拦阻系统\">EMAS</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

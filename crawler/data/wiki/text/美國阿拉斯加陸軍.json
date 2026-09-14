@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "美国阿拉斯加陆军",
+    "keyword": "美国阿拉斯加陆军",
+    "qid": "Q7889443"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "美國阿拉斯加陸軍",
+    "article_title": "美國阿拉斯加陸軍",
+    "page_id": 7538843,
+    "revision_id": 90581972,
+    "revision_time": "2025-12-08T07:46:28Z",
+    "revision_sha1": "3ba68579e017715ee44852e53158fd0891cee837",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90581972&variant=zh-cn",
+    "collected_at": "2026-08-20T15:29:27+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国阿拉斯加陆军</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">美国阿拉斯加陆军<br>United States Army Alaska</th></tr><tr><td colspan=\"2\">美国阿拉斯加陆军徽章</td></tr><tr><th scope=\"row\">存在时期</th><td>1994年–2022年</td></tr><tr><th scope=\"row\">国家／地区</th><td> <a>美国</a></td></tr><tr><th scope=\"row\">效忠于</th><td><a>美国联邦政府</a></td></tr><tr><th scope=\"row\">部门</th><td> <a>美国陆军</a></td></tr><tr><th scope=\"row\">直属</th><td> <a title=\"美国陆军第一军\">第一军</a></td></tr><tr><th scope=\"row\">驻军／总部</th><td><a title=\"理查森堡（页面不存在）\">理查森堡</a></td></tr><tr><th scope=\"row\">别称</th><td>\"America's Arctic Warriors\"<br>（美国的北极勇士）</td></tr><tr><th scope=\"row\">格言</th><td><i>Arctic Tough</i><br>（北极强悍）</td></tr><tr><th scope=\"row\">参与战役</th><td><a>坚定决心行动</a><br><a title=\"阿富汗战争 (2001年)\">阿富汗战争</a></td></tr><tr><th colspan=\"2\">标识</th></tr><tr><th scope=\"row\"><a>特色单位徽章</a>（DUI）</th><td></td></tr></tbody></table> <p><b>美国阿拉斯加陆军</b>（英语：United States Army Alaska，USARAK）是<a>美国陆军</a>负责指挥<a>阿拉斯加</a>陆军部队的单位，隶属于<a title=\"美国陆军第一军\">第一军</a>。2022年重新指定为<a title=\"美国陆军第11空降师\">第11空降师</a>。 </p> <h2>组织</h2> <ul><li>美国阿拉斯加陆军 <ul><li><a title=\"美国陆军第25步兵师\">第25步兵师</a>第1旅级战斗队</li> <li><a title=\"美国陆军第25步兵师\">第25步兵师</a><a title=\"第4旅级战斗队（页面不存在）\">第4旅级战斗队</a></li> <li>北极支援司令部 <ul><li><a>北方战争训练中心</a></li></ul></li> <li>美国阿拉斯加陆军航空特遣部队</li></ul></li></ul> <p>另外还有<a title=\"阿拉斯加陆军国民警卫队（页面不存在）\">阿拉斯加陆军国民警卫队</a>。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "美国陆军部队司令部",
+        "format": "text/html",
+        "sha256": "75adfa7ec663ec75731791f7d6ff10adce71b5803e2b81c6cf4ce5782f482f77",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>美国陆军部队司令部</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国陆军预备役司令部\">预备役司令部</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第63步兵师（页面不存在）\">第63战备师</a></li> <li><a title=\"美国陆军第81步兵师（页面不存在）\">第81战备师</a></li> <li><a title=\"美国陆军第85步兵师（页面不存在）\">第85支援司令部</a></li> <li><a title=\"美国陆军第88步兵师（页面不存在）\">第88战备师</a></li> <li><a title=\"美国陆军第99步兵师（页面不存在）\">第99战备师</a></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国陆军第80师（页面不存在）\">第80训练司令部</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第94步兵师\">第94训练师</a></li> <li><a title=\"美国陆军第100步兵师\">第100训练师</a></li> <li><a title=\"美国陆军第102步兵师（页面不存在）\">第102训练师</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国陆军第84师（页面不存在）\">第84训练司令部</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第78步兵师（页面不存在）\">第78训练师</a></li> <li><a title=\"美国陆军第86步兵师（页面不存在）\">第86训练师</a></li> <li><a title=\"美国陆军第91师\">第91训练师</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国陆军第108师（页面不存在）\">第108训练司令部</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第95步兵师\">第95训练师</a></li> <li><a title=\"美国陆军第98步兵师（页面不存在）\">第98训练师</a></li> <li><a title=\"美国陆军第104师（页面不存在）\">第104训练师</a></li></ul> </td></tr></tbody></table> </td><td rowspan=\"7\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"第一军团 (美国)\">第一军团</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"第一军团东部师\">东部师</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第4骑兵旅（页面不存在）\">第4骑兵旅</a></li> <li><a title=\"美国陆军第157步兵旅（页面不存在）\">第157步兵旅</a></li> <li><a title=\"美国陆军第174步兵旅（页面不存在）\">第174步兵旅</a></li> <li><a title=\"美国陆军第177装甲旅（页面不存在）\">第177装甲旅</a></li> <li><a title=\"美国陆军第188步兵旅（页面不存在）\">第188步兵旅</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"第一军团西部师（页面不存在）\">西部师</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第5装甲旅（页面不存在）\">第5装甲旅</a></li> <li><a title=\"美国陆军第120步兵旅（页面不存在）\">第120步兵旅</a></li> <li><a title=\"美国陆军第181步兵旅（页面不存在）\">第181步兵旅</a></li> <li><a title=\"美国陆军第189步兵旅\">第189步兵旅</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"第一军 (美国)\">第一军</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第7步兵师\">第7步兵师</a></li> <li><a title=\"美国陆军第11空降师\">第11空降师</a></li> <li><a title=\"美国陆军第25步兵师\">第25步兵师</a></li> <li><a title=\"美国驻日陆军\">驻日陆军</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国陆军第三军\">第三军</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第1步兵师\">第1步兵师</a></li> <li><a title=\"美国陆军第1骑兵师\">第1骑兵师</a></li> <li><a title=\"美国陆军第1装甲师\">第1装甲师</a></li> <li><a title=\"美国陆军第4步兵师\">第4步兵师</a></li> <li><a title=\"美国陆军第3骑兵团\">第3骑兵团</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国陆军第五军\">第五军</a></th><td class=\"navbox-list\"> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"第18空降军 (美国)\">第十八空降军</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第3步兵师\">第3步兵师</a></li> <li><a>第10山地师</a></li> <li><a>第82空降师</a></li> <li><a>第101空降师</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">直属单位</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军安全部队援助司令部（页面不存在）\">安全部队援助司令部</a></li> <li><a title=\"美国陆军第20化生放核司令部（页面不存在）\">第20化生放核司令部</a></li> <li><a title=\"美国陆军第32防空与导弹防御司令部（页面不存在）\">第32防空与导弹防御司令部</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

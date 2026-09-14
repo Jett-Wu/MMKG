@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "箔条",
+    "keyword": "箔条",
+    "qid": "Q1115049"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "干扰箔",
+    "article_title": "干扰箔",
+    "page_id": 3959048,
+    "revision_id": 71494730,
+    "revision_time": "2022-05-06T08:17:50Z",
+    "revision_sha1": "6817ce58566842d34b4d0ac50bd283934d15e80f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=71494730&variant=zh-cn",
+    "collected_at": "2026-08-20T08:18:55+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">干扰箔</span></span>",
+    "html": "<figure><figcaption>现代美国海军RR-144 (上) 与RR-129 (下) 箔条弹</figcaption></figure> <p><b>干扰箔</b>，又称<b>干扰丝</b>，是一种<a>雷达</a><a title=\"对抗设备（页面不存在）\">对抗设备</a>，是通过由<a>飞机</a>或其他<a>载具</a>扔下一片细细的<a>铝</a>、<a title=\"金属玻璃丝（页面不存在）\">金属玻璃丝</a>或是金属化塑胶片制成的细片，来形成类似<a>云</a>的大量信号<a title=\"回波（页面不存在）\">回波</a>。 </p> <h2>历史</h2> <p>干扰箔的概念最早由<a>英国</a>、<a>德国</a>和<a>美国</a>分别提出。在<a>二战</a>时，英国科研机关一开始称为<b>窗式设备</b>而在<a>纳粹德国空军</a>方面被称为<i><b>都贝尔</b></i>（Düppel），得名自研究机关所在的柏林一个郊区。 </p><p><a>越战</a>时期<a>美军</a>将箔片应用在军用机身上，令敌人雷达导引的<a title=\"空对空导弹\">空对空</a>或<a>地对空导弹</a>失效而<a title=\"脱靶（页面不存在）\">脱靶</a>。现在已经是现代<a>战斗机</a>身上，与<a>热诱饵弹</a>一起作为主要反制导弹的装备。战舰也有装备箔片喷射装置以反制<a title=\"对舰导弹（页面不存在）\">对舰导弹</a>。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

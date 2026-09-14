@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "假道伐虢",
+    "keyword": "假道伐虢",
+    "qid": "Q5977889"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "假道伐虢",
+    "article_title": "假道伐虢",
+    "page_id": 697930,
+    "revision_id": 86864579,
+    "revision_time": "2025-04-16T23:47:32Z",
+    "revision_sha1": "f4da3c9793da67381517512c844027ac76a89010",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86864579&variant=zh-cn",
+    "collected_at": "2026-08-20T08:25:14+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">假道伐虢</span></span>",
+    "html": "<p><b>假道伐<ruby>虢<rp>（</rp><rt>guó</rt><rp>）</rp></ruby></b>是<a>兵法</a><a>三十六计</a>的第二十四计。 </p><p><a>春秋时代</a>，<a>虞国</a>内乱，<a>西虢国</a>虢公率兵协助虞国平息内乱，虞、西虢国遂成兄弟<a>城邦</a>。而晋国欲向虞国借路攻打虢国，<a>晋献公</a>以美玉、良马、美女利诱，虞公因此借道。晋国灭虢回师途中，亦灭虞国。后指以向对方借路为名，而行灭亡对方之实的计谋。亦作：假途伐虢。 </p><p>两大之间，敌胁以从，我假以势。困，有言不信。 </p> <h2>参见</h2> <ul><li><a>宫之奇谏假道</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      },
+      {
+        "title": "春秋历史事件",
+        "format": "text/html",
+        "sha256": "1a68610fbefd5af07307655b5b3b75881c5458934b9ebe4d603451af71b003d0",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"春秋时期\">春秋</a>历史事件</th></tr><tr><th scope=\"row\" class=\"navbox-group\">前期</th><td class=\"navbox-list\"><a title=\"周平王东迁\">平王东迁</a> · <a title=\"周携王\">携王余臣</a> · <a title=\"郑庄公\">郑庄公称霸</a> · <a>周郑交质</a> · <a>𦈡葛之战</a> · <a title=\"楚武王\">楚国称王</a> · <a title=\"曲沃桓叔\">晋国分裂</a> · <a title=\"郑伯克段于鄢\">共叔段之乱</a> · <a title=\"王子带\">王子带叛乱</a> · <a>周郑交恶</a> · <a>东门之战</a> · <a title=\"北戎攻齐之战\">北戎侵齐</a> · <a>曲沃代翼</a> · <a>齐灭纪之战</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">中期</th><td class=\"navbox-list\"><a title=\"管仲\">管仲相齐</a> · <a title=\"陈佗\">陈佗之乱</a> · <a>长勺之战</a> · <a>北杏之会</a> · <a title=\"齐桓公\">齐桓公称霸</a> · <a>九合诸侯</a> · <a>尊王攘夷</a> · 存<a title=\"邢国\">邢</a>救<a title=\"卫国\">卫</a> · <a>召陵之盟</a> · <a>假道伐虢</a> · <a>葵丘之会</a> · <a>泓水之战</a> · <a title=\"晋文公\">重耳流亡</a> · <a>城濮之战</a> · <a>践土之盟</a> · <a>殽之战</a> · <a title=\"秦穆公\">秦霸西戎</a> · <a title=\"赵盾\">赵盾主盟</a> · <a>下宫之难</a> · <a title=\"楚庄王\">问鼎中原</a> · <a title=\"夏征舒\">夏征舒乱陈</a> · <a>若敖族之乱</a> · <a>邲之战</a> · <a title=\"初税亩\">鲁初税亩</a> · <a>鞌之战</a> · <a>虫牢之盟</a> · <a title=\"弭兵之盟\">华元弭兵</a> · <a>鄢陵之战</a> · <a title=\"晋悼公\">晋悼公新政</a> · <a>湛阪之战</a> · <a title=\"三桓\">三桓分公室</a> · <a title=\"栾盈\">栾盈之乱</a> · <a>弭兵之盟</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">后期</th><td class=\"navbox-list\"><a title=\"崔杼\">崔</a><a title=\"庆封\">庆</a>乱齐 · <a title=\"晏婴\">晏婴相齐</a> · <a title=\"子产\">子产相郑</a> · <a title=\"各国兵役制度\">兵役制</a> · <a>世兵制</a> · <a title=\"伍子胥\">伍子胥奔吴</a> · <a>单氏取周</a> · <a>鸡父之战</a> · <a>役人暴动</a> · <a title=\"专诸\">刺杀吴王僚</a> · <a>吴灭徐之战</a> · <a>檇里之战</a> · <a>柏举之战</a> · <a>堕三都</a> · <a>檇李之战</a> · <a>夫椒之战</a> · <a>卧薪尝胆</a> · <a title=\"赵氏邯郸之争\">邯郸之争</a> · <a title=\"宋曹关系\">宋灭曹之战</a> · <a>吴舟师攻齐之战</a> · <a>艾陵之战</a> · <a title=\"黄池之会\">黄池会盟</a> · <a title=\"越灭吴之战\">越袭吴都之战</a> · <a title=\"田成子\">田恒弑君</a> · <a>白公之乱</a> · <a>楚灭陈之战</a> · <a>笠泽之战</a> · <a>越灭吴之战</a> · <a title=\"徐州会盟\">越王勾践称霸</a> · <a>晋智瑶攻郑之战</a> · <a title=\"晋阳之战\">晋阳之战（三家灭智）</a> · <a>楚灭蔡之战</a></td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><a title=\"中国历史年表\">中国历史事件</a> <a>传疑时代</a> → <a>上古三代</a> → <b>春秋</b> → <a>战国</a> → <a>秦朝</a> → <a>汉朝</a> → <a>三国</a> → <a>晋朝</a>／<a>十六国</a> → <a>南北朝</a> → <a>隋朝</a> → <a>唐朝</a> → <a>五代十国</a> → <a>宋朝</a>／<a>辽金夏</a> → <a>元朝</a> → <a>明朝</a> → <a>清朝</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/ALE-47反制洒布器",
+    "keyword": "AN/ALE-47反制洒布器",
+    "qid": "Q2632214"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "AN/ALE-47反制灑佈器",
+    "article_title": "AN/ALE-47反制灑佈器",
+    "page_id": 658280,
+    "revision_id": 71562367,
+    "revision_time": "2022-05-10T04:52:54Z",
+    "revision_sha1": "b55a60b7617490892462b881f7aee5a078f72642",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=71562367&variant=zh-cn",
+    "collected_at": "2026-08-20T16:35:36+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/ALE-47反制灑佈器</span></span>",
+    "html": "<figure><figcaption>施放AN/ALE-47热焰弹的<a>F/A-18E/F超级大黄蜂式打击战斗机</a></figcaption></figure> <p><b>AN/ALE-47反制灑佈器</b>是<a>美国</a>三军飞机共同使用的<a>诱饵</a>灑佈系统，能够施放<a>干扰丝</a>、<a>热焰弹</a>或者是最新的可抛弃主动干扰器。它同时也是美国推出的第二种可以全自动操作的灑佈器。空军与海军使用的差异仅仅在安装诱饵包的形状上：海军是圆柱状，空军是方形。 </p> <h2>发展历史</h2> <p><a>美国空军</a>于1983年开始进行新型灑佈器的设计工作，然而在国防部的要求下而暂缓，于1986年成为三军共同研发的计划，预备取代<a title=\"AN/ALE-39干扰灑佈器（页面不存在）\">AN/ALE-39</a>和<a title=\"AN/ALE-40干扰灑佈器（页面不存在）\">AN/ALE-40干扰灑佈器</a>。<a title=\"崔克特公司（页面不存在）\">崔克特公司</a>（1998年被<a>BAE</a>系统公司收购）以美国空军使用于<a title=\"F-15\">F-15C/D战斗机</a>上的<a title=\"AN/ALE-45干扰灑佈器（页面不存在）\">AN/ALE-45干扰灑佈器</a>的设计为基础在1988年赢得生产合约，在佛罗里达的厂商Symetrics Industries也有制造合同，<a>美国国防部</a>在1993年订购第一批3800套系统，准备安装在<a>直升机</a>、<a>战斗机</a>和<a>运输机</a>等机型上。 </p><p>然而受到国防预算删减的缘故，实际上美军采购安装的数量不如原订规摸需求，使用ALE-39/40的旧机种并没更换装备；像是<a>美国海军</a>最初预定采购1103套，在裁减之后剩下356套，实际上购买的仅有274套。不过ALE-47不单含美军，也设置在绝大部分飞机上，也包含美国盟邦；就BAE介绍，目前有30个国家，3000套以上使用于37型机种。除此之外，部分为能将AN-ALE-39灑佈器更换的机种，以更换新型程序控制器来提升性能。 </p> <h2>系统与操作</h2> <p>AN/ALE-47与前代的功能间的改进包含： </p> <ol><li>前一代的系统虽然能够以预先设定的投掷程序灑佈诱饵包，但是他们无法在执行过程中切换到不同的程序。</li> <li>前一代的系统无法接受来自飞机上的警告接受器（如<a>雷达预警接收器</a>）的资料而自行启动。</li></ol> <p>除此之外，AN/ALE-47还会参考飞机本身的姿态，速度与高度，配合预警接收器传递的威胁资料一并计算。每一个灑佈器单元可以安装干扰丝，<a>热焰弹</a>或者是新型可抛弃主动诱饵。当机上的警告接受器发现具有威胁性的目标接近时，会根据设定的模式将诱饵投掷出去。这些资料是经由两条MIL-SRD-1553总线和两条RS-422总线传送。 </p><p>AN/ALE-47可以选择的操作模式有三种： </p> <ol><li>手动模式：一共有六种预先设定好的施放程序，由飞行员在使用的时候选择启动。</li> <li>半自动模式：飞行员决定启动的时机，系统安排施放的程序。</li> <li>全自动模式：系统根据威胁自行判断启动的时机与程序。</li></ol> <h2>使用国家</h2> <ul><li> <a>美国</a></li> <li> <a>芬兰</a></li> <li> <a>科威特</a></li> <li> <a>马来西亚</a></li> <li> <a title=\"大韩民国\">韩国</a></li> <li> <a>瑞士</a></li> <li> <a>中华民国</a></li> <li> <a>泰国</a></li></ul> <h2>相关条目</h2> <ul><li><a>电子作战</a></li> <li><a>SH-3海王直升机</a></li> <li><a>UH-60黑鹰直升机</a></li> <li><a>9K38 Igla防空导弹</a></li> <li><a>FIM-92毒刺便携式防空导弹</a></li></ul> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20040919043356/http://www.ids.na.baesystems.com/Products/ALE47/Ale47_1.htm\">ALE-47 The World's Choice for CMDS </a></li> <li><a href=\"http://www.fas.org/man/dod-101/sys/ac/equip/an-ale-47.htm\">FAS</a>（<a href=\"//web.archive.org/web/20071117044915/http://www.fas.org/man/dod-101/sys/ac/equip/an-ale-47.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <h2>参考资料</h2> <ul><li>Norman Friedman，The Naval Institute Guide to World Naval Weapons Systems 第5版，USNI， <a>ISBN 1557502525</a></li></ul>",
+    "navboxes": []
+  }
+}

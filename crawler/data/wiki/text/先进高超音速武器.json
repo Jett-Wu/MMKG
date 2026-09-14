@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "先进高超音速武器",
+    "keyword": "先进高超音速武器",
+    "qid": "Q4033420"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "先进高超音速武器",
+    "article_title": "先进高超音速武器",
+    "page_id": 4033012,
+    "revision_id": 82591727,
+    "revision_time": "2024-05-10T14:05:33Z",
+    "revision_sha1": "b14c06a064921977a2f30d92f6a16ad606ed8094",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=82591727&variant=zh-cn",
+    "collected_at": "2026-08-21T03:54:48+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">先进高超音速武器</span></span>",
+    "html": "<p><b>先进高超音速武器（Advanced Hypersonic Weapon；AHW）</b>是<a title=\"美国陆军空间与导弹防御司令部（页面不存在）\">美国陆军空间与导弹防御司令部</a>于2011年11月18日首次成功测试的一种<a title=\"高超音速滑翔载具（页面不存在）\">高超音速滑翔载具</a>（hypersonic glide vehicle；HGV）,属于美国正在研制的<a>全球即时打击计划</a>（the Prompt Global Strike program）的一部分。 </p><p>该<b>先进高超音速武器</b>使用战略靶弹系统(STARS，美国海军的潜射二级北极星导弹加上一个第三级固体发动机，有效射程约为3000千米)助推，从美国夏威夷<a>考艾岛</a>的<a title=\"太平洋导弹靶场（页面不存在）\">太平洋导弹靶场</a>(Pacific Missile Range Facility)发射升空，AHW自战略靶弹系统分离后，再入大气层后经过拉起、变轨（如转弯）和高速滑翔，最终击中了距离发射场约3700千米、位于太平洋<a>马绍尔群岛</a><a>夸贾林环礁</a>(Kwajalein Atoll)的美军<a title=\"里根弹道导弹防御试验靶场（页面不存在）\">里根弹道导弹防御试验靶场</a>的目标。该武器的总飞行时间少于30分钟，平均飞行速度约为2千米/秒，属于5马赫级别的<a title=\"高超音速滑翔载具（页面不存在）\">高超音速滑翔载具</a>。 </p><p>本次实验的<b>先进高超音速武器</b>由美国<a>桑迪亚国家实验室</a>（Sandia National Laboratories）主持研制，主要是为进一步研制高超音速弹头积累数据。 AHW拥有与普通弹道导弹弹头重返大气层后完全不一样的飞行轨迹，能在大气高空层进行高超音速相对平直的滑翔，从而可以避免其他国家的雷达将其误判为携带核弹头的弹道导弹。美国陆军宣布将于2014年8月进行AHW的第二次实验。 </p><p>2014年8月25日，美国陆军<b>先进高超音速武器</b>（AHW）进行第二次试射，导弹升空后4秒因故障被迫引爆而失败。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

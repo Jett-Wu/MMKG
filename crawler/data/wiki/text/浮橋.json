@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "舟桥部队",
+    "keyword": "舟桥部队",
+    "qid": "Q2104072"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "浮橋",
+    "article_title": "浮橋",
+    "page_id": 551591,
+    "revision_id": 90898960,
+    "revision_time": "2025-12-30T01:59:26Z",
+    "revision_sha1": "494a3ab266c7dde2eff48f213f7a7a3f3579fef3",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90898960&variant=zh-cn",
+    "collected_at": "2026-08-21T03:41:01+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">浮桥</span></span>",
+    "html": "<figure><figcaption><a>韩国陆军</a>第3工兵旅搭建的渡河浮桥。</figcaption></figure> <p><b>浮桥</b>，又称<b>舟桥</b>，最早见于<a>中国</a><a>周朝</a>，是一种简易<a>桥梁</a>，通过联结可浮于水上的物体以临时解决两岸上交通问题，常见于军事用途。先将小船舟用绳子绑起来串联，再用木板平铺于上，便于两岸通行，这就是后来梁桥的雏形。 </p><p>现在世界上最现代化的浮桥是<a>日本</a><a title=\"大阪市\">大阪</a>的<a>梦舞大桥</a>。 </p> <h2>军用舟桥</h2> <figure><figcaption>苏联第一代<a title=\"戈斯泼型履带式重型自行舟桥（页面不存在）\">戈斯泼型履带式重型自行舟桥</a></figcaption></figure> <p>军用舟桥可以连接为浮桥，用于单点连续交通流；也可以作为漕渡门桥，用于多点分散断续交通。连接浮桥时，可以使用一套、半套、四分之一套舟桥。克服大江河水障时，以可以多套舟桥连接使用。浮桥由于目标大，易遭敌方航空或炮兵火力打击，通常是黄昏架设、夜间通行，拂晓撤收分散隐蔽。 </p><p>舟桥分类： </p> <ul><li>按照吨位 <ul><li>轻型舟桥：载重量40吨以内。苏联的<a title=\"勒波波轻型舟桥（页面不存在）\">勒波波轻型舟桥</a>，载重40吨，队属工兵团舟桥营装备一套舟桥器材，包括36个舟、4个滚筒码头、4个三角码头，4艘汽艇，辅助器材、48辆越野汽车。</li> <li>重型舟桥：载重量40-80吨。</li> <li>特种舟桥：载重量80吨以上。如苏联公铁两用<a title=\"波波斯特种舟桥（页面不存在）\">波波斯特种舟桥</a>，全套器材配备550台汽车。</li></ul></li> <li>按桥脚舟配置形式 <ul><li>普通舟桥：桥脚舟分置式，“舟是舟，桥是桥，桥搭在舟上”。制式舟艇为桥脚，桥脚上以桥板和桁梁结合为上部结构。桥脚舟不是全河流横断面阻水，抗水上漂浮物，适合于水流湍急、流速大于2.5m/s，水情复杂的河流。苏联<a title=\"恩2波-32重型舟桥（页面不存在）\">恩2波-32重型舟桥</a>。第二代为<a title=\"特波波重型舟桥（页面不存在）\">特波波重型舟桥</a>，每套舟桥器材包括三类核心器材：节套舟（桥脚舟）96个、30厘米高桥桁484副、重70多公斤的桥板768副，桥桁架间隙用螺杆固定；另有岸边舟（码头）8个和汽艇（操舟机）12艘、吉斯157越野汽车116台，编制为一个舟桥团。可构筑载重70吨浮桥或载重200吨以下漕渡门桥；每个舟桥班配备两个节套舟以及相应的桥桁、桥板及加固器材，构成一个桥节门桥。</li> <li>带式舟桥(ribbon pontoon bridge)：桥脚舟密集配置式，舟和上部结构（桥桁、桥面板）合一，直接拼接形成带状的浮桥。具有吃水浅、机动性好、架设撤收快等特点。苏联<a title=\"泼姆泼带式舟桥（页面不存在）\">泼姆泼带式舟桥</a>1964年服役，是世界上第一种带式舟桥。1973年第四次中东战争，埃及军队使用<a title=\"泼姆泼带式舟桥（页面不存在）\">泼姆泼带式舟桥</a>成功强渡<a>苏伊士运河</a>。</li></ul></li> <li>水陆自行能力 <ul><li>自行舟桥（amphibious rig）：桥车一体，舟、桁、桥、水上推进装置、陆上行走机构结合为一体。上岸折叠后是一辆履带车辆，下水展开后两只浮体向两侧展开横向构成舟桥的一个节节或者纵向航行成为一部浮渡门桥，驾驶室与发动机成为操舟机，自带跳板。 <ul><li>履带式自行舟桥：苏联第一代<a title=\"戈斯泼型履带式重型自行舟桥（页面不存在）\">戈斯泼型履带式重型自行舟桥</a>，由于浮体只能向一侧翻转泛水，因此必须两车并排结合成一座门桥；第二代<a title=\"泼摸摸-2型履带式重型自行舟桥（页面不存在）\">泼摸摸-2型履带式重型自行舟桥</a>，自重36吨，单车形成的门桥最大载重42.5吨，可也可以双车、三车并联门桥，或组成50吨带式浮桥的桥节，通常一个舟桥连有10车。</li> <li>轮式自行舟桥法国<a title=\"EFA轮式自行舟桥（页面不存在）\">EFA轮式自行舟桥</a>、德国<a>M3浮门桥</a>，苏联<a title=\"泼摸摸型“波浪”轮式自行舟桥（页面不存在）\">泼摸摸型“波浪”轮式自行舟桥</a></li></ul></li> <li>非自行舟桥</li></ul></li></ul> <p><br> 国际军事舟桥“开阔水域”项目赛，由多国舟桥部队参加。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "桥梁相关主题",
+        "format": "text/html",
+        "sha256": "924ba332ba976635e1f3b0894cb18d4ef6bdf6423f21e803f2e169d9b7fd51fc",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a title=\"桥\">桥梁</a>相关主题</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"Category:各结构型式桥梁\">桥梁种类</a></th><td class=\"navbox-list\"> <ul><li><a>梁桥</a> <ul><li><a>箱梁桥</a></li> <li><a title=\"钢构桥（页面不存在）\">钢构桥</a></li></ul></li> <li><a>廊桥</a></li> <li><a>拱桥</a> <ul><li><a>眼镜桥</a></li></ul></li> <li><a>悬臂桥</a></li> <li><a>悬索桥</a> <ul><li><a title=\"自锚式悬索桥\">自锚式</a></li></ul></li> <li><a>斜拉桥</a> <ul><li><a title=\"矮塔斜拉桥（页面不存在）\">矮塔</a></li></ul></li> <li><a>桁架桥</a> <ul><li><a>倍力桥</a></li></ul></li> <li><a title=\"开启桥\">活动桥</a> <ul><li><a>上开桥</a></li> <li><a>升降桥</a></li> <li><a>平转桥</a></li> <li><a title=\"潜水桥 (桥梁类型)\">潜水桥</a></li></ul></li> <li><a>隧桥</a></li> <li><a title=\"天悬桥（页面不存在）\">天悬桥</a></li> <li><a title=\"悬臂斜张桥（页面不存在）\">悬臂斜张桥</a></li> <li><a title=\"脊背桥（页面不存在）\">脊背桥</a></li> <li><a title=\"通航渡槽（页面不存在）\">通航渡槽</a></li> <li><a title=\"桩桥（页面不存在）\">桩桥</a></li> <li><a>浮桥</a></li> <li><a>木桥</a> <ul><li><a>独木桥</a></li></ul></li> <li><a>运渡桥</a></li> <li><a title=\"管桁桥（页面不存在）\">管桁桥</a></li> <li><a>高架桥</a></li></ul> </td><td rowspan=\"2\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"Category:桥梁列表\">桥梁列表</a></th><td class=\"navbox-list\"> <ul><li><a title=\"世界大桥列表\">最长桥梁</a></li> <li><a title=\"世界最高桥梁列表\">最高桥梁</a> <ul><li><a title=\"世界最高桥梁列表 (结构高度)\">按结构高度</a></li> <li><a title=\"世界最高桥梁列表 (桥面高度)\">按桥面高度</a></li></ul></li> <li><a title=\"世界悬索桥列表\">悬索桥</a></li> <li><a title=\"世界斜拉桥列表\">斜拉桥</a></li> <li><a title=\"世界拱桥列表\">拱桥</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"> <ul><li> <b><a title=\"Category:桥梁\">分类</a></b></li> <li> <b><a href=\"https://commons.wikimedia.org/wiki/Category:Bridges\">媒体文件</a></b></li> <li><b> <a title=\"Wikipedia:桥梁专题\">专题</a></b></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

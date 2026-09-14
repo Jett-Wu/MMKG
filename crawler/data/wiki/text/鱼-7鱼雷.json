@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AMB012轻型反潜鱼雷",
+    "keyword": "AMB012轻型反潜鱼雷",
+    "qid": "Q8059865"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "鱼-7鱼雷",
+    "article_title": "鱼-7鱼雷",
+    "page_id": 6592802,
+    "revision_id": 90455586,
+    "revision_time": "2025-12-03T13:37:11Z",
+    "revision_sha1": "c67974f73a982ce7754328cacc782cf58518833d",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90455586&variant=zh-cn",
+    "collected_at": "2026-08-21T00:37:15+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">鱼-7鱼雷</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> 鱼-7鱼雷 </th></tr><tr><th scope=\"row\">类型</th><td>轻型<a>鱼雷</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a title=\"中华人民共和国\">中国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>1990年代早期</td></tr><tr><th scope=\"row\">使用方</th><td><a title=\"中国人民解放军海军\">中国海军</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td><a>中国船舶重工集团</a>705所<br><a>西北工业大学</a></td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>235千克（518磅）</td></tr><tr><th scope=\"row\">长度</th><td>2.7米（8.9英尺）</td></tr></tbody></table> <p><b>鱼-7</b> 鱼雷是中华人民共和国研发制造的一款轻型<a>鱼雷</a>。该鱼雷1990年代装备<a>中国人民解放军海军</a>。鱼-7鱼雷主要用于反潜作战，也被视为意大利Whitehead(WASS)研发的A244/S鱼雷的衍生型。 </p><p>出口版本称为<b>ET52</b>，为单螺旋桨电推型。一些文献有<b>ET-52C</b>，<b>ET-52E</b>之分别，可能指的是不同的推动方式（化学/电力）。 </p> <h2>研发</h2> <figure><figcaption>出口版本ET-52C鱼雷的发射管，<a title=\"PNS Zulfiquar (F251)（页面不存在）\">PNS Zulfiquar</a>护卫舰</figcaption></figure> <p>此前，中国海军曾先后有过两型代号分别为816和753的空投反潜鱼雷计划，但进度迟缓。1978年10月9日，中国渔船在南中国海捕获美军海上演习时意外失控的一枚训练用<a>Mk 46型鱼雷</a>I型，1979年海南民兵又捞上来第二条，内有燃料防晃装置的空投型MK46，送到705进行研究检测。国内技术情报部门也获得了大量资料，甚至包括最新改进型MK46 mod5在美国内努斯靶场试验的全套技术报告。1982年海军决定由705所开发设计浅水控制系统，西北工程大学开发深水控制系统，研发新型反潜鱼雷，代号为109工程。 </p><p>1980年代中美蜜月期，中美双方一度探讨共同合作生产Mk46 II型鱼雷，由于成本和工艺要求未能成行，但期间双方相互考察，中方人员也前往<a>霍尼韦尔</a>等公司、鱼雷生产基地、实验基地参观考察，积累经验。1985年后，中美达成协议，陆续向中方交付4枚MK46II型、1套可完成大部分维护工作的中级维修站、全套维修资料、并在美培训一期8名维修人员10个月，即便在1989年<a>6.4事件</a>导致中美关系急剧降温之后，美方也履行完成了此合约。 </p><p>中国在1980年代巴基斯坦海军某护卫舰访华期间，也深入研究了美军的<a>Mk 32型水面船舰鱼雷管</a>。 </p><p>该项目很有可能也受助于1987年中国从<a>意大利</a>购置的40枚A244/S鱼雷，同样也送到705所进行研究。意大利鱼雷本来使用的是双螺旋桨电推，但中方认为性能不足，改用了类似Mk 46的<a title=\"奥托化学燃料二（页面不存在）\">奥托化学燃料二</a>。 </p><p>1994年定型后装备部队，<a title=\"052型导弹驱逐舰\">112哈尔滨舰</a>成为鱼7定型后服役的第一个武器平台。 </p><p>90年代末，鱼-7B装备部队。后来也开发了鱼-7C。 </p> <h2>参考注释</h2> <h2>外部链接</h2>",
+    "navboxes": [
+      {
+        "title": "中国海军鱼雷",
+        "format": "text/html",
+        "sha256": "19e129a092c7e5b475a1a7e7e40d819ee0d23b85ab2c3047a160d7c08111da79",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a title=\"中国人民解放军海军\">中国海军</a><a>鱼雷</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">324mm</th><td class=\"navbox-list\"> <ul><li><a title=\"鱼-11鱼雷（页面不存在）\">鱼-11</a></li> <li><a>鱼-7</a></li> <li><a title=\"鱼-12鱼雷（页面不存在）\">鱼-12</a></li> <li><a title=\"ET52鱼雷（页面不存在）\">ET-52</a></li> <li><a title=\"AMB012（页面不存在）\">AMB012</a></li> <li><a title=\"A244-S（页面不存在）\">A244-S</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">350mm</th><td class=\"navbox-list\"> <ul><li><a title=\"APR-3E鱼雷（页面不存在）\">APR-3E</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">450mm<sup>x</sup></th><td class=\"navbox-list\"> <ul><li><a title=\"鱼-2鱼雷（页面不存在）\">鱼-2</a><sup>x</sup></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">533mm</th><td class=\"navbox-list\"> <ul><li><a title=\"鱼-9鱼雷（页面不存在）\">鱼-9</a></li> <li><a title=\"鱼-6鱼雷\">鱼-6</a></li> <li><a title=\"Yu-5 torpedo（页面不存在）\">C43</a></li> <li><a title=\"鱼-5鱼雷\">鱼-5</a></li> <li><a title=\"鱼-4鱼雷（页面不存在）\">鱼-4</a></li> <li><a title=\"鱼-3鱼雷（页面不存在）\">鱼-3</a></li> <li><a title=\"鱼-1鱼雷（页面不存在）\">鱼-1</a></li> <li>ET32</li> <li>ET34</li> <li>ET36</li> <li><a title=\"53-65型鱼雷（页面不存在）\">53-65型</a></li> <li><a title=\"VA-111 Shkval（页面不存在）\">VA-111 Shkval</a></li> <li><a title=\"AQA010（页面不存在）\">AQA010</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">火箭推进</th><td class=\"navbox-list\"> <ul><li><a title=\"长缨-1（页面不存在）\">长缨-1</a></li> <li><a title=\"CY-1（页面不存在）\">长缨-2</a></li> <li><a title=\"CY-1（页面不存在）\">长缨-3</a></li> <li><a title=\"CY-1（页面不存在）\">长缨-4</a></li> <li><a title=\"CY-1（页面不存在）\">长缨-5</a></li> <li><a title=\"CJ-1（页面不存在）\">CJ-1</a></li> <li><a title=\"鱼-8反潜导弹（页面不存在）\">鱼-8</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>深水炸弹</a></th><td class=\"navbox-list\"> <ul><li>S3V<sup>o</sup></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>水雷</a></th><td class=\"navbox-list\"> <ul><li><a title=\"AQS-003A（页面不存在）\">AQS-003A</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li><sup>x</sup>已退役或已下马</li> <li><sup>o</sup>研发中</li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

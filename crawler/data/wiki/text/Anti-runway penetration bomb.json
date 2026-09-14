@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "反跑道炸弹",
+    "keyword": "反跑道炸弹",
+    "qid": "Q2909677"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Anti-runway penetration bomb",
+    "article_title": "Anti-runway penetration bomb",
+    "page_id": 1282575,
+    "revision_id": 1307244023,
+    "revision_time": "2025-08-22T13:04:46Z",
+    "revision_sha1": "1bc95e100fd9ce0bb55cb707b7d815ed0363d8ed",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1307244023",
+    "collected_at": "2026-08-21T02:00:05+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Anti-runway penetration bomb</span></span>",
+    "html": "<figure><figcaption><a title=\"IMI Systems\">IMI</a> modern Runway Attack Munition</figcaption></figure> <p><b>Anti-runway penetration bombs</b> are <a title=\"Explosive weapon\">explosive weapons</a> involving <a title=\"Bomb\">bombs</a> or <a title=\"Bomblet\">bomblets</a> designed to damage or destroy <a title=\"Runway\">runways</a>, or otherwise render them unusable for aircraft. </p><p>Perhaps the most strategically decisive, best known, and first wartime use of specialized cratering anti-runway weapons was by Israel during the 1967 <a>Six-Day War</a>. The <a title=\"Dibber\">dibber</a> bombs played a major part in the near complete destruction of the large <a>Egyptian Air Force</a>, mostly on the ground, in a preemptive strike on the first morning of the war by the commitment of the whole of the far smaller Israeli Air Force to the strike. The surprising elimination of the Egyptian, Syrian, Jordanian and Iraqi's air force and resulting Israeli <a title=\"Air supremacy\">air supremacy</a> contributed significantly to the outcome of the war on all fronts. Before the war, France offered the IAF a $200,000-per-unit Runway Buster solution. It was too expensive for the country still in a recession. So, the head of the IAF Munition Development unit, Lieutenant Colonel Asher Peleg, met with the Head of Research and Development for the IMI, Avraham Makov. The two discussed how to find a solution locally. Within five days, they had their answer: an Israeli-designed Runway Buster that would only cost 2,000 Lira (the country's currency in 1967) to produce. It used rocket braking over the target and a second rocket burst to plunge through the runway surface and explode. </p><p>One system available from 1977 diverging from the French/Israeli runway piercing bomb concept used in 1967 is the <a>Matra Durandal</a>, a single 450 lb bomb with parachute braking, <a title=\"Booster (rocketry)\">rocket booster</a>, and two <a title=\"Warhead\">warheads</a>. Dropped by aircraft flying at low level, it is braked by parachute, and when at the correct angle fires a rocket to impact the runway. It first ignites a large explosive charge to create a crater, and then uses a smaller charge that has penetrated the crater to displace adjacent concrete slabs. The slabs, once displaced, are far harder to deal with than a simple hole that can be patched with asphalt. The Durandal has been widely exported. The Durandal was used in 1991 by the United States Air Force in the initial stages of the <a>Gulf War</a>, delivered by <a title=\"General Dynamics F-111 Aardvark\">General Dynamics F-111 Aardvarks</a> against Iraqi airfields. </p><p>Another weapon, now withdrawn from service, was the British <a>JP233</a>; a dispenser and submunitions system. An aircraft would fly over the target runway and release a mixture of penetrating and anti-personnel submunitions to both crater the runway and impede repair work. The anti-personnel mines could be armed with time-delay fuses, threatening runway repair crews with the risk of death or bodily injury. After the UK signed <a title=\"Ottawa Treaty\"> an international accord</a> in 1997, banning the production &amp; use of anti-personnel mines, the JP233 was retired. </p> <h2>See also</h2> <ul><li><a>Cluster bomb</a></li> <li><a>Smart Anti-Airfield Weapon</a></li> <li><a>Fares Scale of Injuries due to Cluster Munitions</a></li></ul> <h2>References</h2> <p><br> </p>",
+    "navboxes": []
+  }
+}

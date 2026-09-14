@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "头盔",
+    "keyword": "头盔",
+    "qid": "Q173603"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "盔",
+    "article_title": "盔",
+    "page_id": 632807,
+    "revision_id": 73226417,
+    "revision_time": "2022-08-15T16:58:57Z",
+    "revision_sha1": "a4ae358a2d8d3e0cb91cd8cfbb31025c92480af1",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=73226417&variant=zh-cn",
+    "collected_at": "2026-08-20T15:54:08+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">盔</span></span>",
+    "html": "<figure><figcaption>赛车用头盔。</figcaption></figure> <figure><figcaption>脚踏车用头盔。</figcaption></figure> <figure><figcaption>军用头盔，一个<a>一战</a>与<a>二战</a>时期的头盔“<a title=\"布洛迪钢盔\">布洛迪式钢盔</a>”（Brodie helmet），<a>英军</a>军官与<a>美军</a>使用。美军在后来以<a>M1钢盔</a>取代布洛迪盔。</figcaption></figure> <p><b>盔</b>古称<b>胄</b>、<b>兜</b>、<b>鍪</b>、<b>牟</b>，是具有对<a>头部</a>非一般保护能力的<a>帽</a>。古代头盔主要由<a>皮革</a>、<a>棉布</a>、<a title=\"麻布 (织物)\">麻布</a>与<a>金属</a>制成，近世亦用<a>树脂</a>或<a>塑胶</a>制成。 </p><p>今日军用盔多采用抗弹纤维制成。民用盔常在人员骑乘载具时或工厂、工地中看到，称作“<a>安全帽</a>”或“安全头盔”。 </p> <h2>使用用途</h2> <p>盔一般可用于<a>军事</a>、<a>建筑</a>、<a>采矿</a>和一些<a>运动</a>，如<a>美式橄榄球</a>、<a>脚踏车</a>、<a>棒球</a>、<a>滑雪</a>、<a>冰上曲棍球</a>、<a>赛马</a>、<a>马术</a>、<a>赛车</a>、<a>机车</a>、<a title=\"缩沙（页面不存在）\">缩沙</a>等。 </p><p>主要是用来保护头部免于意外伤害，所以在进行任何会使用到头盔的相关活动时，最好戴着头盔，以防发生意外，让伤害降至最低，保护自身安全。一次世界大战德军钢盔顶有一尖锥，当时陆军常用肉搏战，钢盔可当顶刺敌军武器，到二战英军钢盔特扁平，是可当临时饭锅作汤使用，较为实用，现钢盔多上涂料防锈，已无法当餐用锅具，且钢盔为防晒导热，多有小顶内盔，架于钢盔内，1941年二战日军太平洋战争起，日军为防南方日晒，在钢盔后方可加遮阳帘布，因为后颈是体温调节所在。 </p> <h2>参考</h2> <h2>参见</h2> <ul><li><a title=\"内盔（页面不存在）\">内盔</a>（Liner；两层式钢盔组成部件，可不搭配外盔配戴）</li> <li><a title=\"盔甲\">甲</a></li> <li><a>德式钢盔</a></li> <li><a>M1钢盔</a>（<a>美军</a>等多国军队自<a>二战</a>或之后采用的钢盔）</li></ul>",
+    "navboxes": []
+  }
+}

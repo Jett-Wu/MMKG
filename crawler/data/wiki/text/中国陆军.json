@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "中国陆军",
+    "keyword": "中国陆军",
+    "qid": "Q2862861"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "中国陆军",
+    "article_title": "中国陆军",
+    "page_id": 1263189,
+    "revision_id": 84399218,
+    "revision_time": "2024-09-29T14:56:14Z",
+    "revision_sha1": "2c96e49f45e790afd18d3e2f8a63c6f53de8d955",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=84399218&variant=zh-cn",
+    "collected_at": "2026-08-21T00:43:35+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国陆军</span></span>",
+    "html": "<p><b>中国陆军</b>可指： </p> <ul><li><a title=\"清朝\">大清</a><a>新军</a>、<a>北洋军</a></li> <li><a>国民革命军</a>陆军</li> <li><a>中华民国陆军</a></li> <li><a>中国人民解放军陆军</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "BORS弹道计算机",
+    "keyword": "BORS弹道计算机",
+    "qid": "Q4863439"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "BORS彈道計算機",
+    "article_title": "BORS彈道計算機",
+    "page_id": 3625257,
+    "revision_id": 66337146,
+    "revision_time": "2021-06-29T14:02:03Z",
+    "revision_sha1": "80b1f164e6a51046f9241c892d9788ea7029dbb8",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=66337146&variant=zh-cn",
+    "collected_at": "2026-08-20T23:00:39+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">BORS弹道计算机</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> 巴雷特光学测距系统<br>Barrett Optical Ranging System<br>BORS </th></tr><tr><td colspan=\"2\">装在<a title=\"激光瞄准镜（页面不存在）\">激光瞄准镜</a>上BORS弹道计算机</td></tr><tr><th scope=\"row\">类型</th><td><a>激光测距仪</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td><a>巴雷特枪械公司</a></td></tr><tr><th scope=\"row\">生产商</th><td>巴雷特枪械公司</td></tr><tr><th scope=\"row\">单位成本</th><td><a title=\"建议售价\">MSRP</a>：<a title=\"美元\">$</a>1,399</td></tr><tr><th scope=\"row\">生产日期</th><td>2008年</td></tr><tr><th scope=\"row\">衍生型</th><td> <ul><li>Block Ⅰ</li> <li>Block Ⅱ</li> <li>Block Ⅲ</li></ul> </td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>368.54<a>克</a>（13<a>盎司</a>，0.81<a>磅</a>）</td></tr><tr><th scope=\"row\">长度</th><td>63.25<a>毫米</a>（2.49<a>寸</a>）</td></tr><tr><th scope=\"row\">宽度</th><td>82.55毫米（3.25寸）</td></tr><tr><th scope=\"row\">高度</th><td>63.25毫米（2.49寸）</td></tr></tbody></table> <p><b>BORS弹道计算机</b>（<b>BORS</b>全写：<b> Barrett Optical Ranging System</b>，意为：巴雷特光学测距系统）是一款由<a>巴雷特枪械公司</a>生产的集成式<a title=\"弹道学\">弹道</a><a title=\"电子计算机\">计算机</a>，以协助<a>狙击手</a>和远距离射手采取精确而且准确的射击。该系统可以直接安装到具有俯仰角调整手轮的步枪瞄准镜。有了BORS的协助，射手可以快速地得知影响弹道的<a title=\"温度\">气温</a>、<a>气压</a>、枪支倾斜度，以及需要上调或下调的瞄准角度。 </p> <h2>设计及特色</h2> <figure><figcaption>安装在<a title=\"洛伊波尔德公司\">Leupold</a> <a title=\"Leupold Mark 4 M1光学狙击镜（页面不存在）\">Mark 4 M1</a>以上的BORS。</figcaption></figure><p>BORS是一台安装在步枪瞄准镜以上的综合<a title=\"弹道学\">弹道</a><a title=\"电子计算机\">计算机</a>，主要为大于1,000米（1,093.61码，3,280.84英尺）的狙击任务而设计。射手在操作它的时候，只需要把<a>弹药</a>型号输入该系统，然后确定目标的距离并且调整瞄准角度等待BORS的<a>液晶显示器</a>上显示确定即可。 </p><p>考虑到会变化的因素，BORS里内建的计算机能够不断更新，根据首发的射击结果来对步枪瞄准镜进行修正。生产商巴雷特指出，BORS能够“即时负责对数据工作的处理需要，所以射手可以集中精力在将<a>铅</a>弹射向目标的任务上。”它需要成千上万的数据表及账目中的一些实时性外部因素的资料，并将一颗子弹能击中目标的精确码数自动地给予射手。 </p><p>由于BORS是直接安装在步枪瞄准镜并且与俯仰角调整手轮紧套著，计算机能够与步枪瞄准镜的俯仰角调整手轮互动。只需转动俯仰角调整手轮，直至其液晶显示器显示目标的距离。 </p><p>该套件包括专有而预先编程的巴雷特弹道软件连与巴雷特所选定的程式数据库。它还包括一条连接电缆，可以让用户在他们的计算机编程自行定制的弹药，并且直接传输至BORS。 </p> <h2>使用</h2> <p>虽然BORS在设计上能够承担军事行动，BORS也可向民间提供及销售，包括目标射手和猎人使用。 </p> <h2>参见</h2> <figure><figcaption>在巴雷特XM109的瞄准镜上，装有一台BORS弹道计算机</figcaption></figure> <ul><li><a>巴雷特XM109狙击榴弹发射器</a>，最初为其瞄准系统的部分</li></ul> <h2>资料来源</h2> <h2>外部链接</h2> <ul><li>（英文）—<a href=\"http://www.gunblast.com/Barrett-BORS.htm\">Gunblast.com－Making Long Shots Easy: The Barrett Optical Ranging System</a>（<a href=\"//web.archive.org/web/20130809175322/http://www.gunblast.com/Barrett-BORS.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li>（英文）—<a href=\"https://web.archive.org/web/20130110073701/http://www.barrett.net/optics/bors\">Official Website</a></li> <li>（英文）—<a href=\"https://web.archive.org/web/20130402210024/http://www.barrett.net/pdfs/Manual-BORS.pdf\">BORS User Manual</a></li> <li>（英文）—Tactical-Life.com— <ul><li><a href=\"http://www.tactical-life.com/exclusives/first-shot-tactical-optics/\">FIRST-SHOT TACTICAL OPTICS</a>（<a href=\"//web.archive.org/web/20190924155340/http://www.tactical-life.com/exclusives/first-shot-tactical-optics/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"http://www.tactical-life.com/exclusives/trajectory-long-range-shooting/\">Trajectory &amp; Long Range Shooting</a>（<a href=\"//web.archive.org/web/20141026203142/http://www.tactical-life.com/exclusives/trajectory-long-range-shooting/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul></li> <li>（英文）—<a href=\"https://www.youtube.com/watch?v=MvN1c8-xXjU&amp;t=0h0m0s\">YouTube上的Barrett BORS</a></li> <li>（简体中文）—<a href=\"http://qkzz.net/article/2a1aeb5b-c7fb-47ee-bd7a-82788f745972.htm\">《轻兵器》—巴雷特武器公司试验新型瞄具等</a>（<a href=\"//web.archive.org/web/20150214093956/http://qkzz.net/article/2a1aeb5b-c7fb-47ee-bd7a-82788f745972.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": [
+      {
+        "title": "巴雷特枪械公司枪械",
+        "format": "text/html",
+        "sha256": "a5f43599709e6c87ef513e0113a9fb75934ae0cc9753cd78515d0ab9877bbbdf",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a title=\"巴雷特枪械公司\">巴雷特枪械公司枪械</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>狙击步枪</a></th><td class=\"navbox-list\"> <ul><li><a title=\"巴雷特M82狙击步枪\">M82/M107</a></li> <li><a title=\"巴雷特M90狙击步枪\">M90</a></li> <li><a title=\"巴雷特M95狙击步枪\">M95</a></li> <li><a title=\"巴雷特M98狙击步枪\">M98</a></li> <li><a title=\"巴雷特M98B狙击步枪\">M98B</a></li> <li><a title=\"巴雷特M99狙击步枪\">M99</a></li> <li><a title=\"巴雷特XM109狙击榴弹发射器\">XM109</a></li> <li><a title=\"巴雷特XM500狙击步枪\">XM500</a></li> <li><a title=\"巴雷特MRAD狙击步枪\">MRAD</a></li></ul> </td><td rowspan=\"5\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>突击步枪</a></th><td class=\"navbox-list\"> <ul><li><a title=\"巴雷特M468突击步枪\">M468</a></li> <li><a title=\"巴雷特REC7突击步枪\">REC7</a></li> <li><a title=\"巴雷特REC10突击步枪（页面不存在）\">REC10</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>机枪</a></th><td class=\"navbox-list\"> <ul><li><a title=\"M240通用机枪\">240LW/240LWS</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>子弹</a></th><td class=\"navbox-list\"> <ul><li><a title=\".416巴雷特弹（页面不存在）\">.416巴雷特弹</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">光学配件</th><td class=\"navbox-list\"> <ul><li><a>BORS弹道计算机</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

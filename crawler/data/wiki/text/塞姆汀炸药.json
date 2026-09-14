@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "塑胶炸药",
+    "keyword": "塑胶炸药",
+    "qid": "Q62627"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "塞姆汀炸药",
+    "article_title": "塞姆汀炸药",
+    "page_id": 3145891,
+    "revision_id": 93092952,
+    "revision_time": "2026-06-16T19:42:22Z",
+    "revision_sha1": "20d7afcb63e70a2a36456871410a84cc0800eb9e",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93092952&variant=zh-cn",
+    "collected_at": "2026-08-20T08:27:53+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">塞姆汀炸药</span></span>",
+    "html": "<figure><figcaption>塞姆汀 H</figcaption></figure> <figure><figcaption>塞姆汀 A1</figcaption></figure> <p><b>塞姆汀炸药</b>（<a>捷克语</a>：Semtex）是<a>捷克</a>Explosia公司制造的工业及军事<a>塑胶炸药</a>。它是一种通用的塑胶炸药，含<a>黑索金</a>和<a>季戊四醇四硝酸酯</a>。 </p><p>塞姆汀炸药是捷克斯洛伐克在1955年代研发的<a>炸药</a>。本炸药保持-40至+60度的可塑性。捷克斯洛伐克在80年代生产两种类型的塞姆汀。 本炸药输出到<a>利比亚</a>(700吨)和<a>越南</a>(14吨)。因为恐怖分子获得了塞姆汀炸药，所以捷克斯洛伐克政府在1989年禁止继续出口。自1991年以来本炸药只能在政府指导下出口。 </p><p>目前塞姆汀炸药在布尔诺生产。 </p> <h2>相关事件</h2> <h3>1988年洛克比空难</h3> <p>1988年12月21日<a title=\"洛克比空难\">泛美航空103号班机</a>遭到恐怖攻击，在苏格兰洛克比镇坠落。飞机的机翼和油箱坠落爆炸摧毁了数幢建筑，杀死地面上十一名居民，并形成了一个大坑。附近的许多建筑也被碎片破坏。整个事故导致21个国家共270人丧生（机上259人，地面11人）。 </p><p>调查人员推算，那土制炸弹由280至400克塞姆汀<a>炸药</a>、一枚电池和一个电子计时器组成，藏在一部东芝收音录音机（可能是RT-SF16型号）里。虽然找不到任何塑胶炸药，他们在相信炸弹所在行李集装箱的金属碎片上，发现<a>季戊四醇四硝酸酯</a>和<a>黑索金</a>。太安和黑索金是塑胶炸药（包括塞姆汀）的成分。 </p> <h2>种类</h2> <table class=\"wikitable\"> <tbody><tr> <th colspan=\"4\">塞姆汀火药 </th></tr> <tr> <th>物质 </th> <th>塞姆汀 A1 </th> <th>塞姆汀 H </th> <th>塞姆汀 2P </th></tr> <tr> <td><a>季戊四醇四硝酸酯</a></td> <td>76 %</td> <td>40.9 %</td> <td>58.45% </td></tr> <tr> <td><a>黑索金</a></td> <td>4.6 %</td> <td>41.2 %</td> <td>22.9% </td></tr> <tr> <td>密封胶 styrene-butadiene</td> <td>9.4 %</td> <td>9 %</td> <td>9.2% </td></tr> <tr> <td><a>塑化剂</a> n-octyl phthalate, tributyl citrate</td> <td>9 %</td> <td>7.9 %</td> <td>8.45% </td></tr> <tr> <td><a>抗氧化剂</a> N-phenyl-2-naphthylamine</td> <td>0.5%</td> <td>0.5%</td> <td>0.5% </td></tr> <tr> <td>色素</td> <td>Sudan IV (红色)</td> <td>Sudan I (橙黄色)</td> <td>棕色 </td></tr> </tbody></table> <h2>参考文献</h2> <h2>外部链接</h2> <ul><li><a href=\"http://www.explosia.cz/?show=semtex\">捷克语</a> （<a href=\"//web.archive.org/web/20191205063954/http://www.explosia.cz/?show=semtex\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"http://www.ceskatelevize.cz/ct24/svet/118107-ceskoslovensky-semtex-se-pres-kaddafiho-dostal-az-do-bomby-nad-lockerbie/\">洛克比空难</a></li></ul>",
+    "navboxes": []
+  }
+}

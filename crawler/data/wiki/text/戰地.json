@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "战场空间",
+    "keyword": "战场空间",
+    "qid": "Q4895508"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "戰地",
+    "article_title": "戰地",
+    "page_id": 740932,
+    "revision_id": 88068027,
+    "revision_time": "2025-07-04T00:23:54Z",
+    "revision_sha1": "e36c5a4431a112548c0ee9a15bb171fec2b3f27e",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88068027&variant=zh-cn",
+    "collected_at": "2026-08-20T23:11:19+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">战地</span></span>",
+    "html": "<figure><figcaption>由<a>阿尔布雷希特·阿尔特多费尔</a>所绘制的<i><a title=\"亚历山大之战（页面不存在）\">亚历山大之战</a></i>，该画描绘了公元前333年的<a>伊苏斯战役</a>。战地在这幅画中被描绘成群山之间的不平坦地面，位于<a title=\"伊苏斯（页面不存在）\">西里西亚的伊苏斯</a><a>城墙</a>前。 历史学家之间对这场战斗的实际地点存在争议。</figcaption></figure> <p><b>战地</b>或<b>沙场</b>（英语：battlefield, battleground, field of battle）是<a>战场</a>中的一种，一般用于特指当前或历史上涉及<a>地面战</a><a>战役</a>的地点。尽管战斗本身可能涉及覆盖广泛地理区域的部队，但“战地”的范围通常被普遍认为仅限于敌对力量之间的接触点。尽管该词本身可能暗示在野外（一片开阔的<a title=\"平原\">平地</a>）进行的战斗，但其可用于指代任意类型的战斗地形。此外，战地也可能具有重大的历史和文化价值——战地被描述为“考验理想和忠诚的地方”。 各种法案和条约将某些交战行为限制在特定的战地上。其他法律制度促进将某些战地作为具有历史意义的遗址进行保护。 </p><p>随着<a>战争</a>技术的进步，现代军事理论和学说已经将战场的理解从地形定义发展到对影响战斗进行的所有因素的更加多方面的认识，并被概念化为<a title=\"战场\">战场空间</a>。 </p> <h2>参见</h2> <ul><li><a>战地考古学</a></li> <li><a>战场</a></li> <li><a>兵棋推演</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

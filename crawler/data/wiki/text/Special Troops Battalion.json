@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "特种兵",
+    "keyword": "特种兵",
+    "qid": "Q7574759"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Special Troops Battalion",
+    "article_title": "Special Troops Battalion",
+    "page_id": 10770822,
+    "revision_id": 1296345565,
+    "revision_time": "2025-06-19T12:11:03Z",
+    "revision_sha1": "8e4a69a8fedb718fa01f542a7d45c9b3d7ebf381",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1296345565",
+    "collected_at": "2026-08-20T06:23:09+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Special Troops Battalion</span></span>",
+    "html": "<p>A <b>special troops battalion</b> (STB) is an <a title=\"Organic unit\">organic unit</a> of a modular <a title=\"Brigade\">brigade</a>, <a title=\"Division (military)\">division</a> (or equivalent), <a title=\"Corps\">corps</a> or higher echelon <a>United States Army</a> organization. It may comprise companies from different branches of the army, but typically has a <a>Headquarters and Headquarters Company</a> (HHC) and Signal Network Company at a minimum. </p> <h2>Division headquarters battalion</h2> <p>The division headquarters battalion is composed of: </p> <ul><li>Headquarters and Headquarters Company</li> <li>Operations Company</li> <li>Intelligence &amp; Surveillance Company</li> <li>Signal Company</li> <li>Division Band</li></ul> <p>The division headquarters battalion is capable of functioning as a tactical headquarters while deployed. </p> <h2>Brigade combat teams</h2> <p>In some divisions these battalions are referred to as either brigade troops battalions (BTB) or brigade special troops battalions (BSTB). </p> <ul><li>Headquarters Company is composed of: <ul><li>Battalion Staff</li> <li>Military Police Platoon</li> <li><a>CBRNE</a> Recon Platoon</li> <li>Medical Platoon</li> <li>Maintenance Platoon</li> <li>Support/Distribution Platoon</li></ul></li> <li>Military Intelligence Company</li> <li>Signal Network Support Company</li> <li>Engineer Company</li></ul> <p>Under the brigade organization introduced by <a title=\"Chief of Staff of the United States Army\">Army Chief of Staff</a> <a title=\"General (United States)\">GEN</a> <a title=\"Raymond T. Odierno\">Raymond Odierno</a> Infantry and Heavy Brigade Combat Teams special troops battalions will get another combat engineer company and be reflagged as an engineer battalion. The formerly separate companies in a <a>Stryker</a> brigade are to be combined and flagged as an engineer battalion. </p> <h2>Sustainment brigades</h2> <p>In the <a title=\"Sustainment brigade\">sustainment brigade</a>, the battalion is composed of an HHC and a signal network support company. When deployed, the battalion will usually have a financial management (FM) company, postal, and a human resources (HR) company attached to it for command and control (C2), administrative and logistics support. Unlike their fellow Combat Sustainment Support Battalions (CSSBs), STBs in Sustainment Brigades are not allocated personnel for a Support Operations section. </p> <h2>References</h2> <p><br> </p>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M122三脚架",
+    "keyword": "M122三脚架",
+    "qid": "Q4043348"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M2三腳架",
+    "article_title": "M2三腳架",
+    "page_id": 504777,
+    "revision_id": 82654059,
+    "revision_time": "2024-05-15T16:11:14Z",
+    "revision_sha1": "a713524b20d95c782177e807f208406548854f66",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=82654059&variant=zh-cn",
+    "collected_at": "2026-08-21T02:18:04+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M2三脚架</span></span>",
+    "html": "<figure><figcaption>装上<b>M122A1脚架</b>的<a title=\"M240通用机枪\">M240G</a>，<a title=\"冲绳县\">日本冲绳</a>美军基地（<a>汉森营</a>）。</figcaption></figure> <p><b>M2三脚架</b>（M2 Tripod）是美国军方为<a>机枪</a>而设计的<a>三脚架</a>，最初用于<a title=\"第二次世界大战\">二战</a>中的<a>勃朗宁M1919中型机枪</a>，战后多次重新设计，但大至相同。近代的M2三脚架主要装备<a>美国陆军</a>及<a>美国海军陆战队</a>的制式<a title=\"轻机枪\">轻型机枪</a>和<a>通用机枪</a>，其他与美国有盟友关系的国家军队亦有大量装备（特别是<a title=\"北大西洋公约组织\">北约</a>国家）。 </p><p>.50 BMG的<a>勃朗宁M2重机枪</a>及<a>Mk 19自动榴弹发射器</a>采用放大型版本，名为<a>M3三脚架</a>。 </p><p>现在<a title=\"美国武装部队\">美军</a>装备的机枪如（<a title=\"M249班用自动武器\">M249</a>，<a title=\"M60通用机枪\">M60</a>和<a title=\"M240通用机枪\">M240</a>）亦采用更新改进版的M2三脚架，名为<b>M122</b>和<b>M122A1</b>。 </p> <h2>取代</h2> <p>M122A1开始被全新的<b>M192轻型地面架座</b>（M192 Lightweight Ground Mount）取代，M192轻型地面架座（轻型三脚架）在2000年后期实战测试，M192重量为5.2千克；而M122重量为6.4千克。 </p> <h2>资料来源</h2> <ul><li>（英文）—<a href=\"https://web.archive.org/web/20070625010459/https://peosoldier.army.mil/portfolio/sw/csw/M192LGMforMGuns.pdf\">peosoldier.army.mil的M192介绍（PDF格式）</a></li> <li>（英文）—<a href=\"http://www.armystudyguide.com/content/army_board_study_guide_topics/m249/m122-tripod.shtml\">armystudyguide.com的M122介绍</a>（<a href=\"//web.archive.org/web/20120419025025/http://www.armystudyguide.com/content/army_board_study_guide_topics/m249/m122-tripod.shtml\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <h2>外部链接</h2> <ul><li>（英文）—<a href=\"http://www.armystudyguide.com/content/army_board_study_guide_topics/m249/m122-tripod.shtml\">armystudyguide.com的M122介绍</a>（<a href=\"//web.archive.org/web/20120419025025/http://www.armystudyguide.com/content/army_board_study_guide_topics/m249/m122-tripod.shtml\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <h2>参考</h2> <ul><li><a>脚架</a></li> <li><a title=\"枪架（页面不存在）\">枪架</a></li> <li><a>M3三脚架</a></li> <li><a>M45防空机枪塔</a></li> <li><a>M63防空枪架</a></li> <li><a>M192轻型地面枪架</a></li> <li><a title=\"M205三脚架（页面不存在）\">M205三脚架</a></li> <li><a title=\"枪架（页面不存在）\">枪架</a></li> <li><a title=\"ZPU系列防空枪架（页面不存在）\">ZPU系列防空枪架</a></li></ul>",
+    "navboxes": []
+  }
+}

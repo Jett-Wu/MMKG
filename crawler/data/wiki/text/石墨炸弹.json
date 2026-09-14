@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "石墨炸弹",
+    "keyword": "石墨炸弹",
+    "qid": "Q1478132"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "石墨炸弹",
+    "article_title": "石墨炸弹",
+    "page_id": 8021704,
+    "revision_id": 90836019,
+    "revision_time": "2025-12-25T16:38:00Z",
+    "revision_sha1": "75d289cb3f4c147fece80199e15e96499f65f77c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90836019&variant=zh-cn",
+    "collected_at": "2026-08-20T23:43:01+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">石墨炸弹</span></span>",
+    "html": "<figure><figcaption>石墨炸弹BLU-114/B</figcaption></figure> <figure><figcaption>输电塔和绝缘环以空气作为绝缘气体，分隔高压线和接地的金属结构。</figcaption></figure> <p><b>石墨炸弹</b>是一种<a title=\"非致命性武器\">非致命</a>炸弹，此类炸弹可以让<a>电网</a>瘫痪。原理是在空气绝缘的高压设备附近散布大量和高密度经化学处理的<a>碳纤维</a>，令<a>变压器</a>和<a>输电网络</a>内的<a title=\"绝缘体\">绝缘环</a>短路，令局部地区甚至整个国家停电。 </p> <h2>用途</h2> <p>石墨炸弹的历史可以追溯到<a>海湾战争</a>期间，当时多国联军用石墨炸弹摧毁了<a>伊拉克</a>85%的输电网络。1999年5月，<a title=\"北大西洋公约组织\">北约</a>用BLU-114/B石墨炸弹轰炸<a>南斯拉夫联盟共和国</a>，使得该国70%的电网瘫痪。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

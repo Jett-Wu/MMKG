@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "线膛炮",
+    "keyword": "线膛炮",
+    "qid": "Q5366619"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "线膛炮",
+    "article_title": "线膛炮",
+    "page_id": 654555,
+    "revision_id": 86222333,
+    "revision_time": "2025-02-24T06:21:32Z",
+    "revision_sha1": "c4a736ab7e175cfd197e3c6ed79f5f2e0762467b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86222333&variant=zh-cn",
+    "collected_at": "2026-08-20T23:20:44+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">线膛炮</span></span>",
+    "html": "<p><b>线膛炮</b>是炮身管内壁有<a>膛线</a>的<a>火炮</a>。发射时弹丸沿炮膛膛线旋转前进，出炮口后具有一定的转速，可以保持稳定飞行。 </p> <h2>概要</h2> <p>线膛炮的炮弹均为从炮尾部装填，射程、射速和射击精度等皆优于<a>滑膛炮</a>。由于弹带和膛线密合，可防止火药燃气泄露，保证火药燃气对弹丸有足够的推力，以增大射程和提高射击的密集度。 </p><p>线膛炮的出现是火炮制造技术上的重大发展，对炮兵射击的发展产生了重要影响。现代火炮如<a>榴弹炮</a>、<a>加农炮</a>等大多为线膛炮。 </p> <h2>相关条目</h2> <ul><li><a>来福枪</a></li> <li><a>坦克炮</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "火炮",
+        "format": "text/html",
+        "sha256": "5994f642d4afdbc58fc5cc87ac9afa31fb01e1053b09d16ac721dc1d293b6f0b",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"大炮\">火炮</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">弹道形状分类</th><td class=\"navbox-list\"> <ul><li><a>高射炮</a></li> <li><a>加农炮</a></li> <li><a>榴弹炮</a></li> <li><a>迫击炮</a> <ul><li><a>臼炮</a></li></ul></li> <li><a title=\"曲射炮（页面不存在）\">曲射炮</a></li> <li><a>平射炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">使用目的分类</th><td class=\"navbox-list\"> <ul><li><a title=\"攻城炮（页面不存在）\">攻城炮</a></li> <li><a title=\"野战炮\">野炮</a></li> <li><a>山炮</a></li> <li><a>步兵炮</a></li> <li><a>反坦克炮</a></li> <li><a title=\"高射炮\">防空炮</a></li> <li><a title=\"原子炮（页面不存在）\">原子炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">平台分类</th><td class=\"navbox-list\"> <ul><li><a title=\"要塞炮（页面不存在）\">要塞炮</a> <ul><li><a title=\"沿岸炮（页面不存在）\">沿岸炮</a></li></ul></li> <li><a>列车炮</a></li> <li><a title=\"自行火炮\">自走炮</a></li> <li><a>坦克炮</a></li> <li><a>舰炮</a> <ul><li><a title=\"旋回炮（页面不存在）\">旋回炮</a></li> <li><a title=\"舷侧\">舷侧炮</a></li></ul></li> <li><a>航空机关炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">结构分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">炮身部分</th><td class=\"navbox-list\"> <ul><li><a title=\"滑膛枪炮\">滑膛炮</a></li> <li><a>线膛炮</a></li> <li><a title=\"格尔利希炮（页面不存在）\">格尔利希炮</a></li> <li><a title=\"多药室炮（页面不存在）\">多药室炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">炮尾部分</th><td class=\"navbox-list\"> <ul><li><a>速射炮</a></li> <li><a title=\"机炮\">机关炮</a></li> <li><a>无后座力炮</a></li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>火箭炮</a> <ul><li><a>多管火箭炮</a></li></ul></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">时代分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>中世纪</a></th><td class=\"navbox-list\"> <ul><li><a title=\"中世纪火炮（页面不存在）\">中世纪火炮</a> <ul><li><a>射石炮</a></li> <li><a>风琴炮</a></li> <li><a>隼炮</a></li> <li><a title=\"铸造炮（页面不存在）\">铸造炮</a> <ul><li><a title=\"青铜炮（页面不存在）\">青铜炮</a></li></ul></li> <li><a>佛郎机炮</a></li></ul></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>日本</a></th><td class=\"navbox-list\"> <ul><li><a title=\"石火矢（页面不存在）\">石火矢</a></li> <li><a>大筒</a></li> <li><a title=\"和制火炮（页面不存在）\">和制火炮</a></li></ul> </td></tr></tbody></table> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>近世</a></th><td class=\"navbox-list\"> <ul><li><a>蛇炮</a></li> <li><a title=\"卡隆炮（页面不存在）\">卡隆炮</a></li> <li><a title=\"哥伦比亚炮（页面不存在）\">哥伦比亚炮</a></li> <li><a>猎隼炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>近代</a></th><td class=\"navbox-list\"> <ul><li><a title=\"骆驼炮（页面不存在）\">骆驼炮</a></li> <li><a title=\"白克森炮（页面不存在）\">白克森炮</a></li> <li><a>阿姆斯特朗大炮</a></li> <li><a title=\"达尔格伦炮（页面不存在）\">达尔格伦炮</a></li> <li><a>帕洛特炮</a></li> <li><a>布鲁克炮</a></li></ul> </td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>弹道</a></li> <li><a>弹道学</a></li> <li><a>炮弹</a></li> <li><a title=\"主舰炮\">主炮</a></li> <li><a>炮台</a></li> <li><a>炮塔</a></li> <li><a>炮廓</a></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">仪式用途</th><td class=\"navbox-list\"> <ul><li><a>礼炮</a></li> <li><a title=\"祝炮（页面不存在）\">祝炮</a></li> <li><a title=\"鸣枪礼\">吊炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"报时\">报时用途</a></th><td class=\"navbox-list\"> <ul><li><a title=\"怡和午炮\">午炮</a></li> <li><a title=\"午炮台（页面不存在）\">午炮台</a></li></ul> </td></tr></tbody></table> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <a title=\"Category:火炮\">分类</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

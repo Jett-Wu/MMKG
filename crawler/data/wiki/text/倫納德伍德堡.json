@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "伦纳德伍德堡",
+    "keyword": "伦纳德伍德堡",
+    "qid": "Q964399"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "倫納德伍德堡",
+    "article_title": "倫納德伍德堡",
+    "page_id": 7551698,
+    "revision_id": 90524981,
+    "revision_time": "2025-12-06T07:28:08Z",
+    "revision_sha1": "3543bb92a55ca48c19bd32da55a937e1e97a62ab",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90524981&variant=zh-cn",
+    "collected_at": "2026-08-20T15:40:02+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">伦纳德伍德堡</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">伦纳德伍德堡</th></tr><tr><td colspan=\"2\">Fort Leonard Wood</td></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">设施信息</th></tr><tr><th scope=\"row\">位置</th><td> <a>美国</a><a>密苏里州</a></td></tr><tr><th scope=\"row\">坐标</th><td><a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E5%80%AB%E7%B4%8D%E5%BE%B7%E4%BC%8D%E5%BE%B7%E5%A0%A1&amp;params=37_44_17_N_92_7_2_W_region:US_type:city\">37°44′17″N 92°7′2″W / 37.73806°N 92.11722°W / 37.73806; -92.11722</a></td></tr><tr><th scope=\"row\">类型</th><td>军事基地</td></tr><tr><th scope=\"row\">管理者</th><td> <a>美国陆军</a></td></tr><tr><th colspan=\"2\">历史</th></tr><tr><th scope=\"row\">建于</th><td>1940年</td></tr><tr><th scope=\"row\">使用时期</th><td>1940年－现今</td></tr><tr><th colspan=\"2\">驻军状态</th></tr><tr><th scope=\"row\">派驻部队</th><td>美国陆军CBRN学校<br>美国陆军工兵学校<br>美国陆军宪兵学校<br><a title=\"美国陆军运输兵团（页面不存在）\">美国陆军运输兵团</a></td></tr></tbody></table> <p><b>伦纳德伍德堡</b>（英语：Fort Leonard Wood）是美国陆军在<a>密苏里州</a>的训练设施，建立于1940年，以曾任<a>美国陆军参谋长</a>的<a>伦纳德·伍德</a>少将命名。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "普瓦斯基县行政区划",
+        "format": "text/html",
+        "sha256": "a59a70f9222dc158b90048cd0e92d1b72ab60e5497ba794444d67a4f8708dbf5",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a title=\"普瓦斯基县 (密苏里州)\">普瓦斯基县</a>行政区划</th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\">县治：<b><a title=\"韦恩斯维尔 (密苏里州)\">韦恩斯维尔</a></b></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>城市</a></th><td class=\"navbox-list\"> <ul><li><a title=\"克罗克 (密苏里州)\">克罗克</a></li> <li><a title=\"迪克森 (密苏里州)\">迪克森</a></li> <li><a title=\"里奇兰 (密苏里州)\">里奇兰</a>‡</li> <li><a title=\"圣罗伯特 (密苏里州)\">圣罗伯特</a></li> <li><a title=\"韦恩斯维尔 (密苏里州)\">韦恩斯维尔</a></li></ul> </td><td rowspan=\"6\"><figure><figcaption>普瓦斯基县在密苏里州的位置</figcaption></figure></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>行政镇区</a></th><td class=\"navbox-list\"> <ul><li><a title=\"卡伦镇区 (密苏里州普瓦斯基县)\">卡伦镇区</a></li> <li><a title=\"利伯蒂镇区 (密苏里州普瓦斯基县)\">利伯蒂镇区</a></li> <li><a title=\"皮内镇区 (密苏里州普瓦斯基县)\">皮内镇区</a></li> <li><a title=\"鲁比杜镇区 (密苏里州普瓦斯基县)\">鲁比杜镇区</a></li> <li><a title=\"塔文镇区 (密苏里州普瓦斯基县)\">塔文镇区</a></li> <li><a title=\"尤宁镇区 (密苏里州普瓦斯基县)\">尤宁镇区</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>普查规定居民点</a></th><td class=\"navbox-list\"> <ul><li><a>伦纳德伍德堡</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>非建制地区</a></th><td class=\"navbox-list\"> <ul><li><a title=\"大皮内 (密苏里州)\">大皮内</a></li> <li><a title=\"巴克霍恩 (密苏里州普瓦斯基县)\">巴克霍恩</a></li> <li><a title=\"德弗尔斯埃尔博 (密苏里州)\">德弗尔斯埃尔博</a></li> <li><a title=\"弗兰克斯 (密苏里州)\">弗兰克斯</a></li> <li><a title=\"加斯科扎克 (密苏里州)\">加斯科扎克</a></li> <li><a title=\"汉考克 (密苏里州)\">汉考克</a></li> <li><a title=\"霍凯 (密苏里州)\">霍凯</a></li> <li><a title=\"赫尔姆 (密苏里州)\">赫尔姆</a></li> <li><a title=\"拉凯 (密苏里州)\">拉凯</a></li> <li><a title=\"帕莱斯 (密苏里州)\">帕莱斯</a></li> <li><a title=\"圣约翰 (密苏里州普瓦斯基县)\">圣约翰</a></li> <li><a title=\"夏迪格罗夫 (密苏里州普瓦斯基县)\">夏迪格罗夫</a></li> <li><a title=\"斯韦德博格 (密苏里州)\">斯韦德博格</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>鬼镇</a></th><td class=\"navbox-list\"> <ul><li><a title=\"布拉德兰 (密苏里州)\">布拉德兰</a></li> <li><a title=\"库克维尔 (密苏里州)\">库克维尔</a></li> <li><a title=\"汉纳 (密苏里州)\">汉纳</a></li> <li><a title=\"胡克 (密苏里州)\">胡克</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">备注</th><td class=\"navbox-list\"> <p>‡跨县聚居地 </p> </td></tr></tbody></table>"
+      },
+      {
+        "title": "美国陆军训练与准则司令部（TRADOC）",
+        "format": "text/html",
+        "sha256": "5d1f484fde70db65cd305565f2bdc4524cf25dba50f65db1225379020631b2f1",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>美国陆军训练与准则司令部</a>（TRADOC）</th></tr><tr><th scope=\"row\" class=\"navbox-group\">附属司令部</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军参军司令部（页面不存在）\">参军司令部</a></li> <li><a title=\"美国陆军军事训练中心（页面不存在）\">军事训练中心</a></li> <li><a title=\"美国陆军联合兵种司令部\">联合兵种中心</a></li> <li><a title=\"美国陆军联合兵种支援司令部（页面不存在）\">联合兵种支援司令部</a> / <a title=\"支援中心（页面不存在）\">支援中心</a></li> <li><a title=\"美国陆军训练与条令司令部分析中心（页面不存在）\">分析中心</a></li></ul> </td><td rowspan=\"3\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">基地</th><td class=\"navbox-list\"> <ul><li><a>阿伯丁试验场</a></li> <li><a title=\"卡莱尔兵营（页面不存在）\">卡莱尔兵营</a></li> <li><a title=\"贝尔堡 (美国)（页面不存在）\">贝尔堡</a></li> <li><a>班宁堡</a></li> <li><a title=\"尤斯蒂斯堡（页面不存在）\">尤斯蒂斯堡</a></li> <li><a>戈登堡</a></li> <li><a title=\"瓦丘卡堡（页面不存在）\">瓦丘卡堡</a></li> <li><a title=\"杰克逊堡基地\">杰克逊堡</a></li> <li><a>欧文堡国家训练中心</a></li> <li><a>诺克斯堡</a></li> <li><a>莱文沃思堡</a></li> <li><a title=\"李堡（页面不存在）\">李堡</a></li> <li><a>伦纳德伍德堡</a></li> <li><a>鲁克尔堡</a></li> <li><a>锡尔堡</a></li> <li><a title=\"蒙特利堡（页面不存在）\">蒙特利堡</a></li> <li><a>红石兵工厂</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">学校</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军空中突击学校（页面不存在）\">空中突击学校</a></li> <li><a title=\"美国陆军防空炮兵学校（页面不存在）\">防空炮兵学校</a></li> <li><a title=\"美国陆军空降兵学校（页面不存在）\">空降兵学校</a></li> <li><a title=\"美国陆军装甲兵学校（页面不存在）\">装甲兵学校</a></li> <li><a title=\"美国陆军航空兵训练中心（页面不存在）\">航空兵学校</a></li> <li><a title=\"美国陆军基础训练\">新兵训练</a></li> <li><a title=\"美国陆军生化兵学校（页面不存在）\">生化兵学校</a></li> <li><a>美国陆军狙击兵学校</a></li> <li>格斗学校</li> <li><a title=\"美国陆军指挥参谋学院\">指挥参谋学院</a></li> <li><a title=\"美国国防语言学院\">国防语言学院</a></li> <li><a title=\"美国陆军工程兵学校（页面不存在）\">工程兵学校</a></li> <li><a title=\"美国陆军炮兵学校（页面不存在）\">炮兵学校</a></li> <li><a title=\"美国陆军步兵学校\">步兵学校</a></li> <li><a title=\"美国陆军情报中心（页面不存在）\">情报中心</a></li> <li><a title=\"美国陆军高级空降兵学校（页面不存在）\">高级空降兵学校</a></li> <li><a title=\"美国陆军后勤大学\">后勤大学</a></li> <li><a title=\"陆军山地作战学校（页面不存在）\">山地作战学校</a></li> <li><a title=\"陆军军官候选学校（页面不存在）\">军官候选学校</a></li> <li><a title=\"美国陆军探路者学校（页面不存在）\">探路者学校</a></li> <li><a title=\"美国陆军电力学校（页面不存在）\">电力学校</a></li> <li><a title=\"美国陆军军需学校（页面不存在）\">军需学校</a></li> <li><a>游骑兵学校</a></li> <li><a title=\"高级军事研修学校（页面不存在）\">高级军事研修学校</a></li> <li><a title=\"美国陆军军士长学院（页面不存在）\">军士长学院</a></li> <li><a title=\"美国陆军特种部队选拔与训练课程（页面不存在）\">特种部队选拔课程</a></li> <li><a title=\"士兵支援学院（页面不存在）\">士兵支援学院</a></li> <li><a title=\"美国陆军战争学院\">战争学院</a></li> <li><a title=\"美国陆军准尉候选学校（页面不存在）\">准尉候选学校</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

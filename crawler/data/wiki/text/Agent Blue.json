@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "蓝剂",
+    "keyword": "蓝剂",
+    "qid": "Q392668"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Agent Blue",
+    "article_title": "Agent Blue",
+    "page_id": 1965419,
+    "revision_id": 1354837508,
+    "revision_time": "2026-05-18T14:29:40Z",
+    "revision_sha1": "e15a71ba1ada7dfd20570a419112e43c2a970c68",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1354837508",
+    "collected_at": "2026-08-20T23:12:24+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Agent Blue</span></span>",
+    "html": "<figure><figcaption><a>Cacodylic acid</a> (and sodium cacodylate) are components of Agent Blue</figcaption></figure> <p><b>Agent Blue</b> is one of the \"<a title=\"Rainbow herbicide\">rainbow herbicides</a>\" that is known for use by the <a>United States</a> during the <a>Vietnam War</a>. It contained a mixture of dimethylarsinic acid (also known as <a title=\"Cacodylic acid\">cacodylic acid</a>) and its related salt, sodium cacodylate, and water. In contrast to the better-known members like <a>Agent Orange</a> or <a>Agent White</a>, Agent Blue was mostly targeted at killing <a title=\"Rice\">rice</a>, a hardy crop that was highly resistant to the other rainbow herbicides. Unlike the other \"<a title=\"Rainbow herbicide\">rainbow herbicides</a>\", Agent Blue was not contaminated with <a title=\"Dioxins and dioxin-like compounds\">dioxins</a>. </p> <h2>History</h2> <p>Largely inspired by the British use of <a title=\"Herbicides\">herbicides</a> and <a title=\"Defoliants\">defoliants</a> during the <a>Malayan Emergency</a>, killing <a title=\"Rice\">rice</a> was a military strategy from the very start of U.S. military involvement in <a>Vietnam</a>. At first, U.S. soldiers attempted to blow up rice paddies and rice stocks, using <a title=\"Mortar (weapon)\">mortars</a> and <a title=\"Hand grenade\">hand grenades</a>. But grains of rice were far more durable than they understood, and were not easily destroyed. Every grain that survived was a seed to be collected and planted again. A 1967 report to the <a title=\"Russell Tribunal\">International War Crimes Tribunal</a> stated that \"The soldiers discovered that rice is one of the most maddeningly difficult substances to destroy; using <a title=\"Thermite\">thermite</a> metal grenades it is almost impossible to make it burn and, even if one succeeds in scattering the rice, this does not stop it being harvested by patient men.\" The purpose of Agent Blue was to kill narrow-leafed plants and trees (grass, rice, bamboo, banana, etc.) </p><p>\"<a>Operation Ranch Hand</a>\" was military code for spraying of herbicides from U.S. Air Force aircraft in Southeast Asia from 1962 through 1971. The widespread use of herbicides in Southeast Asia during the Vietnam War was a unique military operation in that it was meant to kill the plants that provided cover. The continued use of Agent Blue and the other \"Rainbow Herbicides\" by the United States was primarily meant as an operation to take away the enemy's advantage on the terrain as well as deprive them of food. </p><p>Between 1962 and 1971, the U.S. used an estimated 20,000,000 U.S. gal (76,000,000 L; 17,000,000 imp gal) of herbicides as chemical weapons for \"defoliation and crop destruction\" which fell mostly on the forest of South Vietnam, but was eventually used in <a>Laos</a> as well to kill crops in order to deprive the communist <a>Viet Cong</a> and North Vietnamese troops of food. It was sprayed on rice paddies and other crops in an attempt to deprive the Viet Cong of the valuable crops the plants provided. Agent Blue is chemically unrelated to the more infamous <a>Agent Orange</a> and other herbicides used during the war. </p><p>Agent Blue, a herbicide containing cacodylic acid and sodium cacodylate, was used by the United States military during the Vietnam War to destroy plant life, particularly in rice paddies, which was a major food source for the Viet Cong and the North Vietnamese Army. The herbicide caused plants to dry out and become unsuitable for further planting. Agent Blue was also used in areas where the foliage was a hindrance to military operations. The Viet Cong were familiar with the abundant plant life in Vietnam, giving them an advantage in fighting on the battlefield. Approximately 4,000,000 U.S. gal (15,000,000 L; 3,300,000 imp gal) of Agent Blue were used in Vietnam during the war, with delivery of the herbicide primarily done by the <a>Ansul Chemical Company</a>. The US found themselves at a disadvantage and based on the precedent set by the <a title=\"Malayan Emergency\">British in Malaya</a>, decided that the most vicious (best) retaliation would be to take the Vietcong's advantage away from them by removing their cover. Along roads, canals, railroads, and other transportation networks, Ranch Hand cleared several hundred yards using the herbicides to make ambushes more difficult for their enemies. In Laos, the herbicide removed the jungle canopy from the roads and trails used for infiltrating men and supplies, making them more vulnerable to attack from the air. </p><p>During the Vietnam War, about 4,000,000 U.S. gal (15,000,000 L; 3,300,000 imp gal) of Agent Blue, a herbicide containing 26.4% sodium cacodylate and 4.7% cacodylic acid in water, were used. The Ansul Chemical Company supplied the herbicide Phytar 560 with these chemical compounds from 1965 onwards. </p><p>Cacodylic acid is still used on crops throughout the United States. Arsenical herbicides containing cacodylic acid as an active ingredient are still used today as <a title=\"Weed control\">weed-killers</a>. It sprayed on <a title=\"Cotton\">cotton</a> fields, drying out the <a title=\"Cotton plant\">cotton plants</a> before harvesting. In 2009, the MSMA uses on athletic fields, parks, residential lawns, forestry, non-bearing fruit and nut trees, and citrus orchards were also canceled. </p> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://theworld.org/segments/2025/05/01/agent-blue-the-lesser-known-toxin-left-in-vietnam\">Agent Blue</a> covered on <i><a title=\"The World (radio program)\">The World</a></i>, May 1, 2025</li></ul>",
+    "navboxes": [
+      {
+        "title": "Rainbow Herbicides",
+        "format": "text/html",
+        "sha256": "23d5d0ece0c46147b5bb1a051693fb1e22cbb643eb2881a1e88f3fa2bf793cbb",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>Rainbow Herbicides</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>Agent Orange</a></li> <li><a>Agent Purple</a></li> <li><a>Agent Pink</a></li> <li><a>Agent Green</a></li> <li><a>Agent Blue</a></li> <li><a>Agent White</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

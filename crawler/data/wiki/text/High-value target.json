@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "高价值目标",
+    "keyword": "高价值目标",
+    "qid": "Q1617698"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "High-value target",
+    "article_title": "High-value target",
+    "page_id": 6307771,
+    "revision_id": 1369235347,
+    "revision_time": "2026-08-13T18:25:14Z",
+    "revision_sha1": "80e6947dc72a8b82e5efff7a63c762427b0b74df",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369235347",
+    "collected_at": "2026-08-20T08:32:41+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">High-value target</span></span>",
+    "html": "<p>In <a>United States</a> <a title=\"Military terminology\">military terminology</a>, <b>high-value target</b> (<b>HVT</b>) is the term used to describe a person or resource which an enemy commander can least afford to lose. The term has been widely used in the <a title=\"News media\">news media</a> for <a>Osama bin Laden</a> and high-ranking officers of <a title=\"Al-Qaeda\">al-Qaeda</a> and other terrorist organizations. Former Iraqi president <a>Saddam Hussein</a> was known as High-Value Target Number One by the United States military before <a title=\"Operation Red Dawn\">his capture</a>. The term was also used to refer to former Venezuelan president, <a>Nicolás Maduro</a>, who was captured as part of <a>Operation Absolute Resolve</a>. </p><p><b>High-value individual</b> (<b>HVI</b>) can be used if the target is a person. <b>High-value airborne asset</b> (<b>HVAA</b>) may be utilized when referring to <a title=\"Aircraft\">aircraft</a>. A <b>high-payoff target</b> (<b>HPT</b>), is a high-value target whose loss to the enemy will significantly contribute to the success of a friendly course of action. </p><p>Various Joint Special Operations Task Forces (<a>Task Force 145</a>, <a>Task Force 121</a>, <a>Task Force 11</a>, <a>Task Force 6-26</a>) have been established for the main purposes of capturing or killing targets judged to be vital to an enemy's chances for success. Forces assigned to these include units mainly from the <a>Joint Special Operations Command </a> and <a title=\"United States Special Operations Command\">SOCOM</a> such as the US Navy SEALs, US Army <a>Delta Force</a>, US Navy <a>SEAL Team Six</a>, US Army <a title=\"75th Ranger Regiment (United States)\">75th Ranger Regiment</a> and elements of the <a>British Army</a>'s <a>Special Air Service</a> (SAS). The term has also become associated with secret US <a>Department of Defense</a> programs to capture and subsequently interrogate terrorist leaders. </p> <h2>See also</h2> <ul><li><a>High-value detention site</a></li> <li><a>List of assassinations by the United States</a></li> <li><a>Joint Special Operations Command Task Force in the Iraq War</a></li> <li><a>Manhunt (military)</a></li> <li><a>Operation Red Dawn</a></li> <li><a title=\"U.S. kill or capture strategy in Iraq\">USA kill or capture strategy in Iraq</a></li> <li><a>U.S. list of most-wanted Iraqis</a></li> <li><a>Ayman al-Zawahiri</a></li></ul> <h2>Notes</h2> <h2>External links</h2> <ul><li><a href=\"https://web.archive.org/web/20081123014953/http://www.dtic.mil/doctrine/jel/new_pubs/jp1_02.pdf\">United States Department of Defense definition</a> <b>High-Value Target</b> (HVT) — A target the enemy commander requires for the successful completion of the mission. The loss of HVTs would be expected to seriously degrade important enemy functions throughout the friendly commander's area of interest. See also high-payoff target; target. (JP 3-09)</li> <li><a href=\"https://www.washingtonpost.com/wp-dyn/content/article/2006/09/09/AR2006090901105.html\">Bin Laden Trail 'Stone Cold'</a> <a>Washington Post</a> September 10, 2006</li></ul>",
+    "navboxes": []
+  }
+}

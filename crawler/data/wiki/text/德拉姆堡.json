@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "德拉姆堡",
+    "keyword": "德拉姆堡",
+    "qid": "Q1150555"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "德拉姆堡",
+    "article_title": "德拉姆堡",
+    "page_id": 540791,
+    "revision_id": 87178916,
+    "revision_time": "2025-05-07T09:35:27Z",
+    "revision_sha1": "e88d411c96ac4ac21cea5374450855d4cd8c299f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87178916&variant=zh-cn",
+    "collected_at": "2026-08-21T00:35:19+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">德拉姆堡</span></span>",
+    "html": "<p><b>德拉姆堡</b>（<b>Fort Drum</b>）是<a>美国陆军</a>在<a>纽约州</a><a title=\"杰弗逊县 (纽约州)\">杰弗逊县</a>的保留地，也是一个人口普查区。它的面积434平方公里，根据<a>美国2000年人口普查</a>，人口为12,123人。 </p><p>德拉姆堡是<a>第10山地师</a>的基地。 </p>",
+    "navboxes": [
+      {
+        "title": "杰佛逊县行政区划",
+        "format": "text/html",
+        "sha256": "98cb655687cb236526574b83ab43521deceab802dc017bb2e2d33bec0a96f018",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a title=\"杰佛逊县 (纽约州)\">杰佛逊县</a>行政区划</th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\">县治：<b><a title=\"沃特敦市 (纽约州)\">沃特敦市</a></b></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>城市</a></th><td class=\"navbox-list\"> <ul><li><a title=\"沃特敦市 (纽约州)\">沃特敦市</a></li></ul> </td><td rowspan=\"5\"><figure><figcaption>杰佛逊县在纽约州的位置</figcaption></figure></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>镇</a></th><td class=\"navbox-list\"> <ul><li><a title=\"亚当斯 (纽约州)\">亚当斯</a></li> <li><a title=\"亚历山德里亚 (纽约州)\">亚历山德里亚</a></li> <li><a title=\"安特卫普 (纽约州)\">安特卫普</a></li> <li><a title=\"布朗维尔 (纽约州)\">布朗维尔</a></li> <li><a title=\"开普文森特 (纽约州)\">开普文森特</a></li> <li><a title=\"钱皮恩 (纽约州)\">钱皮恩</a></li> <li><a title=\"克莱顿 (纽约州)\">克莱顿</a></li> <li><a title=\"埃利斯堡 (纽约州)\">埃利斯堡</a></li> <li><a title=\"亨德森 (纽约州)\">亨德森</a></li> <li><a title=\"豪恩斯菲尔德 (纽约州)\">豪恩斯菲尔德</a></li> <li><a title=\"勒雷 (纽约州)\">勒雷</a></li> <li><a title=\"洛雷恩 (纽约州)\">洛雷恩</a></li> <li><a title=\"莱姆 (纽约州)\">莱姆</a></li> <li><a title=\"奥尔良 (纽约州)\">奥尔良</a></li> <li><a title=\"帕梅利亚 (纽约州)\">帕梅利亚</a></li> <li><a title=\"费拉德尔菲亚 (纽约州)\">费拉德尔菲亚</a></li> <li><a title=\"罗德曼 (纽约州)\">罗德曼</a></li> <li><a title=\"拉特兰 (纽约州)\">拉特兰</a></li> <li><a title=\"特雷莎 (纽约州)\">特雷莎</a></li> <li><a title=\"沃特敦 (纽约州镇)\">沃特敦</a></li> <li><a title=\"威尔纳 (纽约州)\">威尔纳</a></li> <li><a title=\"沃斯 (纽约州)\">沃斯</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"村 (美国)\">村</a></th><td class=\"navbox-list\"> <ul><li><a title=\"亚当斯 (纽约州村)\">亚当斯</a></li> <li><a title=\"亚历山德里亚贝 (纽约州)\">亚历山德里亚贝</a></li> <li><a title=\"安特卫普 (纽约州村)\">安特卫普</a></li> <li><a title=\"布莱克里弗 (纽约州)\">布莱克里弗</a></li> <li><a title=\"布朗维尔 (纽约州村)\">布朗维尔</a></li> <li><a title=\"开普文森特 (纽约州村)\">开普文森特</a></li> <li><a title=\"迦太基 (纽约州)\">迦太基</a></li> <li><a title=\"肖蒙 (纽约州)\">肖蒙</a></li> <li><a title=\"克莱顿 (纽约州村)\">克莱顿</a></li> <li><a title=\"德弗里特 (纽约州)\">德弗里特</a></li> <li><a title=\"德克斯特 (纽约州)\">德克斯特</a></li> <li><a title=\"埃利斯堡 (纽约州村)\">埃利斯堡</a></li> <li><a title=\"埃文斯米尔斯 (纽约州)\">埃文斯米尔斯</a></li> <li><a title=\"格伦帕克 (纽约州)\">格伦帕克</a></li> <li><a title=\"曼斯维尔 (纽约州杰佛逊县)\">曼斯维尔</a></li> <li><a title=\"费拉德尔菲亚 (纽约州村)\">费拉德尔菲亚</a></li> <li><a title=\"萨基茨港 (纽约州)\">萨基茨港</a></li> <li><a title=\"特雷莎 (纽约州村)\">特雷莎</a></li> <li><a title=\"西迦太基 (纽约州)\">西迦太基</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>普查规定居民点</a></th><td class=\"navbox-list\"> <ul><li><a title=\"亚当斯中心 (纽约州)\">亚当斯中心</a></li> <li><a title=\"贝尔维尔 (纽约州杰佛逊县)\">贝尔维尔</a></li> <li><a title=\"卡尔西厄姆 (纽约州)\">卡尔西厄姆</a></li> <li><a title=\"德波维尔 (纽约州)\">德波维尔</a></li> <li><a title=\"费尔茨米尔斯 (纽约州)\">费尔茨米尔斯</a></li> <li><a title=\"费希尔斯兰丁 (纽约州)\">费希尔斯兰丁</a></li> <li><a>德拉姆堡</a></li> <li><a title=\"大本德 (纽约州)\">大本德</a></li> <li><a title=\"亨德森 (纽约州普查规定居民点)\">亨德森</a></li> <li><a title=\"赫灵斯 (纽约州)\">赫灵斯</a></li> <li><a title=\"拉法奇维尔 (纽约州)\">拉法奇维尔</a></li> <li><a title=\"洛雷恩 (纽约州普查规定居民点)\">洛雷恩</a></li> <li><a title=\"天然桥村 (纽约州)\">天然桥村</a></li> <li><a title=\"奥克斯博 (纽约州)\">奥克斯博</a></li> <li><a title=\"帕梅利亚森特 (纽约州)\">帕梅利亚森特</a></li> <li><a title=\"皮尔庞特马诺 (纽约州)\">皮尔庞特马诺</a></li> <li><a title=\"普莱西斯 (纽约州)\">普莱西斯</a></li> <li><a title=\"雷德伍德 (纽约州)\">雷德伍德</a></li> <li><a title=\"罗德曼 (纽约州普查规定居民点)\">罗德曼</a></li> <li><a title=\"千岛公园 (纽约州)\">千岛公园</a></li> <li><a title=\"三英里湾 (纽约州)\">三英里湾</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"非建制地区\">其他村落</a></th><td class=\"navbox-list\"> <ul><li><a title=\"利默里克 (纽约州)\">利默里克</a></li> <li><a title=\"桑福兹福科纳斯 (纽约州)\">桑福兹福科纳斯</a></li> <li><a title=\"伍德维尔 (纽约州杰佛逊县)\">伍德维尔</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

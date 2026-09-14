@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "科尔沁沙地",
+    "keyword": "科尔沁沙地",
+    "qid": "Q1628858"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "科尔沁沙地",
+    "article_title": "科尔沁沙地",
+    "page_id": 98433,
+    "revision_id": 92592509,
+    "revision_time": "2026-05-09T09:22:32Z",
+    "revision_sha1": "cb291debe0ecb3b5ef92befcd53ef668cd661595",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92592509&variant=zh-cn",
+    "collected_at": "2026-08-20T08:37:46+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">科尔沁沙地</span></span>",
+    "html": "<p><b>科尔沁沙地</b>（<a>蒙古语</a>：ᠬᠣᠷᠴᠢᠨ ᠤ<br>ᠡᠯᠡᠰᠦᠷᠬᠡᠭ<br>ᠭᠠᠵᠠᠷ，<a title=\"鲍培氏转写\">鲍培转写</a>：qorčin-u elesürkeg γaǰar，<a title=\"蒙古语西里尔字母\">西里尔字母</a>：Хорчины элсэрхэг газар），是一块位于<a title=\"中华人民共和国\">中国</a><a title=\"内蒙古东四盟市\">内蒙古东部</a><a>西辽河</a>中下游<a>赤峰市</a>和<a>通辽市</a>附近的沙地，面积大约5.06万平方千米，是中国最大的<a title=\"沙漠化\">沙地</a>。区域内的主要河流为西拉木伦河和<a>老哈河</a>等。 </p><p>科尔沁沙地原来是<a>科尔沁草原</a>，由于过度开垦，使得草原演变成了沙地。土地开垦过程主要分为以下几个阶段：清末开始鼓励内地民人到蒙地垦荒；<a title=\"中华民国大陆时期\">民国时期</a>（包括<a>满洲国</a>）大量放垦；1958年的“<a>大跃进</a>”阶段；1966～1976年“<a title=\"文化大革命\">文革</a>”时期以北京、天津、辽宁等地区的<a>知识青年</a>为主的农垦兵团的开垦；以及2010年起由资本雄厚的企业在沙漠腹地的大型机械化开垦（见下图）。 </p> <figure><figcaption>沙漠腹地的大规模机械化开垦。地理位置：43°5'33\" N; 120°17'26\"E</figcaption></figure> <p>由于当地人口密度的增加，过度开垦和超载放牧，使得草原演变成了沙地。在<a>嘎达梅林</a>“抗垦”前后，科尔沁草原就“出荒”十一次。今天大部分草原都已沙化，成为科尔沁沙地，属正在发展的沙漠化土地，以风蚀沙地半固定状态为主。目前科尔沁沙地正以每年1.9%速度在沙化。 </p><p>据国际商报网和翁牛特旗新闻网报道，沙地种植项目以每年3000亩—5000亩的速度推进。另据<a>新华社</a>报道，<a>中国国家林业局</a>最新监测，科尔沁沙地每年<a>绿化</a>面积大于沙化面积约75万亩。 </p> <h2>参考文献</h2> <h2>参见</h2> <ul><li><a>嘎达梅林</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "中国沙漠和沙地",
+        "format": "text/html",
+        "sha256": "39ca3305666c72e3f66ae6688528cb893c9262305b7c87b46ab6ee1d46c662b9",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"中国沙漠和沙地列表\">中国沙漠和沙地</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">八大<a>沙漠</a></th><td class=\"navbox-list\"><a>塔克拉玛干沙漠</a> - <a>巴丹吉林沙漠</a> - <a>古尔班通古特沙漠</a> - <a>腾格里沙漠</a> - <a>库姆塔格沙漠</a> - <a title=\"柴达木盆地\">柴达木盆地沙漠</a> - <a>库布齐沙漠</a> - <a>乌兰布和沙漠</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">四大<a title=\"沙地（页面不存在）\">沙地</a></th><td class=\"navbox-list\"><a>浑善达克沙地</a> - <a>科尔沁沙地</a> - <a title=\"毛乌素沙漠\">毛乌素沙地</a> - <a>呼伦贝尔沙地</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

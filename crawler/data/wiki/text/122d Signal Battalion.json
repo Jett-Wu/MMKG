@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "122d Signal Battalion",
+    "keyword": "122d Signal Battalion",
+    "qid": "Q27627885"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "122d Signal Battalion",
+    "article_title": "122d Signal Battalion",
+    "page_id": 51023081,
+    "revision_id": 1332036079,
+    "revision_time": "2026-01-09T14:52:57Z",
+    "revision_sha1": "8f3e782a0f66ac25e3bf3819edecb049c80c2c03",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1332036079",
+    "collected_at": "2026-08-21T02:25:07+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">122d Signal Battalion</span></span>",
+    "html": "<figure><figcaption>Coat of arms and/or unit crest for the 122nd Signal Battalion.</figcaption></figure> <p>The <b>122nd Signal Battalion</b> was constituted 1 July 1916 in the United States <a title=\"Regular Army (United States)\">Regular Army</a>, then organized to <a>Fort Bliss</a> in Texas on 10 October 1916. On 21 September 1917, the unit was assigned to the <a title=\"2nd Infantry Division (United States)\">2nd Infantry Division</a>. </p> <h2>Campaign participation credit</h2> <p> </p> <ul><li>Philippine Insurrection: San Isidro</li> <li><a>World War I</a>: Aisne; Aisne-Marne; St. Mihiel; Meuse-Argonne; Lorraine 1918; Ile de France 1918</li> <li>World War II: Normandy; Northern France; Rhineland; Ardennes-Alsace; Central Europe</li> <li><a>Korean War</a>: UN Defensive; UN Offensive; CCF Intervention; First UN Counteroffensive; CCF Spring Offensive; UN Summer-Fall Offensive; Second Korean Winter; Korea, Summer-Fall 1952; Third Korean Winter; Korea, Summer 1953</li></ul> <h2>Decorations</h2> <p> </p> <ul><li>Presidential Unit Citation (Army) for WIRTZFELD, BELGIUM</li> <li>Presidential Unit Citation (Army) for HONGCHON</li> <li><a>Meritorious Unit Commendation</a> (Army) for EUROPEAN THEATER</li> <li>Meritorious Unit Commendation (Army) for KOREA 1950-1951</li> <li>French Croix de Guerre with Palm, World War I for AISNE-MARNE</li> <li>French Croix de Guerre with Palm, World War I for MEUSE-ARGONNE</li> <li>French Croix de Guerre, World War I, Fourragere</li> <li>Belgian Fourragere 1940</li> <li>Cited in the Order of the Day of the Belgian Army for action in the Ardennes</li> <li>Cited in the Order of the Day of the Belgian Army for action on Elsenborn Crest</li> <li>Republic of Korea Presidential Unit Citation for NAKTONG RIVER LINE</li> <li>Republic of Korea Presidential Unit Citation for KOREA 1950-1953</li></ul> <p> </p> <h2>References</h2> <p> This article incorporates <a href=\"https://history.army.mil/sec-priv.htm\">public domain material</a> from websites or documents of the <a>United States Army Center of Military History</a>. </p>",
+    "navboxes": []
+  }
+}

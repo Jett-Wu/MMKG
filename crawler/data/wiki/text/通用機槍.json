@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "通用机枪",
+    "keyword": "通用机枪",
+    "qid": "Q1060532"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "通用機槍",
+    "article_title": "通用機槍",
+    "page_id": 568499,
+    "revision_id": 86693129,
+    "revision_time": "2025-04-04T13:03:47Z",
+    "revision_sha1": "3b860ef041d04d60a68667632f0c72a409995c9f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86693129&variant=zh-cn",
+    "collected_at": "2026-08-20T23:16:27+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">通用机枪</span></span>",
+    "html": "<figure><figcaption><a>MG34通用机枪</a>是世界上第一种被定位为通用机枪的中型机枪，使用<a>弹链</a>供弹，可快速更换枪管。</figcaption></figure> <p><b>通用机枪</b>（<a>英文</a>：general purpose machine gun-<b>GPMG</b>），也叫轻重两用机枪，是一种多用途的<a>机枪</a>，可执行<a>轻机枪</a>及<a>中型机枪</a>的任务，采轻型机枪设定时，可由单人携带。近代的通用机枪采用气冷式设计，发射<a title=\"7.62×51mm NATO\">7.62×51 NATO</a>或<a title=\"7.62×54mmR\">7.62×54R</a>中口径<a title=\"全威力枪弹（页面不存在）\">全威力弹药</a>，附有<a>两脚架</a>亦可架设在<a>三脚架</a>上或车辆上。 </p> <h2>历史</h2> <p>丹麦生产的<a>麦德森轻机枪</a>首创通用机枪的原型，但由于麦德森机枪采用<a>弹匣</a>供弹，多数被用作轻机枪。在枪支重量尺寸上虽然麦德森轻机枪可说是通用机枪的先河，但是在编制上<a>丹麦皇家陆军</a>并没有为此整合步兵班与排用自动枪械的设计，因此并不具备通用机枪的弹性。 </p><p>在<a>一战</a>之后，由于<a>凡尔赛条约</a>中规定德国军队不得拥有重机枪（当时对重机枪的定义是使用<a>弹链</a>供弹，有三脚架，水冷而能长时间射击的机关枪），为了回避条约的规定以及降低西方国家的质疑，<a>德国</a>受<a>麦德森轻机枪</a>的启发，研发得以进行长时间连射而重量轻于以往重机枪的新型机枪；研发的成果首先于1926年采用了<a title=\"MG13通用机枪\">MG13</a>并确定了通用机枪的研发路线；随后于1934年制造了<a>MG34通用机枪</a>（Maschinengewehr 34），一种多用途的中口径机枪，取代<a title=\"MG08重机枪\">MG08及MG15</a>，MG34采用气冷设计、<a>弹链</a>以及<a>弹鼓</a>的选择式供弹、可快速更换枪管、附有两脚架以及仿自麦德森机枪的软式三脚架，使用两脚架时，MG34是一挺可伴随步兵班进行推进之<a>轻机枪</a>，但装设在三脚架或是车辆枪架时即可成为<a>重机枪</a>使用，可进行面打击或是防空机枪使用，用途广泛。 </p><p><a>二战</a>时期，德军于步兵单位以及车辆上装备的<a title=\"MG34通用机枪\">MG34</a>在战场上效果良好，深受士兵爱戴，后来更以MG34改良出<a title=\"MG42通用机枪\">MG42</a>，MG42更是二战中最具作战能力的通用机枪。 </p><p>由于德国<a>MG34通用机枪</a>是二战著名武器，因此很多人定性其为第一种通用机枪。 </p><p>二战后，同盟国接受了MG34与MG42的技术和战术概念，并吸收它们的技术构想与思维打造本国所使用的通用机枪。1960年代诞生的<a title=\"FN MAG通用机枪\">FN MAG</a>（MAG-58）、<a title=\"MG3通用机枪\">MG3</a>、<a title=\"PK通用机枪\">PK／PKM</a>亦是著名的通用机枪之一，在各国军队中最为常见。由于美国主导西方国家全面接受<a title=\"7.62×51mm NATO\">7.62×51mm_NATO</a>规格弹药，西方国家的通用机枪在冷战中期以前都是以该规格子弹为主要运用弹种。 </p><p><a>美国</a>对于通用机枪的知识吸收与内化时间较慢，至1950年代后期才研发出<a>M60通用机枪</a>，至1970年代才汰换<a>勃朗宁M1919中型机枪</a>血统的车载机枪，全面换用MAG的授权版<a>M240通用机枪</a>，然而M60技术始终无法让美军步兵所肯定，至1980年代随着步兵枪械全面<a>中间型威力枪弹</a>化，引进<a>比利时</a>设计的<a title=\"FN Minimi轻机枪\">FN_Minimi轻机枪</a>制造授权，以<a>M249班用自动武器</a>名称量产，转向全面5.56毫米子弹的规格。 </p><p>总括而言，通用机枪就是可由单人携带、气泠设计、弹链或弹鼓等具有持续射击供弹来源、有快拆枪管更换设计、附有两脚架，亦可装在三脚架上或车辆上的机枪。 </p> <h2>图片</h2> <ul> <li> 二战时期德国制造的<a>MG42通用机枪</a> </li> <li> <a>比利时</a>制造的<a>FN MAG通用机枪</a>。 </li> <li> <a>美军</a>的<a title=\"M240通用机枪\">M240G通用机枪</a>。 </li> <li> <a>美军</a>的<a title=\"M240通用机枪\">M240B通用机枪</a>。 </li> <li> <a>美军</a>的<a title=\"M240通用机枪\">M240L通用机枪</a>。 </li> <li> 三脚架上的<a title=\"M60通用机枪\">M60E3通用机枪</a>。 </li> <li> 固定在车辆上的<a title=\"M60通用机枪\">M60E4／Mk 43通用机枪</a>。 </li> <li> <a title=\"M60通用机枪\">M60E6通用机枪</a>。 </li> <li> <a>FN Minimi 7.62通用机枪</a>。 </li> <li> <a title=\"Mk 48轻量化机枪\">Mk 48 Mod 0轻量化机枪</a>。 </li> <li> <a title=\"Mk 48轻量化机枪\">Mk 48 Mod 1轻量化机枪</a>。 </li> <li> <a>俄罗斯</a>／<a>苏联</a>的<a title=\"PK通用机枪\">PKM通用机枪</a>。 </li> <li> <a>Pecheneg通用机枪</a>。 </li> <li> <a>中华人民共和国</a>的<a title=\"67式机枪\">67-2式机枪</a>。 </li> <li> <a>80式通用机枪</a>。 </li> <li> <a>法国</a>的<a>AA-52通用机枪</a>。 </li> <li> <a>德国</a>的<a>MG3通用机枪</a>（以MG42改进而成）。 </li> <li> <a>中华民国</a>的<a>T74排用机枪</a>。 </li> <li> <a>波兰</a>的<a>UKM-2000通用机枪</a>。 </li> <li> <a>日本</a><a>住友62式7.62毫米机枪</a>。 </li> <li> <a>韩国</a><a>大宇K12通用机枪</a>。 </li> </ul> <h2>参见</h2> <ul><li><a>轻机枪</a></li> <li><a>中型机枪</a></li> <li><a>重机枪</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "通用机枪",
+        "format": "text/html",
+        "sha256": "3e4b8e1d5b2cf77dbcd971ddd9f2517c5d0085281b7ae1081c6e5a403527c286",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>通用机枪</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <p><a title=\"2B-P-10通用机枪（页面不存在）\">2B-P-10</a> • <a title=\"67式通用机枪\">67式机枪</a> • <a>88式通用机枪</a>（QJY-88） • <a title=\"AA-52通用机枪\">AA-52</a> • <a title=\"大宇K12通用机枪\">大宇K12</a> • <a title=\"FN MAG通用机枪\">FN MAG</a> （<a title=\"CS/LM1型通用机枪\">CS/LM1</a> • <a title=\"Ksp 58通用机枪\">Ksp 58</a> • <a title=\"L7通用机枪\">L7</a> • <a title=\"M240通用机枪\">M240</a> • <a>T74排用机枪</a>） • <a title=\"FN Minimi 7.62通用机枪\">FN Minimi 7.62</a> （<a title=\"Mk 48轻量化机枪\">Mk 48</a>） • <a title=\"FN Minimi轻机枪\">FN Minimi 5.56</a> （<a title=\"M249班用自动武器\">M249</a> •<a>T75班用机枪</a>） • <a title=\"HK21通用机枪\">HK21</a> • <a title=\"斯通纳轻机枪\">KAC LW-AMG</a> • <a title=\"True Velocity RM338\">LWMMG</a> • <a title=\"M60通用机枪\">M60</a> （<a>57式机枪</a>） • <a title=\"Kucher Model K1（页面不存在）\">K1</a> • <a title=\"Madsen-Saetter（页面不存在）\">Madsen-Saetter</a> • <a title=\"Mekanika Uirapuru（页面不存在）\">Mekanika Uirapuru</a> • <a title=\"MG34通用机枪\">MG34</a> • <a title=\"MG39 Rh通用机枪（页面不存在）\">MG39 Rh</a> • <a title=\"MG42通用机枪\">MG42</a> （<a title=\"MG45通用机枪\">MG45</a> （<a title=\"莱茵金属MG60通用机枪（页面不存在）\">莱茵金属MG60</a>） <a title=\"MG3通用机枪\">MG3</a> （<a title=\"MG74通用机枪\">MG74</a>） <a title=\"T24通用机枪\">T24</a> • <a title=\"SIG MG 710-3通用机枪\">SIG MG 710-3</a> • <a title=\"扎斯塔瓦M53通用机枪\">扎斯塔瓦M53</a>） • <a title=\"IWI内盖夫NG7通用机枪\">内盖夫NG7</a> • <a title=\"住友62式7.62毫米机枪\">NTK-62</a> • <a title=\"SIG MG 50通用机枪（页面不存在）\">SIG MG 50</a> • <a>SIG Sauer MG 338</a> • <a title=\"HK MG5通用机枪\">MG5（HK121）</a> • <a title=\"MG 51通用机枪（页面不存在）\">MG 51</a> • <a title=\"PK通用机枪\">PK</a> （<a title=\"80式通用机枪\">80式机枪</a> • <a title=\"AEK-999通用机枪\">AEK-999</a> • <a title=\"CS/LM4型通用机枪\">CS/LM4</a> • <a title=\"KM通用机枪\">KM</a> • <a title=\"PKP“佩切涅格”通用机枪\">佩切涅格</a> • <a title=\"UKM-2000通用机枪\">UKM-2000</a> • <a title=\"扎斯塔瓦M84通用机枪\">扎斯塔瓦M84</a>） <a title=\"SS-77通用机枪\">SS-77</a> • <a title=\"Vz. 59通用机枪\">Uk vz. 59</a> </p> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "南京警备区",
+    "keyword": "南京警备区",
+    "qid": "Q20062968"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "南京警备区",
+    "article_title": "南京警备区",
+    "page_id": 4800889,
+    "revision_id": 85758022,
+    "revision_time": "2025-01-20T13:16:27Z",
+    "revision_sha1": "2fd621f30f0f299e585fa3f8bd2e2efb9b8f8cd2",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=85758022&variant=zh-cn",
+    "collected_at": "2026-08-21T00:14:39+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">南京警备区</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">中国人民解放军南京警备区</th></tr><tr><td colspan=\"2\">中国人民解放军军旗</td></tr><tr><th scope=\"row\">存在时期</th><td>2004年至今</td></tr><tr><th scope=\"row\">效忠于</th><td> <a>中国共产党</a></td></tr></tbody></table> <p><b>中国人民解放军南京警备区</b>，是<a>中国人民解放军</a>2004年1月1日组建。原南京军分区更名为南京警备区。 </p> <h2>历任领导</h2> <h3>司令员</h3> <ul><li><a title=\"傅沿江（页面不存在）\">傅沿江</a></li></ul> <figure><figcaption><a>中国人民解放军</a><a title=\"中国人民解放军江苏省军区\">江苏省军区</a>和南京警备司令部驻地<a>南京市</a><a title=\"湖南路 (南京)\">湖南路</a>10号<a>临时政府参议院旧址</a></figcaption></figure> <p><br> </p> <h2>参考文献</h2> <h2>参见</h2> <ul><li><a>中国人民解放军江苏省军区</a></li> <li><a>警备区</a></li></ul>",
+    "navboxes": []
+  }
+}

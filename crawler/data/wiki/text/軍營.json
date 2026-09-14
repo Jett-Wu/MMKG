@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "军营",
+    "keyword": "军营",
+    "qid": "Q1198413"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "軍營",
+    "article_title": "軍營",
+    "page_id": 613911,
+    "revision_id": 92025526,
+    "revision_time": "2026-03-24T13:14:34Z",
+    "revision_sha1": "8214c0c150bf4e422917826c29612e862f3668f8",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92025526&variant=zh-cn",
+    "collected_at": "2026-08-20T23:47:04+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">军营</span></span>",
+    "html": "<figure><figcaption>阿富汗的美国军营</figcaption></figure> <p><b>军营</b>（英语：military camp），又称<b>兵营</b>、<b>营盘</b>，是<a>军事</a>设置安放及军人、<a>军队</a>的<a>屯驻地</a>，地点通常在军事<a>要塞</a>。为确保军事<a>机密</a>，军营<a>透明度</a>甚低，即使是开放日，依然是局部公开，作<a>社区</a><a>公共关系</a>的目的。 </p><p>军营入口有守卫作站岗，或者铁闸等24小时封闭，闲人免进，为防<a>特务</a>及军事<a>情报</a>暴露。 </p> <h2>设施</h2> <p>长驻的军营内是个小社区，通常有: </p> <ul><li><a>营房</a>：<a>床</a>、<a>桌</a>、<a>椅</a>、<a>台灯</a>、<a>衣柜</a>等。</li> <li>生活区：<a>浴室</a>、<a>洗手间</a>、<a>饭堂</a>、<a>厨房</a>。</li> <li>操场：<a>足球场</a>、<a>攀石</a><a>墙</a>等</li> <li>工厂：军械维修站、<a>后勤</a>基地</li> <li><a>兵器</a><a>仓库</a></li> <li><a>停车场</a>、<a>飞机场</a>等</li></ul> <h2>参考文献</h2> <h2>参见</h2> <ul><li><a>军事基地</a></li> <li><a>要塞</a></li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

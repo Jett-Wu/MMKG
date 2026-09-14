@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "KZ900",
+    "keyword": "KZ900",
+    "qid": "Q16924475"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "KZ900",
+    "article_title": "KZ900",
+    "page_id": 12080894,
+    "revision_id": 1325754876,
+    "revision_time": "2025-12-05T00:05:54Z",
+    "revision_sha1": "f5408d26dbf9b5fdc381f07bf4040daf34517b59",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1325754876",
+    "collected_at": "2026-08-20T23:48:06+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">KZ900</span></span>",
+    "html": "<p>The <b>KZ900 reconnaissance pod</b> is an airborne <a title=\"Signals intelligence\">signals intelligence</a> (SIGINT) pod, used by the <a title=\"People&#x27;s Liberation Army\">Chinese military</a>, that was first revealed to the public at the <a>China International Aviation &amp; Aerospace Exhibition</a> in Zhuhai, in 1998. It was designed by Southwestern Institute of Electrical and Electronics (SIWEE) in <a>Chengdu</a>. </p><p>KZ900 SIGINT pod is designed to collect radar signals over a wide band of frequency ranges, though the exact frequency band width remains classified, despite that the pod has been shown in nearly every airshow and defense exhibition in <a>China</a>. Like the BM/KG300G <a title=\"Electronic countermeasure\">ECM pod</a>, the KZ900 SIGINT pod is also highly digitized, and can be installed on a variety of platforms from helicopters to heavy bombers. The system adopts modular design and with <a title=\"Open architecture\">open architecture</a> software programming, and it is fully automatic, though human intervention is also optional. The pod is designed to provide real time information on enemy electronic order of battle and can be integrated with other COMINT to form a comprehensive ELINT system, or integrated as part of ECM system. KZ900 is trainable and compatible with MIL-STD-1553B standard. <a>Built-In Test Equipment</a> (BITE) function is also incorporated. The next generation KZ900 SIGINT pod is already in development, and is designed to <a>MIL-STD-1773</a> standards. </p> <h2>References</h2>",
+    "navboxes": []
+  }
+}

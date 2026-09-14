@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/PAQ-1激光目标指标器",
+    "keyword": "AN/PAQ-1激光目标指标器",
+    "qid": "Q15378945"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "AN/PEQ-1雷射指標器",
+    "article_title": "AN/PEQ-1雷射指標器",
+    "page_id": 7133490,
+    "revision_id": 87584164,
+    "revision_time": "2025-06-04T10:15:34Z",
+    "revision_sha1": "209afacc071022675a0b4527fc070c7fa8820267",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87584164&variant=zh-cn",
+    "collected_at": "2026-08-21T00:44:02+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/PEQ-1激光指标器</span></span>",
+    "html": "<figure><figcaption>AN/PEQ-1A SOFLAM</figcaption></figure> <figure><figcaption>2012年，<a title=\"美国空军战术空中管制组（页面不存在）\">美国空军战术空中管制组操作员</a>在<a>意大利</a><a>阿维亚诺空军基地</a>训练期间使用SOFLAM。</figcaption></figure> <p><b>AN/PEQ-1特种作战部队激光搜索标示器</b>（英语：<b>AN/PEQ-1 S</b>pecial <b>O</b>perations <b>F</b>orces <b>L</b>aser <b>A</b>cquisition <b>M</b>arker，<a>缩写</a>：SOFLAM或SOF-LAM，缩写读音：索拉姆）是美国军用<a title=\"激光指标器（页面不存在）\">激光指标器</a>，设计旨在供<a title=\"特种部队\">特种作战部队</a>在更为恶劣的野外条件以下使用。 </p> <h2>历史</h2> <p>AN/PEQ-1 SOFLAM先后于<a title=\"阿富汗战争 (2001年)\">阿富汗战争</a>和<a>伊拉克战争</a>当中的战役当中使用。 </p> <h2>技术指标</h2> <p>根据制造商的规格，AN/PEQ-1具有以下特征： </p> <ul><li>重量：11.3磅（5.2千克）</li> <li>测距范围：可达20公里</li> <li>目标指定范围：超过10公里</li> <li>激光类型：NdYag，1,064纳米</li></ul> <h2>参见</h2> <ul><li><a>激光瞄准器</a></li> <li><a>AN/PAQ-1激光目标指标器</a></li> <li><a>AN/PEQ-2激光瞄准器</a></li> <li><a title=\"AN/PEQ-3模块化通用激光瞄准器（页面不存在）\">AN/PEQ-3模块化通用激光瞄准器</a></li> <li><a title=\"AN/PAQ-4激光瞄准器（页面不存在）\">AN/PAQ-4激光瞄准器</a></li> <li><a>AN/PEQ-5激光瞄准器</a></li> <li><a>AN/PEQ-6战术灯及激光模组</a></li> <li><a title=\"AN/PEQ-14激光瞄准器（页面不存在）\">AN/PEQ-14激光瞄准器</a></li> <li><a>AN/PEQ-15激光瞄准器</a></li> <li><a>AN/PEQ-16A战术灯及激光模组</a></li></ul> <h2>资料来源</h2> <h2>外部链接</h2> <ul><li>（英文）—<a href=\"https://www.military.com/equipment/peq-1-soflam\">Military.com—PEQ-1 SOFLAM</a>（<a href=\"//web.archive.org/web/20200723141159/https://www.military.com/equipment/peq-1-soflam\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li>（英文）—<a href=\"http://user1426210.sites.myregisteredsite.com/catalog/i130.html\">OWN THE NIGHT—GLTDII SOFLAM (AN/PEQ-1)</a>（<a href=\"//web.archive.org/web/20190630135327/http://user1426210.sites.myregisteredsite.com/catalog/i130.html\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": []
+  }
+}

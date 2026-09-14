@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/APG-66雷达",
+    "keyword": "AN/APG-66雷达",
+    "qid": "Q688989"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "AN/APG-66",
+    "article_title": "AN/APG-66",
+    "page_id": 7630626,
+    "revision_id": 92052266,
+    "revision_time": "2026-03-26T14:48:07Z",
+    "revision_sha1": "6e6e0638b0e36e4bd17fd4f1053bcb5604671d86",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92052266&variant=zh-cn",
+    "collected_at": "2026-08-21T03:00:00+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/APG-66</span></span>",
+    "html": "<table class=\"infobox\"><caption>AN/APG-66</caption><tbody><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">研发国家</th><td> <a>美国</a></td></tr><tr><th scope=\"row\">类型</th><td><a title=\"多普勒雷达\">脉冲多普勒雷达</a></td></tr><tr><th scope=\"row\">波段</th><td><a>C波段</a>/<a>X波段</a>（6.2-10.9GHz）</td></tr><tr><th scope=\"row\"><a title=\"脉冲重复频率（页面不存在）\">PRF</a></th><td>10-15MHz</td></tr><tr><th scope=\"row\">探测距离</th><td>150 公里, 93.36 英里（最大）</td></tr><tr><th scope=\"row\"><a>方位角</a></th><td>±10°/±30°/±60°</td></tr><tr><th scope=\"row\"><a title=\"俯仰角（页面不存在）\">俯仰角</a></th><td>±60°</td></tr><tr><th scope=\"row\">功率</th><td><a title=\"交流电\">交流</a> 400Hz、115<a title=\"伏特\">V</a> 、3.58kVA</td></tr></tbody></table> <p><b>AN/APG-66</b>雷达是一种<a title=\"多普勒雷达\">脉冲多普勒雷达</a>，由美国<a>西屋公司</a>研制，主要装配于<a title=\"F-16战斗机\">F-16A/B战斗机</a>上，随后的升级版本也安装在许多不同类型的飞机上，包括<a>美国海关和边境保护局</a>的<a title=\"C-550（页面不存在）\">C-550</a>、<a>美国海军</a>的<a title=\"P-3猎户座海上巡逻机\">P-3反潜机</a>及<a>美国空军</a><a>B-1轰炸机</a>等，该雷达在刚问世时具有1980年代的先进水准，由于不断改进，用该雷达系列装备的F-16仍是美国空军的主力战斗机。 </p> <h2>性能特征</h2> <p>该雷达设计师充分吸取了<a title=\"AWG-9雷达（页面不存在）\">AWG-9雷达</a>研制过程中的经验教训，设计时在“寿命-周期-成本”之间作了最佳折衷，即在不断提高雷达性能的前提下，尽可能降低成本，全机采用组件化设计，体积小、重量轻、可靠性高、维护方便。主要的空战模式是俯视。在这种模式下，AN/APG-66可以在34.5海里（55.6公里）的范围内探测到一架战斗机大小的飞机。空战有四种模式可供选择。在<a>缠斗</a>模式下，雷达扫描20x20度，在大<a title=\"G力\">G</a>机动中，它可以40x10度的扫描模式工作。 </p><p>雷达系统主要由以下可更换单元组成： </p> <ul><li><a>天线</a></li> <li>双模<a>发送器</a> (DMT)</li> <li>低功耗射频接收器 (MLPRF)</li> <li>可编程化<a>数字信号处理器</a></li> <li>雷达电脑</li></ul> <p>除此之外，<a>日本航空自卫队</a>的<a title=\"F-4战斗机\">F-4EJ</a>在进行性能提升时也换装了APG-66雷达，<a>新西兰皇家空军</a>的<a>A-4攻击机</a>也装备了该款雷达。 </p> <h2>规格</h2> <ul><li>频率：6.2 GHz 至 10.9 GHz</li> <li>搜索锥：120度×120度</li> <li>方位角覆盖范围：±10度/±30度/±60度</li> <li>重量：98 g'jin至 135 公斤，具体取决于配置</li> <li>体积：0.08 m³ 至 0.102 m³ 取决于配置</li> <li>冷却方式：强制<a>风冷</a>，风量每分钟5.13公斤</li> <li>峰值功率：20千瓦（kW）</li> <li>工作方式：APG-66(V) <ul><li>空对空：上视搜索跟踪，下视搜索跟踪，空中缠斗中的自动目标截获，上视与下视的自动选择</li> <li>空对地：实波束地图测绘，放大波束地图测绘（4:1），多普勒波束锐化，信标，空对地测距</li> <li>空对海：海面搜索（海情1，海情2），对海面动目标检测</li></ul></li> <li>APG-66(V)2 ：边扫描边跟踪（跟踪目标10个，搜索范围正负60度/正负25度），多目标跟踪时的战情提示，高精度跟踪，对慢速地面小目标的移动目标指示（GMTI（Ground Moving Target Indication）地面移动目标指示），多普勒波束锐化（作用距离80海里），对地面、海面和沙漠上的固定目标或移动目标跟踪，对地图测绘中的空对地导弹（ASM（Air-to-Surfact Missile）提供战情提示</li></ul> <h2>生产次型</h2> <ul><li><b>APG-66</b> – 安装于早期批次的<a title=\"F-16\">F-16A/B</a>上。</li> <li><b>APG-66(V)</b> – 用于部分美国海军<a>P-3猎户座海上巡逻机</a>，作为反毒品更新 (CDU) 的一部分，用于支持<a>美国海岸防卫队</a>的反毒品 (CN) 监视和拦截行动。</li> <li><b>APG-66(T47)</b> – 安装在<a title=\"赛斯纳OT-47B（页面不存在）\">赛斯纳OT-47B</a>中。</li> <li><b>APG-66(V)2</b> – 为升级<a title=\"F-16\">F-16A/B Block 15</a>所研发的雷达，新的信号处理器，更高的输出功率，拥有更高的可靠性，在杂波/干扰环境中的范围增加到83公里。 <ul><li><b>ARG-1</b> 为AN/APG-66(V)2的降级版本，装备于<a>阿根廷空军</a>的<a>A-4天鹰式攻击机</a>。</li> <li><b>APG-66(V)2A</b> – 带有新的组合信号和数据<a>处理器</a>，其速度是旧雷达计算机和数字信号处理器的7倍和20倍。在这个新的改型中，地面测绘模式下显示的分辨率增加了四倍，据报导接近于SAR技术提供的分辨率。1990年代中期用于<a>比利时</a>、<a>丹麦</a>、<a>挪威</a>、<a>葡萄牙</a>和<a>荷兰</a>的<a title=\"F-16\">F-16A/B</a>机队的更新。</li></ul></li> <li><b>APG-66(V)3</b> – 与APG-66(V)2几乎相同，但具有CW连续波照明能力，出口到台湾，装备于<a>中华民国空军</a>的<a>F-16 Block 20</a>。</li> <li><b>APG-66(V)X</b> – APG-66(V)2/3雷达的升级版，具有更远的探测范围。</li> <li><b>APG-66H</b> – 安装在<a>BAE</a>的<a title=\"鹰式教练机\">鹰式轻型战斗教练机</a>上，不过由于天线较小，搜索能力略有降低。</li> <li><b>APG-66J</b> – 为日本<a title=\"F-4战斗机\">F-4EJ幽灵式战斗机</a>升级计划所配置。</li> <li><b>APG-66NT</b> – 安装在<a>美国海军</a>的<a title=\"T-39N教练机（页面不存在）\">T-39N教练机</a>上。</li> <li><b>APG-66NZ</b> – 安装在<a>新西兰皇家空军</a>的<a>A-4天鹰式攻击机</a>。</li> <li><b>APG-66SR</b> – <a>诺斯洛普·格鲁曼</a>为<a title=\"多用途电子扫描阵列（页面不存在）\">多用途电子扫描阵列</a>Multi-role Electronically Scanned Array (MESA)计划开发的版本，未生产。</li> <li><b>APG-66SS</b> – 资料不明。</li> <li><b>APG-66T</b> – 多目标跟踪暨同时扫描功能改版，具有四种空战缠斗模式及状态意识感知模式(Situational awareness mode)。</li> <li><b>APQ-164</b> – 专为<a>美国空军</a>的<a>B-1枪骑兵战略轰炸机</a>设计，带有被动电子扫描阵列。</li> <li><b>W160</b> – 是以AN/APG-66战机雷达修改而成的舰载的追踪/舰炮射控雷达。</li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

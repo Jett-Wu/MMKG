@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Fort Riley",
+    "keyword": "Fort Riley",
+    "qid": "Q1438701"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "赖利堡",
+    "article_title": "赖利堡",
+    "page_id": 8492039,
+    "revision_id": 93523032,
+    "revision_time": "2026-07-17T15:06:03Z",
+    "revision_sha1": "ae5e366d2d5bc5dc9a6a2015634c8993a06216fb",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93523032&variant=zh-cn",
+    "collected_at": "2026-08-21T02:52:40+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">赖利堡</span></span>",
+    "html": "<p><b>赖利堡</b>（英语：Fort Riley）是<a>美国陆军</a>的一座<a>军事基地</a>，位于<a>堪萨斯州</a>中北部，座落于<a title=\"章克申城 (堪萨斯州)\">章克申城</a>和<a title=\"曼哈顿 (堪萨斯州)\">曼哈顿</a>之间的<a>堪萨斯河</a>（也称为考河）上。赖利堡军事禁区占地101,733英亩（41,170公顷），位于<a title=\"吉里郡 (堪萨斯州)\">吉里郡</a>和<a title=\"赖利堡 (堪萨斯州)\">赖利郡</a>。 赖利堡包含住房开发的部分是赖利堡<a>普查规定居民点</a>的一部分，截至<a>2010年美国人口普查</a>时，其居住人口为7,761人。 <mark>这座堡垒白天时的人口接近25,000人。</mark> </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "神机制敌太白阴经",
+    "keyword": "神机制敌太白阴经",
+    "qid": "Q17029606"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "神机制敌太白阴经",
+    "article_title": "神机制敌太白阴经",
+    "page_id": 1162,
+    "revision_id": 84511924,
+    "revision_time": "2024-10-08T14:37:39Z",
+    "revision_sha1": "50ffaae9e9a6a400de98953a9f9d854823809080",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=84511924&variant=zh-cn",
+    "collected_at": "2026-08-20T22:56:24+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">神机制敌太白阴经</span></span>",
+    "html": "<p>《<b>神机制敌太白阴经</b>》是中国古代的一部综合性的军事著作。 </p> <h2>题解</h2> <p>《神机制敌太白阴经》又称《<b>太白阴经</b>》。中国古人认为<a>太白</a>星主杀伐，因此多用来比喻军事，《太白阴经》的名称由此而来。作者为<a>唐朝</a>的<a>李筌</a>。 </p> <h2>评价</h2> <p>此书内容丰富，<a>李筌</a>在<b>进书表</b>中称：<i>“人谋、筹策、攻城、器械、屯田、战马、营垒、阵图、囊括无遗，秋毫毕录。其阴阳天道，风云向背，虽远人事，亦存而不忘。”</i>，后人非常重视。 </p> <h2>版本</h2> <p>版本源流梳理： <a href=\"https://www.shuge.org/meet/topic/140664/\">https://www.shuge.org/meet/topic/140664/</a> （<a href=\"//web.archive.org/web/20240720031312/https://www.shuge.org/meet/topic/140664/\">页面存档备份</a>，存于<a>互联网档案馆</a>） </p><p>旧时常见本： </p> <ul><li>《墨海金壶丛书》本</li> <li>《守山阁丛书》本</li> <li>《长恩书室丛书》本</li> <li>《半亩园丛书》本</li> <li>《文渊阁四库全书》本</li></ul> <h2>体例</h2> <p>除《<a>四库全书</a>》为8卷外，其他版本都是10卷。 </p> <h2>参看</h2> <ul><li><a>李筌</a></li></ul>",
+    "navboxes": []
+  }
+}

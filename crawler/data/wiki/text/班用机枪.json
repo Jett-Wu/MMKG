@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "班用机枪",
+    "keyword": "班用机枪",
+    "qid": "Q904510"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "班用机枪",
+    "article_title": "班用机枪",
+    "page_id": 7946942,
+    "revision_id": 93611458,
+    "revision_time": "2026-07-23T00:19:00Z",
+    "revision_sha1": "0334769667c66214bd0c79833463448a99c208c4",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93611458&variant=zh-cn",
+    "collected_at": "2026-08-20T15:59:33+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">班用机枪</span></span>",
+    "html": "<figure><figcaption>一名英国士兵正在用布伦轻机枪射击，该枪是典型的班用机枪，为步兵班提供持续火力。</figcaption></figure> <p><b>班用机枪</b>是<a>步兵</a><a title=\"班 (军事)\">班</a>携带使用的一种便携式<a>自动火器</a>，此类<a>自动火器</a>也是快速<a>直射火力</a>的来源。<a>轻机枪</a>以及配备更重的<a>枪管</a>、<a>两脚架</a>和<a>弹链</a>/<a>弹鼓</a>的改进型<a>击发调变枪械</a>也可以归入班用机枪的范围。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

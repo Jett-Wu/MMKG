@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "HTS900-2",
+    "keyword": "HTS900-2",
+    "qid": "Q1626884"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Honeywell HTS900",
+    "article_title": "Honeywell HTS900",
+    "page_id": 21047872,
+    "revision_id": 1321527300,
+    "revision_time": "2025-11-11T01:52:27Z",
+    "revision_sha1": "7bc03e65d7cd0b0a51ac345c27b1789daa834f3e",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1321527300",
+    "collected_at": "2026-08-21T03:27:13+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Honeywell HTS900</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">HTS900</th></tr><tr><th scope=\"row\">Type</th><td><a>Turboshaft</a></td></tr><tr><th scope=\"row\">National origin</th><td>United States</td></tr><tr><th scope=\"row\"><a title=\"Aerospace manufacturer\">Manufacturer</a></th><td><a>Honeywell Aerospace</a></td></tr><tr><th scope=\"row\">Major applications</th><td><ul><li><a>Bell ARH-70 Arapaho</a></li><li><a>Kopter AW09</a></li></ul></td></tr><tr><th scope=\"row\">Developed from</th><td><a>Lycoming LTS101</a></td></tr></tbody></table> <p>The <b>Honeywell HTS900</b> is an American <a title=\"Turboshaft\">turboshaft</a> engine produced by <a>Honeywell Aerospace</a>. A growth version of the <a title=\"Lycoming LTS101\">LTS101</a> which it is designed to replace, the HTS900 is in the 1,000 shp (745 kW) class. </p><p>At the October 2018 <a title=\"National Business Aviation Association\">NBAA</a> convention, it was shown with two 200 kW (270 hp) <a title=\"Electric generator\">electric generators</a> for hybrid <a title=\"Electric aircraft\">electric aircraft</a>, and it can be developed up to 1 MW (1,300 hp), targeting a <a title=\"Conversion efficiency\">conversion efficiency</a> of 98%. </p> <h2>Applications</h2> <ul><li><a>Bell ARH-70 Arapaho</a></li> <li><a>Kopter AW09</a></li> <li><a>XTI TriFan 600</a></li></ul> <h2>Specifications (HTS900)</h2> <p><i>Data from</i> FAA TCDS</p> <h4>General characteristics</h4> <ul><li>Type: Free turbine <a title=\"Turboshaft\">turboshaft</a></li> <li>Length: 36.3 in (920 mm)</li> <li>Diameter: 25.5 in (650 mm)</li> <li>Dry weight: 338 lb (153 kg)</li></ul> <h4>Components</h4> <ul><li>Compressor: two-stage centrifugal</li> <li><a title=\"Combustor\">Combustors</a>: reverse-flow annular</li> <li><a>Turbine</a>: single-stage gas producer + single-stage power</li></ul> <h4>Performance</h4> <ul><li>Maximum power output: 820 hp (610 kW) (Takeoff, 6,317 rpm output, 47,870 rpm gas producer)</li> <li><a>Power-to-weight ratio</a>: 2.43 hp/lb (3.99 kW/kg)</li> <li><b>Control system:</b> <a title=\"Full authority digital engine control\">FADEC</a>: dual channel <a title=\"Electronic control unit\">ECU</a> + electromechanical backup</li></ul> <h2>See also</h2> <p> <b>Related development</b> </p> <ul><li><a>Lycoming LTS101</a></li></ul> <p> <b>Related lists</b> </p> <ul><li><a>List of aircraft engines</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://aerospace.honeywell.com/en/products/engines/hts900-turboshaft-engine\">Honeywell HTS900 page</a> <a href=\"https://web.archive.org/web/20181015114640/https://aerospace.honeywell.com/en/products/engines/hts900-turboshaft-engine\">Archived</a> 2018-10-15 at the <a>Wayback Machine</a></li> <li><cite>James T. McKenna (May 1, 2006). <a href=\"http://www.rotorandwing.com/2006/05/01/here-to-stay\">\"Here to Stay\"</a>. <i>Rotor and Wing International</i>.</cite></li> <li><cite>Honeywell (Feb 17, 2016). <a href=\"http://aviationweek.com/engines-and-propulsion-systems/adding-power-adds-capacity\">\"Adding Power Adds Capacity\"</a>. <i>Aviation Week</i>.</cite></li></ul>",
+    "navboxes": [
+      {
+        "title": "Garrett/AlliedSignal/Honeywell aircraft engines",
+        "format": "text/html",
+        "sha256": "dc39aad8cae91089b9e9e0f312896173631f18f8b13b6dddcf51d81486e2a754",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"Garrett AiResearch\">Garrett</a>/<a title=\"Honeywell Aerospace\">AlliedSignal/Honeywell</a> <a title=\"Aircraft engine\">aircraft engines</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"Turboprop\">Turboprops</a>/<a title=\"Turboshaft\">Turboshafts</a></th><td class=\"navbox-list\"> <ul><li><a title=\"Avco-Lycoming AGT1500\">AGT1500</a>*</li> <li><a>HTS900</a></li> <li><a title=\"Lycoming LTS101\">LTS101/LTP101</a>*</li> <li><a title=\"Lycoming T53\">T53</a>*</li> <li><a title=\"Honeywell T55\">T55</a>*</li> <li><a title=\"Honeywell TPE331\">TPE331</a></li> <li><a title=\"Garrett TPF351\">TPF351</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"Turbofan\">Turbofans</a></th><td class=\"navbox-list\"> <ul><li><a title=\"Lycoming ALF 502\">ALF 502/LF507</a>*</li> <li><a title=\"Garrett ATF3\">ATF3</a></li> <li><a title=\"Garrett F109\">F109</a></li> <li><a title=\"Honeywell FX5\">FX5</a></li> <li><a title=\"Honeywell HTF7000\">HTF7000 (AS907)</a></li> <li><a title=\"Garrett TFE731\">TFE731</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Joint development</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>CFE Company</a>:</th><td class=\"navbox-list\"> <ul><li><a title=\"CFE CFE738\">CFE738</a> (Turbofan)</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"GE Aerospace\">GE</a>/Honeywell:</th><td class=\"navbox-list\"> <ul><li><a title=\"XM2001 Crusader\">LV100</a> (Turboshaft)</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"International Turbine Engine Company\">ITEC</a>:</th><td class=\"navbox-list\"> <ul><li><a title=\"Honeywell/ITEC F124\">F124/TFE1042</a></li> <li><a title=\"Honeywell/ITEC F124\">F125</a> (Turbofans)</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>LHTEC</a>:</th><td class=\"navbox-list\"> <ul><li><a title=\"LHTEC T800\">CTS800</a> (Turboshaft)</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"Advanced Turbine Engine Company\">ATEC</a>:</th><td class=\"navbox-list\"> <ul><li><a title=\"ATEC T900\">T900</a> (Turboshaft)</li></ul> </td></tr></tbody></table></td></tr><tr><td colspan=\"2\" class=\"navbox-list\">Note: <a title=\"Lycoming Engines\">AVCO Lycoming/Textron Lycoming</a> engines marked with *</td></tr></tbody></table>"
+      }
+    ]
+  }
+}

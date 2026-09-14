@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/PYQ-10",
+    "keyword": "AN/PYQ-10",
+    "qid": "Q4652873"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "AN/PYQ-10",
+    "article_title": "AN/PYQ-10",
+    "page_id": 6055815,
+    "revision_id": 1362815669,
+    "revision_time": "2026-07-06T10:58:09Z",
+    "revision_sha1": "1d4fb5c4f4d934466181abe1695c0580b164a212",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1362815669",
+    "collected_at": "2026-08-21T04:13:13+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/PYQ-10</span></span>",
+    "html": "<figure><figcaption>An E-8 crew member entering data using an AN/PYQ-10 before a flight</figcaption></figure> <p>The <b>AN/PYQ-10</b> Simple Key Loader (SKL) is a ruggedized, portable, hand-held <a title=\"Fill device\">fill device</a>, for securely receiving, storing, and transferring data between compatible cryptographic and communications equipment. The SKL was designed and built by <a>Sierra Nevada Corporation</a>, with software developed by <a>Science Applications International Corporation</a> (SAIC) under the auspices of the United States Army. It is intended to supplement and eventually replace the <a>AN/CYZ-10</a> Data Transfer Device (DTD). The PYQ-10 provides all the functions currently resident in the CYZ-10 and incorporates new features that provide streamlined management of COMSEC <a title=\"Key (cryptography)\">key</a>, Electronic Protection (EP) data, and <a>Signal Operating Instructions</a> (SOI). Cryptographic functions are performed by an embedded <a>KOV-21</a> card developed by the <a>National Security Agency</a> (NSA). The AN/PYQ-10 supports both the DS-101 and DS-102 interfaces, as well as the <a>KSD-64</a> Crypto Ignition Key. The SKL is backward-compatible with existing End Cryptographic Units (ECU) and forward-compatible with future security equipment and systems, including NSA's <a title=\"Key Management Infrastructure (page does not exist)\">Key Management Infrastructure</a>. </p><p>Between 2005 and 2007, the U.S. Army budget included funds for over 24,000 SKL units. The estimated price for FY07 was $1708 each. When released in May 2005, the price was $1695 each. This price includes the unit and the internal encryptor card. </p><p>In accordance with the <a>Joint Electronics Type Designation System</a> (JETDS), the \"<i>AN/PYQ-10</i>\" designation represents the 10th design of an Army-Navy electronic device for portable data processing special equipment. The JETDS system also now is used to name all <a>Department of Defense</a> electronic systems. </p> <h2>Replacement</h2> <p>In February 2022, the U.S. Army's Program Executive Office Command, Control, Communications-Tactical awarded General Dynamics Mission Systems a $229 million indefinite-delivery/indefinite-quantity contract to design and build the Next Generation Load Device-Medium (NGLD-M), an NSA-certified successor intended to replace aging Simple Key Loader units across U.S. government agencies and allied partners. The Army planned to procure up to 265,000 units over the contract's ten-year period of performance. </p> <h2>See also</h2> <ul><li><a>List of military electronics of the United States</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://web.archive.org/web/20100716195941/http://www.sncorp.com/prod/c4n/skl.shtml\"><i>Sierra Nevada Corporation</i> - SKL spec sheet</a> (Archived)</li> <li><a href=\"https://www.fas.org/man/dod-101/sys/land/wsh/48.pdf\"><i>FAS Military Analysis Network.org</i> - 2005 US Army Weapons System Handbook: Army Key Management System</a></li></ul>",
+    "navboxes": []
+  }
+}

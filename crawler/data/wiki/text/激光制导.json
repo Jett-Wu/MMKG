@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "半主动激光制导",
+    "keyword": "半主动激光制导",
+    "qid": "Q2072206"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "激光制导",
+    "article_title": "激光制导",
+    "page_id": 9502733,
+    "revision_id": 93041761,
+    "revision_time": "2026-06-12T14:20:24Z",
+    "revision_sha1": "a9da88a32800a178164856258d12017c67e005bb",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93041761&variant=zh-cn",
+    "collected_at": "2026-08-20T23:30:35+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">激光制导</span></span>",
+    "html": "<figure><figcaption>激光束引导移动机器人（示意图）</figcaption></figure> <p><b>激光制导</b>利用激光束引导机器人系统到达目标位置。<a>机器人</a>的<a>激光</a>制导通过投射激光束、图像处理和通信来实现，从而提高制导精度。其核心思想是通过激光束投射向机器人显示目标位置，而不是通过数字方式传递。这种直观的界面简化了机器人的操控，同时视觉<a>反馈</a>提高了定位精度，并实现了隐式定位。该制导系统还可作为多个机器人协同工作的协调器。视频中展示了用<a>激光笔</a>控制机器人的概念验证实验示例。激光制导技术涵盖机器人、<a>计算机视觉</a>、用户界面、视频游戏、通信和智能家居技术领域。 </p> <h2>商用系统</h2> <p><a>三星集团</a>似乎自2014年起便在其机器人吸尘器中使用了这项技术，并于2015年3月注册了“PointCleaning”商标（美国专利商标局序列号86555014）。在三星获得美国专利号9675229及其对应的欧洲专利EP 2963515之后，这两项专利均遭到伊戈尔·帕罗姆奇克的挑战，他在美国提起<i>单方</i>复审，并在欧洲提起异议程序。欧洲专利于2024年3月撤销。美国专利因未缴纳维持费，于2025年6月失效，比其法定有效期提前了约十年。 </p><p><a>Google</a>向美国专利商标局申请了一项关于使用设备之间的可见光或激光束来表示它们之间的连接和交互的专利（申请号13/659,493，公开号 2014/0363168）。[8] 然而，Google 并未就此申请获得专利。然而，谷歌并未就此项申请获得专利。 </p> <h2>军用</h2> <p>激光制导是<a title=\"军队\">军方</a>利用激光束引导<a>导弹</a>、其他弹丸或飞行器击中目标的一种技术，包括<a>乘波导引</a>和半主动激光制导（SALH）。该技术中，激光束始终指向目标，激光辐射会从目标反射并向各个方向散射（这被称为“目标标记”或“激光标记”）。发射或投放导弹、炸弹等到目标附近。当弹丸足够接近目标，能够接收到部分反射的激光能量时，激光导引头会探测到这些能量的来源方向，并调整弹丸的弹道使其朝向该能量源。只要弹丸处于目标附近且激光束始终指向目标，就能精确地将弹丸引导至目标。<a title=\"对策\">对抗</a>激光制导的措施包括<a title=\"激光探测系统（页面不存在）\">激光探测系统</a>、<a>烟幕</a>和反激光主动防护系统。 </p> <h2>相关词条</h2> <ul><li><a>半主动雷达制导</a></li> <li><a>激光测距仪</a></li> <li><a title=\"激光产品列表（页面不存在）\">激光产品列表</a></li> <li><a title=\"激光应用列表（页面不存在）\">激光应用列表</a></li> <li><a title=\"制导系统（页面不存在）\">制导系统</a></li></ul> <h2>引文</h2> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "机器人学",
+        "format": "text/html",
+        "sha256": "2d2d55216bcb2b5906da7a24a8840576542d9374172c1058934b39158ba06836",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>机器人学</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">主要文章</th><td class=\"navbox-list\"> <ul><li><a>机器人</a></li> <li><a title=\"机器人学纲要（页面不存在）\">纲要</a></li> <li><a title=\"机器人学术语表\">术语</a></li> <li><a title=\"机器人学文章索引（页面不存在）\">索引</a></li> <li><a title=\"机器人历史（页面不存在）\">历史</a></li> <li><a title=\"机器人学\">未来</a></li> <li><a title=\"世界机器人学（页面不存在）\">世界机器人学</a></li> <li><a>机器人名人堂</a></li> <li><a>机器人伦理学</a></li> <li><a>机器人法则</a></li> <li><a title=\"机器人学\">人类与机器人的互动</a></li> <li><a title=\"人工智能竞赛和奖项（页面不存在）\">人工智能竞赛和奖项</a></li> <li><a title=\"机器人列表（页面不存在）\">机器人列表</a></li> <li><a title=\"虚构机器人列表（页面不存在）\">虚构机器人列表</a></li></ul> </td><td rowspan=\"5\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"机器人类型（页面不存在）\">类型</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">依外型</th><td class=\"navbox-list\"> <ul><li><a title=\"类人型机器人\">类人型</a></li> <li><a title=\"人形机器人\">人型</a></li> <li><a title=\"女性人形机器人\">女性</a></li> <li><a title=\"赛博格\">改造人</a></li> <li><a title=\"六足机器人（页面不存在）\">六足</a></li> <li><a title=\"多关节机器人（页面不存在）\">关节</a>（<a>机械手臂</a>）</li> <li><a title=\"生物机器人\">仿生</a></li> <li><a title=\"微型机器人学（页面不存在）\">微型</a></li> <li><a title=\"奈米机器人学\">纳米</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依用途</th><td class=\"navbox-list\"> <ul><li><a title=\"家用机器人（页面不存在）\">家用</a></li> <li><a title=\"娱乐机器人（页面不存在）\">娱乐</a></li> <li><a title=\"军用机器人\">军用</a></li> <li><a title=\"医疗用机器人\">医疗</a></li> <li><a title=\"服务机器人（页面不存在）\">服务</a></li> <li><a title=\"残疾机器人（页面不存在）\">残疾</a></li> <li><a title=\"假体\">义肢</a></li> <li><a title=\"农业机械化\">农业</a></li> <li><a title=\"自动化餐馆（页面不存在）\">餐馆</a></li> <li><a title=\"工业机器人\">工业</a></li> <li><a title=\"社交机器人\">社交</a></li> <li><a title=\"性爱机器人\">性爱</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依使用环境</th><td class=\"navbox-list\"> <ul><li>固定</li> <li><a title=\"无人地面载具\">地面</a></li> <li><a title=\"无人水下载具\">水下</a> <ul><li><a title=\"遥控潜水器\">遥控</a></li></ul></li> <li><a title=\"无人航空载具\">空中</a></li> <li><a title=\"机器人太空船\">太空</a></li> <li><a>行动机器人</a></li> <li><a title=\"极地机器人（页面不存在）\">极地机器人</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依移动方式</th><td class=\"navbox-list\"> <ul><li><a>脚</a></li> <li><a title=\"轮\">轮子</a></li> <li><a>履带</a></li> <li><a>飞</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依运动行为</th><td class=\"navbox-list\"> <ul><li><a>跑步</a></li> <li><a>游泳</a></li> <li><a>旋翼</a></li> <li><a>攀登</a></li> <li><a>跳跃</a></li> <li><a>爬行形类</a></li> <li><a>摆</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">部件</th><td class=\"navbox-list\"> <ul><li><a title=\"机器人学\">动力源</a></li> <li><a title=\"机器人学\">驱动</a></li> <li><a title=\"机器人学\">感应</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"Mobile robot navigation（页面不存在）\">导航</a></th><td class=\"navbox-list\"> <ul><li><a title=\"手动遥控（页面不存在）\">手动遥控</a>、<a>遥控操作</a>或<a title=\"远程机器人\">远控自主</a></li> <li><a title=\"避障遥控（页面不存在）\">避障遥控</a></li> <li><a title=\"线控机器人（页面不存在）\">线控机器人</a></li> <li><a title=\"自主随机机器人（页面不存在）\">自主随机机器人</a></li> <li><a title=\"自动引导机器人（页面不存在）\">自动引导机器人</a></li> <li><a title=\"滑动自主（页面不存在）\">滑动自主</a></li> <li><a>自主机器人</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">研究</th><td class=\"navbox-list\"> <ul><li><a title=\"机器人学\">机器人学家</a></li> <li><a title=\"机器人的领域（页面不存在）\">机器人的领域</a></li> <li><a title=\"机器人演化（页面不存在）\">机器人演化</a></li> <li><a title=\"机器人工具组（页面不存在）\">机器人工具组</a></li> <li><a title=\"机器人模拟器（页面不存在）\">机器人模拟器</a></li> <li><a title=\"Suite（页面不存在）\">Suite</a></li> <li><a title=\"开源机器人学（页面不存在）\">开源</a></li> <li><a title=\"机器人软件（页面不存在）\">软件</a></li> <li><a title=\"适应性机器人学（页面不存在）\">适应性</a></li> <li><a title=\"Developmental robotics（页面不存在）\">开发</a></li> <li><a title=\"机器人范式（页面不存在）\">范式</a></li> <li><a title=\"普适机器人（页面不存在）\">普适</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"> <ul><li> <b><a title=\"Category:机器人学\">分类</a></b></li> <li> <b><a href=\"https://commons.wikimedia.org/wiki/Category:Robotics\">共享资源</a></b></li> <li> <b><a title=\"Portal:机器人学\">主题</a></b></li> <li> <b><a title=\"WikiProject:机器人学\">专题</a></b></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "匕首",
+    "keyword": "匕首",
+    "qid": "Q182780"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "匕首",
+    "article_title": "匕首",
+    "page_id": 563771,
+    "revision_id": 87082527,
+    "revision_time": "2025-05-02T13:56:45Z",
+    "revision_sha1": "4bc6ded0128549ace785d738df0c710b2041b175",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87082527&variant=zh-cn",
+    "collected_at": "2026-08-20T08:15:14+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">匕首</span></span>",
+    "html": "<figure><figcaption><a>新石器时代</a>的匕首，在Toulouse 博物馆</figcaption></figure> <figure><figcaption>匕首</figcaption></figure> <p><b>匕首</b>指双刃短<a>剑</a>，全长约在30<a>公分</a>左右。中国最早在<a>夏代</a>就出现，一开始为<a>青铜</a>制，到了<a>战国</a>时期因铁器的发达改用<a>钢铁</a>制。一般作为近战防备<a>武器</a>，可以对目标投掷或突刺。 </p><p>匕首也是中国历代<a>刺客</a>所爱用的武器，著名<a>成语</a>“图穷匕现”即是刺客将匕首藏在地图的卷轴里以刺杀别国君王的行动，<a>荆轲</a>刺<a title=\"秦始皇\">秦王</a>便是一个例子。 </p> <h2>外语</h2> <p><a>现代</a>人常常把<a>英文</a>的“Dagger”翻成匕首，而“Dagger”来自<a>拉丁文</a>“Daca”，指“Dacian knife”。 </p> <h2>文学作品</h2> <p>匕首经常出现于文学作品之中。较为知名的是<a>莎士比亚</a>的悲剧《<a>马克白</a>》。匕首贯穿全剧，无论在现实或幻境中，象征麦克白的暴力选择和野心。虽然他可以选择无视匕首，但他选择使用它。 </p> <h2>参考资料</h2> <ul><li>Schulze, André(Hrsg.): Mittelalterliche Kampfesweisen. Band 3: Scheibendolch, Schwert und Schild. - Mainz am Rhein. : Zabern, 2007. - <a>ISBN 3-8053-3750-2</a></li></ul> <h2>参见</h2> <ul><li><a>小刀</a></li> <li><a>短刀</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "中国古代武器种类",
+        "format": "text/html",
+        "sha256": "df9e35644f349fb4f371209c374f6ae29e96aebf5cb19de6148bb63b3f804dbf",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">中国古代武器种类</th></tr><tr><th scope=\"row\" class=\"navbox-group\">短柄</th><td class=\"navbox-list\"> <ul><li><a title=\"剑 (中国)\">剑</a></li> <li><a>短剑</a></li> <li><a>斩马剑</a></li> <li><a>匕首</a></li> <li><a>镰刀</a></li> <li><a>蝴蝶双刀</a></li> <li><a title=\"刀 (中国)\">刀</a></li> <li><a>环首刀</a></li> <li><a title=\"刀 (中国)\">手刀</a></li> <li><a title=\"刀 (中国)\">雁翅刀</a></li> <li><a>雁翎刀</a></li> <li><a>柳叶刀</a></li> <li><a title=\"刀 (中国)\">牛尾刀</a></li> <li><a title=\"钩 (兵器)\">钩</a></li> <li><a>吴钩</a></li> <li><a>棒</a></li> <li><a>槌</a></li> <li><a>拐</a></li> <li><a>斧</a></li> <li><a>鞭</a></li> <li><a>锏</a></li> <li><a title=\"锤 (武器)\">锤</a></li> <li><a title=\"环 (武器)\">环</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"长柄刀\">长柄</a></th><td class=\"navbox-list\"> <ul><li><a title=\"大刀 (冷兵器)\">大刀</a></li> <li><a>长刀</a></li> <li><a title=\"斩马剑\">斩马刀</a></li> <li><a>横刀</a></li> <li><a>朴刀</a></li> <li><a>倭刀</a></li> <li><a>片刀</a></li> <li><a>苗刀</a></li> <li><a>长柄刀</a></li> <li><a title=\"青龙戟\">戟刀</a></li> <li><a>偃月刀</a></li> <li><a>矛</a></li> <li><a>蛇矛</a></li> <li><a title=\"铍 (武器)\">铍</a></li> <li><a>枪</a></li> <li><a>标枪</a></li> <li><a>梭枪</a></li> <li><a>钩镰枪</a></li> <li><a>槊</a></li> <li><a title=\"戈 (武器)\">戈</a></li> <li><a>吴戈</a></li> <li><a>曲内戈</a></li> <li><a>銎内戈</a></li> <li><a>戟</a></li> <li><a>三戈戟</a></li> <li><a>三叉戟</a></li> <li><a>战斧</a></li> <li><a>长柄斧</a></li> <li><a>钺</a></li> <li><a title=\"斧\">戚</a></li> <li><a title=\"殳 (武器)\">殳</a></li> <li><a>叉</a></li> <li><a>镋</a></li> <li><a>挝</a></li> <li><a>耙</a></li> <li><a title=\"铲 (武器)\">铲</a></li> <li><a>锄头</a></li> <li><a title=\"大镰\">钐</a></li> <li><a>棍</a></li> <li><a>狼牙棒</a></li> <li><a>狼筅</a></li> <li><a>如意金箍棒</a></li> <li><a>青龙偃月刀</a></li> <li><a>三尖两刃刀</a></li> <li><a title=\"蛇矛\">丈八蛇矛</a></li> <li><a title=\"方天戟\">方天画戟</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">弓弩</th><td class=\"navbox-list\"> <ul><li><a>弓</a></li> <li><a>弩</a></li> <li><a>连弩</a></li> <li><a title=\"连弩\">诸葛连弩</a></li> <li><a title=\"床弩\">床子弩</a></li> <li><a title=\"神臂弓\">神臂弩</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">火器</th><td class=\"navbox-list\"> <ul><li><a title=\"火矢\">火箭</a></li> <li><a>火枪</a></li> <li><a>突火枪</a></li> <li><a>火铳</a></li> <li><a>手铳</a></li> <li><a>三眼铳</a></li> <li><a>掣电铳</a></li> <li><a>迅雷铳</a></li> <li><a>碗口铳</a></li> <li><a>虎蹲炮</a></li> <li><a>一窝蜂</a></li> <li><a>架火战车</a></li> <li><a>火龙出水</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">连锁</th><td class=\"navbox-list\"> <ul><li><a>九节鞭</a></li> <li><a title=\"绳标\">绳镖</a></li> <li><a>双节棍</a></li> <li><a>三节棍</a></li> <li><a>流星锤</a></li> <li><a>分铜锁</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻城</th><td class=\"navbox-list\"> <ul><li><a>云梯</a></li> <li><a>冲车</a></li> <li><a>巢车</a></li> <li><a>望楼车</a></li> <li><a>轒辒车</a></li> <li><a>洞屋</a></li> <li><a>鹅车</a></li> <li><a>吕公车</a></li> <li><a>投石机</a></li> <li><a>回回炮</a></li> <li><a>猛火油</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其它</th><td class=\"navbox-list\"> <ul><li><a>盔甲</a></li> <li><a title=\"盾\">盾牌</a></li> <li><a>藤牌</a></li> <li><a>峨嵋刺</a></li> <li><a>子午鸳鸯钺</a></li> <li><a title=\"鸡镰（页面不存在）\">鸡镰</a></li> <li><a>风火轮</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

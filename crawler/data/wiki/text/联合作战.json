@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "联合作战",
+    "keyword": "联合作战",
+    "qid": "Q149426"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "联合作战",
+    "article_title": "联合作战",
+    "page_id": 8480445,
+    "revision_id": 78572616,
+    "revision_time": "2023-08-19T02:08:11Z",
+    "revision_sha1": "d764ce23da5339827e22a5f384a84251d1558fdc",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=78572616&variant=zh-cn",
+    "collected_at": "2026-08-21T01:50:15+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">联合作战</span></span>",
+    "html": "<p><b>联合作战</b>（Joint warfare）是指将国家<a>武装部队</a>的各个<a>军种</a>整合为由一个统一指挥机构指挥的军事学说，定义为两个或两个以上不同之军种进行共同的<a>战斗</a>行动，以达成相同之战斗目的为目标，即称为联合作战。 </p><p><a>美国国防部</a>将联合作战视为<a>美军</a>的首要原则，并将其描述为“团队作战”，需要综合和同步地应用所有适当的能力。由此产生的协同作用可以在统一行动中最大限度地提高作战能力。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

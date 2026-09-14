@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "军事准则",
+    "keyword": "军事准则",
+    "qid": "Q1140224"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "軍事準則",
+    "article_title": "軍事準則",
+    "page_id": 4663452,
+    "revision_id": 90428355,
+    "revision_time": "2025-12-02T11:25:58Z",
+    "revision_sha1": "dffb376fe96ea6bd5498e86f9c4dde0725753b14",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90428355&variant=zh-cn",
+    "collected_at": "2026-08-21T00:40:02+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">军事准则</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">“军事准则”的各地常用名称</th></tr><tr><th scope=\"row\">台湾</th><td>军事准则、<br>战斗教义、<br>军事学说 </td></tr></tbody></table> <p><b>军事准则</b>（英语：Military doctrine），又译<b>战斗教义</b>、<b>军事学说</b>，意指军事力量（<a>军队</a>）如何进行<a>军事行动</a>，发起<a>战役</a>，进行交战以及达成军事目标的基本思想与<a>原理</a>。 </p><p>军事准则指引部队如何快速的及正确的运动，提供一个一般性的框架来了解军队运作。使军队的运作标准化，建立一个一般性的共通方法来达成军事任务。它是行动指南，而不是硬性规定。学说为整个军队提供了一个共同的参考框架。它有助于标准化操作，通过建立完成军事任务的通用方法来促进战备状态。 </p> <h2>定义</h2> <p><a>北大西洋公约组织</a>（NATO）定义军事准则为“指引军队达成其目标的基本原理。它具备权威性，但在应用时需要仔细的判断。”（Fundamental principles by which the military forces guide their actions in support of objectives. It is authoritative but requires judgement in application.） </p> <h2>各国发展</h2> <h3>中华民国</h3> <p>《<a href=\"https://zh.wikisource.org/wiki/%E5%9C%8B%E9%98%B2%E6%B3%95_(%E4%B8%AD%E8%8F%AF%E6%B0%91%E5%9C%8B)\">中华民国国防法</a>》规定，中华民国军队的军事准则由<a>国防部参谋本部</a>制定，由<a title=\"总参谋长\">参谋总长</a>向各级军队颁布。 </p> <h2>注释</h2>",
+    "navboxes": []
+  }
+}

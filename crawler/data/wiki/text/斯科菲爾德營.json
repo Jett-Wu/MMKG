@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Schofield Barracks",
+    "keyword": "Schofield Barracks",
+    "qid": "Q2430708"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "斯科菲爾德營",
+    "article_title": "斯科菲爾德營",
+    "page_id": 6836959,
+    "revision_id": 90484326,
+    "revision_time": "2025-12-04T16:08:32Z",
+    "revision_sha1": "bbc6b611ad8c84bba04e3cfcc1b42ab6c53eb111",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90484326&variant=zh-cn",
+    "collected_at": "2026-08-20T23:02:39+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">斯科菲尔德营</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">斯科菲尔营<br>Schofield Barracks</th></tr><tr><td colspan=\"2\"><a>人口普查指定地区</a></td></tr><tr><td colspan=\"2\"></td></tr><tr><td colspan=\"2\">斯科菲尔德营<small>斯科菲尔德营在夏威夷州的位置</small></td></tr><tr><td colspan=\"2\">坐标：<a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E6%96%AF%E7%A7%91%E8%8F%B2%E7%88%BE%E5%BE%B7%E7%87%9F&amp;params=21_29_52_N_158_03_48_W_type:city（16370）_region:US-HI\">21°29′52″N 158°03′48″W / 21.49778°N 158.06333°W / 21.49778; -158.06333</a></td></tr><tr><th scope=\"row\"><a title=\"世界政区索引\">国家</a></th><td><a>美国</a></td></tr><tr><th scope=\"row\"><a title=\"美国州份\">州份</a></th><td><a>夏威夷州</a></td></tr><tr><th scope=\"row\"><a title=\"夏威夷州行政区划\">县</a></th><td><a title=\"火奴鲁鲁县 (夏威夷州)\">火奴鲁鲁县</a></td></tr><tr><th colspan=\"2\">面积</th></tr><tr><th scope=\"row\">• 总计</th><td>7.10平方公里（2.74平方英里）</td></tr><tr><th scope=\"row\">• 陆地</th><td>7.10平方公里（2.74平方英里）</td></tr><tr><th scope=\"row\">• 水域</th><td>0.00平方公里（0.00平方英里）</td></tr><tr><th scope=\"row\">海拔</th><td>275米（902英尺）</td></tr><tr><th colspan=\"2\">人口（<a title=\"2010年美国人口普查\">2010</a>）</th></tr><tr><th scope=\"row\">• 总计</th><td>16,370人</td></tr><tr><th scope=\"row\">• <a title=\"人口密度\">密度</a></th><td>2,306人/平方公里（5,972人/平方英里）</td></tr><tr><th scope=\"row\"><a>时区</a></th><td><a>夏威夷－阿留申时区</a>（<a>UTC-10</a>）</td></tr><tr><th scope=\"row\"><a title=\"美国邮区编号\">邮区编号</a></th><td>96857</td></tr><tr><th scope=\"row\"><a title=\"国际电话区号列表\">电话区号</a></th><td><a title=\"电话区号808（页面不存在）\">808</a></td></tr><tr><th scope=\"row\"><a title=\"地名信息系统\">GNIS ID</a></th><td>365357</td></tr></tbody></table> <p><b>斯科菲尔德营</b>（英语：Schofield Barracks）是位于<a>美国</a><a>夏威夷州</a><a title=\"火奴鲁鲁县 (夏威夷州)\">火奴鲁鲁县</a>的一个<a>人口普查指定地区</a>。 </p> <h2>地理</h2> <p>斯科菲尔德巴勒克斯的坐标为<a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E6%96%AF%E7%A7%91%E8%8F%B2%E7%88%BE%E5%BE%B7%E7%87%9F&amp;params=21_29_52_N_158_03_48_W_\">21°29′52″N 158°03′48″W / 21.49778°N 158.06333°W / 21.49778; -158.06333</a>，而该地最高点为海拔高度275米（即902英尺）。 </p> <h2>人口</h2> <p>根据<a>2010年美国人口普查</a>的数据，斯科菲尔德巴勒克斯的面积为7.10平方千米，均为陆地。当地共有人口16370人，而人口密度为每平方千米2,305.63人。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "火奴鲁鲁县行政区划",
+        "format": "text/html",
+        "sha256": "67432d038323e92185fbc20b6996e31f4328b1c2bde3d961ef65079e4014f939",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a title=\"火奴鲁鲁县 (夏威夷州)\">火奴鲁鲁县</a>行政区划</th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\">县治：<b><a title=\"火奴鲁鲁 (夏威夷州)\">火奴鲁鲁</a></b></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>人口普查指定地区</a></th><td class=\"navbox-list\"> <ul><li><a title=\"阿惠马努 (夏威夷州)\">阿惠马努</a></li> <li><a title=\"艾亚 (夏威夷州)\">艾亚</a></li> <li><a title=\"东火奴鲁鲁 (夏威夷州)\">东火奴鲁鲁</a></li> <li><a>伊娃海滩</a></li> <li><a title=\"伊娃根特里 (夏威夷州)\">伊娃根特里</a></li> <li><a title=\"伊娃村 (夏威夷州)\">伊娃村</a></li> <li><a title=\"哈拉瓦 (夏威夷州)\">哈拉瓦</a></li> <li><a title=\"哈利瓦 (夏威夷州)\">哈利瓦</a></li> <li><a title=\"霍乌拉 (夏威夷州)\">霍乌拉</a></li> <li><a title=\"赫埃亚 (夏威夷州)\">赫埃亚</a></li> <li><a title=\"希克姆豪辛 (夏威夷州)\">希克姆豪辛</a></li> <li><a>火奴鲁鲁</a></li> <li><a title=\"易洛魁点 (夏威夷州)\">易洛魁点</a></li> <li><a title=\"卡阿瓦 (夏威夷州)\">卡阿瓦</a></li> <li><a title=\"卡哈卢 (夏威夷州)\">卡哈卢</a></li> <li><a title=\"卡胡库 (夏威夷州)\">卡胡库</a></li> <li><a title=\"凯卢阿 (火奴鲁鲁县)\">凯卢阿</a></li> <li><a title=\"卡拉洛亚 (夏威夷州)\">卡拉洛亚</a></li> <li><a title=\"卡内奥赫 (夏威夷州)\">卡内奥赫</a></li> <li><a title=\"夏威夷海军陆战队基地\">卡内奥赫站</a></li> <li><a title=\"卡波利 (夏威夷州)\">卡波利</a></li> <li><a title=\"卡维拉湾 (夏威夷州)\">卡维拉湾</a></li> <li><a>奥利纳度假村</a></li> <li><a title=\"莱以耶 (夏威夷州)\">莱以耶</a></li> <li><a title=\"迈利 (夏威夷州)\">迈利</a></li> <li><a title=\"马卡哈 (夏威夷州)\">马卡哈</a></li> <li><a title=\"马卡哈谷 (夏威夷州)\">马卡哈谷</a></li> <li><a title=\"马卡基洛 (夏威夷州)\">马卡基洛</a></li> <li><a title=\"莫纳威利 (夏威夷州)\">莫纳威利</a></li> <li><a title=\"米利拉尼莫卡 (夏威夷州)\">米利拉尼莫卡</a></li> <li><a title=\"米利拉尼 (夏威夷州)\">米利拉尼</a></li> <li><a title=\"莫库莱亚 (夏威夷州)\">莫库莱亚</a></li> <li><a title=\"纳纳库利 (夏威夷州)\">纳纳库利</a></li> <li><a title=\"缙皇居 (夏威夷州)\">缙皇居</a></li> <li><a title=\"珍珠城 (夏威夷州)\">珍珠城</a></li> <li><a title=\"普纳卢 (夏威夷州)\">普纳卢</a></li> <li><a title=\"普普基亚 (夏威夷州)\">普普基亚</a></li> <li><a title=\"罗纳尔库尼亚 (夏威夷州)\">罗纳尔库尼亚</a></li> <li><a>斯科菲尔德巴勒克斯</a></li> <li><a title=\"瓦希阿瓦 (夏威夷州)\">瓦希阿瓦</a></li> <li><a title=\"怀厄卢阿 (夏威夷州)\">怀厄卢阿</a></li> <li><a title=\"怀厄奈 (夏威夷州)\">怀厄奈</a></li> <li><a title=\"怀克勒 (夏威夷州)\">怀克勒</a></li> <li><a title=\"怀马卢 (夏威夷州)\">怀马卢</a></li> <li><a>怀马纳洛</a></li> <li><a title=\"怀马纳洛海滩 (夏威夷州)\">怀马纳洛海滩</a></li> <li><a title=\"怀帕胡 (夏威夷州)\">怀帕胡</a></li> <li><a title=\"怀皮奥 (夏威夷州)\">怀皮奥</a></li> <li><a title=\"怀皮奥亩 (夏威夷州)\">怀皮奥亩</a></li> <li><a title=\"西洛奇庄园 (夏威夷州)\">西洛奇庄园</a></li> <li><a>惠勒空军基地</a></li> <li><a title=\"惠特莫尔村 (夏威夷州)\">惠特莫尔村</a></li></ul> </td><td rowspan=\"2\"><figure><figcaption></figcaption></figure></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>非建制地区</a></th><td class=\"navbox-list\"> <ul><li><a title=\"艾伊纳海纳 (夏威夷州)\">艾伊纳海纳</a></li> <li><a title=\"阿库普 (夏威夷州)\">阿库普</a></li> <li><a title=\"克雷斯特维尤 (夏威夷州)\">克雷斯特维尤</a></li> <li><a title=\"夏威夷凯 (夏威夷州)\">夏威夷凯</a></li> <li><a title=\"凯穆基 (夏威夷州)\">凯穆基</a></li> <li><a title=\"库尼亚坎普 (夏威夷州)\">库尼亚坎普</a></li> <li><a title=\"北库洛波科 (夏威夷州)\">北库洛波科</a></li> <li><a title=\"帕洛洛 (夏威夷州)\">帕洛洛</a></li> <li><a title=\"波奥亚 (夏威夷州)\">波奥亚</a></li> <li><a title=\"韦米亚湾 (夏威夷州)\">韦米亚湾</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

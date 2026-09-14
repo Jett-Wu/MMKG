@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "休斯 XV-9",
+    "keyword": "休斯 XV-9",
+    "qid": "Q1581577"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "休斯 XV-9",
+    "article_title": "休斯 XV-9",
+    "page_id": 8555301,
+    "revision_id": 81929045,
+    "revision_time": "2024-03-17T08:42:53Z",
+    "revision_sha1": "42efb99fd8bb0aafcc7901554021dbe3eccbfa79",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=81929045&variant=zh-cn",
+    "collected_at": "2026-08-20T23:00:21+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">休斯 XV-9</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Hughes XV-9</th></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">概观</th></tr><tr><th scope=\"row\"><a title=\"军用航空器\">类型</a></th><td><a title=\"试验机\">实验直升机</a></td></tr><tr><th scope=\"row\">代号</th><td>XV-9</td></tr><tr><th scope=\"row\">乘员</th><td>2人</td></tr><tr><th scope=\"row\">退役</th><td>1965年</td></tr><tr><th scope=\"row\">生产</th><td><a title=\"休斯飞机公司\">休斯直升机</a></td></tr><tr><th scope=\"row\">产量</th><td>1架</td></tr><tr><th scope=\"row\">现况</th><td>已退役</td></tr><tr><th scope=\"row\">主要用户</th><td><a>美国陆军</a></td></tr><tr><th colspan=\"2\">技术数据</th></tr><tr><th scope=\"row\">长度</th><td>45ft0in(13.72m)</td></tr><tr><th scope=\"row\">高度</th><td>12ft0in(3.66m)</td></tr><tr><th scope=\"row\">空重</th><td>8,500lb(3,864kg)</td></tr><tr><th scope=\"row\">负载重量</th><td>15,300lb(6,955kg)</td></tr><tr><th scope=\"row\"><a title=\"航空发动机\">发动机</a></th><td>2具<a>通用电气</a><a title=\"YT64-GE-6（页面不存在）\">YT64-GE-6</a><a>燃气涡轮发动机</a></td></tr><tr><th scope=\"row\"><a>推力</a></th><td>每具2,850hp(2,126kW)</td></tr><tr><th colspan=\"2\">性能数据</th></tr><tr><th scope=\"row\"><a title=\"V速率\">最大速度</a></th><td>173mph(279km/h,150kn)</td></tr><tr><th scope=\"row\"><a>巡航速度</a></th><td>173mph(279km/h,150kn)</td></tr><tr><th scope=\"row\">最大升限</th><td>11,500ft(3,505m)</td></tr><tr><th scope=\"row\">最大航程</th><td>165mi(266km,143nmi)</td></tr></tbody></table> <p><b>Hughes XV-9</b>(公司编号<b>Hughes Model 385</b>）是一款1960年代由<a title=\"休斯飞机公司\">休斯直升机</a>研制的高速实验直升机。 </p> <h2>发展</h2> <figure><figcaption>XV-9叶片尖端扩散器的细节</figcaption></figure> <p>美国陆军为研究热循环推进，因而与休斯签约。该直升机的军事编号为XV-9A（序号为 64-15107）。两台<a>涡轮喷射发动机</a>将喷射气流，而喷射流被引导至叶片尖端的喷嘴。旋翼叶片的前缘和后缘均设有冷却管道。为了将成本降至最低，驾驶舱采用了<a>OH-6A 卡尤斯直升机</a>的座椅，并采用<a>H-34 乔克托直升机</a>的起落架。 </p><p>XV-9于1964年11月5日首飞。在<a>加州</a><a>卡尔弗城</a>的休斯工厂试飞后，XV-9A转移到<a>爱德华空军基地</a>进行进一步测试。尽管XV-9A噪音大且油耗高，但热循环系统的测试结果令人满意。然而因为一些无法解决的技术问题，休斯随后停止压力喷射系统的开发。XV-9于1965年8月结束测试并退役，稍后返回休斯。 </p> <h2>型号</h2> <dl><dt>XV-9A</dt> <dd>美国军方重新命名的Hughes Model 385，共1架。</dd></dl> <h2>参考</h2> <ul><li><cite>Harding, Stephen. <a href=\"https://archive.org/details/usarmyaircraftsi0000hard_o4k1\">U.S. Army Aircraft Since 1947</a>. Shrewsbury, UK: Airlife Publishing. 1990. <a title=\"Special:BookSources/1-85310-102-8\">ISBN 1-85310-102-8</a>.</cite> </li> <li><cite>The Illustrated Encyclopedia of Aircraft (Part Work 1982-1985). Orbis Publishing.</cite> </li></ul>",
+    "navboxes": [
+      {
+        "title": "休斯飞机公司 · 休斯直升机",
+        "format": "text/html",
+        "sha256": "7654c25e45841c4dfac862eee7f6299fc24273f98f15903a92f60a2b53d482f1",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>休斯飞机公司</a> · <a title=\"休斯直升机（页面不存在）\">休斯直升机</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">固定翼飞机</th><td class=\"navbox-list\"> <ul><li><a title=\"休斯H-1型竞速飞机\">H-1</a></li> <li><a title=\"Hughes D-2（页面不存在）\">D-2/XP-73/XA-37</a></li> <li><a title=\"休斯H-4大力神\">H-4 \"Spruce Goose\"</a></li> <li><a title=\"Hughes XF-11（页面不存在）\">XF-11</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">实验直升机</th><td class=\"navbox-list\"> <ul><li><a title=\"休斯 XH-17\">XH-17</a></li> <li><a>XV-9</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">民用直升机</th><td class=\"navbox-list\"> <ul><li><a title=\"Hughes TH-55 Osage（页面不存在）\">269</a></li> <li><a title=\"Sikorsky S-300（页面不存在）\">300</a></li> <li><a title=\"MD Helicopters MD 500（页面不存在）\">500</a></li> <li><a title=\"MD Helicopters MD 500（页面不存在）\">530F</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">军用直升机</th><td class=\"navbox-list\"> <ul><li><a title=\"TH-55 欧塞奇直升机\">TH-55</a></li> <li><a title=\"OH-6A 卡尤斯直升机\">OH-6</a></li> <li><a title=\"MH-6直升机\">MH-6</a></li> <li><a title=\"MD 500防卫者式直升机\">防卫者式</a></li> <li><a title=\"AH-64阿帕契直升机\">AH-64</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">通信卫星</th><td class=\"navbox-list\"> <ul><li><a title=\"Intelsat I（页面不存在）\">Intelsat I</a></li> <li><a title=\"Syncom（页面不存在）\">Syncom</a></li> <li><a title=\"Tracking and Data Relay Satellite（页面不存在）\">TDRS</a></li> <li><a title=\"静止环境观测卫星\">GOES</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">宇宙飞船</th><td class=\"navbox-list\"> <ul><li><a>测量员1号</a></li> <li><a title=\"先驱者金星计划\">先驱者金星</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">航空电子/火控</th><td class=\"navbox-list\"> <ul><li><a title=\"Hughes MA-1（页面不存在）\">Hughes MA-1</a></li> <li><a title=\"AN/AWG-9（页面不存在）\">AWG-9</a></li> <li><a title=\"AN/APG-63 radar family（页面不存在）\">APG-63</a></li> <li><a title=\"AN/APG-65雷达\">APG-65</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">导弹</th><td class=\"navbox-list\"> <ul><li><a title=\"AIM-54凤凰导弹\">AIM-54</a></li> <li><a title=\"AIM-120先进中程空对空导弹\">AIM-120</a></li> <li><a title=\"BGM-71拖式导弹\">BGM-71</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">鱼雷</th><td class=\"navbox-list\"> <ul><li><a title=\"Mk 48型鱼雷\">Mk 48</a></li></ul> </td></tr></tbody></table>"
+      },
+      {
+        "title": "美国短距起降及垂直起降飞机编号",
+        "format": "text/html",
+        "sha256": "d53ff0f95859ea2e7f9e82afbbe12d6e3393608c10782cb6430ed2b593a6c301",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">美国<a>短距起降</a>及<a>垂直起降</a>飞机编号</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"1924 年美国陆军航空兵飞机编号系统（页面不存在）\">1924 年美国陆军航空兵飞机编号系统</a></th><td class=\"navbox-list\"> <ul><li><a title=\"McDonnell XV-1（页面不存在）\">V-1</a></li> <li><a title=\"西科斯基 XV-2\">V-2</a></li> <li><a title=\"Bell XV-3（页面不存在）\">V-3</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"1962年美国三军航空器命名系统\">三军航空器命名系统</a><br><small>(1962-present)</small></th><td class=\"navbox-list\"> <ul><li><a title=\"Grumman OV-1 Mohawk（页面不存在）\">V-1</a></li> <li><a title=\"德哈维兰加拿大DHC-4\">V-2</a></li> <li><a title=\"Bell XV-3（页面不存在）\">V-3</a></li> <li><a title=\"XV-4蜂鸟\">V-4</a></li> <li><a title=\"Ryan XV-5 Vertifan（页面不存在）\">V-5</a></li> <li><a title=\"Hawker Siddeley P.1127（页面不存在）\">V-6</a></li> <li><a title=\"德哈维兰加拿大DHC-5\">V-7</a></li> <li>V-8<sup><small>2</small></sup> <ul><li><a title=\"雷恩XV-8\">XV-8</a></li> <li><a title=\"霍克·西德利鹞式攻击机\">AV-8</a> <ul><li><a title=\"AV-8B猎鹰II式攻击机\">B</a></li></ul></li></ul></li> <li><a>V-9</a></li> <li><a title=\"北美罗克韦尔 OV-10 野马\">V-10</a></li> <li><a title=\"XV-11奇迹\">V-11</a></li> <li>V-12<sup><small>2</small></sup> <ul><li><a title=\"Pilatus PC-6 Porter（页面不存在）\">OV-12</a></li> <li><a title=\"XFV-12战斗机\">FV-12</a></li></ul></li> <li>V-13<sup><small>1</small></sup></li> <li>V-14<sup><small>1</small></sup></li> <li><a title=\"XV-15倾转旋翼机\">V-15</a></li> <li><a title=\"AV-8B猎鹰II式攻击机\">V-16</a><sup><small>3</small></sup></li> <li>V-17<sup><small>1</small></sup></li> <li><a title=\"德哈维兰加拿大DHC-6\">V-18</a></li> <li>V-19<sup><small>1</small></sup></li> <li><a title=\"Pilatus PC-6 Porter（页面不存在）\">V-20</a></li> <li>V-21<sup><small>1</small></sup></li> <li><a title=\"V-22鱼鹰式倾转旋翼机\">V-22</a></li> <li><a title=\"道明尼天空商人多用途飞机\">V-23</a></li> <li><a title=\"XV-24雷击无人机\">V-24</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><sup>1</sup>未使用 • <sup>2</sup>多款机型使用 • <sup>3</sup>非正式</td></tr></tbody></table>"
+      }
+    ]
+  }
+}

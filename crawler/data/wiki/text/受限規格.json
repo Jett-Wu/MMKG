@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Armoured reconnaissance",
+    "keyword": "Armoured reconnaissance",
+    "qid": "Q6549549"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "受限規格",
+    "article_title": "受限規格",
+    "page_id": 3996104,
+    "revision_id": 88286590,
+    "revision_time": "2025-07-15T11:51:40Z",
+    "revision_sha1": "dc7d199946f6ae04aa21ce24ceacdd5d87c6a8fd",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88286590&variant=zh-cn",
+    "collected_at": "2026-08-20T15:51:23+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">受限规格</span></span>",
+    "html": "<p><b>受限规格</b>（英语：limited standard）是一个曾由<a title=\"美国军事\">美国联邦陆军</a>在<a>二战</a>期间使用过的术语。该术语是用来称呼像<a>M22蝗虫坦克</a>这样的装备的。这样的装备虽然满足了<a title=\"美国军械局（页面不存在）\">美国军械局</a>的某些要求，但是却没有达到足以让军械局允许其投产并入役的水准的装备。 </p> <h2>参考</h2> <h3>书目</h3> <ul><li><cite>Flint, Keith. Airborne Armour: Tetrarch, Locust, Hamilcar and the 6th Airborne Armoured Reconnaissance Regiment 1938-1950. Helion &amp; Company Ltd. 2006. <a title=\"Special:BookSources/1-874622-37-X\">ISBN 1-874622-37-X</a>.</cite> </li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "导弹发射车",
+    "keyword": "导弹发射车",
+    "qid": "Q6878287"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "导弹发射车",
+    "article_title": "导弹发射车",
+    "page_id": 8716012,
+    "revision_id": 85947746,
+    "revision_time": "2025-02-03T15:21:45Z",
+    "revision_sha1": "0b74f9ea949c2ce118c34ff946ff84a1a3a2efe1",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=85947746&variant=zh-cn",
+    "collected_at": "2026-08-20T23:38:22+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">导弹发射车</span></span>",
+    "html": "<p><b>导弹发射车</b>是一种可以用来运载和发射<a>导弹</a>的<a>军用车辆</a>。导弹发射车可以分为两类，一类是搭载<a>多管火箭发射器</a>的车辆，而其他类型的导弹发射车则被称为<b>运输起竖发射车</b>。有些导弹发射车可以直接开行；还有一些导弹发射车实际上是<a>拖车</a>，无法直接上路，需要<a>牵引车</a>牵引才能上路，这种导弹发射车加上<a>牵引车</a>后看上去就和<a>半挂式卡车</a>一样。一些导弹发射车和其他普通车辆一样具有<a>轮胎</a>，还有一些导弹发射车和<a>坦克</a>一样具有<a>履带</a>。 </p> <p><br> </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "装甲战斗车辆列表",
+        "format": "text/html",
+        "sha256": "b85ad618bc46c504f25164e5869edf8d454d11841e9cd868edcefaa1bdf85fbd",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>装甲战斗车辆</a>列表</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"坦克\">战车</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>巡航战车</a></li> <li><a title=\"步兵坦克\">步兵战车</a></li> <li><a>驱逐战车</a></li> <li><a title=\"主战坦克\">主力战车</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">吨重分级</th><td class=\"navbox-list\"> <ul><li><a>小战车</a></li> <li><a>轻型战车</a></li> <li><a title=\"中型坦克\">中型战车</a></li> <li><a>重型战车</a></li> <li><a title=\"超重型坦克\">超重型战车</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特殊</th><td class=\"navbox-list\"> <ul><li><a title=\"Mark I 坦克\">菱形战车</a></li> <li><a>防空战车</a></li> <li><a title=\"两栖坦克\">两栖战车</a></li> <li><a>空降战车</a></li> <li><a>多炮塔战车</a></li> <li><a>火焰喷射战车</a></li> <li><a title=\"地雷处理战车（页面不存在）\">地雷处理战车</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自走炮</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"自行防空武器\">自走式防空炮</a></li> <li><a title=\"榴弹炮\">自行榴弹炮</a></li> <li>自行<a>无后座力炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>突击炮</a></li> <li>自走式<a title=\"反坦克炮\">战防炮</a></li> <li><a>列车炮</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>装甲车</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>半履带车</a></li> <li><a title=\"装甲输送车\">装甲运兵车</a></li> <li><a>火炮牵引车</a></li> <li><a title=\"步兵战车\">步兵战斗车</a></li> <li><a title=\"侦察车（页面不存在）\">侦察车</a></li> <li><a>两栖车辆</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"轮式装甲车\">轮式</a></th><td class=\"navbox-list\"> <ul><li><a>步兵机动车辆</a></li> <li><a>防地雷反伏击车</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a title=\"装甲架桥车\">架桥战车</a></li> <li><a>装甲救济车</a></li> <li><a title=\"战斗工程车（页面不存在）\">战斗工程车</a></li> <li><a title=\"核生化侦察车（页面不存在）\">核生化侦察车</a></li> <li><a>装甲列车</a></li> <li><a title=\"武装改装车\">枪卡车</a></li> <li><a>导弹发射车</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">列表</th><td class=\"navbox-list\"> <ul><li>战车 <ul><li><a title=\"坦克列表\">按年代</a></li> <li><a title=\"依世代划分的主力战车列表\">按世代</a></li></ul></li> <li><a>火炮列表</a></li> <li>装甲车 <ul><li><a title=\"履带式装甲车列表（页面不存在）\">履带式</a></li> <li><a title=\"轮式（页面不存在）\">轮式</a></li></ul></li> <li><a title=\"非装甲战车（页面不存在）\">非装甲战车</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li><a>Category:装甲战斗车辆</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

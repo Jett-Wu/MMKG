@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "分析中心",
+    "keyword": "分析中心",
+    "qid": "Q7889529"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "The Research and Analysis Center",
+    "article_title": "The Research and Analysis Center",
+    "page_id": 2310296,
+    "revision_id": 1343110168,
+    "revision_time": "2026-03-12T09:15:56Z",
+    "revision_sha1": "c94b0a682beeebd28a36d990ab3e435a9af0163e",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1343110168",
+    "collected_at": "2026-08-20T23:49:17+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">The Research and Analysis Center</span></span>",
+    "html": "<figure><figcaption>The Research and Analysis Center</figcaption></figure> <p><b>The Research and Analysis Center</b> (<b>TRAC</b>), formerly the <b><a>TRADOC</a> Analysis Center</b>, was an analysis agency of the <a>United States Army</a>. TRAC was tasked to conduct research on potential military operations worldwide to inform decisions about the most challenging issues facing the Army and the <a title=\"United States Department of Defense\">Department of Defense</a> (DoD). TRAC relied upon the intellectual capital of a highly skilled workforce of military and civilian personnel to execute its mission. </p><p>TRAC conducted <a title=\"Operations research\">operations research</a> (OR) on a wide range of military topics, some contemporary but most often set five to 15 years in the future. TRAC directly supported the mission of the Army Futures Command (<a title=\"Army Futures Command\">AFC</a>), to develop future concepts and requirements while also serving the decision needs of many military clients. </p><p>The DEVCOM Analysis Center (DAC) and The Research Analysis Center (TRAC) have transitioned together to a new organization called the Transformation Decision Analysis Center (TDAC) operating under the <a>United States Army Futures and Concepts Command</a>. </p> <h2>Mission statement</h2> <p>To produce relevant and credible operations analysis to inform decisions. </p> <h2>Organization</h2> <p>TRAC was led by a civilian SES director, subordinate to the Commanding General of the US <a>Army Futures Command</a>. It comprised four centers: </p> <ul><li>TRAC-Fort Leavenworth (TRAC-FLVN), led by a civilian SES director, was co-located with TRAC headquarters at <a>Fort Leavenworth, Kansas</a> and traditionally conducted analysis at the operational (Corps and division) level.</li> <li>TRAC-White Sands Missile Range (TRAC-WSMR), led by a civilian SES director, was located at <a>White Sands Missile Range</a> in <a>New Mexico</a> and traditionally conducted analysis at the tactical Brigade and below level.</li> <li>TRAC-Fort Gregg-Adams (TRAC-FGAV), led by a lieutenant colonel, was co-located with the <a>Combined Arms Support Command</a> (CASCOM) located at <a title=\"Fort Gregg-Adams\">Fort Gregg-Adams, VA</a> and traditionally conducted analysis in the area of <a title=\"Combat service support (United States)\">Sustainment</a>, which included <a>Logistics</a> and other support functions such as medical and personnel.</li> <li>TRAC-Monterey, also led by a lieutenant colonel, was co-located with the <a>Naval Postgraduate School</a> (NPS) in <a>Monterey, CA</a> and traditionally utilized the resources of NPS to conduct research into new models and methodologies.</li></ul> <p>Each center director was subordinate to the TRAC director. </p> <h3>Program</h3> <p>The TRAC program of <a title=\"Operations research\">operations research</a> and analysis was forward-looking and addresses a wide range of military topics. The analysis was conducted within a joint framework of combined arms operations across a full spectrum of missions and environments. TRAC led major studies of new warfighting operations and organization (O&amp;O) concepts and requirements, and <a title=\"Acquisition Category (page does not exist)\">Acquisition Category</a> (ACAT) I and special interest ACAT II and II and <a>Analysis of Alternatives</a> (AoA) in line with the <a>JCIDS</a> process. Research topics spanned doctrine, training, leader development, organization, materiel, and soldier support (<a>DOTMLPF</a>). </p><p>Director, TRAC was the Army Futures Command executive agent for developing scenarios for use in studies and analysis. TRAC developed scenarios of potential military operations set in the future for use in modeling and analysis. </p> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://armyfuturescommand.com/trac/\">U.S. Army The Research and Analysis Center (TRAC)</a></li></ul>",
+    "navboxes": []
+  }
+}

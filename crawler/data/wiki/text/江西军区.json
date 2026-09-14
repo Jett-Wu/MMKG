@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "江西军区",
+    "keyword": "江西军区",
+    "qid": "Q117438346"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "江西军区",
+    "article_title": "江西军区",
+    "page_id": 7931269,
+    "revision_id": 71004363,
+    "revision_time": "2022-04-05T11:33:58Z",
+    "revision_sha1": "58747886127851d2e4ab83c8e3689aa5d3744dee",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=71004363&variant=zh-cn",
+    "collected_at": "2026-08-21T03:30:54+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">江西军区</span></span>",
+    "html": "<p><b>江西军区</b>可以指： </p> <ul><li><a title=\"中国工农红军江西军区（页面不存在）\">中国工农红军江西军区</a>，是1927年至1934年中国工农红军在中华苏维埃共和国江西省境内设置的军区。</li> <li><a>中国人民解放军江西省军区</a>，是中国人民解放军的一个省级军区，其管辖范围为江西省。</li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

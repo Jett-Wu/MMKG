@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M59",
+    "keyword": "M59",
+    "qid": "Q408165"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M59",
+    "article_title": "M59",
+    "page_id": 8494942,
+    "revision_id": 78734142,
+    "revision_time": "2023-08-31T02:33:16Z",
+    "revision_sha1": "8fcd74de267c22ff8f7d5833154173e9e62fbce6",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=78734142&variant=zh-cn",
+    "collected_at": "2026-08-21T00:09:49+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M59</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"3\">导航 </th></tr> <tr> <td> </td> <td><a title=\"L59（页面不存在）\">L59</a> </td> <td> </td></tr> <tr> <td><a>M58</a> </td> <td><b>M59</b> </td> <td><a>M60</a> </td></tr> <tr> <td> </td> <td><a title=\"N59（页面不存在）\">N59</a> </td> <td> </td></tr> <tr> <td><b>M59</b> </td> <td>- </td> <td><a title=\"59M（页面不存在）\">59M</a><b></b> </td></tr></tbody></table> <p><b>M59</b>可以指： </p> <ul><li><a>梅西耶59</a>，一个位于室女座的椭圆星系 <ul><li><a>M59-UCD3</a>，一个位于室女座的超小型矮星系</li></ul></li> <li><a>M59加农炮</a></li> <li><a>史密斯威森M59半自动手枪</a></li></ul>",
+    "navboxes": []
+  }
+}

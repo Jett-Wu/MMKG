@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "XM360",
+    "keyword": "XM360",
+    "qid": "Q2597521"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "XM360",
+    "article_title": "XM360",
+    "page_id": 74307858,
+    "revision_id": 1335733343,
+    "revision_time": "2026-01-30T22:18:33Z",
+    "revision_sha1": "d2406ecbe5401329c35031b97d61da7be1652384",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1335733343",
+    "collected_at": "2026-08-21T04:14:09+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">XM360</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> XM360 </th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Type</th><td><a>Tank gun</a></td></tr><tr><th scope=\"row\">Place of origin</th><td>United States</td></tr><tr><th colspan=\"2\">Production history</th></tr><tr><th scope=\"row\">Variants</th><td>XM360E1</td></tr><tr><th colspan=\"2\">Specifications</th></tr><tr><th scope=\"row\"><a>Caliber</a></th><td><a title=\"120×570mm NATO\">120×570mm</a></td></tr></tbody></table> <p>The <b>XM360</b> is an American experimental 120 mm <a title=\"Tank gun\">tank gun</a> developed by U.S. Army's <a>Watervliet Arsenal</a>, <a>Benét Laboratories</a> for use by <a>General Dynamics Land Systems</a> (GDLS) on one of their proposals for the <a title=\"Future Combat Systems Manned Ground Vehicles\">Future Combat Systems</a> (FCS). It was developed as a lightweight cannon that could equal or surpass the capabilities of the 120 mm <a title=\"M256 (tank gun)\">M256</a> mounted on the <a>M1A2 Abrams</a> while being mounted on a much lighter vehicle. To achieve this the XM360 combined technologies such as <a>Electrothermal-chemical technology</a> (ETC), a gun tube with composite overwrapping and a modular recoil mechanism coupled with a muzzle brake. </p><p>The XM360 has the capability to fire the same standard 120 mm NATO ammunition as the M256 while also being able to fire munitions such as the indirect fire laser guided Mid-Range Munition (MRM). </p> <h2>Variants</h2> <h3>XM360</h3> <p>The baseline variant. </p> <h3>XM360E1</h3> <p>A variant with increased maximum chamber pressure, no muzzle brake and other minor modifications intended for a future M1 Abrams variant. </p> <h2>Specifications</h2> <h3>XM360</h3> <p>Source: </p> <ul><li><b>Weight:</b> 1860 kg / 4100 lb</li> <li><b>Length:</b> 6900 mm</li></ul> <h2>Applications</h2> <ul><li>XM1202 Future Combat Systems <a>Mounted Combat System</a></li> <li>GDLS <a>AbramsX</a> technology demonstrator</li> <li>GDLS <a title=\"General Dynamics Griffin\">Griffin Technology Demonstrator</a></li></ul> <h2>See also</h2> <ul><li><a>XM291</a>, American electrothermal-chemical tank gun</li></ul> <h2>References</h2>",
+    "navboxes": [
+      {
+        "title": "Tank guns of American origin after World War II",
+        "format": "text/html",
+        "sha256": "22739cc8bd9a79e7143e7c10a3fa7aa665adb300d2bcbc40750b250560574316",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"Tank gun\">Tank guns</a> of <a title=\"United States\">American</a> origin after World War II</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"105 mm calibre\">105 mm</a></th><td class=\"navbox-list\"> <ul><li><a title=\"M68 (tank gun)\">M68</a></li> <li><a title=\"M35 (tank gun)\">M35</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"120×570mm NATO\">120 mm</a></th><td class=\"navbox-list\"> <ul><li><a title=\"M256 (tank gun)\">M256</a></li> <li><a>XM291</a></li> <li><a>XM360</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li> <a title=\"Category:Tank guns of the United States\">American tank guns</a></li></ul> <p>Background: <a>Tank gun</a>, <a>List of tank guns</a> </p> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Brigade group",
+    "keyword": "Brigade group",
+    "qid": "Q746938"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Brigade group",
+    "article_title": "Brigade group",
+    "page_id": 8548286,
+    "revision_id": 1321588978,
+    "revision_time": "2025-11-11T12:41:17Z",
+    "revision_sha1": "378183cfaee99cae49ea8c4cc49a4602d8a8e06d",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1321588978",
+    "collected_at": "2026-08-21T02:26:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Brigade group</span></span>",
+    "html": "<p>A <b>brigade group</b> is a term used primarily in <a title=\"Armies\">armies</a> of the <a>Commonwealth of Nations</a> for an <i>ad hoc</i> arrangement of forces. It can be a temporary or permanent organisation. </p><p>It generally refers to a formation which includes three or four <a title=\"Battlegroup (army)\">battlegroups</a>, or an <a title=\"Infantry\">infantry</a> <a title=\"Brigade\">brigade</a> (three <a title=\"Battalion\">battalions</a>), supported by <a title=\"Tank\">armoured</a>, <a title=\"Artillery\">artillery</a>, <a title=\"Combat engineer\">field engineer</a>, <a title=\"Military aviation\">aviation</a> and support units, and amounting to about 5,000 soldiers. A brigade group represents the smallest unit able to operate independently for extended periods on the battlefield. It is similar to the concept of a <a title=\"Regimental combat team\">regimental combat team</a> (RCT), which was once used by the <a>United States Army</a>, but which now uses the term <i><a title=\"Brigade combat team\">brigade combat team</a></i> (BCT). The <a>United States Marine Corps</a> continues to use the term <i>regimental combat team</i>. </p> <h2>See also</h2> <ul><li><a>Combat team</a></li></ul> <h2>Footnotes</h2> <h2>References</h2> <ul><li><cite><a title=\"Brian Reid (historian)\">Reid, Brian</a> (2005). <i>No Holding Back</i>. London: Robin Brass Studio. <a title=\"ISBN (identifier)\">ISBN</a> <a title=\"Special:BookSources/1-896941-40-0\">1-896941-40-0</a>.</cite></li></ul>",
+    "navboxes": [
+      {
+        "title": "Army units and organization",
+        "format": "text/html",
+        "sha256": "577ddcf1e1167e04b36d935c8ee425e87a92f9364304a3148f7e22943f96cc29",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"Military organization\">Army units and organization</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"Sub-subunit\">Subordinated<br>element</a></th><td class=\"navbox-list\"> <ul><li><a>Fireteam</a> / <a>Crew</a> <b>Ø</b> </li></ul> <ul><li><a>Squad</a> ● </li></ul> <ul><li><a title=\"Section (military unit)\">Section</a> / <a>Patrol</a> ●●</li></ul> <ul><li><a>Platoon</a> / <a>Troop</a> / <a title=\"Flight (military unit)\">Flight</a> ●●● </li></ul> <ul><li><a title=\"Staffel (unit)\">Staffel</a> / Echelon ●●●● </li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Unit</th><td class=\"navbox-list\"> <ul><li><a title=\"Company (military unit)\">Company</a> / <a title=\"Artillery battery\">Battery</a> / <a title=\"Squadron (aviation)\">Squadron</a> <b>❘</b> </li></ul> <ul><li><a>Battalion</a> / <a title=\"Squadron (army)\">Squadron</a> / <a title=\"Cohort (military unit)\">Cohort</a> <b>❘ ❘</b> </li></ul> <ul><li><a>Regiment</a> / <a title=\"Group (military unit)\">Group</a> <b>❘ ❘ ❘</b> </li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Formation</th><td class=\"navbox-list\"> <ul><li><a>Brigade</a> / <a title=\"Group (military aviation unit)\">Group</a> / <a title=\"Wing (military aviation unit)\">Wing</a> <b>☓</b> </li></ul> <ul><li><a title=\"Division (military)\">Division</a> / <a title=\"List of military legions\">Legion</a> <b>☓☓</b> </li></ul> <ul><li><a>Corps</a> / <a title=\"Group army (military unit)\">Group army</a> <b>☓☓☓</b> </li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Command</th><td class=\"navbox-list\"> <ul><li><a>Field army</a> / <a title=\"Command (military formation)\">Command</a> <b>☓☓☓☓</b> </li></ul> <ul><li><a>Army group</a> / <a title=\"Front (military formation)\">Front</a> <b>☓☓☓☓☓</b> </li></ul> <ul><li><a>Region</a> / <a title=\"Theater (warfare)\">Theater</a> <b>☓☓☓☓☓☓</b> </li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Temporary</th><td class=\"navbox-list\"> <ul><li><a title=\"Chalk (military)\">Chalk</a></li> <li><a>Field force</a></li> <li><a>Task force</a></li> <li><a>Brigade group</a></li> <li><a>Flying column</a></li> <li><a>Combat command</a></li> <li><a title=\"Battlegroup (army)\">Battlegroup</a></li> <li><a>Combat team</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Other</th><td class=\"navbox-list\"> <ul><li><a title=\"Detachment (military)\">Detachment</a></li> <li><a>Regimental combat team</a></li> <li><a>Battalion tactical group</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

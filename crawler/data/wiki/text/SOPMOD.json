@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "SOPMOD",
+    "keyword": "SOPMOD",
+    "qid": "Q2723353"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "SOPMOD",
+    "article_title": "SOPMOD",
+    "page_id": 7090367,
+    "revision_id": 82338969,
+    "revision_time": "2024-04-20T21:15:47Z",
+    "revision_sha1": "babcb6b77891be1a9282e851c0d9950849310a2f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=82338969&variant=zh-cn",
+    "collected_at": "2026-08-20T15:52:24+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">SOPMOD</span></span>",
+    "html": "<figure><figcaption>SOPMOD一型</figcaption></figure> <p><b>特种作战特殊改装</b>（<b>SOPMOD</b>）套件是<a title=\"M4卡宾枪\">M4A1</a>、<a title=\"FN SCAR突击步枪\">FN SCAR</a>、<a title=\"HK416突击步枪\">HK416</a>和其他<a>美国特种作战司令部</a>使用的轻武器的附件系统（但是该套件并非USSOCOM专用）。该套件允许<a>特种作战</a>干员根据个人喜好和任务要求配置武器。 </p><p>由于<a>越战</a>期间<a>美国特种作战部队</a>使用的<a>M16突击步枪</a>和<a>CAR-15卡宾枪</a>安装了单点瞄准镜（Single Point Scope）和<a>M203榴弹发射器</a>，对作战效能有着极大的提升，军方高层在1970年前后提出了SOPMOD的构想。1989年9月，特种作战特殊技术（SOST）计划的<i>模块化近距离作战卡宾枪项目</i>正式立项。<i>物料需求说明书</i>（MNS）于1992年5月签署，到1993年9月，该程序的项目<i>需求文档</i>（ORD）得以确认。该计划由<a title=\"海军水面作战中心克兰分部（页面不存在）\">海军水面作战中心克兰分部</a>执行。 </p><p>SOPMOD套件主要由军队库存和民用市场上已有（NDI／COTS）的配件组成，一份SOPMOD套件可供改装4把M4A1卡宾枪。 </p> <h2>配件列表</h2> <p>标准SOPMOD Block I套件包括以下所有组件： </p> <ul><li><a title=\"奈特军械公司（页面不存在）\">奈特军械公司</a>（KAC）<a title=\"皮卡汀尼导轨\">导轨接口系统</a>（RIS）<a>护木</a></li> <li>科航的<a title=\"辅助握把\">垂直前握把</a></li> <li>KAC的备用<a>机械瞄具</a>（BUIS）</li> <li><a>Trijicon</a>的TA01NSN 4x32 <a>先进战斗光学瞄准镜</a>（ACOG）</li> <li>ECOS-N光学瞄准镜（<a title=\"Aimpoint Comp M2红点镜\">Aimpoint Comp M2</a>的一种衍生型）</li> <li>战术军械和装备（Tactical Ordnance and Equipment）改进的作战<a title=\"枪背带（页面不存在）\">枪背带</a>（可确保在斜挎枪支和警戒时的持枪安全）</li> <li>用于<a>AN/PVS-14夜视仪</a>的PRI支架</li></ul> <dl><dd>下列4项配件中，每个套件仅包括两项：</dd></dl> <ul><li><a title=\"透视科技公司\">洞察技术</a>（Insight Technology）的<a title=\"AN/PEQ-2激光瞄准器\">AN/PEQ-2</a><a title=\"激光瞄准器\">红外目标指示器</a>／照明器／瞄准激光器（ITPIAL）</li> <li>洞察技术的<a>战术灯</a>（VLI）</li> <li>Trijicon的RX01M4A1型<a title=\"红点镜\">反射瞄准镜</a></li> <li>KAC的快拆式<a>抑制器</a>（QDSS）</li></ul> <dl><dd>下列7项配件，每个套件仅包含以下之一：</dd></dl> <ul><li>KAC快装式<a>M203榴弹发射器</a>支架</li> <li>M203的快速安装瞄准器</li> <li>9寸枪管的M203</li> <li>洞察技术的<a title=\"AN/PEQ-5激光瞄准器\">AN/PEQ-5</a>可见激光瞄准器</li> <li>AN/PVS-17A微型夜视瞄准器</li> <li>AN/PSQ-18A M203<a>夜视仪</a></li> <li>套件附件的携行／储存箱</li></ul> <p>实际使用过程中，执勤的分队如果需要，经常会“借用”非执勤分队的配件。此外，尽管随着时间推进很多配件已经得到升级，SOPMOD的说明书却没有被重写。上述情况导致SOPMOD的实际组件早已出现没有被记录的变动，例如现役的许多SOPMOD M4都加装了带倾斜贴腮板的<a>枪托</a>和<a>EOTech</a>的<a>全息瞄准镜</a>，部分M4还配有<a>M26模组配件霰弹枪系统</a>及<a>M320榴弹发射器</a>。事实上，SOPMOD兼容所有长度合适的皮卡汀尼导轨配件。 </p> <h2>1型的改进型套件</h2> <ul><li><a title=\"丹尼尔防卫公司（页面不存在）\">丹尼尔防卫</a>（Daniel Defense）M4A1 RIS II和RIS II FSP（导气箍上没有前<a>瞄准具</a>的全尺寸<a>皮卡汀尼导轨</a><a>护木</a>）</li> <li>洞察技术M3X战术灯（SU-233 / PVS）</li> <li>洞察技术M6X战术激光瞄准具（SU-238 / PVS）</li> <li><a title=\"EOTECH\">EOTech</a> 553<a>全息瞄准镜</a>（SU-231 / PVS）</li> <li>Trijicon <a title=\"先进战斗光学瞄准镜\">ACOG</a> TA01 ECOS 4x瞄准镜 + Trijicon <a title=\"加固微型反射式瞄准镜\">RMR RM01</a>（SU-237 / PVS）</li> <li>AN / PVS-17改进型夜视瞄准镜</li> <li>BUIS II 2型备用<a>机械瞄具</a>（Backup Ironsight 2）</li></ul> <h2>SOPMOD 2型</h2> <ul><li>洞察技术<a title=\"AN/PEQ-15激光瞄准器\">LA-5（A/B/C/D/E）/PEQ APTIAL</a></li> <li>洞察技术CNVD-T<a title=\"热成像仪\">热成像瞄准镜</a>（SU-232/PAS）</li> <li>洞察技术MRDS小型红点瞄准镜（SU-261/PVS）</li> <li>L3-EOTech 553（SU-231/PEQ）全息瞄准镜</li> <li>L3-EOTech EXPS3-0 (SU-231A/PEQ) [FDE]全息瞄准镜</li> <li>L3-EOTech G33（铝阳极氧化/FDE）瞄准放大镜</li> <li><a>雷神公司</a><a title=\"ELCAN SpecterDR光学瞄准镜\">Elcan SpectreDR 1—4×瞄准镜</a>（SU-230/PVS）</li> <li>Trijicon ACOG TA31 ECOS 4x瞄准镜 + Docter RDS小型红点瞄准镜（SU-237/PVS瞄准具）</li> <li>AN/PVS-24夜视仪</li> <li>丹尼尔防卫RIS II系列护木（FSP/非FSP/GL，FDE）</li> <li>洞察技术M3X枪灯（SU-233/PVS枪灯）</li> <li>洞察技术WMX200枪灯</li> <li>WSC（武器射击计算器）</li> <li><a title=\"路易斯机械与工具公司\">LMT</a> SOPMOD Gen 1／2枪托</li> <li>KAC准星</li> <li>KAC微型照门</li> <li>Tango down垂直握把</li> <li>KAC“扫帚柄”垂直握把</li></ul> <h2>外部链接</h2> <ul><li><a href=\"http://www.globalsecurity.org/military/systems/ground/sopmod.htm\">SOPMOD- GlobalSecurity</a>（<a href=\"//web.archive.org/web/20200626113857/http://www.globalsecurity.org/military/systems/ground/sopmod.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"https://web.archive.org/web/20140913045158/http://www.dtic.mil/ndia/2006smallarms/taylor.pdf\">SOPMOD项目介绍</a></li></ul>",
+    "navboxes": []
+  }
+}

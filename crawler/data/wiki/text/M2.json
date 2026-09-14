@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M2",
+    "keyword": "M2",
+    "qid": "Q219225"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M2",
+    "article_title": "M2",
+    "page_id": 286201,
+    "revision_id": 89922320,
+    "revision_time": "2025-11-11T10:29:28Z",
+    "revision_sha1": "a7659a54e4be51fece3217164ea5da36b7a9b205",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89922320&variant=zh-cn",
+    "collected_at": "2026-08-21T01:59:32+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M2</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"3\">导航 </th></tr> <tr> <td> </td> <td><a>L2</a> </td> <td> </td></tr> <tr> <td><a>M1</a> </td> <td><b>M2</b> </td> <td><a>M3</a> </td></tr> <tr> <td> </td> <td><a>N2</a> </td> <td> </td></tr> <tr> <td><b>M2</b> </td> <td>- </td> <td><a title=\"2M（页面不存在）\">2M</a><b></b> </td></tr></tbody></table> <p><b>M2</b>可以指： </p> <h2>武器</h2> <ul><li><a title=\"M1卡宾枪\">M2卡宾枪</a>（M1卡宾枪的全自动版本）</li> <li><a>伯奈利M2 Super 90半自动霰弹枪</a></li> <li><a>M2火焰喷射器</a></li> <li><a>勃朗宁M2重机枪</a></li> <li><a>M2三脚架</a></li> <li><a title=\"卡尔·古斯塔夫无后座力炮\">卡尔·古斯塔夫M2</a></li> <li><a>M2迫击炮</a></li> <li><a title=\"M101榴弹炮\">M2榴弹炮</a></li> <li><a title=\"美军75毫米坦克炮\">M2 75毫米坦克炮</a></li> <li><a>M2半履带车</a></li> <li><a title=\"M2布雷德利\">M2布雷德利步兵战车</a></li> <li><a>M2轻型战车</a></li> <li><a>M2中型坦克</a></li> <li><a>M2战斗车</a>（M1A2轻型坦克）</li> <li><a>“M2”计划</a></li></ul> <h2>人物</h2> <ul><li><a title=\"M2U（页面不存在）\">M2U</a>，本名申东辉，<a>韩国</a><a>电子音乐</a>制作人。</li></ul> <h2>交通</h2> <ul><li>多条编号为M2的交通路线，参见<a>M2线</a></li> <li><a title=\"M2公路 (亚美尼亚)（页面不存在）\">M2公路 (亚美尼亚)</a>（<a>亚美尼亚语</a>：Մ2）</li> <li>以下澳大利亚的高速公路编号均为M2： <ul><li><a title=\"M2丘陵高速公路（页面不存在）\">M2丘陵高速公路</a>，位于悉尼</li> <li><a title=\"塔拉梅林高速公路（页面不存在）\">塔拉梅林高速公路</a>，位于墨尔本</li> <li><a title=\"伊普斯维奇高速公路（页面不存在）\">伊普斯维奇高速公路</a>，位于布里斯班</li> <li><a title=\"南部高速公路 (南澳大利亚州)（页面不存在）\">南部高速公路 (南澳大利亚州)</a>，位于阿德莱德</li></ul></li> <li><a title=\"M2公路 (阿塞拜疆)（页面不存在）\">M2公路 (阿塞拜疆)</a></li> <li><a title=\"M2公路 (白俄罗斯)（页面不存在）\">M2公路 (白俄罗斯)</a></li> <li><a title=\"M2公路 (波斯尼亚和黑塞哥维那)（页面不存在）\">M2公路 (波斯尼亚和黑塞哥维那)</a></li> <li><a title=\"M-2公路 (黑山)（页面不存在）\">M-2公路 (黑山)</a></li> <li><a>M2高速公路 (巴基斯坦)</a></li> <li><a>M2公路 (俄罗斯)</a></li> <li><a title=\"M02公路 (乌克兰)（页面不存在）\">M02公路 (乌克兰)</a></li> <li><a>M2高速公路 (英格兰)</a></li> <li><a title=\"M2高速公路 (北爱尔兰)（页面不存在）\">M2高速公路 (北爱尔兰)</a></li></ul> <h2>其他</h2> <ul><li><a>M2 (球状星团)</a>，一个<a>球状星团</a></li> <li><a>货币供应量</a>其中一个定义</li> <li><a title=\"Memory Stick\">Memory Stick Micro</a>，<a>Sony</a>制记忆卡的其中一种尺寸。</li> <li><a>M.2</a>，<a>NGFF</a>标准。</li> <li>发布之前被认为名称可能是<b>M2</b>的<a>Apple M1 Pro和M1 Max</a>。</li> <li><a>香港中学文凭试</a><a>数学科延伸部分</a>的单元二（代数与微积分），简称“<b>M2</b>”。</li> <li><a>Apple M2</a>芯片</li> <li><a>M2 (公司)</a>，日本电子游戏公司。</li></ul> <h2>另见</h2> <ul><li><a title=\"平方米\">m²</a>，平方米，其中2为<a>上标</a></li></ul>",
+    "navboxes": []
+  }
+}

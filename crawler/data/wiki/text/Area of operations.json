@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Area of operations",
+    "keyword": "Area of operations",
+    "qid": "Q4788670"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Area of operations",
+    "article_title": "Area of operations",
+    "page_id": 15802625,
+    "revision_id": 1331627448,
+    "revision_time": "2026-01-07T08:46:26Z",
+    "revision_sha1": "b69ce47038b8e6f54397c6d7f5139ac13bbbcd0a",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1331627448",
+    "collected_at": "2026-08-21T03:50:54+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Area of operations</span></span>",
+    "html": "<p>In <a>U.S. armed forces</a> <a title=\"Military parlance\">parlance</a>, an <b>area of operations</b> (AO) is an operational area defined by the force commander for land, air, and naval forces' conduct of combat and non-combat activities. Areas of operations do not typically encompass the entire <a title=\"Operational area\">operational area</a> of the force commander, but should be large enough for subordinate commanders to accomplish their goals, achieve objectives and missions, and to protect their forces. Within an AO there will typically be one <a title=\"Main supply route\">main supply route</a> along which vehicles, personnel and supplies will be transported. </p> <h2>See also</h2> <ul><li><a>Area of responsibility</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

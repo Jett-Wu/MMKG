@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "211th Aviation Regiment",
+    "keyword": "211th Aviation Regiment",
+    "qid": "Q28453081"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "211th Aviation Regiment",
+    "article_title": "211th Aviation Regiment",
+    "page_id": 52628774,
+    "revision_id": 1356824109,
+    "revision_time": "2026-05-30T01:30:10Z",
+    "revision_sha1": "97dfd6a6f0ee387abc251e1f92d7876ed8932c95",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1356824109",
+    "collected_at": "2026-08-20T15:49:42+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">211th Aviation Regiment</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">211th Aviation Regiment</th></tr><tr><th scope=\"row\">Country</th><td>USA</td></tr><tr><th scope=\"row\">Allegiance</th><td><a>Utah Army National Guard</a> (UT ARNG)</td></tr><tr><th scope=\"row\">Branch</th><td><a>United States Army Aviation Branch</a></td></tr><tr><th scope=\"row\">Type</th><td>Aviation</td></tr><tr><th colspan=\"2\">Insignia</th></tr><tr><th scope=\"row\">Distinctive Unit Insignia</th><td></td></tr><tr><th colspan=\"2\">Aircraft flown</th></tr><tr><th scope=\"row\"><a>Attack helicopter</a></th><td><a title=\"Boeing AH-64 Apache\">AH-64D Apache</a></td></tr><tr><th scope=\"row\"><a>Cargo helicopter</a></th><td><a title=\"Boeing CH-47 Chinook\">CH-47F Chinook</a></td></tr><tr><th scope=\"row\"><a>Utility helicopter</a></th><td><a title=\"Sikorsky UH-60 Black Hawk\">UH-60L Black Hawk</a></td></tr></tbody></table> <p>The <b>211th Aviation Regiment</b> is an aviation regiment of the U.S. Army. It is based in <a>West Jordan, Utah</a> at <a>South Valley Regional Airport</a>, and consist of two battalions. </p> <h2>Structure</h2> <figure><figcaption>UH-60 Black Hawk helicopter assigned to the 2nd Battalion, 211th Aviation Regiment, Utah Army National Guard</figcaption></figure> <ul><li>1st Battalion (Attack Reconnaissance) (AH-64). Nicknamed the \"Air Pirates\". <ul><li><b>Afghanistan 2020 (TF Ivy Eagle)</b></li> <li>Headquarters and Headquarters Company at Army Aviation Support Facility, <a>South Valley Regional Airport</a>, (<a title=\"Utah Army National Guard\">UT ARNG</a>)</li> <li>Company A at Army Aviation Support Facility, South Valley Regional Airport, (UT ARNG)</li> <li>Company B \"Buccaneers\" at Army Aviation Support Facility, South Valley Regional Airport, (UT ARNG) (Afghanistan from June 2004 / HQ at Kandahar part of <a>Joint Task Force Wings</a>)</li> <li>Company C at Army Aviation Support Facility, South Valley Regional Airport, (UT ARNG)</li> <li>Company D at Army Aviation Support Facility, South Valley Regional Airport, (UT ARNG)</li> <li>Company E at Army Aviation Support Facility, South Valley Regional Airport, (UT ARNG)</li></ul></li> <li>2nd Battalion (General Support) <ul><li>Company A at Army Aviation Support Facility, South Valley Regional Airport, (UT ARNG)</li> <li>Company B (CH-47) <ul><li>Detachment 1 at Davenport (<a title=\"Iowa Army National Guard\">IA ARNG</a>)</li> <li>Detachment 2 (<a title=\"Minnesota Army National Guard\">MN ARNG</a>)</li></ul></li> <li>Company C (UH-60) \"Northstar Dustoff\" <ul><li>Detachment 1 at Waterloo (IA ARNG)</li> <li>Detachment 2 (MN ARNG)</li></ul></li> <li>Company D (Aviation Support) at Army Aviation Support Facility, South Valley Regional Airport, (UT ARNG) <ul><li>Detachment 1 at Davenport (IA ARNG)</li> <li>Detachment 3 at Waterloo (IA ARNG)</li></ul></li> <li>Company E (Field Services) at Army Aviation Support Facility, South Valley Regional Airport, (UT ARNG) <ul><li>Detachment 1 at Davenport (IA ARNG)</li> <li>Detachment 3 at Waterloo (IA ARNG)</li></ul></li> <li>Company F (<a title=\"Arkansas Army National Guard\">AR ARNG</a>)</li> <li>Company G (UH-60) (<a title=\"Wyoming Army National Guard\">WY ARNG</a>) <ul><li>Detachment 1 at Army Aviation Support Facility, South Valley Regional Airport, (UT ARNG)</li></ul></li></ul></li></ul> <h2>References</h2> <h3>Citations</h3> <h3>Bibliography</h3> <ul><li><cite>Bernstein, J (2005). <i>AH-64 Apache Units Of Operations Enduring Freedom and Iraqi Freedom</i>. UK: Osprey Publishing Ltd. <a title=\"ISBN (identifier)\">ISBN</a> <a title=\"Special:BookSources/1-84176-848-0\">1-84176-848-0</a>.</cite></li></ul>",
+    "navboxes": []
+  }
+}

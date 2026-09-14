@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "电子战飞机",
+    "keyword": "电子战飞机",
+    "qid": "Q4406823"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "電子作戰飛機",
+    "article_title": "電子作戰飛機",
+    "page_id": 1142244,
+    "revision_id": 92781198,
+    "revision_time": "2026-05-24T16:29:54Z",
+    "revision_sha1": "5a7174d76d592df17b9e84624d34bc3ae39db3f7",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92781198&variant=zh-cn",
+    "collected_at": "2026-08-21T03:42:06+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">电子作战飞机</span></span>",
+    "html": "<p><b>电子作战机</b>（简称<b>电战机</b>）是专门执行<a>电子战</a>的<a>军用飞机</a>，使用雷达以干扰和欺骗等方法降低敌方雷达和无线电系统的有效性，主要任务有电子干扰、反电战、支援和破坏敌方电子设备。电战机的研制与生产需要非常高的技术，目前仅有少数先进国家能自制。电战机的功能常被用在<a>攻击机</a>、<a>运输机</a>、<a>轰炸机</a>、<a>战斗机</a>、<a>客机</a>等机种上改装。 </p> <figure><figcaption><a>EA-18G咆哮者电子作战机</a></figcaption></figure> <figure><figcaption><a title=\"EA-37B（页面不存在）\">EA-37B</a></figcaption></figure> <h2>现役机型及使用者</h2> <ul><li>SHARK轻型飞机（<a>乌克兰空军</a>）</li> <li><a title=\"EC-130（页面不存在）\">EC-130</a>（<a>美国空军</a>）</li> <li><a title=\"C-130运输机\">C-130HE</a>（<a>中华民国空军</a>）</li> <li><a title=\"运-9\">Y-9LG</a>（<a>中国人民解放军空军</a>）</li> <li><a title=\"运-9\">Y-9G</a>（<a>中国人民解放军空军</a>）</li> <li><a title=\"Y-8\">Y-8G</a>（<a>中国人民解放军空军</a>）</li> <li><a title=\"伊尔-18\">Il-22PP</a>（<a>俄罗斯空军</a>）</li> <li><a title=\"Su-24\">Su-24MP</a>（<a>俄罗斯空军</a>）</li> <li><a title=\"EA-37B（页面不存在）\">EA-37B</a>（<a>美国空军</a>）</li> <li><a title=\"C-1运输机\">EC-1</a>（<a>日本航空自卫队</a>）</li> <li><a title=\"J-16\">J-16D</a>（<a>中国人民解放军空军</a>）</li> <li><a title=\"J-15\">J-15D</a> （<a>中国人民解放军海军</a>）</li> <li><a>EA-18G咆哮者电子作战机</a>（<a>美国海军</a>、<a>澳洲皇家空军</a>）</li> <li><a title=\"JH-7\">JH-7AII</a>（<a>中国人民解放军空军</a>）</li> <li><a title=\"台风战斗机\">台风EK</a>（<a>德国联邦国防军空军</a>*）</li> <li><a title=\"旋风战斗机\">旋风ECR</a>（<a>德国联邦国防军空军</a>）</li> <li><a title=\"YS-11\">YS-11EB</a>（<a>日本航空自卫队</a>）</li></ul> <h2>参考文献</h2> <h2>参见</h2> <ul><li><a>电子战</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "现代军用航空器的任务和类型",
+        "format": "text/html",
+        "sha256": "95c283f3b2488ca6018e767d985a3e2559b05b1926e9548290f89ff080a3102a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">现代<a>军用航空器</a>的任务和类型</th></tr><tr><th scope=\"row\" class=\"navbox-group\">按任务</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">作战</th><td class=\"navbox-list\"> <ul><li><a>战斗机</a> <ul><li><a title=\"空优战斗机（页面不存在）\">空优战斗机</a></li> <li><a>护航战斗机</a></li> <li><a>截击机</a></li> <li><a>夜间战斗机</a></li> <li><a title=\"应急战斗机（页面不存在）\">应急战斗机</a></li></ul></li> <li><a>攻击机</a> <ul><li><a title=\"反叛乱飞机（页面不存在）\">反叛乱飞机</a></li> <li><a title=\"炮舰机\">炮舰</a></li></ul></li> <li><a title=\"多用途作战飞机\">多用途战机</a> <ul><li><a>攻击战斗机</a></li></ul></li> <li><a>轰炸机</a> <ul><li><a>轻型轰炸机</a></li> <li><a>中型轰炸机</a></li> <li><a>重型轰炸机</a></li> <li><a>战略轰炸机</a></li> <li><a>战斗轰炸机</a></li></ul></li> <li><a>舰载机</a></li> <li><a>电子作战飞机</a></li> <li><a title=\"反潜机\">海上巡逻机</a></li> <li><a>攻击战斗机</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">非作战</th><td class=\"navbox-list\"> <ul><li><a>空中预警机</a></li> <li><a>试验机</a></li> <li><a>靶机</a></li> <li><a>联络机</a></li> <li><a>侦察机</a></li> <li><a>空中加油机</a></li> <li><a title=\"试验飞机（页面不存在）\">试验飞机</a></li> <li><a>教练机</a></li> <li><a>运输机</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">按类型</th><td class=\"navbox-list\"> <ul><li><a title=\"军用飞艇（页面不存在）\">军用飞艇</a></li> <li><a title=\"军用气球（页面不存在）\">军用气球</a></li> <li><a title=\"军用航空器\">军用飞机</a></li> <li><a title=\"军用滑翔机（页面不存在）\">军用滑翔机</a></li> <li><a>军用直升机</a> <ul><li><a>攻击直升机</a></li> <li><a>运输直升机</a></li> <li><a>侦察直升机</a></li> <li><a>反潜直升机</a></li> <li><a title=\"多用途直升机\">通用直升机</a></li></ul></li> <li><a title=\"无人航空载具\">无人飞机</a></li> <li><a>隐形战机</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

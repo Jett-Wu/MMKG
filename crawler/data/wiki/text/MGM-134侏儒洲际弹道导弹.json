@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "MGM-134导弹",
+    "keyword": "MGM-134导弹",
+    "qid": "Q1357625"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "MGM-134侏儒洲际弹道导弹",
+    "article_title": "MGM-134侏儒洲际弹道导弹",
+    "page_id": 3328001,
+    "revision_id": 69613825,
+    "revision_time": "2022-01-12T06:56:43Z",
+    "revision_sha1": "fa1bd632872caf1a8dbe0e9e91bcd63bbe868563",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=69613825&variant=zh-cn",
+    "collected_at": "2026-08-21T00:23:19+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">MGM-134侏儒洲际弹道导弹</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> MGM-134A Midgetman (侏儒) </th></tr><tr><td colspan=\"2\">试射Midgetman</td></tr><tr><th scope=\"row\">类型</th><td><a>洲际弹道导弹</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">使用方</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td><a>马丁·马瑞塔</a></td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>13,600 公斤</td></tr><tr><th scope=\"row\">长度</th><td>14 米</td></tr><tr><th scope=\"row\">直径</th><td>1.17 米</td></tr><tr><th scope=\"row\">爆炸当量</th><td>47万5千吨</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">推进剂</th><td>固体燃料</td></tr><tr><th scope=\"row\">作战范围</th><td>11,000千米（6,800英里）</td></tr><tr><th scope=\"row\">制导系统</th><td>惯性，GPS</td></tr><tr><th scope=\"row\">精度</th><td>90 米 CEP</td></tr><tr><th scope=\"row\">发射平台</th><td>Hard Mobile Launcher (HML)</td></tr><tr><th scope=\"row\">运输</th><td>Hard Mobile Launcher (HML)</td></tr></tbody></table> <p><b>MGM-134 Midgetman</b>，也被称为<b>小型洲际弹道导弹</b>，是一种由<a>美国</a>研发的<a>洲际弹道导弹</a>。 </p> <h2>概要</h2> <p>MGM-134 Midgetman源自1980年代中期<a>美国空军</a>对于可用布署于车辆的小型洲际弹道导弹的需求。固定<a>发射井</a>容易受到攻击，而<a>潜射弹道导弹</a>日益增加的精度也是一个威胁。<a>苏联</a>可以从外海发射大量的导弹在美国大部分的洲际弹道导弹运作前将之摧毁。美国空军希望可借由生产不易受敌对势力针对的移动式洲际弹道导弹降低其可能性。这也是对苏联发展<a title=\"RT-23 UTTH\">SS-24</a>和<a title=\"RT-2PM白杨导弹\">SS-25</a>的回应。 </p><p>在设计中XMGM-134A是一种3级<a>固体燃料</a>导弹。它和<a>和平卫士</a>一样使用冷发射系统，用气体压力将导弹从发射筒射出。随着<a>冷战</a>结束，美国在1990年代缩减其新<a>核武</a>的发展，因此于1992年1月取消了Midgetman计划。 </p> <h2>规格</h2> <ul><li>长度 : 14米</li> <li>直径 : 1.17 米</li> <li>重量 : 13,600公斤</li> <li>攻击范围 : 11,000公里</li> <li>推进 : 三级固体燃料火箭</li> <li>弹头 : 在Mark 21核弹中装入W-87-1 热核弹头 (47万5千吨当量)</li></ul>",
+    "navboxes": []
+  }
+}

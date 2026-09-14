@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "T84HMC",
+    "keyword": "T84HMC",
+    "qid": "Q267007"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "T92自走炮",
+    "article_title": "T92自走炮",
+    "page_id": 4111191,
+    "revision_id": 88284409,
+    "revision_time": "2025-07-15T10:09:19Z",
+    "revision_sha1": "ad9951b22fb0cab278aca8dac76aa466d651e836",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88284409&variant=zh-cn",
+    "collected_at": "2026-08-21T00:45:26+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">T92自走炮</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> T92式240毫米榴弹炮载具<br>T92 howitzer motor carriage </th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">基本规格 （若无注明，数据来自：）</th></tr><tr><th scope=\"row\">重量</th><td>63.7吨</td></tr><tr><th scope=\"row\">长度</th><td>9.8米</td></tr><tr><th scope=\"row\">宽度</th><td>3.4米</td></tr><tr><th scope=\"row\">高度</th><td>3.2米</td></tr><tr><th scope=\"row\">操作人数</th><td>8人（车长、驾驶员、副驾驶、5名火炮操作人员）</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\"><a title=\"后座力\">后坐力</a></th><td>M8式</td></tr><tr><th scope=\"row\">载具</th><td>针栓</td></tr><tr><th scope=\"row\"><a>射速</a></th><td>1发/分钟</td></tr><tr><th scope=\"row\">最大射程</th><td>23.1公里</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">装甲</th><td>25毫米</td></tr><tr><th scope=\"row\">主武器</th><td><a>M1式240毫米榴弹炮</a></td></tr><tr><th scope=\"row\">发动机</th><td>福特GAF8缸汽油机<br>470匹</td></tr><tr><th scope=\"row\">功率/重量</th><td>8.1</td></tr><tr><th scope=\"row\">悬挂</th><td><a title=\"扭力杆悬挂（页面不存在）\">扭力杆悬挂</a></td></tr><tr><th scope=\"row\">速度</th><td>24公里/时</td></tr></tbody></table> <p><b>T92式240毫米榴弹炮载具</b>（英语：T92 howitzer motor carriage，缩写：T92 HMC）是一款使用<a title=\"M26潘兴坦克\">T26E3</a>底盘的美国实验型重型火炮。二战结束后，美军对T92失去了兴趣，因而它未能投入量产。T92有一种主炮为8英寸203毫米榴弹炮的衍生型T93，同样只停留在实验阶段。 </p> <h2>历史</h2> <p>美军曾经尝试过将8英寸火炮装上T26E1的底盘。这种火炮被称为“T84式8英寸榴弹炮载具”（英语：8-inch T84 HMC）。美军为了运载T84的零件，甚至一度利用T26E1的底盘造出了T31运载车。但这款火炮却因为二战的结束而被放弃。 </p><p>但美军还曾经试制过更重的火炮。当时，牵引式的<a>M1式240毫米榴弹炮</a>因为机动性能差而不能让美军完全满意。而美军之前在<a>M3李</a>、<a>M4雪曼</a>的底盘上<a title=\"M7牧师\">安装105毫米火炮的经验</a>又间接证明了将一门240毫米榴弹炮装上T26E3的底盘是可行的。这种火炮的名称是“T92式240毫米榴弹炮载具”（英语：T92 howitzer motor carriage，缩写：T92 HMC）。这款火炮在1945年3月设计定型.美军将其分到“少量采购”这一等级中，并订购了4辆实验车。这4辆实验车在当年7月上旬完成，并在当月接受了测试。这款火炮重达63.7吨，与M26潘兴式坦克采用相同的福特GAF8缸汽油机。美军计划将这款火炮与其衍生型T93用于<a title=\"没落行动\">计划中未来在日本本土的战斗</a>中，但最终这款火炮还未投入量产日本就<a title=\"日本投降\">投降</a>了。日本投降标志着<a title=\"二战\">战争</a>的结束，美军很快就对T92失去了兴趣，取消了生产计划。 </p> <h2>性能</h2> <p>T92是在T26E3上装上了一门240毫米榴弹炮，重达63.7吨，由一台福特GAF8缸汽油机驱动。这台发动机的功率对于一63.7吨的车辆来说还是太小，造成了车辆的动力不足。因为T26E3的底盘尺寸不够容纳240毫米榴弹炮，因此事先对T26E3的底盘进行了加大处理，并增加了一个负重轮。 </p> <h2>衍生型号</h2> <ul><li>T93：安装8英寸火炮的型号。美国一共制造了两辆T93的原型车，并在1945年夏对其进行了测试。但因为底盘对安装8英寸火炮来说还是太小，因而未能投入量产。</li></ul> <h2>参见</h2> <ul><li><a title=\"试制75毫米自行反坦克炮\">试制75毫米对战车自走炮</a></li> <li><a>五式中战车</a></li></ul> <p>均为日军计划中的<a>本土决战</a>装备，可做对比。 </p> <h2>参考</h2> <h2>外部链接</h2> <ul><li><a href=\"https://www.youtube.com/watch?v=4JCTs2X8rhI\">T92在Youtube上的视频</a>（<a href=\"//web.archive.org/web/20140729173502/https://www.youtube.com/watch?v=4JCTs2X8rhI\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": [
+      {
+        "title": "美国二战装甲战斗车辆",
+        "format": "text/html",
+        "sha256": "2d93799bb6ded2802a9ae3c00b7a0f1272bc847235d6012ab1cd2032180e94dd",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>美国</a>二战装甲战斗车辆</th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"><a>美国陆军</a> · <a>美国海军陆战队</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>轻型坦克</a></th><td class=\"navbox-list\"><a>M2轻型战车</a> · <a title=\"M3/M5斯图亚特坦克\">M3/M5斯图亚特</a> · <a title=\"M22蝗虫式轻型坦克\">M22 “蝗虫”</a> · <a title=\"M24霞飞坦克\">M24霞飞</a> · <a title=\"玛蒙-赫林顿CTLS轻型坦克\">玛蒙-赫林顿CTLS</a></td><td rowspan=\"8\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>中型坦克</a>及<a>重型坦克</a></th><td class=\"navbox-list\"><a>M2中型坦克</a> · <a>M3李战车</a> · <a title=\"M4雪曼战车\">M4雪曼</a> · <a title=\"M26潘兴坦克\">M26潘兴</a> · <a title=\"T20中型战车\">M27蚱蜢</a> · <a title=\"M7中战车\">M28螳螂</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自走炮</a></th><td class=\"navbox-list\"><a title=\"M2半履带车\">M4自走迫击炮车</a> · <a title=\"M21式自行迫击炮\">M21自走迫击炮车</a> · <a>T30自走榴弹炮</a> · <a title=\"M7牧师式自走炮\">M7牧师自行火炮</a> · <a>M8自走炮</a> · <a>M12自走炮</a> · <a title=\"M37自走炮（页面不存在）\">M37自走炮</a> · <a>M40自走炮</a> · <a>M41自行榴弹炮</a> · <a title=\"M43自行火炮（页面不存在）\">M43自行火炮</a> · <a title=\"M44自行火炮（页面不存在）\">M44自行火炮</a> · <a title=\"M3半履带车\">M3自走炮</a> · <a title=\"M3半履带车\">M16自行火炮</a> · <a>T34风琴多管火箭炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"驱逐战车\">自行反坦克炮</a></th><td class=\"navbox-list\"><a title=\"M10驱逐战车\">M10自行反坦克炮</a> · <a title=\"M18驱逐战车\">M18自行反坦克炮</a> · <a title=\"M36驱逐战车\">M36自行反坦克炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>装甲车</a></th><td class=\"navbox-list\"><a title=\"M8装甲车\">M8灰狗</a> · <a>M3侦察车</a> · <a title=\"M8装甲车\">M20通用装甲车</a> · <a>T17猎鹿犬</a> · <a>T18猎猪犬</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>半履带车</a></th><td class=\"navbox-list\"><a>M2半履带车</a> · <a title=\"M3半履带车\">M3人员运输半履带车</a> · <a title=\"M2半履带车\">M4迫击炮运输半履带车</a> · <a title=\"M3半履带车\">M5人员运输半履带车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>两栖车辆</a></th><td class=\"navbox-list\"><a>履带登陆车</a> · <a>DUKW</a> · <a>福特GPA两栖吉普车</a> · <a>M29装甲车</a> · <a>DD战车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">实验性车辆</th><td class=\"navbox-list\"><a title=\"T1轻战车（页面不存在）\">T1轻战车</a> · <a title=\"M38猎狼犬\">M38猎狼犬装甲车</a> · <a title=\"T18自走炮\">T18HMC</a> · <a title=\"M6重型坦克\">T1/M6重型坦克</a> · <a title=\"T28超重型坦克\">T28/T95 GMC坦克</a> · <a>T14突击坦克</a> · <a>T29重型坦克</a> · <a>T30重型坦克</a> · <a>T32重型坦克</a> · <a title=\"T57自走炮\">T56/57GMC</a> · <a title=\"T20中型战车\">T20中型坦克</a> · <a title=\"通用载具\">T16装甲运兵车</a> · <a title=\"M3半履带车\">T54自走炮</a> · <a title=\"T40/M9驱逐战车\">T40/M9自行反坦克炮</a> · <a title=\"T82自走炮（页面不存在）\">T82自走炮</a> · <a>T84HMC</a> · <a>T92/93HMC</a> · <a title=\"M7中战车\">M7中型坦克</a> · <a title=\"M8自走炮\">T88自走炮</a> · <a>T27装甲车</a> · <a>T55E1自走炮</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

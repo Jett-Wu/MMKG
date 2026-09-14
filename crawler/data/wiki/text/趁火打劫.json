@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "趁火打劫",
+    "keyword": "趁火打劫",
+    "qid": "Q4921320"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "趁火打劫",
+    "article_title": "趁火打劫",
+    "page_id": 536069,
+    "revision_id": 87865480,
+    "revision_time": "2025-06-22T09:25:58Z",
+    "revision_sha1": "30610988161b44fc1fdd9eeffac50e97bc230033",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87865480&variant=zh-cn",
+    "collected_at": "2026-08-20T08:24:54+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">趁火打劫</span></span>",
+    "html": "<p><b>趁火打劫</b>是<a>兵法</a><a>三十六计</a>的第五计。 </p><p>原文为：“敌之害大，就势取利，刚<ruby>夬<rp>（</rp><rt>guài</rt><rp>）</rp></ruby>柔也。”此计用在<a>军事</a>上指的是：当敌方遇到困境，面临麻烦时，我方就要乘此机会进兵出击，从而制服对手。也是偷袭的一种，“趁火打劫”也可以用作<a>成语</a>，常常用来形容趁人之危，大捞便宜。 </p> <h2>注释</h2> <ul><li>敌之害大：敌人所遭遇到的危困处境很严峻。</li> <li>就势取利，刚夬柔也：语出《<a>易经</a>·<a title=\"夬卦\">夬</a>》卦。意即乘着敌人柔弱之时，冲击敌人从而取胜。</li></ul> <h2>按语</h2> <p>敌害在内，则劫其地；敌害在外，则劫其民；内外交害，败劫其国。如：<a title=\"句践\">越王</a>乘<a>吴国</a>内蟹稻不遗种而谋攻之，后卒乘吴北会诸侯于黄池之际，国内空虚，因而抟之，大获全胜。 </p>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

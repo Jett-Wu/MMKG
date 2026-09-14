@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/ZPY-1 STARLite Radar",
+    "keyword": "AN/ZPY-1 STARLite Radar",
+    "qid": "Q7394662"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "AN/ZPY-1",
+    "article_title": "AN/ZPY-1",
+    "page_id": 25854919,
+    "revision_id": 1327876969,
+    "revision_time": "2025-12-16T16:29:12Z",
+    "revision_sha1": "184147f50047f2a2d5b9f61ef24306915915d558",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1327876969",
+    "collected_at": "2026-08-21T04:07:59+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/ZPY-1</span></span>",
+    "html": "<table class=\"infobox\"><caption>AN/ZPY-1</caption><tbody><tr><th scope=\"row\">Country of origin</th><td> <a>United States</a></td></tr><tr><th scope=\"row\">Manufacturer</th><td><a>Northrop Grumman</a></td></tr><tr><th scope=\"row\"><a title=\"List of radar types\">Type</a></th><td><a title=\"Solid state (electronics)\">Solid-state</a> <a title=\"Synthetic aperture radar\">synthetic aperture radar</a></td></tr><tr><th scope=\"row\">Power</th><td>750 <a title=\"Watt\">W</a> peak</td></tr></tbody></table> <p>The <a>Northrop Grumman</a> <b>AN/ZPY-1 STARLite Small Tactical Radar - Lightweight</b> is a small, lightweight <a title=\"Synthetic aperture radar\">synthetic aperture</a>/<a>GMTI</a> <a title=\"Radar\">radar</a> used in tactical operations. The radar is under contract to the U.S. Army Communications and Electronics Command for its Extended Range Multi-Purpose (<a>ERMP</a>) <a>General Atomics MQ-1C Gray Eagle</a> <a>Unmanned Aerial System</a> and is manufactured by <a>Northrop Grumman</a>. STARLite weighs 65 pounds (29 kg), occupies 1.2 cubic feet (34 L), and requires less than 750 <a title=\"Watt\">W</a> of power. The Army began to take delivery of the system in 2010. Also in 2010 the system was ready for deployment to the battlefield. </p><p>From the first orders in 2008 to October 2012, Northrop Grumman delivered half of the 174 radars ordered. Eighteen of the radars on order are a lighter, extended-range version. Weight was reduced by combining the radar power supply and processor and incorporating a Systron Donner inertial system. The new system weights 45 lb (20 kg). The <a title=\"Patch antenna\">patch antenna</a> was replaced with a <a title=\"Slot antenna\">slot antenna</a>, doubling its range to 10 mi (16 km). The original STARLite radar is used on the MQ-1C Gray Eagle and the <a>Lockheed Martin</a> Persistent Threat Detection System (PTDS) <a title=\"Aerostat\">aerostat</a>. The company is proposing the lighter version for integration onto small UAVs, including the <a title=\"RQ-7 Shadow\">RQ-7B Shadow</a>, the <a title=\"Northrop Grumman MQ-8C Fire-X\">MQ-8C Fire Scout</a>, and the TigerShark UAS. Other potential customers include the <a>Department of Homeland Security</a>, which flies the <a>MQ-1 Predator</a> and <a title=\"MQ-9 Reaper\">MQ-9 Guardian</a>, and <a>NATO</a> countries. The active electronically scanned radar is mounted on a rotating mechanical <a title=\"Gimbal\">gimbal</a> with a 360 degree field of regard, although the antenna itself has a 110 degree field of view. In addition to SAR/GMTI, it has a dismount moving target indicator mode that can track a person walking on the ground from a range of 4.3 nmi (8.0 km; 4.9 mi). </p><p>In accordance with the <a>Joint Electronics Type Designation System</a> (JETDS), the \"<i>AN/ZPY-1</i>\" designation represents the first design of an Army-Navy <a title=\"Electronics\">electronic device</a> for piloted or pilotless airborne vehicle surveillance radar. The JETDS system also now is used to name all <a>Department of Defense</a> electronic systems. </p> <h2>See also</h2> <ul><li><a>List of military electronics of the United States</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://web.archive.org/web/20180518024733/http://www.northropgrumman.com/Capabilities/STARLite/Pages/STARLite-UAS-Radar.aspx\"><i>Northrop Grumman.com</i> - AN/ZPY-1 STARLite Small Tactical Radar - Lightweight</a> (Archived)</li> <li><a href=\"https://web.archive.org/web/20110714094644/http://www.militaryaerospace.com/index/display/article-display/8908436603/articles/military-aerospace-electronics/online-news-2/2010/11/army-chooses_lightweight.html\"><i>Military Aerospace.com</i> - Army chooses lightweight surveillance radar system from Northrop Grumman for Sky Warrior UAV</a> (Archived)</li></ul>",
+    "navboxes": []
+  }
+}

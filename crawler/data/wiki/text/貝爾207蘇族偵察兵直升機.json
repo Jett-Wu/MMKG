@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "贝尔207苏族侦察兵直升机",
+    "keyword": "贝尔207苏族侦察兵直升机",
+    "qid": "Q3637652"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "貝爾207蘇族偵察兵直升機",
+    "article_title": "貝爾207蘇族偵察兵直升機",
+    "page_id": 8138312,
+    "revision_id": 93373814,
+    "revision_time": "2026-07-08T21:53:55Z",
+    "revision_sha1": "611dffe81f4e69f1d0efe8b129b5c39c1b7f0c5f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93373814&variant=zh-cn",
+    "collected_at": "2026-08-21T00:16:48+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">贝尔207苏族侦察兵直升机</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">贝尔 207 苏族侦查兵<br>Bell 207 Sioux Scout</th></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">概观</th></tr><tr><th scope=\"row\"><a title=\"军用航空器\">类型</a></th><td>实验<a>攻击直升机</a></td></tr><tr><th scope=\"row\">代号</th><td>Bell 207</td></tr><tr><th scope=\"row\">乘员</th><td>2人</td></tr><tr><th scope=\"row\">首飞</th><td>1963年6月27日</td></tr><tr><th scope=\"row\">生产</th><td><a>贝尔直升机公司</a></td></tr><tr><th scope=\"row\">产量</th><td>1</td></tr><tr><th scope=\"row\">现况</th><td>已取消</td></tr><tr><th scope=\"row\">主要用户</th><td> <a>美国</a></td></tr><tr><th scope=\"row\">衍生自</th><td><a>贝尔47直升机</a><br><a>H-13</a></td></tr><tr><th colspan=\"2\">技术数据</th></tr><tr><th scope=\"row\"><a title=\"航空发动机\">发动机</a></th><td><a title=\"莱康明（页面不存在）\">莱康明</a><a title=\"TVO-435-A1A（页面不存在）\">TVO-435-A1A</a></td></tr><tr><th scope=\"row\"><a>推力</a></th><td>260hp(190kW)</td></tr><tr><th colspan=\"2\">武器装备</th></tr><tr><th scope=\"row\"><a title=\"航空机关枪\">机炮</a></th><td>2x7.62内置机炮</td></tr><tr><th scope=\"row\"><a>导弹</a></th><td><a>反战车导弹</a></td></tr></tbody></table> <p><b>苏族侦查兵直升机</b>（英语：<b>Sioux Scout</b>)是一款基于<a>贝尔47直升机</a>改装的攻击直升机，由<a>贝尔直升机公司</a>根据<a>美国陆军</a>的合同开发。其作用为贝尔D-255的概念验证机。具有串联驾驶舱、短翼、和一个安装在机头上的炮塔。其命名保持美军以<a>美洲原住民</a>命名的传统，源于<a>苏族</a>。 </p> <h2>发展</h2> <figure><figcaption>苏族侦察兵的短翼</figcaption></figure> <figure><figcaption>炮手舱</figcaption></figure> <p>贝尔于1962年6月向陆军官员展示了D-255“易洛魁勇士”的模型，希望能进一步筹集开发资金。贝尔D-255计划为一款基于<a title=\"UH-1直升机\">UH-1B</a>机身和动态部件的专用攻击直升机，具有新的细长机身和f前后串联驾驶舱，机头的球形炮塔中有榴弹发射器和20毫米机炮，短翼则能安装火箭或反坦克导弹。1962年12月，贝尔和陆军签署207 苏族侦察兵的概念验证合同。苏族侦察兵有现代<a>武装直升机</a>的所有主要特征——串联驾驶舱(炮手在前而驾驶在后)、装配武器的短翼和安装在下机鼻上的炮塔。Bell 207于1963年6月27 日首飞，而在 1964 年初对苏族侦察兵进行评估后，陆军印象深刻，但却认为苏族侦察兵体型过小、动力不足，不符合实际需求。<br>1964年，陆军要求贝尔为其先进空中火力支援系统计划（AAFSS）提供新方案。贝尔提出了D-262(D-255的缩小版本)。最终，贝尔落败于<a>AH-56夏延直升机</a>。 </p> <figure><figcaption></figcaption></figure> <figure><figcaption></figcaption></figure> <h2>外部链接</h2> <p><a title=\"Bell 207 Sioux Scout（页面不存在）\">Bell 207 Sioux Scout</a> （<a href=\"//web.archive.org/web/20221122053024/https://en.wikipedia.org/wiki/Bell_207_Sioux_Scout\">页面存档备份</a>，存于<a>互联网档案馆</a>） </p> <h2>参考</h2>",
+    "navboxes": [
+      {
+        "title": "贝尔飞行器/贝尔直升机公司",
+        "format": "text/html",
+        "sha256": "3012876f2db7b5a1b8ff8ab8eeb3da39caa84f2f8d6d2e198d7be31d03932f6d",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"贝尔飞行器（页面不存在）\">贝尔飞行器</a>/<a title=\"贝尔直升机德事隆\">贝尔直升机公司</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">战斗机</th><td class=\"navbox-list\"> <ul><li><a title=\"YFM-1战斗机（页面不存在）\">YFM-1</a></li> <li><a title=\"P-39战斗机\">P-39</a></li> <li><a title=\"P-59战斗机\">P-59</a></li> <li><a title=\"P-63战斗机（页面不存在）\">P-63</a></li> <li><a title=\"XP-77战斗机（页面不存在）\">XP-77</a></li> <li><a title=\"XP-83战斗机（页面不存在）\">XP-83</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">商用直升机</th><td class=\"navbox-list\"> <ul><li><a title=\"贝尔47直升机\">47</a></li> <li><a title=\"贝尔204/205直升机\">204</a></li> <li><a title=\"贝尔204/205直升机\">205</a></li> <li><a title=\"贝尔206直升机\">206</a></li> <li><a title=\"贝尔204/205直升机\">210</a></li> <li><a title=\"贝尔212\">212</a></li> <li><a title=\"贝尔214（页面不存在）\">214</a></li> <li><a title=\"贝尔222（页面不存在）\">222</a></li> <li><a title=\"贝尔222（页面不存在）\">230</a></li> <li><a title=\"贝尔407（页面不存在）\">407</a></li> <li><a title=\"贝尔412\">412</a></li> <li><a title=\"贝尔407（页面不存在）\">417</a></li> <li><a title=\"贝尔427/429（页面不存在）\">427</a></li> <li><a title=\"贝尔427/429（页面不存在）\">429</a></li> <li><a title=\"贝尔222（页面不存在）\">430</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">军用直升机</th><td class=\"navbox-list\"> <ul><li><a title=\"H-13 苏族侦察直升机\">H-13</a></li> <li><a title=\"贝尔 YOH-4\">YHO-4</a></li> <li><a title=\"贝尔 HSL\">HSL</a></li> <li><a title=\"UH-1直升机\">UH-1</a> <ul><li><a title=\"UH-1N双休伊直升机\">UH-1N</a></li> <li><a title=\"UH-1Y毒液直升机\">UH-1Y</a></li></ul></li> <li><a title=\"UH-2直升机\">UH-2</a></li> <li><a>207</a></li> <li><a title=\"AH-1眼镜蛇直升机\">209</a></li> <li><a title=\"AH-1眼镜蛇直升机\">AH-1</a></li> <li><a title=\"AH-1W 超级眼镜蛇\">AH-1W</a></li> <li><a title=\"AH-1Z蝰蛇直升机\">AH-1Z</a></li> <li><a title=\"贝尔 D-292\">292</a></li> <li><a title=\"309眼镜王蛇直升机\">309</a></li> <li><a>YAH-63</a></li> <li><a title=\"OH-58奇奥瓦侦察直升机\">OH-58</a></li> <li><a title=\"ARH-70 阿拉帕霍直升机\">ARH-70</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">双翼螺旋桨机</th><td class=\"navbox-list\"> <ul><li><a title=\"V-22鱼鹰式倾转旋翼机\">V-22</a></li> <li><a title=\"奥古斯塔伟士兰AW609倾转旋翼机\">BA609</a></li> <li><a title=\"贝尔鹰眼无人机（页面不存在）\">TR918</a></li> <li><a title=\"贝尔QTR（页面不存在）\">QTR</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">试验机</th><td class=\"navbox-list\"> <ul><li><a title=\"X-1试验机\">X-1</a></li> <li><a title=\"X-2试验机\">X-2</a></li> <li><a title=\"X-5试验机\">X-5</a></li> <li><a title=\"贝尔 XR-15\">XH-15</a></li> <li><a title=\"X-20试验机\">X-20</a></li> <li><a title=\"贝尔X-22（页面不存在）\">X-22</a></li> <li><a title=\"贝尔XV-3（页面不存在）\">XV-3</a></li> <li><a title=\"XV-15倾转旋翼机\">XV-15</a></li> <li><a title=\"贝尔533（页面不存在）\">533</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

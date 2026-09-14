@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "铁拳主动防御系统",
+    "keyword": "铁拳主动防御系统",
+    "qid": "Q942242"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "铁拳主动防御系统",
+    "article_title": "铁拳主动防御系统",
+    "page_id": 8686944,
+    "revision_id": 93577996,
+    "revision_time": "2026-07-21T05:18:49Z",
+    "revision_sha1": "e460b1a418df7188c4d3d4752a995906f2f392d3",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93577996&variant=zh-cn",
+    "collected_at": "2026-08-21T02:18:08+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">铁拳主动防御系统</span></span>",
+    "html": "<figure><figcaption>铁拳 APS</figcaption></figure> <p><b>铁拳</b>（<a>希伯来语</a>：חץ דורבן，<a>罗马化</a>“Hetz Dorban”，字面意思“豪猪箭”）是<a>以色列军事工业</a>（IMI）采用<a>模块化</a>思路设计的一种硬杀<a>主动防护系统</a>（APS），适用于从轻型多用途车到重型<a title=\"装甲战斗车辆\">装甲车</a>的一系列平台。IMI于2006年提出此概念，当时预计于2007年中期进入<a>以色列国防军</a>测试。已成功完成该系统对<a>火箭推进榴弹</a>、<a>反坦克导弹</a>和坦克发射的<a>高爆反坦克弹</a>（HEAT）和<a>动能穿甲弹</a>威胁的测试。 </p><p>它通过<a title=\"RADA 电子工业（页面不存在）\">RADA 电子工业</a>开发的固定<a title=\"电子扫描阵列雷达\">电子扫描阵列</a><a>雷达</a>传感器和<a>埃尔比特系统</a><a title=\"Elisra（页面不存在）\">Elisra</a>开发的可选的被动<a>红外检测器</a>来感知迫近的威胁。当威胁迫在眉睫时，会向其发射爆炸性射弹拦截器。拦截弹在非常接近威胁的地方爆炸，通过引爆其弹头来摧毁或偏转投射物并干扰其弹道的稳定。为达到此目的，仅利用了炸药的爆炸效果。拦截器的外壳由可燃材料制成以最小化爆炸时形成的<a title=\"破片杀伤\">碎片</a>，从而降低<a>附带损害</a>。 </p> <h2>历史</h2> <p>2009年6月，以色列军方批准采购“铁拳”主动防护系统。该系统将安装在<a title=\"雌虎装甲运输车\">雌虎</a><a>装甲输送车</a>的多个单元上。 </p><p>2010年11月，以色列国防部宣布终止对开发该系统的资助。 </p><p>2011年5月，该系统在美国进行的一次测试中拦截了动能穿甲弹和梅蒂斯反坦克导弹。 </p><p>2013年初，国防部在为IDF车辆选择单一第二代APS的竞赛中测试了IMI的铁拳和<a>拉斐尔先进防御系统公司</a>的<a>战利品主动防御系统</a>。这两个系统都是当时的第一代标准。这两个系统同时获得了资金，直到2010年，国防部暂停参与资助“铁拳”项目，并开始对战利品进行有限采购。2012年，国防部试图将这两个系统合二为一，利用铁拳的拦截器和战利品的<a title=\"Elta（页面不存在）\">Elta</a>雷达和C3系统。由于拉斐尔将担任主承包商，而不是两家公司处于平等的合作伙伴地位，IMI拒绝合作。经过2013年的试验，第二代APS将在几年内完成。IMI还试图在国际上推销“铁拳”。 </p><p>2014年12月，据透露，拉斐尔、<a>以色列航太工业</a>和IMI已同意联合开发基于拉斐尔/IAI战利品和IMI铁拳的下一代车辆主动防护系统。拉斐尔将担任主承包商、系统开发商和集成商，IAI和IMI将分别是提供雷达和拦截器的分包商。与战利品的拦截方式不同，IMI的拦截器是基于反导导弹的。继战利品在2014年中期的“<a title=\"2014年加沙战争\">保护边界行动</a>”中取得成功之后，人们对车辆APS的兴趣显著增长，当时配备该系统的坦克拦截了数十枚反坦克导弹和火箭弹，并且没有造成人员伤亡或误报。国防部敦促这些公司合作并整合他们的系统。 </p><p>2016年6月，<a>美国陆军</a>选择测试铁拳轻型配置，以保护其轻型和中型装甲车辆，作为模块化主动防护系统(MAPS)计划的一部分。决定测试“铁拳”主要是因为该系统重量轻。2018年12月，陆军透露将在一个<a title=\"旅级战斗队\">装甲旅</a>的<a>M2布雷德利</a>装甲车上安装“铁拳”，作为近期的APS；一个装甲旅由超过138辆布拉德利组成。车辆向系统供电的困难和拦截故障导致集成的进程被拖延，但后来这些问题都得到了解决。新版本被称为“铁拳光解耦”，其在车辆上的安装方式发生了重大变化。它还采用了新的对抗解决方案，成功拦截率达70%，具备对抗<a title=\"无人航空载具\">无人机</a>的能力。美国陆军计划于2025年组建一个旅。 </p><p>2016年12月，<a>贝宜系统</a>收到了荷兰的一份合同，在其<a title=\"CV90装甲战斗车\">CV9035步兵战车</a>上测试“铁拳”。采购决定于2021年1月做出。通过中期更新计划，所有荷兰系统都将配备该系统。 </p><p>2019年5月，美国陆军和英国国防部宣布计划测试铁拳光解耦（IF-LD）主动防护系统（APS）。 </p><p>2019年8月，<a>埃尔比特系统</a>赢得<a>以色列国防部</a>的合同，在IDF的新型<a title=\"Eitan APC（页面不存在）\">Eitan APC</a>和IDF的<a title=\"装甲推土机D9（页面不存在）\">装甲推土机D9</a>上安装铁拳<a>主动防护系统</a>。 </p><p>2021年11月，在<a title=\"FEINDEF（页面不存在）\">FEINDEF</a>展会（西班牙每年举办一次的国防展会，类似于欧洲国际防务展）期间，埃尔比特系统和<a title=\"埃斯克里巴诺机械与工程（页面不存在）\">埃斯克里巴诺机械与工程</a>签署了一项协议，将铁拳APS集成到埃斯克里巴诺的<a title=\"守护者30（页面不存在）\">守护者30</a>无人炮塔上，旨在与西班牙<a title=\"龙VCR（页面不存在）\">龙VCR</a><a title=\"装甲战斗车辆\">装甲车</a>的IFV版本完美集成。 </p> <h2>引用</h2> <h2>扩展链接</h2> <ul><li><a href=\"https://web.archive.org/web/20160609191709/http://www.imi-israel.com/vault/documents/iron%20fist%20brochure.pdf\">Israel Military Industries Ltd: Active Protection System, Iron Fist</a></li> <li><a href=\"https://web.archive.org/web/20071011090046/http://imi-israel.com/news.aspx?FolderID=73&amp;docID=731\">Armada, issue 4/2007, August/September: Unrivalled Active Protection System (APS) Against the Widest Range of Threats</a></li> <li><cite><a href=\"https://web.archive.org/web/20150917231722/http://defense-update.com/products/i/iron-fist.htm\">Iron Fist Active Protection System (<i>sic</i>) (APS)</a>. Defense Update. 2006-01 [2014-08-10]. （<a href=\"http://www.defense-update.com/products/i/iron-fist.htm\">原始内容</a>存档于2015-09-17）.</cite> </li></ul>",
+    "navboxes": [
+      {
+        "title": "主动防御系统",
+        "format": "text/html",
+        "sha256": "e9b4bbdba9f0391e09c2396c9587ab321eed3fb534c90cd80f5e21e7ff9774bc",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"主动防护系统\">主动防御系统</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">软杀</th><td class=\"navbox-list\"> <a title=\"AN/VLQ-6主动防御系统\">AN/VLQ-6</a> • <a title=\"K2主战坦克\">MSSG</a> • <a title=\"MUSS（页面不存在）\">MUSS</a> • <a title=\"萨拉布（页面不存在）\">萨拉布</a> • <a title=\"窗帘-1（页面不存在）\">窗帘-1</a> • <a title=\"护卫主动防御系统\">护卫</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">硬杀</th><td class=\"navbox-list\"> <a title=\"AMAP ADS（页面不存在）\">AMAP ADS</a> • <a title=\"画眉鸟式（页面不存在）\">画眉鸟式</a> • <a title=\"竞技场式（页面不存在）\">竞技场式</a> • <a title=\"GL5主动防护系统\">GL5</a> • <a title=\"KAPS（页面不存在）\">KAPS</a> • <a title=\"LEDS-150（页面不存在）\">LEDS-150</a> • <a title=\"阿富汗石主动防御系统\">阿富汗石</a> • <a title=\"屏障主动防御系统\">屏障</a> • <a title=\"快杀（页面不存在）\">快杀</a> • <a title=\"铁帘（页面不存在）\">铁帘</a> • <a>铁拳</a> • <a title=\"战利品主动防御系统\">战利品</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "军用极限卡车",
+    "keyword": "军用极限卡车",
+    "qid": "Q13638284"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "軍用極限卡車",
+    "article_title": "軍用極限卡車",
+    "page_id": 2999153,
+    "revision_id": 71044891,
+    "revision_time": "2022-04-08T02:34:11Z",
+    "revision_sha1": "a785e5367e53f00685fd818630f63c12b56aee5c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=71044891&variant=zh-cn",
+    "collected_at": "2026-08-20T23:12:09+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">军用极限卡车</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> 军用极限卡车 </th></tr><tr><td colspan=\"2\">军用极限卡车</td></tr><tr><th scope=\"row\">类型</th><td>4x4越野卡车</td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>2006-</td></tr><tr><th scope=\"row\">使用方</th><td><a>美国陆军</a><br><a>英国陆军</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td>International Truck</td></tr><tr><th scope=\"row\">研发日期</th><td>2005</td></tr><tr><th scope=\"row\">生产商</th><td>International Truck</td></tr><tr><th scope=\"row\">制造数量</th><td>60+</td></tr><tr><th scope=\"row\">衍生型</th><td>MXT-MVA, Husky TSV, M-ATV</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">长度</th><td>23ft</td></tr><tr><th scope=\"row\">宽度</th><td>9.6ft</td></tr><tr><th scope=\"row\">高度</th><td>9.3ft</td></tr><tr><th scope=\"row\">操作人数</th><td>10</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">装甲</th><td>均质钢</td></tr><tr><th scope=\"row\">主武器</th><td>可加装遥控武器站</td></tr><tr><th scope=\"row\">发动机</th><td>VT 365升柴油机<br>445hp</td></tr><tr><th scope=\"row\">变速</th><td>Allison 2500SP</td></tr><tr><th scope=\"row\">悬挂</th><td>Hendrickson w/equalizing beam</td></tr><tr><th scope=\"row\">底盘高度</th><td>24in</td></tr><tr><th scope=\"row\">燃料容量</th><td>155gal</td></tr><tr><th scope=\"row\">作战范围</th><td>400mi</td></tr><tr><th scope=\"row\">速度</th><td>62mph</td></tr></tbody></table> <p><b>军用极限卡车</b> International MXT-MV 是一种美军为主使用的4轮越野卡车系列. 由International MXT民用卡车改装，2006年起在美国陆军少量服役, 用以替换老旧的 <a title=\"M520（页面不存在）\">M520</a> Goer卡车。 </p><p>本车有四种构型 </p> <ul><li>MXT-MV - 标准型装甲车</li> <li>MXT-MVA - 加强装甲防御土制炸弹</li> <li>Husky TSV - 英国陆军版相容英国零件</li> <li>M-ATV - 加强底盘的地雷防御车</li></ul> <h2>参考</h2> <ul><li><a href=\"https://web.archive.org/web/20070216200534/http://www.internationaldelivers.com/site_layout/militarybusiness/index.asp\">internationaldelivers.com</a></li> <li><a href=\"https://web.archive.org/web/20120217025630/http://www.euroinvestor.co.uk/news/story.aspx?id=10506795\">euroinvestor.co.uk</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "151st Aviation Regiment",
+    "keyword": "151st Aviation Regiment",
+    "qid": "Q28453116"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "151st Aviation Regiment",
+    "article_title": "151st Aviation Regiment",
+    "page_id": 52657428,
+    "revision_id": 1356481077,
+    "revision_time": "2026-05-28T01:22:01Z",
+    "revision_sha1": "a97aab4796b144ad9ebe45a5c4b17000d3be6b78",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1356481077",
+    "collected_at": "2026-08-21T02:59:30+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">151st Aviation Regiment</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">151st Aviation Regiment</th></tr><tr><td colspan=\"2\">coat of arms</td></tr><tr><th scope=\"row\">Country</th><td>United States of America</td></tr><tr><th scope=\"row\">Branch</th><td><a>United States Army Aviation Branch</a></td></tr><tr><th scope=\"row\">Type</th><td>Aviation</td></tr><tr><th scope=\"row\">Part of</th><td><a>South Carolina Army National Guard</a></td></tr><tr><th colspan=\"2\">Aircraft flown</th></tr><tr><th scope=\"row\"><a>Attack helicopter</a></th><td><a title=\"Boeing AH-64 Apache\">AH-64E Apache</a></td></tr><tr><th scope=\"row\"><a>Cargo helicopter</a></th><td><a title=\"Boeing CH-47 Chinook\">CH-47F Chinook</a></td></tr><tr><th scope=\"row\"><a>Utility helicopter</a></th><td><a title=\"Eurocopter UH-72 Lakota\">UH-72A Lakota</a> <a title=\"Sikorsky UH-60 Blackhawk\">UH-60 Blackhawk</a></td></tr></tbody></table> <p>The <b>151st Aviation Regiment</b> is an aviation regiment of the U.S. Army, primarily provided by the <a>South Carolina Army National Guard</a>. </p> <h2>Structure</h2> <ul><li>1st Battalion (Attack Reconnaissance) <b>\"Marauders\"</b> at <a>McEntire Joint National Guard Base</a>, <a title=\"Eastover, South Carolina\">Eastover</a> <ul><li>Company A (AH-64) \"Nightmare\" <ul><li>Iraq 2004 - 2005</li> <li>Afghanistan 2017 - 2018</li></ul></li> <li>Company B (AH-64) <b>\"Mustang\"</b> <ul><li>Iraq 2004 - 2005</li></ul></li> <li>Company C (AH-64) <b>\"Checkmate\"</b></li></ul></li> <li>2nd Battalion (Security and Support) <b>\"Raiders\"</b> at Army Aviation Support Facility #2, <a>Donaldson Center Airport</a> (<a title=\"South Carolina Army National Guard\">SC ARNG</a>) <ul><li>Company A (UH-72A/UH-72B) <ul><li>Detachment 1 (<a title=\"Virginia Army National Guard\">VA ARNG</a>)</li> <li>Company A (HQ) at Army Aviation Support Facility #2, <a>Donaldson Center Airport</a> (<a title=\"South Carolina Army National Guard\">SC ARNG</a>)</li></ul></li> <li>Company B (UH-72A) <ul><li>Detachment 1 (<a title=\"North Carolina Army National Guard\">NC ARNG</a>)</li></ul></li> <li>Company C <ul><li>(-) at Army Aviation Support Facility #1 Joint Base Berry Field (<a title=\"TN ARNG (page does not exist)\">TN ARNG</a>)<b>\"GHOSTRIDERS\"'</b></li> <li>Detachment 1 at <a>General Lucius D. Clay National Guard Center</a> (<a title=\"Georgia Army National Guard\">GA ARNG</a>)</li></ul></li> <li>Company D <ul><li>Detachment 1 (<a title=\"Mississippi Army National Guard\">MS ARNG</a>),(<a title=\"Louisiana Army National Guard\">LA ARNG</a>)</li></ul></li></ul></li></ul> <h2>Distinctive unit insignia</h2> <p> </p> <h2>References</h2> <h3>Citations</h3> <h3>Bibliography</h3> <ul><li><cite>Bernstein, J (2005). <i>AH-64 Apache Units Of Operations Enduring Freedom and Iraqi Freedom</i>. UK: Osprey Publishing Ltd. <a title=\"ISBN (identifier)\">ISBN</a> <a title=\"Special:BookSources/1-84176-848-0\">1-84176-848-0</a>.</cite></li></ul>",
+    "navboxes": []
+  }
+}

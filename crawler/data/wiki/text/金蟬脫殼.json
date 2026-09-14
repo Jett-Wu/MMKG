@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "金蝉脱壳",
+    "keyword": "金蝉脱壳",
+    "qid": "Q4923264"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "金蟬脫殼",
+    "article_title": "金蟬脫殼",
+    "page_id": 539345,
+    "revision_id": 89594797,
+    "revision_time": "2025-10-20T00:32:19Z",
+    "revision_sha1": "47ee344a8bd5d32566d41190f5bf080ea9fb9639",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89594797&variant=zh-cn",
+    "collected_at": "2026-08-20T08:25:11+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">金蝉脱壳</span></span>",
+    "html": "<p><b>金蝉脱壳</b>是<a>兵法</a><a>三十六计</a>的第二十一计。 </p><p>原文为：“存其形，完其势；友不疑，敌不动。巽而止蛊。”（保持原来的形态，完整原来的阵势，使友军和敌人既不怀疑又不轻举妄动，隐蔽转移主力，必须要先迷惑敌人。） </p> <h2>按语</h2> <p>同友军联合对敌作战的时候，要冷静地观察阵地形势。如果存在另一股敌人，需要分兵迎击时，必须表面保持原来阵容的空架子。金蝉脱壳并不是一走了事，而是分身战术。因此，当我方的大军主力转移后，依然要使原来的阵地旌旗招展，锣鼓喧天，要十分逼真的保持原来的阵容。只有这样才可以使敌人不敢轻举妄动。友军也对我不生疑心。 </p> <h2>典故</h2> <p><a>三国时期</a>，<a>诸葛亮</a>发起<a title=\"诸葛亮北伐\">北伐中原</a>，但一直未能成功，终于在<a title=\"五丈原之战\">第五次北伐</a>时积劳成疾，在<a>五丈原</a>病死于军中。<a title=\"死诸葛走生仲达\">传闻</a>称当时为了不使蜀军在退回汉中的路上遭受损失，在诸葛亮死后秘不发丧，对外严密封锁消息，进而带着灵柩秘密率部撤退。<a>司马懿</a>派魏军部队跟踪并追击蜀军，<a>姜维</a>让<a>杨仪</a>率领部分人马大张旗鼓作势向魏军发动进攻，而小说《<a>三国演义</a>》更称蜀军做了一尊诸葛亮的木雕作为幌子。司马懿认为诸葛亮一向“诡计多端”，怀疑此次退兵乃是诱敌之计，于是命令部队后撤，而蜀军把握机会迅速安全地撤回汉中。等司马懿得知诸葛亮已死再行进兵追击已为时已晚。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "爆炸反应装甲",
+    "keyword": "爆炸反应装甲",
+    "qid": "Q1052411"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "爆炸反应装甲",
+    "article_title": "爆炸反应装甲",
+    "page_id": 1871040,
+    "revision_id": 89741192,
+    "revision_time": "2025-10-30T12:36:50Z",
+    "revision_sha1": "5c45256cad39ff15c50debfbc2d08b8834ed67f3",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89741192&variant=zh-cn",
+    "collected_at": "2026-08-20T15:55:43+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">爆炸反应装甲</span></span>",
+    "html": "<figure><figcaption>在以色列已经披着反应装甲的<a title=\"马戈其战车\">马戈其6型战车</a>（<a>M60巴顿战车</a>的改良型号）</figcaption></figure> <figure><figcaption>俄制<a title=\"T-72主战坦克\">T-72</a>的反应装甲</figcaption></figure> <p><b>爆炸反应装甲</b>（英语：Explosive reactive armor）是一种主要通过<a>爆炸</a>来破坏射中<a>炮弹</a>以降低其攻击力的装备。 </p> <h2>历史</h2> <figure><figcaption><a>T-72主战坦克</a>的反应装甲\"DYNA\".</figcaption></figure> <p>反应装甲的设想最早由苏联人提出，但是反应装甲首次运用于实战则是1982年<a>中东战争</a>中的以色列。 </p><p>二战后的反坦克炮弹和<a title=\"火箭推进榴弹\">RPG</a>之类反坦克武器大量用了<a title=\"锥形装药\">成形装药</a>技术，很容易贯穿坦克装甲，反应装甲的原理恰好削弱这种技术造成的影响。当射流击中反应装甲时，反应装甲会即时爆炸，借由爆炸的反作用能量来反弹来袭之炮弹，进而保护坦克。此类反应装甲被称为爆炸式反应装甲（ERA），但也有一种反应装甲是非爆炸式的（NERA），此种装甲的设计是两层金属内有一个夹层由橡胶之类制作成一个盒形，当射流遇到内夹层时它会膨起从而使射流失效。有观点认为中国<a title=\"ZTZ-99主战坦克\">99式坦克</a>的一种改型用的空心楔型装甲块就是此种构造。 </p><p>目前世界上知名的反应装甲有俄国的接触系列，90年代美军测试中披挂接触-5装甲的T-72BM挡住了M829型穿甲弹500米处的攻击，是当时唯一可信的美军弹药对俄国反应装甲测试。 </p> <h2>优缺点与最新发展</h2> <p>反应装甲因为可以不用大幅度增加全车的重量和尺寸下，大大增强装甲车辆的防卫能力。而且可以不用像其他提高车辆防卫力的新型装甲，需要全新设计的车体或对旧车作全面的改装，可以直接附加在车体外。 </p><p>所以装甲武力的先进国对于反应装甲相当欢迎，但并未向全世界各国普及，是因为有些独有的缺陷。 </p><p>爆炸反应装甲因其原理，会产生装甲碎片向坦克周围飞散，对伴随坦克作战的步兵威胁较大，而非爆炸式的反应装甲则防御力不如爆炸反应装甲，但可以适应步坦的战术操作。不过乌克兰战争中仍可见豹2被乌军装上ERA，即使北约方面如此建议提供的坦克不需要，后来改成主要在前方布置。 </p><p>另一个问题是传统爆炸式反应装甲，防御<a>穿甲弹</a>的效果远不如其防御<a>破甲弹</a>的效果。 </p><p>现时发展方向一是非爆炸的反应装甲，因为可以卸去冲击对穿甲弹效果较佳，但对于破甲弹的效果较差；二是以爆炸切断脱壳尾稳穿甲弹的弹芯，却意味反应装甲需要作多层布置并增加重量。 </p> <h2>相关条目</h2> <ul><li><a title=\"利刃 (爆炸反应装甲)\">利刃爆炸反应装甲</a></li> <li><a title=\"双刃 (爆炸反应装甲)\">双刃爆炸反应装甲</a></li> <li><a>电磁装甲</a></li></ul> <h2>参考资料</h2> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20120126053552/http://www.defense-update.com/features/du-1-04/reactive-armor.htm\">Defense Update: Reactive Armor Suits</a></li></ul>",
+    "navboxes": []
+  }
+}

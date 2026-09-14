@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "大艺术家号轰炸机",
+    "keyword": "大艺术家号轰炸机",
+    "qid": "Q1397509"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "大艺术家号轰炸机",
+    "article_title": "大艺术家号轰炸机",
+    "page_id": 6731822,
+    "revision_id": 87921268,
+    "revision_time": "2025-06-25T15:26:20Z",
+    "revision_sha1": "595c3a03f6ea1958f96495ecf0098c448ff26b40",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87921268&variant=zh-cn",
+    "collected_at": "2026-08-21T04:10:42+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">大艺术家号轰炸机</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">大艺术家号</th></tr><tr><td colspan=\"2\">现在的大艺术家号，原本的大艺术家号机身已磨损严重。</td></tr><tr><th colspan=\"2\">概况</th></tr><tr><th scope=\"row\">类型</th><td><a>B-29超级堡垒轰炸机</a></td></tr><tr><th scope=\"row\">制造商</th><td> <a>美国</a>内布拉斯加州<a title=\"奥马哈 (内布拉斯加州)\">奥马哈</a><a>格伦·L·马丁公司</a></td></tr><tr><th scope=\"row\">军用航空器编号</th><td>44-27353</td></tr><tr><th colspan=\"2\">历史</th></tr><tr><th scope=\"row\">服役年份</th><td>1945年4月20日 - 1948年9月3日</td></tr><tr><th scope=\"row\">结局</th><td>在<a>拉布拉多</a><a title=\"大鹅湾空军基地（页面不存在）\">大鹅湾空军基地</a>起飞时坠毁，机身磨损严重</td></tr></tbody></table> <figure><figcaption>大艺术家号的机身喷涂</figcaption></figure> <p><b>大艺术家号</b>轰炸机（英语：The Great Artiste）是<a>美国陆军航空军</a><a>银盘计划</a>中的一架<a>B-29超级堡垒轰炸机</a>（B-29-40-MO 44-27353，<a title=\"Unit identification aircraft markings（页面不存在）\">Victor number</a> 89）， 机以轰炸机Kermit Beahan上尉命名，并参考了他的轰炸才能。并编入<a>第509混合飞行大队</a><a title=\"第393轰炸中队（页面不存在）\">第393轰炸中队</a>。它曾参与过12次训练任务，任务期间曾向日据太平洋岛上轰炸、投放<a>南瓜炸弹</a>。此外，它也是唯一一架两度参与<a>广岛与长崎原子弹爆炸</a>（不过是作为观察机出动）。 </p> <h2>外部链接</h2> <ul><li><cite><a href=\"https://web.archive.org/web/20110203233201/http://www.atomicarchive.com/Docs/Hiroshima/Nagasaki.shtml\">Eyewitness Account of Atomic Bomb Over Nagasaki | The Bombing of Hiroshima and Nagasaki | Historical Documents | atomicarchive.com</a>. www.atomicarchive.com. [2019-09-10]. （<a href=\"http://www.atomicarchive.com/Docs/Hiroshima/Nagasaki.shtml\">原始内容</a>存档于2011-02-03）.</cite> </li></ul>",
+    "navboxes": [
+      {
+        "title": "曼哈顿计划",
+        "format": "text/html",
+        "sha256": "24aae6191e9b8e47e645ffa4e968e7a6116082eda9601891de7851400583b126",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>曼哈顿计划</a></th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"><a>曼哈顿计划年表</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">地点</th><td class=\"navbox-list\"> <ul><li><a title=\"埃姆斯计划\">埃姆斯</a></li> <li><a title=\"橡树岭国家实验室\">橡树岭</a></li> <li><a title=\"电磁型同位素分离器\">伯克利</a></li> <li><a title=\"芝加哥大学冶金实验室\">芝加哥</a></li> <li><a title=\"代顿计划（页面不存在）\">代顿</a></li> <li><a>汉福德区</a></li> <li><a title=\"骆驼计划\">因约克恩</a></li> <li><a title=\"洛斯阿拉莫斯国家实验室\">洛斯阿拉莫斯</a></li> <li><a title=\"蒙特利尔实验室\">蒙特利尔</a></li> <li><a title=\"K-25\">纽约</a></li> <li><a>克林顿工程师工程</a></li> <li><a title=\"三位一体 (核试验)\">三位一体</a></li> <li><a title=\"温多弗空军基地\">温多弗</a></li> <li><a title=\"P-9计划\">重水厂</a></li> <li><a>曼哈顿计划国家历史公园</a></li></ul> </td><td rowspan=\"6\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">管理人员</th><td class=\"navbox-list\"> <ul><li><a>万尼瓦尔·布什</a></li> <li><a>阿瑟·康普顿</a></li> <li><a>詹姆斯·布莱恩特·科南特</a></li> <li><a title=\"普丽西拉·达菲尔德（页面不存在）\">普丽西拉·达菲尔德</a></li> <li><a>托马斯·法雷尔</a></li> <li><a>莱斯利·理查德·格罗夫斯</a></li> <li><a title=\"小约翰·兰斯代尔（页面不存在）\">小约翰·兰斯代尔</a></li> <li><a>欧内斯特·劳伦斯</a></li> <li><a>詹姆斯·马歇尔</a></li> <li><a>富兰克林·马赛厄斯</a></li> <li><a>多萝西·麦基宾</a></li> <li><a>肯尼斯·尼科尔斯</a></li> <li><a>罗伯特·奥本海默</a></li> <li><a>凯瑟琳·奥本海默</a></li> <li><a title=\"威廉·斯特林·帕森斯（页面不存在）\">威廉·斯特林·帕森斯</a></li> <li><a>威廉·普奈尔</a></li> <li><a title=\"法兰克·斯佩丁（页面不存在）\">法兰克·斯佩丁</a></li> <li><a title=\"查尔斯·艾伦·托马斯（页面不存在）\">查尔斯·艾伦·托马斯</a></li> <li><a>保罗·蒂贝茨</a></li> <li><a title=\"威廉·刘易斯·乌安纳（页面不存在）\">威廉·刘易斯·乌安纳</a></li> <li><a>哈罗德·尤里</a></li> <li><a>史丹佛·瓦伦</a></li> <li><a title=\"詹姆士·艾德·韦斯科特（页面不存在）\">詹姆士·艾德·韦斯科特</a></li> <li><a title=\"罗斯科·查尔斯·威尔逊（页面不存在）\">罗斯科·查尔斯·威尔逊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">科学家</th><td class=\"navbox-list\"> <ul><li><a>路易斯·阿尔瓦雷茨</a></li> <li><a>罗伯特·巴彻</a></li> <li><a>汉斯·贝特</a></li> <li><a>奥格·玻尔</a></li> <li><a>尼尔斯·玻尔</a></li> <li><a>诺里斯·布拉德伯里</a></li> <li><a>詹姆斯·查德威克</a></li> <li><a>约翰·考克饶夫</a></li> <li><a>哈里·K·达格利恩</a></li> <li><a>恩里科·费米</a></li> <li><a>理查德·费曼</a></li> <li><a>瓦尔·菲奇</a></li> <li><a>詹姆斯·弗兰克</a></li> <li><a title=\"克劳斯·富赫斯\">克劳斯·福克斯</a></li> <li><a>玛丽亚·格佩特-梅耶</a></li> <li><a>乔治·基斯佳科夫斯基</a></li> <li><a>乔治·科瓦尔</a></li> <li><a>威拉得·利比</a></li> <li><a>埃德温·麦克米伦</a></li> <li><a>马克·奥利芬特</a></li> <li><a>诺曼·拉姆齐</a></li> <li><a>伊西多·拉比</a></li> <li><a>利奥·雷恩沃特</a></li> <li><a>布鲁诺·罗西</a></li> <li><a>格伦·西奥多·西博格</a></li> <li><a>埃米利奥·塞格雷</a></li> <li><a>路易斯·斯洛廷</a></li> <li><a>亨利·德沃尔夫·史迈斯</a></li> <li><a>利奥·西拉德</a></li> <li><a>爱德华·泰勒</a></li> <li><a title=\"斯坦尼斯瓦夫·乌拉姆\">斯塔尼斯拉夫·乌拉姆</a></li> <li><a>约翰·冯·诺伊曼</a></li> <li><a>约翰·惠勒</a></li> <li><a>尤金·维格纳</a></li> <li><a>罗伯特·赖斯本·威尔逊</a></li> <li><a>利昂娜·伍兹</a></li> <li><a>塞缪尔·古德斯米特</a></li> <li><a>罗伯特·布罗德</a></li> <li><a>查尔斯·克里奇菲尔德</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">行动</th><td class=\"navbox-list\"> <ul><li><a>阿尔索斯任务</a></li> <li><a>广岛与长崎原子弹爆炸</a> <ul><li><a title=\"广岛市原子弹爆炸\">广岛市</a></li> <li><a title=\"长崎市原子弹爆炸\">长崎市</a></li></ul></li> <li><a>十字路口行动</a></li> <li><a title=\"薄荷行动（页面不存在）\">薄荷行动</a></li> <li><a>阿耳伯塔计划</a></li> <li><a>银盘计划</a></li> <li><a>第509混合飞行大队</a></li> <li>“<a title=\"艾诺拉·盖号轰炸机\">艾诺拉·盖号</a>”</li> <li>“<a title=\"博克斯卡号轰炸机\">博克斯卡号</a>”</li> <li>“<a>伟大艺人号</a>”</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">武器</th><td class=\"navbox-list\"> <ul><li><a title=\"胖子原子弹\">胖子</a></li> <li><a title=\"小男孩原子弹\">小男孩</a></li> <li><a>南瓜炸弹</a></li> <li><a title=\"瘦子 (原子弹)\">瘦子</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">相关主题</th><td class=\"navbox-list\"> <ul><li><a>美国陆军工程兵团</a></li> <li><a title=\"1946年原子能法（页面不存在）\">1946年原子能法</a></li> <li><a title=\"英国对曼哈顿计划的贡献\">英国对计划的贡献</a></li> <li><a>芝加哥1号堆</a></li> <li><a>B反应堆</a></li> <li><a>恶魔核心</a></li> <li><a>爱因斯坦-西拉德信件</a></li> <li><a>弗兰克报告</a></li> <li><a title=\"军用特种武器计划（页面不存在）\">军用特种武器计划</a></li> <li><a>暂定委员会</a></li> <li><a>奥本海默安全听证会</a></li> <li><a>钚</a></li> <li><a>魁北克协定</a></li> <li><a>1958年美英共同防御协定</a></li> <li><a title=\"放射性镧测试\">RaLa测试</a></li> <li><a>S-1执行委员会</a></li> <li><a title=\"S-50 (曼哈顿计划)（页面不存在）\">S-50计划</a></li> <li><a>史迈斯报告</a></li> <li><a>合金管工程</a></li> <li><a>X-10石墨反应堆</a></li> <li><a>铀</a></li> <li><a>美利坚合众国诉进步案</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"> <b><a title=\"Category:曼哈顿计划\">曼哈顿计划分类</a></b></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

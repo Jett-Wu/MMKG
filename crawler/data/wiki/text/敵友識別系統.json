@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "敌我识别系统",
+    "keyword": "敌我识别系统",
+    "qid": "Q1063245"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "敵友識別系統",
+    "article_title": "敵友識別系統",
+    "page_id": 5657455,
+    "revision_id": 90558717,
+    "revision_time": "2025-12-07T11:24:26Z",
+    "revision_sha1": "2c9917c8cc3a086e1e48fb7a440a0140ba2e5890",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90558717&variant=zh-cn",
+    "collected_at": "2026-08-20T23:18:57+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">敌友识别系统</span></span>",
+    "html": "<figure><figcaption><a>美国空军</a><a>航空电子</a><a title=\"Technical Sergeant（页面不存在）\">技术军士</a>正在测试<a>航空器</a>的敌友识别系统<a title=\"Transponder（页面不存在）\">转发器</a></figcaption></figure> <p><b>敌友识别系统</b>、<b>敌我辨识系统</b>（英语：Identification Friend or Foe，缩写IFF）是为了<a>军事</a>指挥和控制而设计的识别系统。能使得<a>军队</a>和国家机构（如民用<a>空中交通管制</a>）的讯问系统能够识别<a>飞机</a>、<a>车辆</a>或友军部队，并确定受询问方的方位和位置。<a>军用飞机</a>和<a title=\"民航\">民用飞机</a>都可以使用敌友识别系统。 </p> <h2>北大西洋公约组织</h2> <p><a>北大西洋公约组织</a>将在2020年以前采用Mode 5标准的敌友辨识系统，<a>英国</a>采用系统厂商为列奥那多·亨索尔特公司相容于Mode 5标准的产品：M428飞机、直升机与航母询答机、SIT 2010密码电脑，与MSSR 2000 I、MSSR 1000 I询问器。 </p> <h2>参考资料</h2> <ul><li> 本条目引用的<a title=\"美国政府作品版权\">公有领域材料</a>来自<a>联邦总务管理局</a>的文档<a href=\"https://www.its.bldrdoc.gov/fs-1037/fs-1037c.htm\">《Federal Standard 1037C》</a>。</li></ul> <h2>外部链接</h2> <ul><li>短片 <a href=\"http://www.archive.org/details/gov.dod.dimoc.26979\">STAFF FILM REPORT 66-27A (1966)</a> 可在<a>互联网档案馆</a>自由下载</li></ul>",
+    "navboxes": []
+  }
+}

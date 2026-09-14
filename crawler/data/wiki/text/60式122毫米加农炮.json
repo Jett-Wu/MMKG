@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "60式122毫米加农炮",
+    "keyword": "60式122毫米加农炮",
+    "qid": "Q7860752"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "60式122毫米加农炮",
+    "article_title": "60式122毫米加农炮",
+    "page_id": 3836253,
+    "revision_id": 84339611,
+    "revision_time": "2024-09-24T15:30:28Z",
+    "revision_sha1": "3111f37ab0f8081aecc234959a111058ae96669f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=84339611&variant=zh-cn",
+    "collected_at": "2026-08-20T16:19:51+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">60式122毫米加农炮</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> 60式122毫米加农炮 </th></tr><tr><th scope=\"row\">类型</th><td>加农炮</td></tr><tr><th scope=\"row\">原产地</th><td> <a>中华人民共和国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>1960年到现在</td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发日期</th><td>1960</td></tr><tr><th scope=\"row\">生产商</th><td>第127厂兵工厂</td></tr><tr><th scope=\"row\">生产日期</th><td>1960</td></tr><tr><th scope=\"row\">制造数量</th><td>不详</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td><br>行军全重5620千克<br>战斗全重5540千克<br></td></tr><tr><th scope=\"row\">长度</th><td> <dl><dd>9.9米m行军状态</dd></dl> </td></tr><tr><th scope=\"row\"><a>枪管</a>长度</th><td>5690mm / 46.7倍径（不包括炮闩）</td></tr><tr><th scope=\"row\">宽度</th><td>2.42m行军状态</td></tr><tr><th scope=\"row\">高度</th><td>2.75m行军状态</td></tr><tr><th scope=\"row\">操作人数</th><td>8</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\"><a>口径</a></th><td>121.92 mm（4.8 in）</td></tr><tr><th scope=\"row\">后膛</th><td>半自动立楔式炮闩、冲击式开闩板</td></tr><tr><th scope=\"row\"><a title=\"后座力\">后坐力</a></th><td>液压气动元件</td></tr><tr><th scope=\"row\">射击仰角</th><td>-5°到55°</td></tr><tr><th scope=\"row\">回旋角度</th><td>30°</td></tr><tr><th scope=\"row\"><a>射速</a></th><td>每分钟8-10发</td></tr><tr><th scope=\"row\">最大射程</th><td>23.9 km</td></tr></tbody></table> <p><b>60式122毫米加农炮</b>是<a>中华人民共和国</a>于1950年代末年设计生产的一款野战<a>加农炮</a>，该炮系在苏制<a title=\"D-74式122毫米加农炮\">D74加农炮</a>的基础上改进而来，于1960年生产定型，装备解放军炮兵部队。60式加农炮装备部队后大量列装师属和军属炮兵部队，以取代老旧的苏制加农炮。作战时编入炮兵预备役部队，用于抗登陆作战或配置在纵深地域对抗敌人炮兵和装甲部队，杀伤敌人有生力量。目前已经逐步退役，转而装备预备役部队。 </p> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

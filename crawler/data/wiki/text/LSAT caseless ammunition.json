@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "无壳弹",
+    "keyword": "无壳弹",
+    "qid": "Q6459907"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "LSAT caseless ammunition",
+    "article_title": "LSAT caseless ammunition",
+    "page_id": 21633885,
+    "revision_id": 1163287546,
+    "revision_time": "2023-07-04T00:57:53Z",
+    "revision_sha1": "3333217a9115c7e35184a3f424078775ac14cc93",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1163287546",
+    "collected_at": "2026-08-20T23:47:31+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">LSAT caseless ammunition</span></span>",
+    "html": "<figure><figcaption>5.56mm LSAT <a title=\"Caseless ammunition\">Caseless Ammunition</a> for the <a title=\"LSAT light machine gun\">LSAT LMG</a></figcaption></figure> <p><b>LSAT caseless ammunition</b> is caseless ammunition produced as part of the U.S. Army’s <a>Lightweight Small Arms Technologies</a> (LSAT) program. </p><p>Although less advanced in development than the other ammunition component of the program, the caseless round has already produced significant results. Having replicated <a>Dynamit Nobel</a>'s <a title=\"Advanced Combat Rifle\">ACR</a> ammunition, the HITP (High Ignition Temperature Propellant, which is <a title=\"Hexogen\">hexogen</a>/<a title=\"Octogen\">octogen</a>-based to decrease heat sensitivity) ammunition was modified to a <a>5.56 mm</a> round. Tests proved the ammunition's usability, and development of the weapon was advanced using knowledge gained from the cased version. </p> <h2>History</h2> <p>The <a>Alliant Techsystems</a> ammunition production team cut production time and costs by reducing the number of steps used to complete processing from fourteen to two. The second spiral of caseless ammunition was rolled out in 2008, with the necessary facilities to produce the ammunition in bulk completed. It reduced the weight and volume of standard ammunition (by 51% and 40%, respectively), and it neared Technology Readiness Level 5. The development of the third spiral was initiated, with the goal of developing a cheaper and more environmentally friendly binder. It also aimed to reduce heat <a title=\"Ablation\">ablation</a> on the inside of the weapon by modifying the propellant's burn rate, and by giving the round an exterior coating to absorb or prevent transferred heat. </p><p>Caseless ammunition also produces no ejected shells, which improves the weapon's resistance against environmental contamination, and it eliminates the need to collect and recycle empty brass, as is needed with current firearms. </p><p>In August 2013, <a>AAI Corporation</a> was awarded a $2.05 million contract to continue developing parts of the LSAT program. Part of the contract is to refine 5.56 mm caseless ammunition prototypes for testing. The caseless ammunition effort will focus on improving propellant and ignition formulations in a 5.56 mm configuration. </p> <h2>See also</h2> <ul><li><a>Caseless ammunition</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

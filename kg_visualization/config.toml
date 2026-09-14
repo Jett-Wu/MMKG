@@ -1,0 +1,18 @@
+[llm]
+base_url = "https://api.deepseek.com"
+# 真值来源：GET {base_url}/models 实测返回 deepseek-flash、deepseek-v4-pro
+# （2026-09-14 核对；deepseek-v4.1-flash 会被服务端拒绝）。界面显示名是
+# “DeepSeek V4.1 Flash”，代码里只认这个真实标识。与仓库根 config.toml 一致。
+model = "deepseek-flash"
+# 推理等级：low / high / max（实测三档均被服务端接受）。用户 2026-09-14 定：
+# 统一开最高档 max。可用环境变量 MMKG_REASONING_EFFORT 临时覆盖。
+reasoning_effort = "max"
+# 密钥只从系统环境变量或根目录中被.gitignore忽略的.env读取。
+api_key_env = "DEEPSEEK_API_KEY"
+timeout_seconds = 180
+max_retries = 3
+temperature = 0
+# LLM发现/抽取的并行度，crawler与kg_extraction共用的唯一配置点（A56）。
+# 官方并发上限2500，实测64零限流；2026-08-21用户定：家庭网络环境不稳，
+# 从500降为100，减少超时/重试对发现与抽取的干扰。
+concurrency = 100

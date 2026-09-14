@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "快速反应部队",
+    "keyword": "快速反应部队",
+    "qid": "Q987834"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "快速反应部队",
+    "article_title": "快速反应部队",
+    "page_id": 612905,
+    "revision_id": 92988644,
+    "revision_time": "2026-06-08T06:05:22Z",
+    "revision_sha1": "5be567465b61ea667a2e05b2f2757e4928bc7129",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92988644&variant=zh-cn",
+    "collected_at": "2026-08-20T06:19:42+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">快速反应部队</span></span>",
+    "html": "<p><b>快速反应部队</b>（英语：<b>Q</b>uick <b>R</b>eaction <b>F</b>orce）也简称<b>快反部队</b>，或称<b>快速反应小组</b>、<b>快速应变小组</b>等，没有统称，是指能够于极短的时间下反应的<a>武装力量</a>，一般说法是15分以内执行应变行动。<a>骑兵</a>部队常被作为快速反应组。 </p><p>快速反应组通常只对防卫区周边的突发事件作反应。或是对当地<a title=\"警察\">警方</a>的求救发动支援。视情况，甚至是对遭到任何战斗波及的任何人做出反应。 </p><p>快速反应组的工作里，其任务通常不艰难，主要为<a>保安</a>与<a>侦察</a>。最低限度一个<a>排</a>的现代化<a>步兵</a>在良好的训练后可担任快速反应组的工作。搭配适当载具赋予<a>机动性</a>可得到较佳效果。 </p><p>在<a>板门店</a>周边的<a title=\"朝韩非军事区\">非军事区</a>，<a>驻韩美军</a>指挥的快速反应组拥有一个<a>营</a>的规模（约500人以上），以因应较大的威胁。另外如<a>大韩民国陆军</a>的一骑兵旅，维持一支<a title=\"AH-64阿帕奇\">阿帕契</a>直升机中队作为快速反应组。 </p> <h2>例子</h2> <ul><li><a>日本</a><a>陆上自卫队中央快速反应联队</a></li> <li><a>香港警务处</a><a>快速应变部队</a></li></ul> <h2>参考文献</h2> <ul><li><a href=\"http://www.globalsecurity.org/military/agency/army/qrf.htm\">Quick Reaction Force (QRF) GlobalSecurity.org</a> （<a href=\"//web.archive.org/web/20170810200909/http://www.globalsecurity.org/military/agency/army/qrf.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

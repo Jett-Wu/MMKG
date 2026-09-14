@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "黑色宣传",
+    "keyword": "黑色宣传",
+    "qid": "Q981205"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "黑色宣传",
+    "article_title": "黑色宣传",
+    "page_id": 5628472,
+    "revision_id": 88432724,
+    "revision_time": "2025-07-25T09:40:05Z",
+    "revision_sha1": "70bdb6b6f2970c008b96eb4ff7414fe4a3a94fde",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88432724&variant=zh-cn",
+    "collected_at": "2026-08-20T22:58:22+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">黑色宣传</span></span>",
+    "html": "<figure><figcaption>俄罗斯反犹太主义的黑色宣传</figcaption></figure> <p><b>黑色宣传</b>是心理战技巧的一种，它是指将来源伪装成敌方来发布信息的方式。 </p> <h2>例子</h2> <p><a>二战</a>时，英国建立冒牌的德国官方电台<a title=\"加莱士兵电台（页面不存在）\">加莱士兵电台</a>对德军广播，试图瓦解德军士气。 </p><p>1944年4月27日，<a>纳粹德国</a>的飞机伪装成英国飞机，对德国占领下的丹麦发布传单，上面以英国政府的名义宣称“解放的时刻已经到来”，要求德国占领下的丹麦的人民“接受俄罗斯人和美国黑人士兵的占领”，目的在于丑化同盟国在丹麦人民中的形象。 </p> <h2>参见</h2> <ul><li><a>白色宣传</a></li> <li><a>灰色宣传</a></li> <li><a>仇恨言论</a></li> <li><a>假旗行动</a></li> <li><a>分而治之</a></li> <li><a>切香肠战术</a></li> <li><a>心理战</a></li> <li><a>抹黑策略</a></li> <li><a>掩护机构</a></li> <li><a>政治分肥</a></li> <li><a>红鲱鱼</a></li> <li><a>诉诸人身</a></li> <li><a>身份认同政治</a></li></ul> <h2>注释</h2> <h2>外部链接</h2> <ul><li><a href=\"http://www.forgery.de/index_en.htm\">Stamps as War – and Propaganda Forgeries</a>（<a href=\"//web.archive.org/web/20120106154138/http://www.forgery.de/index_en.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）: This Website shows almost all officially issued War- and Propaganda forgeries. It also shows the real stamps which was the template for the forgery.</li> <li><a href=\"http://www.psywar.org/delmer/1005/1002\">Sefton Delmer – Black Boomerang</a> （<a href=\"//web.archive.org/web/20191024045601/http://www.psywar.org/delmer/1005/1002\">页面存档备份</a>，存于<a>互联网档案馆</a>）: Sefton Delmer was head of British Black Propaganda during World War II. His book Black Boomerang tells the story of his work.</li> <li><a href=\"http://www.psywar.org\">PsyWar.Org – Black Propaganda and propaganda leaflets database</a>（<a href=\"//web.archive.org/web/20110226082515/http://www.psywar.org/\">页面存档备份</a>，存于<a>互联网档案馆</a>）: A website with various articles on black propaganda and psychological warfare. The site has an extensive library of propaganda leaflets from World War I to the present day.</li> <li><a href=\"https://web.archive.org/web/20031206192437/http://members.home.nl/ww2propaganda/slid31a.htm\">WW2 propaganda leaflets</a>: A website about airdropped, shelled or rocket fired propaganda leaflets. Has slideshow with many black propaganda leaflets of World War II.</li> <li><a href=\"http://nymas.org/radioproppaper.htm\">Gray and Black Radio Propaganda against Nazi Germany</a> （<a href=\"//web.archive.org/web/20201109003448/http://nymas.org/radioproppaper.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>） Extensively illustrated paper describing the Allied effort in WW II to undermine Germany through unidentified or misidentified radio broadcasts.</li> <li><a href=\"http://www.sourcewatch.org/index.php?title=Office_of_Strategic_Influence\">Office of Strategic Influence</a> （<a href=\"//web.archive.org/web/20210125001529/http://www.sourcewatch.org/index.php?title=Office_of_Strategic_Influence\">页面存档备份</a>，存于<a>互联网档案馆</a>） at <a title=\"SourceWatch（页面不存在）\">SourceWatch</a></li></ul>",
+    "navboxes": []
+  }
+}

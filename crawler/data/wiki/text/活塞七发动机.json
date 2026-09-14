@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "活塞-7",
+    "keyword": "活塞-7",
+    "qid": "Q10850859"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "活塞七发动机",
+    "article_title": "活塞七发动机",
+    "page_id": 2813405,
+    "revision_id": 69553581,
+    "revision_time": "2022-01-08T19:55:21Z",
+    "revision_sha1": "851355f4917e0b74918483b8a4f679dbf869b503",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=69553581&variant=zh-cn",
+    "collected_at": "2026-08-21T03:42:56+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">活塞七发动机</span></span>",
+    "html": "<p><b>活塞七</b>（<b>HS-7</b>）是由<a title=\"中华人民共和国\">中国</a><a>哈尔滨</a><a title=\"哈尔滨东安发动机集团（页面不存在）\">东安发动机集团</a>生产的一款气冷星形14缸<a title=\"往复式发动机\">活塞</a><a>航空发动机</a>。该发动机实际上是<a>什韦佐夫发动机设计局</a><a title=\"АШ-82В（页面不存在）\">АШ-82В</a>发动机的仿制品，ASh-82则是<a title=\"莱特飓风系列发动机\">莱特飓风</a>R-1820发动机的许可制造版本。<a>德国</a><a>Fw 190战斗机</a>21世纪现代仿制品选用了此款发动机。 </p><p>装备<a>直-5</a>直升机使用。1958年开始试制，1959年通过试车考核。后因质量问题于1961年从新试制，1963年优质过关。到1980年停产累计制造1500台。 </p> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "中国人民解放军航空发动机序列",
+        "format": "text/html",
+        "sha256": "d9ab63a8d5e32239905d97bcfe4f3275da0f5d031959326c2628067e37979893",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>中国人民解放军</a><a>航空发动机</a>序列</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"往复式发动机\">活塞</a></th><td class=\"navbox-list\"> <ul><li><a title=\"活塞五发动机\">HS-5</a></li> <li><a title=\"AI-14\">HS-6</a></li> <li><a>HS-7</a></li> <li><a title=\"活塞八发动机\">HS-8</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"涡轮喷气发动机\">涡喷</a></th><td class=\"navbox-list\"> <ul><li><a title=\"PF-1（页面不存在）\">PF-1</a></li> <li><a title=\"涡喷-5发动机\">WP-5</a></li> <li><a title=\"WP-6（页面不存在）\">WP-6</a></li> <li><a title=\"涡喷-7发动机\">WP-7</a></li> <li><a title=\"WP-8（页面不存在）\">WP-8</a></li> <li><a title=\"WP-11（页面不存在）\">WP-11</a></li> <li><a title=\"WP-13（页面不存在）\">WP-13</a></li> <li><a title=\"WP-14（页面不存在）\">WP-14</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"涡轮螺旋桨发动机\">涡桨</a></th><td class=\"navbox-list\"> <ul><li><a title=\"WJ-5（页面不存在）\">WJ-5</a></li> <li><a title=\"WJ-6（页面不存在）\">WJ-6</a></li> <li><a title=\"WJ-9（页面不存在）\">WJ-9</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"涡轮风扇发动机\">涡扇</a></th><td class=\"navbox-list\"> <ul><li><a title=\"WS-5（页面不存在）\">WS-5</a></li> <li><a title=\"涡扇-6\">WS-6</a></li> <li><a title=\"WS-8（页面不存在）\">WS-8</a></li> <li><a title=\"涡扇-9\">WS-9</a></li> <li><a title=\"涡扇-10\">WS-10</a></li> <li><a title=\"涡扇-11（页面不存在）\">WS-11</a></li> <li><a title=\"涡扇-13\">WS-13</a></li> <li><a title=\"涡扇-15\">WS-15</a></li> <li><a title=\"涡扇-17（页面不存在）\">WS-17</a></li> <li><a title=\"涡扇-18\">WS-18</a></li> <li><a title=\"涡扇-19\">WS-19</a></li> <li><a title=\"涡扇-20\">WS-20</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"涡轮轴发动机\">涡轴</a></th><td class=\"navbox-list\"> <ul><li><a title=\"涡轴-5（页面不存在）\">WZ-5</a></li> <li><a title=\"涡轴-6（页面不存在）\">WZ-6</a> <ul><li><a title=\"涡轴-6（页面不存在）\">C</a></li></ul></li> <li><a title=\"涡轴-7（页面不存在）\">WZ-7</a></li> <li><a title=\"涡轴-8\">WZ-8</a></li> <li><a title=\"涡轴-9\">WZ-9</a></li> <li><a title=\"涡轴-10\">WZ-10</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\">型号类别HS/WJ/WP/WS/WZ为<a title=\"往复式发动机\">活塞</a>/<a title=\"涡轮螺旋桨发动机\">涡桨</a>/<a title=\"涡轮喷气发动机\">涡喷</a>/<a title=\"涡轮风扇发动机\">涡扇</a>/<a title=\"涡轮轴发动机\">涡轴</a>的<a>汉语拼音</a>首字母缩写</td></tr></tbody></table>"
+      },
+      {
+        "title": "航空列表",
+        "format": "text/html",
+        "sha256": "21aced44c5f76bbcf10ef909a1da4aeaaa18a763515405d5b302008ee183eebb",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>航空</a>列表</th></tr><tr><th scope=\"row\" class=\"navbox-group\">综合</th><td class=\"navbox-list\"> <ul><li><a title=\"飞行器列表\">飞行器</a> <ul><li><a title=\"飞行器制造商列表\">制造商</a></li> <li><a title=\"民用飞机列表\">民用</a></li></ul></li> <li><a title=\"飞机发动机列表（页面不存在）\">飞机发动机</a> <ul><li><a title=\"飞行器发动机制造商列表\">制造商</a></li></ul></li> <li><a title=\"航空航天飞行试验中心列表（页面不存在）\">飞行试验中心</a></li> <li><a title=\"试飞员学校列表（页面不存在）\">试飞员学校</a></li> <li><a title=\"航空公司列表\">航空公司</a> <ul><li><a title=\"已歇业航空公司列表\">已歇业</a></li> <li><a title=\"直升机航空公司列表（页面不存在）\">直升机</a></li></ul></li> <li><a title=\"机场列表\">机场</a> <ul><li><a title=\"多于一座机场的城市列表\">多机场城市</a></li></ul></li> <li><a title=\"世界飞行特技表演队列表\">飞行特技表演队</a></li> <li><a title=\"民用航空管理部门列表\">民航管理部门</a></li> <li><a title=\"滑翔机列表（页面不存在）\">滑翔机</a></li> <li><a title=\"航空航天博物馆列表\">博物馆</a></li> <li><a title=\"空中航行和运输法案（页面不存在）\">法案</a></li> <li><a title=\"航空器注册编号\">注册编号</a></li> <li><a title=\"喷射客机列表\">喷射客机</a></li> <li><a title=\"货机列表\">货机</a></li> <li><a title=\"旋翼航空器列表\">旋翼航空器</a> <ul><li><a title=\"按国家分类的旋翼航空器制造商列表（页面不存在）\">制造商</a></li></ul></li> <li><a title=\"航空年表（页面不存在）\">年表</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">军用</th><td class=\"navbox-list\"> <ul><li><a title=\"空军列表\">空军</a></li> <li><a title=\"试验机列表\">试验机</a></li> <li><a title=\"导弹列表（页面不存在）\">导弹</a></li> <li><a title=\"无人航空载具列表（页面不存在）\">无人航空载具</a></li> <li><a title=\"飞机武器列表（页面不存在）\">飞机武器</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"空难列表\">事故</a></th><td class=\"navbox-list\"> <ul><li><a title=\"商业客机事故列表\">商业客机</a> <ul><li><a title=\"按位置排列涉及客机事故和事件列表（页面不存在）\">按位置</a></li></ul></li> <li><a title=\"航空事故死亡人数列表（页面不存在）\">死亡人数</a> <ul><li><a title=\"造成至少50人死亡的空难列表\">至少50人</a></li></ul></li> <li><a title=\"涉及通用航空事故和事件列表（页面不存在）\">通用航空</a></li> <li><a title=\"军用飞机空难列表\">军用飞机</a></li> <li><a title=\"航空器注册号列表（页面不存在）\">航空器注册号</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">记录</th><td class=\"navbox-list\"> <ul><li><a title=\"飞行速度记录\">飞行速度</a></li> <li><a title=\"飞行高度纪录\">飞行高度</a></li> <li><a title=\"飞行距离记录\">飞行距离</a></li> <li><a title=\"飞行续航记录（页面不存在）\">飞行续航</a></li> <li><a title=\"航空中首次记录列表（页面不存在）\">首次</a></li> <li><a title=\"大型飞机列表（页面不存在）\">大型飞机</a></li> <li><a title=\"航空器最高制造数量列表\">最高产量飞机</a></li> <li><a title=\"旋翼航空器最高制造数量列表（页面不存在）\">最高产量旋翼航空器</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

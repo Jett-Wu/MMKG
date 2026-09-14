@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "多用途装甲车",
+    "keyword": "多用途装甲车",
+    "qid": "Q24902100"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "AMPV",
+    "article_title": "AMPV",
+    "page_id": 50901704,
+    "revision_id": 1368883674,
+    "revision_time": "2026-08-11T16:44:26Z",
+    "revision_sha1": "37ed2b229044e7c6b5087d0d0a2d1322ebc8f408",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1368883674",
+    "collected_at": "2026-08-20T23:47:16+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">AMPV</span></span>",
+    "html": "<p><b>AMPV</b> may refer to: </p> <ul><li><a>Armored Multi-Purpose Vehicle</a>, US Army replacement for the M113 based on the Bradley Fighting Vehicle</li> <li><a>Armoured Multi-Purpose Vehicle</a>, German military vehicle</li> <li><a>Avian metapneumovirus</a>, a virus</li></ul>",
+    "navboxes": []
+  }
+}

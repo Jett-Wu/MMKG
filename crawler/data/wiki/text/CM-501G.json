@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "CM-501G",
+    "keyword": "CM-501G",
+    "qid": "Q5012825"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "CM-501G",
+    "article_title": "CM-501G",
+    "page_id": 8638924,
+    "revision_id": 93938789,
+    "revision_time": "2026-08-18T09:52:11Z",
+    "revision_sha1": "1ad6391ff9d42a955038794a46ce38ba3154267b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93938789&variant=zh-cn",
+    "collected_at": "2026-08-21T00:33:29+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">CM-501G</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> CM-501G巡导弹 </th></tr><tr><td colspan=\"2\">CM-501GA</td></tr><tr><th scope=\"row\">类型</th><td><a title=\"巡导弹（页面不存在）\">巡导弹</a><br><a>游荡弹药</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>中华人民共和国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>2010年代-</td></tr><tr><th scope=\"row\">使用方</th><td>中国解放军</td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">生产商</th><td><a>中国航天科工集团</a></td></tr><tr><th scope=\"row\">单位成本</th><td>未知</td></tr><tr><th scope=\"row\">生产日期</th><td>估计2000年代中期</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>小于150 kg</td></tr><tr><th scope=\"row\">长度</th><td>185公分</td></tr><tr><th scope=\"row\">直径</th><td>16.5公分</td></tr><tr><th scope=\"row\">弹头</th><td>40 kg高爆炸药</td></tr><tr><th scope=\"row\">引爆机制</th><td>碰撞 / 感应 / 穿甲</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">发动机</th><td>迷你火箭</td></tr><tr><th scope=\"row\">推进剂</th><td>固体</td></tr><tr><th scope=\"row\">作战范围</th><td>&gt;70 km</td></tr><tr><th scope=\"row\">速度</th><td>约略音速</td></tr><tr><th scope=\"row\">制导系统</th><td>卫星/INS, 红外IIR, 半主动激光SAL</td></tr><tr><th scope=\"row\">发射平台</th><td>陆海空平台皆可</td></tr></tbody></table> <p><b>CM-501G多用途战术导弹</b>是中国制造的小型<a>巡航导弹</a>，其介于迷你无人机和巡航导弹的双重特性，亦可以划归为<a>游荡弹药</a>。 </p> <h2>历史</h2> <p>2012年，第九届<a>珠海航展</a>上，CM-501首次出现于<a>中国航天科工集团</a>展览区。 </p> <h2>设计</h2> <p>CM-501的会场说明书规格暂定由<a>陕西汽车控股集团</a>的SX2190 6x6卡车底盘改造的发射车，搭载多枚垂直发射系统，构成一种前线战车。每车可以配备至少18枚CM-501，也可搭载于东风猛士吉普车上，但枚数较少。 </p> <h2>改型</h2> <h3>CM-501G</h3> <p>原始版本射程70公里 </p> <h3>CM-501GA</h3> <p>缩短版本射程40公里，可装于更小型车上。 </p> <h3>CM-502V</h3> <p>亦称CM-502；超小型版本射程25公里，可装两枚于摩托车上 </p> <h3>CM-502KG</h3> <p>挂于无人机上的空对地版本 </p> <h3>CM-501XA</h3> <p>亦称CM-501X；<a>游荡弹药</a>版本，可滞空30分钟，类似无人机 </p> <h2>参考文献</h2> <h2>参看</h2> <ul><li><a title=\"XM501网火系统（页面不存在）\">XM501网火系统</a></li> <li><a>96式多用途导弹系统</a></li></ul>",
+    "navboxes": []
+  }
+}

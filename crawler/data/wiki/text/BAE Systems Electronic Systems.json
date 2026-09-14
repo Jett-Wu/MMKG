@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "BAE Systems Electronic Systems",
+    "keyword": "BAE Systems Electronic Systems",
+    "qid": "Q4834520"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "BAE Systems Electronic Systems",
+    "article_title": "BAE Systems Electronic Systems",
+    "page_id": 3677285,
+    "revision_id": 1368990996,
+    "revision_time": "2026-08-12T06:43:21Z",
+    "revision_sha1": "a81bd8db966ec9f1df6aa28c1a2ccc3e03220204",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1368990996",
+    "collected_at": "2026-08-20T23:31:32+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">BAE Systems Electronic Systems</span></span>",
+    "html": "<table class=\"infobox\"><caption>BAE Systems Electronic Systems</caption><tbody><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Type</th><td><a title=\"Division (business)\">Division</a></td></tr><tr><th scope=\"row\">Industry</th><td><a>Aerospace</a> &amp; <a title=\"Arms industry\">Defense</a></td></tr><tr><th scope=\"row\">Founded</th><td>2005 (2005)</td></tr><tr><th scope=\"row\">Headquarters</th><td> <a title=\"Arlington County, Virginia\">Arlington, Virginia</a>, United States</td></tr><tr><th scope=\"row\">Key people</th><td><a title=\"Terry Crimmins (page does not exist)\">Terry Crimmins</a> (president)</td></tr><tr><th scope=\"row\">Products</th><td><a>Avionics</a><br><a>Electronic Warfare</a><br><a title=\"Telecommunication\">Communications</a><br>Sensor systems<br>Intelligence systems.</td></tr><tr><th scope=\"row\">Revenue</th><td>£4.6 billion (2020)</td></tr><tr><th scope=\"row\"><a title=\"Earnings before interest and taxes\">Operating income</a></th><td>£0.65 billion (2020)</td></tr><tr><th scope=\"row\">Number of employees</th><td>16,600 (2020)</td></tr><tr><th scope=\"row\"><a title=\"Parent company\">Parent</a></th><td><a>BAE Systems Inc.</a></td></tr><tr><th scope=\"row\">Website</th><td><a href=\"https://www.baesystems.com/en-us/our-company/inc-businesses/electronic-systems\">www.baesystems.com</a></td></tr></tbody></table> <p><b>BAE Systems Electronic Systems</b> (<b>ES</b>) is one of three operating groups of <a>BAE Systems Inc.</a>, the North American subsidiary of the British global defence contractor <a title=\"BAE Systems\">BAE Systems PLC</a>. </p> <h2>History</h2> <p>BAE Systems acquired <b>Lockheed Martin Aerospace Electronic Systems</b> (AES) and <b>Lockheed Martin Control Systems</b> in 2000. </p><p>BAE Systems Electronic Systems was formed in June 2005 by an internal reorganisation of these businesses. </p><p>Lockheed had identified AES as a candidate for disposal following a strategic review in 1999. <a>BAE Systems</a> agreed to acquire the group in July and completed its acquisition of AES on 27 November 2000. The group encompassed <a>Sanders Associates</a>, <a>Fairchild Systems</a> and Lockheed Martin Space Electronics &amp; Communications. The purchase of this group by BAE has been described as \"precedent setting\" given the advanced and classified nature of many of that company's products. </p><p>In August 2004, BAE acquired <b>Boeing Commercial Electronics</b> for $66 million (£36m). This was an <a>Irving, Texas</a>-based division of <a>Boeing</a> responsible for the manufacture of electronic components for the company's aircraft. Boeing announced the sale of the division in 2003 as part of a move to outsource component manufacture and \"concentrate on the integration and final assembly of commercial aircraft.\" <i>The Fort Worth Star Telegram</i> said \"Boeing has sought to sell several operations that it said are too narrowly focused and costly for the company to manage efficiently.\" </p> <h2>Businesses</h2> <p>BAE Systems Electronic Systems reports its sales under the following headings, 86% of which were to military customers in 2020: </p> <h3>Electronic Combat</h3> <p>ES produces <a title=\"Electronic warfare\">electronic warfare</a> (EW) systems for combat aircraft, for example for the <a title=\"Lockheed Martin F-35 Lightning II\">F-35 Lightning II</a>. </p> <h3>C4ISR Systems</h3> <p>Military communications. This includes the Airborne Tactical Radio business acquired from <a title=\"Raytheon Company\">Raytheon</a>. </p> <h3>Precision Strike &amp; Sensing</h3> <p>GPS products and weapon parts, for example seekers for <a title=\"Terminal High Altitude Area Defense\">THAAD</a> missiles. The GPS business was expanded in 2020 by the $1.9 billion purchase of the Collins Aerospace military GPS division of <a title=\"United Technologies\">United Technologies Corporation</a>. </p> <h3>Countermeasure &amp; Electromagnetic Attack</h3> <p>Missile warning systems and offensive electronic warfare systems on aircraft including the <a>Lockheed EC-130H Compass Call</a>. </p> <h3>Controls &amp; Avionics</h3> <p><a title=\"FADEC\">Full Authority Digital Engine Controls</a> and <a title=\"Aircraft flight control systems\">Fly by wire</a> controls. <a>General Electric</a> and <a>Boeing</a> are major customers for this unit. </p> <h3>Power &amp; Propulsion</h3> <p>Hybrid and full electric drive systems for public transit, commercial truck, and military applications. </p> <h2>References</h2>",
+    "navboxes": [
+      {
+        "title": "BAE Systems",
+        "format": "text/html",
+        "sha256": "c79b057e18c4daf413fcdc90195c9e1e6a4ad9bbf6dcb9b287bf4d51d584a20a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>BAE Systems</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">Subsidiaries and<br>divisions</th><td class=\"navbox-list\"> <ul><li><a>BAE Systems Australia</a></li> <li><a title=\"BAE Systems Maritime – Maritime Services\">Maritime Services</a></li> <li><a title=\"BAE Systems Maritime – Naval Ships\">Maritime - Naval Ships</a></li> <li><a title=\"BAE Systems Submarines\">Maritime - Submarines</a></li> <li><a title=\"BAE Systems Military Air &amp; Information\">Military Air &amp; Information</a></li> <li><a title=\"BAE Systems Regional Aircraft\">Regional Aircraft</a></li> <li><a>BAE Systems Inc</a> <ul><li><a>Electronic Systems</a></li> <li><a>BAE Systems Platforms &amp; Services</a></li></ul></li> <li><a title=\"CORDA (company)\">CORDA</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Joint ventures</th><td class=\"navbox-list\"> <ul><li><a>CTA International</a> (50%)</li> <li><a>Eurofighter GmbH</a> (33%)</li> <li><a>FNSS Defence Systems</a> (49%)</li> <li><a>MBDA</a> (37.5%)</li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li> <b><a title=\"Category:BAE Systems\">Category</a></b></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

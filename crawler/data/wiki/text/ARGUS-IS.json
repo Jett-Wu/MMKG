@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "ARGUS-IS",
+    "keyword": "ARGUS-IS",
+    "qid": "Q4653692"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "ARGUS-IS",
+    "article_title": "ARGUS-IS",
+    "page_id": 26266522,
+    "revision_id": 1367603367,
+    "revision_time": "2026-08-04T02:15:59Z",
+    "revision_sha1": "47f78f87669513af4cdc7a3c36cdee6e2ed84baa",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1367603367",
+    "collected_at": "2026-08-21T03:37:39+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">ARGUS-IS</span></span>",
+    "html": "<figure><figcaption> A bird’s eye view of the system.</figcaption></figure> <p>The <b>ARGUS-IS</b>, or the <b>Autonomous Real-Time Ground Ubiquitous Surveillance Imaging System</b>, is a <a>Defense Advanced Research Projects Agency</a> (DARPA) project contracted to <a>BAE Systems</a>. </p><p>ARGUS is an advanced camera system. It uses hundreds of cellphone cameras in a mosaic to video- and auto-track every moving object within a 15 sq mi (39 km<sup>2</sup>) area. </p><p>ARGUS is a form of wide-area persistent <a title=\"Surveillance\">surveillance system</a> which allows for one camera to provide such detailed video that users can collect \"pattern-of-life\" data and track individual people inside the footage anywhere within the field of regard. It uses air assets (crewed aircraft, <a title=\"Unmanned aerial vehicle\">drones</a>, <a title=\"Blimp\">blimps</a>, <a title=\"Aerostat\">aerostats</a>) to persistently loiter and record video of a 36 sq mi (93 km<sup>2</sup>) area with enough detail to track individual pedestrians, vehicles or other objects of interest as long as the air asset remains circling above. Automatic object-tracking software called Persistics from the Lawrence Livermore lab allows users to auto-track every moving object within the field of regard (36 sq miles) and generate geolocation chronographs of each individual vehicle and pedestrian's movements, making them searchable via geolocation query. </p><p>As ARGUS floats overhead for months at a time, it dragnet tracks every moving person and vehicle and chronographs their movements, allowing forensic investigators to rewind the footage and watch the activities of anyone they select within the footage. </p><p>ARGUS is only one form of Wide Area Persistent Surveillance. Other WAPS systems are already being used for domestic law enforcement across the USA including Persistent Surveillance, Vigilant Stare as well as Pixia's Hiper Stare. While the United States government has not admitted to deploying ARGUS, it has shown video in which ARGUS was used within the United States. A variety of privacy advocacy groups including the ACLU have worked to bring the domestic deployments of ARGUS and other WAPS systems into the public debate. </p><p>Traffic cameras, which were meant to help enforce traffic laws at intersections, have also sparked some controversy, due to their use by law enforcement agencies for purposes unrelated to traffic violations. These cameras also work as transit choke-points that allow individuals inside the vehicle to be positively identified and license plate data to be collected and time stamped for cross reference with airborne Wide Area Persistent Surveillance Systems used by police. </p> <blockquote><p>The mission of the Autonomous Real-time Ground Ubiquitous Surveillance-Imaging System (ARGUS-IS) program is to provide users a flexible and responsive capability to find, track and monitor events and activities of interest on a continuous basis in areas of interest. The overall objective is to increase situational awareness and understanding enabling an ability to find and fix critical events in a large area in enough time to influence events. ARGUS-IS provides military users an \"eyes-on\" persistent wide area surveillance capability to support tactical users in a dynamic battlespace or urban environment.</p></blockquote> <p>A demonstration of the system was made available to the <a>PBS</a> program <i><a title=\"Nova (American TV program)\">Nova</a></i> and used in a story on <a title=\"Unmanned aerial vehicle\">UAVs</a>. </p> <h2>History</h2> <p>The contract was awarded in late 2007 with a budget of US$18.5 million and duration of 30 months. </p><p>The first test flight using a <a title=\"Sikorsky UH-60 Black Hawk\">UH-60 Black Hawk</a> was declared a success by BAE in February 2010. </p><p>In early 2014, the ARGUS-IS achieved initial operating capability (IOC) with the <a>U.S. Air Force</a> as part of <a>Gorgon Stare</a> Increment 2, giving the <a>MQ-9 Reaper</a> the ability to survey an area of 100 km<sup>2</sup> (39 mi<sup>2</sup>). </p> <h2>Specifications</h2> <p>The three principal components of the ARGUS-IS are a 1.8 Gigapixels video system plus two processing subsystems, one in the air and the other located on the ground. </p><p>The sensor uses four lenses and 368 cell phone cameras, 5 megapixels each. </p><p>The system could produce one <a title=\"Exabyte\">exabyte</a> of high definition video per day. </p> <h2>See also</h2> <ul><li><a>Gorgon Stare</a></li> <li><a>Wide-area motion imagery</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "南太平洋师",
+    "keyword": "南太平洋师",
+    "qid": "Q7568112"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "South Pacific Division",
+    "article_title": "South Pacific Division",
+    "page_id": 2624949,
+    "revision_id": 1333976890,
+    "revision_time": "2026-01-20T21:06:00Z",
+    "revision_sha1": "065e9d1a4039834baa0d25edf4ba8a489a39051f",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1333976890",
+    "collected_at": "2026-08-20T16:21:55+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">South Pacific Division</span></span>",
+    "html": "<figure><figcaption>Division emblem</figcaption></figure> <figure><figcaption>USACE South Pacific Division, shown in bright green</figcaption></figure> <p>The <a>United States Army Corps of Engineers</a> <b>South Pacific Division</b> (<b>SPD</b>) is an <a title=\"United States Army\">Army</a> organization providing civil works and military water resource services/infrastructure. It also supports economically viable and environmentally sustainable watershed management and water resources development in <a>California</a>, <a>Arizona</a>, <a>Nevada</a>, <a>Utah</a> and <a>New Mexico</a> and is also responsible for parts of <a>Oregon</a>, <a>Idaho</a>, <a>Wyoming</a>, <a>Colorado</a> and <a>Texas</a>. It is headquartered in San Francisco, California. </p><p>The South Pacific Division has four districts: </p> <ul><li><a title=\"Albuquerque District (USACE) (page does not exist)\">Albuquerque District</a></li> <li><a title=\"Los Angeles District (USACE) (page does not exist)\">Los Angeles District</a></li> <li><a title=\"Sacramento District (USACE) (page does not exist)\">Sacramento District</a></li> <li><a title=\"San Francisco District (USACE) (page does not exist)\">San Francisco District</a></li></ul> <p>The Division Commander is directly responsible to the <a>Chief of Engineers</a>. Within the authorities delegated, the SPD Commander directs and supervises the individual District Commanders. SPD duties include: </p> <ul><li>Preparing engineering studies and design.</li> <li>Constructing, operating, and maintaining flood control and river and harbor facilities and installations.</li> <li>Administering the laws on civil works activities.</li> <li>Acquiring, managing, and disposing of real estate.</li> <li>Mobilization support of military, natural disaster, and national emergency operations.</li></ul> <h2>External links</h2> <ul><li><a href=\"https://www.spd.usace.army.mil/\">USACE South Pacific Division</a></li></ul> <p><i>This page incorporates public domain text from the South Pacific Division website.</i> </p> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "Divisions of the United States Army Corps of Engineers",
+        "format": "text/html",
+        "sha256": "30dbd5aa0ca62e7d7a3e1395e8738c4a279043b4d410c350dcb9b3e6c093c4a5",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> Divisions of the <a>United States Army Corps of Engineers</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"Great Lakes and Ohio River Division\">Great Lakes and Ohio River</a></li> <li><a title=\"Mississippi Valley Division\">Mississippi Valley</a></li> <li><a title=\"North Atlantic Division\">North Atlantic</a></li> <li><a title=\"Northwestern Division\">Northwestern</a></li> <li><a title=\"Pacific Ocean Division\">Pacific Ocean</a></li> <li><a title=\"South Atlantic Division\">South Atlantic</a></li> <li><a>South Pacific</a></li> <li><a title=\"Southwestern Division\">Southwestern</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

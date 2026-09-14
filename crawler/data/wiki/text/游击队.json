@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "游击队",
+    "keyword": "游击队",
+    "qid": "Q212948"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "游击队",
+    "article_title": "游击队",
+    "page_id": 7273130,
+    "revision_id": 82845707,
+    "revision_time": "2024-05-30T04:44:14Z",
+    "revision_sha1": "d8069de580d6c2fffa6e0f784997e53b38129297",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=82845707&variant=zh-cn",
+    "collected_at": "2026-08-20T09:21:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">游击队</span></span>",
+    "html": "<figure><figcaption>图片摄于1944年8月23日，一名手持<a>MP40冲锋枪</a>的<a>法国抵抗运动</a>游击队员。</figcaption></figure> <p><b>游击队</b>是一国为反对外国占领军而组建的<a>军事力量</a>，常见于<a>抵抗运动</a>中。他们常常会发动针对占领<a>当局</a>的<a>叛乱</a>以控制某一地区。游击队会在占领区募集当地居民加入自己，并在占领区内进行<a>游击战</a>活动，包括破坏当地的<a>通信</a>，伏击占领军的车队，夺取<a>哨所</a>或<a>村庄</a>作为基地，并在自己的控制区内<a>征税</a>等。其中，有非占领政府的游击队也有专门制造骚乱，对抗占领政府的游击队。 </p> <h2>参见</h2> <ul><li><a>游击队共和国</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

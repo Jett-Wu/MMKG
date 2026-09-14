@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Triangular division",
+    "keyword": "Triangular division",
+    "qid": "Q7840136"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Triangular division",
+    "article_title": "Triangular division",
+    "page_id": 8598485,
+    "revision_id": 1297991293,
+    "revision_time": "2025-06-29T21:08:09Z",
+    "revision_sha1": "0593ecc4e9150acdb1ce11e0354ffedcd6893f55",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1297991293",
+    "collected_at": "2026-08-21T02:25:40+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Triangular division</span></span>",
+    "html": "<p>A <b>triangular division</b> is a designation given to the way military <a title=\"Division (military)\">divisions</a> are organized. In a triangular organization, the division's main body is composed of three <a title=\"Regiment\">regimental</a> <a title=\"Maneuver warfare\">maneuver</a> elements. These regiments may be controlled by a <a title=\"Brigade\">brigade</a> headquarters (more typical in <a>World War I</a>) or directly subordinated to the division commander. By contrast, in a <a title=\"Square division\">square division</a>, there were typically two brigades of two regiments. Other structures are possible, such as a <a title=\"Pentomic\">pentomic</a> division, where the division commander controls five maneuver elements, which was used in the <a>United States Army</a> in the late 1950s, with the regiments replaced by <a title=\"Combined arms\">combined arms</a> <a title=\"Battlegroup (army)\">battlegroups</a>. </p> <h2>Asia</h2> <p><a>Imperial Japanese Army</a> and <a>National Revolutionary Army</a> Divisions were organized as <a title=\"Square division\">square divisions</a> prior to 1938 when they began to form triangular divisions during the <a>Second Sino-Japanese War</a>. </p> <h2>Europe</h2> <p>Most European armies reorganized their divisions as triangular divisions during World War I, and retained that structure since. Many European armies now place greater emphasis on the brigade and in some cases, such as the <a title=\"Portuguese Army\">Portuguese</a> and the <a title=\"Belgian Army\">Belgian</a> armies, have eliminated the division entirely as a tactical unit. </p> <figure><figcaption>Triangular Division example: 1942 US Infantry Division. The brigades of the square division have been removed, and there are three regiments directly under divisional control</figcaption></figure><figure><figcaption>Square Division example: 1940 US Infantry Division. On the far left can be seen two brigades of two regiments each</figcaption></figure> <h2>United States</h2> <p>United States Army divisions were square divisions until the beginning of <a>World War II</a>; reorganization as triangular divisions first occurred in late 1939, lasting through early 1942. During that war, infantry divisions were typically triangular, with the division controlling three infantry regiments. Armored divisions were also triangular, but typically organized into <a title=\"Combined arms\">combined arms</a> \"<a title=\"Combat command\">combat commands</a>\" (denoted Combat Command A, Combat Command B, and Combat Command Reserve). After World War II, this structure was retained until the \"Pentomic Era\" described above. In the 1960s, United States Army divisions were reorganized as triangular divisions, but with the division controlling three combined arms brigades. Combined arms doctrine has all but eliminated regimental purpose, and regiments generally exist only as traditional designations. In the first decade of the 21st century, the United States Army began another reorganization, giving the division four brigades and placing more emphasis on the brigade as the main tactical element, with the division acting more like a corps headquarters, parceling out support units to the brigades. </p> <h2>Soviet Union and Russia</h2> <p><a title=\"Red Army\">Soviet Army</a> divisions during World War II were generally triangular, with three subordinate regiments. Post-war reforms led to a four-regiment division, with three regiments of one arm (tank or <a title=\"Motorized infantry\">motorized infantry</a>) and the fourth of the other arm. In combat operations, however, the fourth regiment could be divided among the other three to create three combined arms formations essentially the same as a brigade. This structure has for the most part been retained in the <a title=\"Russian Ground Forces\">Russian Army</a>. See, for example, the organization of the <a>2nd Guards Tamanskaya Motor Rifle Division</a>. </p> <h2>See also</h2> <ul><li><a>Square division</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

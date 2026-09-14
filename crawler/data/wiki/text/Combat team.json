@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Combat team",
+    "keyword": "Combat team",
+    "qid": "Q107564617"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Combat team",
+    "article_title": "Combat team",
+    "page_id": 66609395,
+    "revision_id": 1348630873,
+    "revision_time": "2026-04-13T15:52:42Z",
+    "revision_sha1": "27eeba9e49dadafcb5896e36690880cfbb9e9405",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1348630873",
+    "collected_at": "2026-08-21T02:25:55+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Combat team</span></span>",
+    "html": "<p>A <b>combat team</b> is temporary grouping of military organizations of differing types to accomplish a defined mission or objective. Usage varies between commonwealth nations, where the term applies to a <a title=\"Unit (military)\">sub-unit</a> level grouping, and the United States, where the term is found at unit and formation levels. </p> <h2>Commonwealth Armies' Combat Teams</h2> <table> <tbody><tr> <th><a title=\"NATO Joint Military Symbology\">NATO Map Symbols</a> </th></tr> <tr> <td><br> </td></tr> <tr> <td>Infantry Combat Team </td></tr> <tr> <td><br> </td></tr> <tr> <td>Armoured Combat Team </td></tr> <tr> <td><br> </td></tr> <tr> <td>Square Combat Team </td></tr></tbody></table> <p>In commonwealth nations combat team is a temporary combined-arms grouping of based on a combat sub-unit (an <a title=\"Infantry\">infantry</a> or <a title=\"Armoured forces\">armoured</a> sub-unit) with attached supporting arms. In <a>Canadian Army</a> doctrine, a combat team is a sub-unit grouping based on an infantry <a title=\"Company (military unit)\">company</a> or a <a title=\"Tank\">tank</a> <a title=\"Squadron (army)\">squadron</a> with elements of the other arm attached as well as other supporting elements such as <a title=\"Combat engineers\">combat engineers</a> and <a title=\"Artillery\">artillery observers</a>. A <b>square combat team</b> is the combination of both an infantry company and an armoured squadron with supporting elements attached. The <a>British Army</a> uses the term \"combat team\" interchangeably with \"company group\" or \"task group.\" </p> <figure><figcaption>A combat team comprising infantry of <a>Princess Patricia's Canadian Light Infantry</a> and tanks of the <a>Lord Strathcona's Horse (Royal Canadians)</a> train at the Canadian Manoeuvre Training Center, Wainwright</figcaption></figure> <h2>US Army and Marine Combat Teams</h2> <table> <tbody><tr> <th><a title=\"NATO Joint Military Symbology\">NATO Map Symbols</a> </th></tr> <tr> <td><br> </td></tr> <tr> <td>Armoured Battalion Combat Team </td></tr> <tr> <td><br> </td></tr> <tr> <td>Infantry Regimental Combat Team </td></tr> <tr> <td><br> </td></tr> <tr> <td>Armoured Regimental Combat Team </td></tr> <tr> <td><br> </td></tr> <tr> <td>Armoured Brigade Combat Team </td></tr> <tr> <td><br> </td></tr> <tr> <td>Infantry Brigade Combat Team </td></tr> <tr> <td><br> </td></tr> <tr> <td>Stryker Brigade Combat Team </td></tr></tbody></table> <p>In US Armed Forces usage, \"combat team\" is not defined as a term by itself but it is found in inside larger labels for combined arms formations such as <a title=\"Regimental combat team\">regimental combat team</a> and <a title=\"Brigade combat team\">brigade combat team</a>. US Army doctrine has at least once referenced an armoured battalion combat team. </p><p>As a result of the US Army transforming to <a title=\"Triangular division\">triangular divisions</a> between 1940 and 1942, infantry brigades were replaced by infantry regiments. Through the Second World War, the US Army would form Regimental Combat Teams, consisting of an infantry regiment with additional attached combat and support elements tailored to a specific mission, whenever there was a requirement for an independent infantry formation smaller than division. By the end of the Second World War, infantry regiments that were not part of a division and been reorganized as regimental combat teams, and many division commanders had re-organized their infantry regiments as regimental combat teams. The regimental combat team continued to be used by the US Army through the <a>Korean War</a> and until the adoption of the <a title=\"Pentomic\">pentomic</a> division in 1957. </p><p>The <a>United States Marine Corps</a> also used the regimental combat team structure through the Second World War but it referred to these as brigades, and it was only in the 1990s that reinforced USMC regiments became known as regimental combat teams. </p><p>The US Army defines a brigade combat team as a \"combined arms organization consisting of a brigade headquarters, at least two maneuver battalions, and necessary supporting functional capabilities.\" In 2003, almost all US Army manoeuvre brigades were reorganized as brigade combat teams. In Commonwealth nations, the term <a title=\"Brigade group\">brigade group</a> is generally used to describe a similar organization. </p> <figure><figcaption>Infantry of <a>116th Cavalry Brigade Combat Team</a> (CBCT) train at the National Training Center, Fort Irwin</figcaption></figure> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://www.youtube.com/watch?v=BwG-xnSM80g\">CANADIAN ARMY PODCAST - S1E7 - Combat Team Commander's Course</a></li></ul>",
+    "navboxes": []
+  }
+}

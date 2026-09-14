@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "关键决断",
+    "keyword": "关键决断",
+    "qid": "Q626213"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "關鍵決心",
+    "article_title": "關鍵決心",
+    "page_id": 5257526,
+    "revision_id": 90392608,
+    "revision_time": "2025-11-30T17:54:12Z",
+    "revision_sha1": "9fcf4f27ab592080ea7652677308e344c2cbe731",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90392608&variant=zh-cn",
+    "collected_at": "2026-08-21T02:48:39+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">关键决心</span></span>",
+    "html": "<p><b>关键决断</b>（英语：Key Resolve，韩语：키 리졸브）是<a>驻韩美军</a>与<a>大韩民国国军</a>的年度联合军演。这项演习的前身是<a title=\"团队精神 (军演)（页面不存在）\">团队精神</a>军演（英语：Team Spirit，韩语：팀 스피리트）。2000年开始，团队精神军演改称“反应、筹划、前进与整合联合军演”（英语：Reception, Staging, Onward Movement, Integration，缩写为RSOI）。2008年开始，这项军演改名为关键决断。 </p><p><a>文在寅</a>就任韩国总统后，韩朝关系有所缓和。<a>2019年2月朝鲜－美国高峰会</a>后，韩美宣布停止关键决断军演，韩美双方将用代号为“19-1同盟”的新联合军演取代“关键决断”。 </p> <h2>参考资料</h2> <h2>参见</h2> <ul><li><a>乙支自由卫士</a></li> <li><a title=\"鹞鹰（页面不存在）\">鹞鹰</a></li></ul>",
+    "navboxes": []
+  }
+}

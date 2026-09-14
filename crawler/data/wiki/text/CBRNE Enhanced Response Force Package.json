@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "CBRNE Enhanced Response Force Package",
+    "keyword": "CBRNE Enhanced Response Force Package",
+    "qid": "Q65122692"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "CBRNE Enhanced Response Force Package",
+    "article_title": "CBRNE Enhanced Response Force Package",
+    "page_id": 61230389,
+    "revision_id": 1325855980,
+    "revision_time": "2025-12-05T16:16:14Z",
+    "revision_sha1": "2b6ad32f32b8a5e902e4758b68e3cdc3ae86d12b",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1325855980",
+    "collected_at": "2026-08-21T02:46:08+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">CBRNE Enhanced Response Force Package</span></span>",
+    "html": "<figure><figcaption>Members of the <a title=\"Oregon Military Department\">Oregon National Guard</a> conducting <a title=\"Human decontamination\">decontamination</a> operations as part of a training exercise in 2014</figcaption></figure> <p><b>CBRNE Enhanced Response Force Packages</b> (<b>CERFP</b>) are an initiative of the <a>United States National Guard</a> designed to integrate existing national guard units into the broader federal and local civilian emergency response personnel in instances of <a title=\"Chemical, biological, radiological, nuclear and explosive\">chemical, biological, radiological, nuclear and explosive</a> (CBRNE) disasters. The creation of CERFPs by the <a>US Congress</a> in 2004, initially provided for the creation of 12 teams corresponding to the <a title=\"Federal Emergency Management Agency\">10 region designations</a> of the <a>Federal Emergency Management Agency</a>, and two teams for regions three and nine, on the <a title=\"US East Coast\">US east</a> and <a title=\"US West Coast\">west coasts</a> respectively. This was later expanded in 2006 for a total of 17 teams nationwide. </p><p>A CERFP consists of four to five elements: </p> <ul><li>Command and control, which directs the overall mission and reports to the <a title=\"Incident commander\">incident commander</a></li> <li>Search and rescue or extraction, which conducts rescue operations and the stabilization of damaged structures</li> <li>Decontamination, which conducts <a title=\"Mass-casualty incident\">mass casualty</a> decontamination</li> <li>Medical, which provides triage and medical support for victims and military personnel</li> <li>Fatalities search and recovery, which recovers <a title=\"Cadaver\">human remains</a></li></ul> <p>CERFPs have an expected response time of between six and 12 hours. They may consist of 200 or more personnel, who are trained to civilian standards set forth by the <a>Occupational Safety and Health Administration</a> and the <a>National Fire Protection Association</a>. </p> <h2>See also</h2> <ul><li><a>Emergency management</a></li> <li><a>Disaster response</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><cite>Buehrer, Lealan. <a href=\"https://web.archive.org/web/20180425120123/http://www.ang.af.mil/Media/Features/Article/863831/cerfp-when-first-responders-call-911/\">\"CERFP: When first responders call 911\"</a>. <i><a>Air National Guard</a></i>. Archived from <a href=\"https://www.ang.af.mil/Media/Features/Article/863831/cerfp-when-first-responders-call-911/\">the original</a> on April 25, 2018. Retrieved 7 July 2019.</cite></li> <li><cite><a href=\"https://web.archive.org/web/20190707155753/https://static.e-publishing.af.mil/production/1/af_a4/publication/afttp3-2.79/afttp_3-2.79.pdf\">\"Chemical, Biological, Radiological, Nuclear, and High-Yield Explosives Enhanced Response Force Package (CERFP)/Homeland Response Force (HRF) Operations\"</a> (PDF). <i><a>United States Air Force</a></i>. 2013. Archived from <a href=\"https://static.e-publishing.af.mil/production/1/af_a4/publication/afttp3-2.79/afttp_3-2.79.pdf\">the original</a> (PDF) on July 7, 2019. Retrieved 7 July 2019.</cite></li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M22烟雾弹",
+    "keyword": "M22烟雾弹",
+    "qid": "Q5282571"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "1-甲氨基蒽醌",
+    "article_title": "1-甲氨基蒽醌",
+    "page_id": 7461063,
+    "revision_id": 91052882,
+    "revision_time": "2026-01-10T04:10:32Z",
+    "revision_sha1": "e112bdf9a1be96e76ff9ad70a91e6ff6d8cb07ff",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91052882&variant=zh-cn",
+    "collected_at": "2026-08-21T03:59:54+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">1-甲氨基蒽醌</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"2\">1-甲氨基蒽醌<br>分散红9 </th></tr> <tr> <td colspan=\"2\"> </td></tr> <tr> <td colspan=\"2\"> </td></tr> <tr> <td colspan=\"2\"><a title=\"首选IUPAC名称\">首选IUPAC名</a><br>1-(Methylamino)anthracene-9,10-dione </td></tr> <tr> <td>别名 </td> <td>1-(Methylamino)anthraquinone<br>Solvent Red 111<br>C.I. 60505（<a>国际颜料索引</a>）<br> </td></tr> <tr> <th colspan=\"2\">识别 </th></tr> <tr> <td><a>CAS号</a> </td> <td><a href=\"https://commonchemistry.cas.org/detail?cas_rn=82-38-2\">82-38-2</a> <sup> Y</sup> </td></tr> <tr> <td><a>PubChem</a> </td> <td><a href=\"https://pubchem.ncbi.nlm.nih.gov/compound/24896772\">24896772</a> </td></tr> <tr> <td><a>SMILES</a> </td> <td> <ul><li>O=C2c1ccccc1C(=O)c3c2cccc3NC</li></ul> </td></tr> <tr> <td><a title=\"欧盟编号\">EINECS</a> </td> <td><a href=\"http://ecb.jrc.ec.europa.eu/esis/index.php?GENRE=ECNO&amp;ENTREE=201-417-2\">201-417-2</a> </td></tr> <tr> <th colspan=\"2\">性质 </th></tr> <tr> <td><a>化学式</a> </td> <td>C<sub>15</sub>H<sub>11</sub>NO<sub>2</sub> </td></tr> <tr> <td><a>摩尔质量</a> </td> <td>237.25 g·mol<sup>−1</sup> </td></tr> <tr> <td>外观 </td> <td>红色粉末 </td></tr> <tr> <td><a>熔点</a> </td> <td>170—172 °C（443—445 K） </td></tr> <tr> <td colspan=\"2\">若非注明，所有数据均出自<a title=\"标准状态\">标准状态（25 ℃，100 kPa）</a>下。 </td></tr></tbody></table> <p><b>1-甲氨基蒽醌</b>（英语：1-(methylamino)anthraquinone，也称为<b>分散红9</b>，Disperse Red 9）是<a>蒽醌</a>的一种衍生物，可作红色<a>染料</a>。1-甲氨基蒽醌用作<a title=\"彩色烟雾（页面不存在）\">彩色烟雾</a>中紫红色烟雾的配方，除此之外也用于<a>M18烟雾弹</a>和一些<a>染料包</a>。1-甲氨基蒽醌的发烟特性可以通过将惰性材料（如<a>环氧树脂</a>）涂抹于染料粒子上来改善。 </p> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "美国国防语言学院",
+    "keyword": "美国国防语言学院",
+    "qid": "Q1102209"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "美国国防语言学院",
+    "article_title": "美国国防语言学院",
+    "page_id": 1627340,
+    "revision_id": 89990864,
+    "revision_time": "2025-11-14T17:36:46Z",
+    "revision_sha1": "3083db95bf4ed75127091dca2952e4ed0a601244",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89990864&variant=zh-cn",
+    "collected_at": "2026-08-20T15:41:10+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国国防语言学院</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">国防语言学院</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">创办时间</th><td>1963</td></tr><tr><th scope=\"row\"><a title=\"指挥官\">院长</a></th><td><a>上校</a> Danial D. Pick </td></tr><tr><th scope=\"row\">校址</th><td><a>美国</a><a>加州</a><a>蒙特雷</a></td></tr><tr><th scope=\"row\">网站</th><td><a href=\"http://www.dliflc.edu\">www.dliflc.edu DLIFLC - HP</a></td></tr><tr><td colspan=\"2\"><table> <tbody><tr><th>位置</th></tr><tr><td> </td></tr> </tbody></table></td></tr></tbody></table> <p><b>国防语言学院</b>（Defense Language Institute）是一间<a>美国国防部</a>的语言教育和研究学院，为国防部提供语言及文化培训。 位于<a>美国</a><a title=\"加利福尼亚州\">加州</a><a title=\"蒙特雷 (加利福尼亚州)\">蒙特雷</a>。 </p><p>国防语言学院的主要任务是为美国陆、海、空军和各语言训练中心制订综合大纲；指导、帮助三军和各语言训练中心制订训练计划；满足各军、兵种对外国军事人员进行英语教学所提出的各项要求；对全军外语教学和英语教学给予必要的技术指导，即审批计划，提供方法，考核教员，审查教材、科目内容，规定教学要求，制定语言能力和技巧的考试标准。 </p> <h2>历史</h2> <p>其前身，是成立于1942年的<a title=\"军事情报局 (美国)（页面不存在）\">军事情报勤务</a>语言学校（MISLS）。该校是为满足<a>太平洋战争</a>的需要开办的，主要安排<a>日裔美国人</a>出身人士讲授<a>日语</a>，让与日军作战的前线部队更好地实施侦察与审问战俘。 </p><p>随着<a>冷战</a>的开始，美军和情报机构急需掌握<a>东欧</a>及<a>中亚</a>地区语言的人才，军情语言学校的规模迅速膨胀。1963年，美国军方以该校为基础，吸收了原本隶属于美国空军和海军的一些外语培训机构，正式组建国防语言学院。 </p><p>1964年，美国全面介入<a>越南战争</a>后，国防语言学院转而大规模提供<a>越南语</a>培训课程，1965-1973年，共有约两万名军方及情报人员在国防语言学院接受越南语培训，其中大部分参加的是为期8周的短期培训班。 </p><p>2001年反恐战争打响以来，国防语言学院又紧急向美国军方派出了大批会讲<a>普什图语</a>、<a>达里语</a>、<a>乌尔都语</a>和<a>阿拉伯语</a>的人才。 </p> <h2>参考资料</h2> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "美国陆军训练与准则司令部（TRADOC）",
+        "format": "text/html",
+        "sha256": "cc2405698172181a71159d39722b095c3ccce57e9452b93b468c11da085b3488",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>美国陆军训练与准则司令部</a>（TRADOC）</th></tr><tr><th scope=\"row\" class=\"navbox-group\">附属司令部</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军参军司令部（页面不存在）\">参军司令部</a></li> <li><a title=\"美国陆军军事训练中心（页面不存在）\">军事训练中心</a></li> <li><a title=\"美国陆军联合兵种司令部\">联合兵种中心</a></li> <li><a title=\"美国陆军联合兵种支援司令部（页面不存在）\">联合兵种支援司令部</a> / <a title=\"支援中心（页面不存在）\">支援中心</a></li> <li><a title=\"美国陆军训练与条令司令部分析中心（页面不存在）\">分析中心</a></li></ul> </td><td rowspan=\"3\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">基地</th><td class=\"navbox-list\"> <ul><li><a>阿伯丁试验场</a></li> <li><a title=\"卡莱尔兵营（页面不存在）\">卡莱尔兵营</a></li> <li><a title=\"贝尔堡 (美国)（页面不存在）\">贝尔堡</a></li> <li><a>班宁堡</a></li> <li><a title=\"尤斯蒂斯堡（页面不存在）\">尤斯蒂斯堡</a></li> <li><a>戈登堡</a></li> <li><a title=\"瓦丘卡堡（页面不存在）\">瓦丘卡堡</a></li> <li><a title=\"杰克逊堡基地\">杰克逊堡</a></li> <li><a>欧文堡国家训练中心</a></li> <li><a>诺克斯堡</a></li> <li><a>莱文沃思堡</a></li> <li><a title=\"李堡（页面不存在）\">李堡</a></li> <li><a>伦纳德伍德堡</a></li> <li><a>鲁克尔堡</a></li> <li><a>锡尔堡</a></li> <li><a title=\"蒙特利堡（页面不存在）\">蒙特利堡</a></li> <li><a>红石兵工厂</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">学校</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军空中突击学校（页面不存在）\">空中突击学校</a></li> <li><a title=\"美国陆军防空炮兵学校（页面不存在）\">防空炮兵学校</a></li> <li><a title=\"美国陆军空降兵学校（页面不存在）\">空降兵学校</a></li> <li><a title=\"美国陆军装甲兵学校（页面不存在）\">装甲兵学校</a></li> <li><a title=\"美国陆军航空兵训练中心（页面不存在）\">航空兵学校</a></li> <li><a title=\"美国陆军基础训练\">新兵训练</a></li> <li><a title=\"美国陆军生化兵学校（页面不存在）\">生化兵学校</a></li> <li><a>美国陆军狙击兵学校</a></li> <li>格斗学校</li> <li><a title=\"美国陆军指挥参谋学院\">指挥参谋学院</a></li> <li><a>国防语言学院</a></li> <li><a title=\"美国陆军工程兵学校（页面不存在）\">工程兵学校</a></li> <li><a title=\"美国陆军炮兵学校（页面不存在）\">炮兵学校</a></li> <li><a title=\"美国陆军步兵学校\">步兵学校</a></li> <li><a title=\"美国陆军情报中心（页面不存在）\">情报中心</a></li> <li><a title=\"美国陆军高级空降兵学校（页面不存在）\">高级空降兵学校</a></li> <li><a title=\"美国陆军后勤大学\">后勤大学</a></li> <li><a title=\"陆军山地作战学校（页面不存在）\">山地作战学校</a></li> <li><a title=\"陆军军官候选学校（页面不存在）\">军官候选学校</a></li> <li><a title=\"美国陆军探路者学校（页面不存在）\">探路者学校</a></li> <li><a title=\"美国陆军电力学校（页面不存在）\">电力学校</a></li> <li><a title=\"美国陆军军需学校（页面不存在）\">军需学校</a></li> <li><a>游骑兵学校</a></li> <li><a title=\"高级军事研修学校（页面不存在）\">高级军事研修学校</a></li> <li><a title=\"美国陆军军士长学院（页面不存在）\">军士长学院</a></li> <li><a title=\"美国陆军特种部队选拔与训练课程（页面不存在）\">特种部队选拔课程</a></li> <li><a title=\"士兵支援学院（页面不存在）\">士兵支援学院</a></li> <li><a title=\"美国陆军战争学院\">战争学院</a></li> <li><a title=\"美国陆军准尉候选学校（页面不存在）\">准尉候选学校</a></li></ul> </td></tr></tbody></table>"
+      },
+      {
+        "title": "美国联邦军事院校",
+        "format": "text/html",
+        "sha256": "6711801cdb4296e0d0134482b2fac90d6d52d7bf57f4db5bfa5244ec3bf3e1c7",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>美国联邦军事院校</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国联邦军事院校\">联邦军校</a></th><td class=\"navbox-list\"> <ul><li><a title=\"西点军校\">陆军学院</a></li> <li><a title=\"美国海军学院\">海军学院</a></li> <li><a title=\"美国空军学院\">空军学院</a></li> <li><a title=\"美国海岸警卫队学院\">海岸警卫队学院</a></li> <li><a>美国商船学院</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">学院</th><td class=\"navbox-list\"> <ul><li><a title=\"美国空军技术学院\">空军技术学院</a></li> <li><a title=\"美国空军社区学院（页面不存在）\">美国空军社区学院</a></li> <li><a>国防语言学院</a></li> <li><a title=\"海军研究生院\">美国海军研究院</a></li> <li><a title=\"制服部队健康科学大学（页面不存在）\">制服部队健康科学大学</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">参谋学院</th><td class=\"navbox-list\"> <ul><li><a title=\"联合部队参谋学院（页面不存在）\">联合部队参谋学院</a></li> <li><a title=\"美国陆军指挥参谋学院\">陆军指挥参谋学院</a></li> <li><a title=\"美国陆军战争学院\">陆军战争学院</a></li> <li><a title=\"美国陆军准尉生涯学院（页面不存在）\">准尉生涯学院</a></li> <li><a title=\"美国海军陆战队大学\">海军陆战队大学</a></li> <li><a title=\"海军陆战队战争学院（页面不存在）\">海军陆战队战争学院</a></li> <li><a title=\"国防大学 (美国)\">国防大学</a></li> <li><a>海军战争学院</a></li> <li><a title=\"高级军事研修学校（页面不存在）\">高级军事研修学校</a></li> <li><a title=\"美国空军指挥参谋学院（页面不存在）\">空军指挥参谋学院</a></li> <li><a title=\"美国空军大学\">空军大学</a></li> <li><a title=\"空军战争学院（页面不存在）\">空军战争学院</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">预科</th><td class=\"navbox-list\"> <ul><li><a title=\"西点军校预科（页面不存在）\">陆军学院预科</a></li> <li><a title=\"美国海军学院预科（页面不存在）\">海军学院预科</a></li> <li><a title=\"美国空军学院预科（页面不存在）\">空军学院预科</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

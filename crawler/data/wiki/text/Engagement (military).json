@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Military engagement",
+    "keyword": "Military engagement",
+    "qid": "Q48767773"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Engagement (military)",
+    "article_title": "Engagement (military)",
+    "page_id": 15296586,
+    "revision_id": 1350554220,
+    "revision_time": "2026-04-22T15:57:38Z",
+    "revision_sha1": "22ebb4f492c0069e97189d3516ad20027e1da613",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1350554220",
+    "collected_at": "2026-08-21T00:31:57+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Engagement (military)</span></span>",
+    "html": "<p>A military <b>engagement</b> can be defined generally as <a title=\"Combat\">combat</a> between two forces – neither larger than a <a title=\"Division (military)\">division</a> nor smaller than a <a title=\"Company (military unit)\">company</a> – in which each has an assigned or perceived <a title=\"Military operation\">mission</a>, or broadly as a physical confrontation between belligerents. An engagement begins when the attacking force initiates combat in pursuit of its mission, and ends when the attacker has accomplished the mission, or ceases to try to accomplish the mission, or when one or both sides receive sufficient <a title=\"Reinforcement\">reinforcements</a>, thus initiating a new engagement. </p><p>As a tactical mission, the engagement is often a part of a <a title=\"Battle\">battle</a>. An engagement normally lasts one to two days; it may be as brief as a few hours and is rarely longer than five days. It is at this scale of combat that <a title=\"Military tactics\">tactical</a> engagement ranges of weapons and support systems become important to the troops and their commanders. </p> <h2>See also</h2> <ul><li><a>Meeting engagement</a></li> <li><a>Military campaign</a></li></ul> <h2>References</h2> <h2>Sources</h2> <ul><li><a title=\"Trevor N. Dupuy\">Dupuy, T.N.</a> (Col. ret.), <i>Understanding war: History and Theory of combat</i>, Leo Cooper, London, 1992</li> <li><a title=\"Richard Simpkin\">Simpkin, Richard</a>, <i>Race to the Swift: Thoughts on Twenty-first Century Warfare</i>. Foreword by <a>Donn A. Starry</a>. London: Brassey's Defence, 1985. <a title=\"ISBN (identifier)\">ISBN</a> <a title=\"Special:BookSources/0-08-031170-9\">0-08-031170-9</a>.</li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

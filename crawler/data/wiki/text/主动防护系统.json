@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "主动防御系统",
+    "keyword": "主动防御系统",
+    "qid": "Q333043"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "主动防护系统",
+    "article_title": "主动防护系统",
+    "page_id": 3963060,
+    "revision_id": 90761209,
+    "revision_time": "2025-12-19T22:27:15Z",
+    "revision_sha1": "c1930eda12a230840d2f32b7ab23dd66ce3034cf",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90761209&variant=zh-cn",
+    "collected_at": "2026-08-20T08:43:10+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">主动防护系统</span></span>",
+    "html": "<p><b>主动防护系统</b>是指一种专门干扰视线内反装甲/反舰武器系统，使其不能寻获目标或击毁目标的技术装备。可分为软杀伤方式或硬杀伤方式。 </p> <h2>软杀伤</h2> <p>软杀伤是指使得敌方武器不能正常地获取己方信号，有削弱己方信号（雷达、红外）和制造假信号两种，最常见的干扰对象是<a>导弹</a>。 </p> <ul><li><a>红外诱饵弹</a></li> <li><a>干扰箔</a></li> <li><a>声响诱饵</a></li></ul> <h3>舰艇主动防御</h3> <ul><li><a title=\"Mk 36干扰弹发射器\">Mk 36超快速洒布舷外对抗箔条和诱饵发射系统 (SRBOC)</a></li> <li><a title=\"AN/SLQ-25水妖鱼雷反制系统（页面不存在）\">AN/SLQ-25水妖鱼雷反制系统</a></li> <li><a>AN/SLQ-32电子战系统</a></li></ul> <h3>军机主动防御</h3> <ul><li><a>AN/ALE-47反制洒布器</a></li> <li><a>AN/ALE-50拖曳诱饵系统</a></li> <li><a>AN/ALQ-144反制系统</a></li></ul> <h3>装甲主动防御</h3> <ul><li><a>AN/VLQ-6主动防御系统</a></li> <li><a>护卫主动防御系统</a></li> <li><a title=\"窗帘-1主动防御系统（页面不存在）\">窗帘-1主动防御系统</a></li> <li><a title=\"萨拉布主动防御系统（页面不存在）\">萨拉布主动防御系统</a></li></ul> <figure><figcaption><a>德国空军</a><a title=\"C-160运输机（页面不存在）\">C-160运输机</a>的电子对抗吊舱</figcaption></figure> <p>虽然软杀伤系统通常是军用的，从进入21世纪恐怖分子获得<a>便携式防空导弹</a>来攻击客机的可能性出现，民用机也开始采用这些系统。 </p> <h2>硬杀伤</h2> <p>硬杀伤包括： </p> <h3>防空武器</h3> <ul><li><a>RIM-7海麻雀导弹</a></li> <li><a>RIM-116滚体导弹</a></li> <li><a title=\"RIM-162导弹\">RIM-162进化型海麻雀导弹</a></li></ul> <ul><li><a>MIM-23鹰式导弹</a></li> <li><a>MIM-104爱国者导弹</a></li> <li><a>战区高空防御导弹</a></li></ul> <h3>装甲主动防御</h3> <ul><li><a>爆炸反应装甲</a></li> <li><a>电磁装甲</a></li> <li><a>战利品主动防御系统</a></li> <li><a title=\"铁拳 (主动防护系统)\">铁拳主动防御系统</a></li> <li><a title=\"铁帘主动防御系统（页面不存在）\">铁帘主动防御系统</a></li> <li><a title=\"快杀主动防御系统（页面不存在）\">快杀主动防御系统</a></li> <li><a>屏障主动防御系统</a></li> <li><a title=\"画眉鸟主动防御系统（页面不存在）\">画眉鸟主动防御系统</a></li> <li><a title=\"竞技场主动防御系统（页面不存在）\">竞技场主动防御系统</a></li> <li><a>阿富汗石主动防御系统</a></li> <li><a title=\"K2主战坦克\">MSSG主动防御系统</a></li> <li><a title=\"KAPS主动防御系统（页面不存在）\">KAPS主动防御系统</a></li> <li><a title=\"AMAP ADS主动防御系统（页面不存在）\">AMAP ADS主动防御系统</a></li> <li><a title=\"LEDS-150主动防御系统（页面不存在）\">LEDS-150主动防御系统</a></li> <li><a>GL5主动防护系统</a></li> <li>GL6主动防护系统</li></ul> <h2>参见</h2> <ul><li><a title=\"各国主动防御系统（页面不存在）\">各国主动防御系统</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "主动防御系统",
+        "format": "text/html",
+        "sha256": "a895d549b598993438cd421a2c0e4e78c2e41d983dcaac0c1340756d88e6099a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>主动防御系统</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">软杀</th><td class=\"navbox-list\"> <a title=\"AN/VLQ-6主动防御系统\">AN/VLQ-6</a> • <a title=\"K2主战坦克\">MSSG</a> • <a title=\"MUSS（页面不存在）\">MUSS</a> • <a title=\"萨拉布（页面不存在）\">萨拉布</a> • <a title=\"窗帘-1（页面不存在）\">窗帘-1</a> • <a title=\"护卫主动防御系统\">护卫</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">硬杀</th><td class=\"navbox-list\"> <a title=\"AMAP ADS（页面不存在）\">AMAP ADS</a> • <a title=\"画眉鸟式（页面不存在）\">画眉鸟式</a> • <a title=\"竞技场式（页面不存在）\">竞技场式</a> • <a title=\"GL5主动防护系统\">GL5</a> • <a title=\"KAPS（页面不存在）\">KAPS</a> • <a title=\"LEDS-150（页面不存在）\">LEDS-150</a> • <a title=\"阿富汗石主动防御系统\">阿富汗石</a> • <a title=\"屏障主动防御系统\">屏障</a> • <a title=\"快杀（页面不存在）\">快杀</a> • <a title=\"铁帘（页面不存在）\">铁帘</a> • <a title=\"铁拳主动防御系统\">铁拳</a> • <a title=\"战利品主动防御系统\">战利品</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

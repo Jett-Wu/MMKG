@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Task Force 6-26",
+    "keyword": "Task Force 6-26",
+    "qid": "Q7687283"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Task Force 6-26",
+    "article_title": "Task Force 6-26",
+    "page_id": 4446385,
+    "revision_id": 1360825237,
+    "revision_time": "2026-06-23T21:05:19Z",
+    "revision_sha1": "f4e3c0ee7833ca7d3570afba13f180c7541a4d19",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1360825237",
+    "collected_at": "2026-08-20T23:00:34+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Task Force 6-26</span></span>",
+    "html": "<p> <b>Task Force 6–26</b> was a United States Joint military/Government Agency, originally set-up to find \"<a title=\"High-value target\">High-value targets</a>\" (HVTs) in Iraq in the aftermath of <a>Operation Iraqi Freedom</a>. This <a title=\"United States Special Operations Forces\">Special Operations</a> unit is very similar to <a title=\"Joint Special Operations Command\">JSOC</a> <a>Task Force 121</a> which was created to capture <a>Saddam Hussein</a> and high-ranking <a>Al-Qaeda</a> members. The various name changes seen by the group are to ensure Operational Security, although their makeup and goals largely remain the same. The main objective of Task Force 6–26 was the capture or liquidation of terror leader <a>Abu Musab al-Zarqawi</a>, who led <a>Al-Qaeda in Iraq</a>. The unit is made up of U.S. Special Operations Forces members including <a>Delta Force</a>, <a title=\"United States Naval Special Warfare Development Group\">DEVGRU</a>, <a>24th Special Tactics Squadron</a> and the <a title=\"75th Ranger Regiment (United States)\">75th Ranger Regiment</a> along with the <a title=\"Central Intelligence Agency\">CIA</a>'s <a title=\"Special Activities Division\">Special Activities Center</a>. Other military and <a title=\"Defense Intelligence Agency\">DIA</a> personnel are believed to have been involved as 'limited' members of the unit, along with <a title=\"Federal Bureau of Investigation\">FBI</a> agents. </p><p>Members of 6–26 had fanned out in areas ranging from <a>Baghdad</a>, <a>Mosul</a> and to <a>Fallujah</a> and other areas in the contested <a title=\"Al Anbar Governorate\">Al Anbar</a> province in search of al-Zarqawi, and have been very successful in eliminating many leaders of his group, and killing al-Zarqawi on 7 June 2006. </p><p>The unit operated an <a title=\"Interrogation\">interrogation</a> cell at <a>Camp Nama</a>, one of Saddam Hussein's former military bases near Baghdad. There, American soldiers made one of the former Iraqi government's interrogation facilities into one of their own, calling it \"<a title=\"Camp Nama\">The Black Room</a>.\" In 2004 it was reported that the force was running a secret prison in Baghdad and abusing prisoners; the unit was implicated in two prisoner deaths. The unit has been under investigation since at least 2003, but prosecution has been elusive, as members of the unit used false identities and claimed to have lost 70 percent of their records due to a computer malfunction. The other primary name for the Task Force has been OCF, or Other Coalition Forces. In both cases the unit had command infrastructure in both theaters of war at an MSS (Mission Staging Site) in Baghdad, Iraq and at OCF compound at <a>Bagram Air Base</a>, Afghanistan. </p> <h2>See also</h2> <ul><li><a>Task Force 121</a></li> <li><a>Task Force 145</a></li> <li><a>Task Force ODIN</a></li> <li><a title=\"U.S. list of most-wanted Iraqis\">U.S. list of 55 most-wanted Iraqis</a></li> <li><a>Iraqi insurgency (2003–2011)</a></li> <li><a title=\"Human rights violations by the CIA\">Assassination and targeted killing by the CIA</a></li></ul> <h2>References</h2> <ul><li><cite>Gellman, Barton; R. Jeffrey Smith (8 December 2004). <a href=\"https://www.washingtonpost.com/wp-dyn/articles/A45373-2004Dec7.html\">\"Report to Defense Alleged Abuse By Prison Interrogation Teams\"</a>. <i>The Washington Post</i>. pp. A1.</cite></li></ul>",
+    "navboxes": []
+  }
+}

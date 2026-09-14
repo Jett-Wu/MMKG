@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "海蚋导弹诱饵",
+    "keyword": "海蚋导弹诱饵",
+    "qid": "Q4049214"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Seagnat",
+    "article_title": "Seagnat",
+    "page_id": 2361880,
+    "revision_id": 1353645361,
+    "revision_time": "2026-05-11T14:31:45Z",
+    "revision_sha1": "a9a2ed5a3107c8208b9269ea5ed46d0cac2331a9",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1353645361",
+    "collected_at": "2026-08-21T04:05:17+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Seagnat</span></span>",
+    "html": "<p>The <b>Seagnat</b> Control System (sometimes spelled <b>SeaGnat</b> or <b>Sea Gnat</b>) is a British decoy system produced by System Engineering &amp; Assessment (SEA) Ltd firing rounds produced by Chemring Countermeasures Ltd used on many <a>NATO</a> warships to safeguard against incoming <a title=\"Missile\">missiles</a>. </p><p>It started development in 1973 as a collaborative NATO project involving the United States, Britain, Germany, Norway and Denmark. The system is compatible with a modified <a>Mark 36 SRBOC</a> launching system which means it could be used by any ship with the SBROC, though the Seagnat rounds are not directly interchangeable. It was selected for use on the British <a>Type 23 frigate</a> in 1985 and limited production started in 1986. It went into service in 1987 aboard HMS Argus. </p> <figure><figcaption>Mk245 infrared round deployed from <a>USS <i>Carney</i></a> in the <a>Mediterranean Sea</a>.</figcaption></figure> <p>Each unit consists of six launchers that can be loaded with different rounds, depending on the threat: </p> <ul><li>Mk214 Seduction <a title=\"Chaff (radar countermeasure)\">Chaff</a>, which was designed to give a larger and more rapid cloud of chaff than existing SRBOC munitions at the time. </li> <li>Mk216 Distraction Chaff</li> <li>Mk245 \"GIANT\" IR Round</li> <li>Mk251 \"siren\" Active Decoy Round (only on later \"DLH\" versions)</li></ul> <p>The rounds are launched as decoys to trick incoming missiles into missing the ship or to prematurely detonating. </p><p>Rounds are launched from NATO modified 130mm <a>Mark 36 SRBOC</a> launchers, either fixed or trainable, and typically mounted in groups of around six barrels. </p><p>The Active Decoy Round has three phases: a low g rocket motor to project it away from the ship, a drogue to slow the round, and a <a title=\"Parasail\">parasail</a> wing that allows the decoy to slowly maneuver as it descends to the water. The device is 125 mm (4.9 in) diameter by 1 m (3 ft 3 in) long. It is powered by a <a title=\"Molten salt battery\">thermal battery</a> and its on-board computer allows the transmitters to radiate in either deception mode or noise (smart or barrage). Range is up to 500 m (1,600 ft) from the ship. </p> <h2>Operators</h2> <p>As of 2000 users included: </p> <ul><li>Australia</li> <li>Denmark</li> <li>Germany</li> <li>Greece</li> <li>Norway</li> <li>The Netherlands</li> <li>Portugal</li> <li>Spain</li> <li>United Kingdom</li> <li>United States</li></ul> <h2>References</h2> <h2>External links</h2> <p> Media related to <a href=\"https://commons.wikimedia.org/wiki/Category:Seagnat_(decoy_system)\">Seagnat (decoy system)</a> at Wikimedia Commons </p>",
+    "navboxes": []
+  }
+}

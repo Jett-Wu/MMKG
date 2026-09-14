@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "战役",
+    "keyword": "战役",
+    "qid": "Q831663"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "战役",
+    "article_title": "战役",
+    "page_id": 9321252,
+    "revision_id": 91194365,
+    "revision_time": "2026-01-21T07:56:15Z",
+    "revision_sha1": "017f7fff0c1d71a6476adb08054bff60c44e684e",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91194365&variant=zh-cn",
+    "collected_at": "2026-08-21T04:14:41+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">战役</span></span>",
+    "html": "<figure><figcaption>法国陆军在<a>乌尔姆战役</a>包围奥地利陆军</figcaption></figure> <p><b>战役</b>（法语：Campagne）是大规模军事作战，包含一系列相关军事行动，旨在于既定时空内达成战略或作战目标。此词汇在<a>法语</a>中称Campagne，于17世纪引入<a>英语</a>后变为Campaign，在<a>德语</a>则称Feldzug。<a title=\"特雷弗·N·杜普伊（页面不存在）\">特雷弗·N·杜普伊</a>称：“战役乃<a>战争</a>之一阶段，包含一系列在时空上相关联的军事行动，旨在达成单一而特定的战略目标或结果。战役可仅含一场<a>会战</a>，但通常涵盖长时间或广区域内的多场<a>会战</a>，然限于单一战区或划定地带。战役或仅历数周，惟一般延续数月，甚或一年。” </p><p><a>法兰西学术院</a>辞典称战役是“在同一地域、于一定期间内完成的全部战争行动。如荷兰战役、俄国战役、克里米亚战役。”法国将领<a title=\"艾蒂安·亚历山大·巴尔丹（页面不存在）\">艾蒂安·亚历山大·巴尔丹</a>于1841年出版的《陆军辞典》叙述：“战役，于多方面而言，与‘战争’同义。有时指敌对行动之全部时期，有时仅指其中之一部分；有时等同‘战役年度’或‘野战服役年度’；然战役未必总是长达一年。此词在陆上作战之为：一年中可行扎营或驻屯之时段；或一年内专用于军事行动与军队集结之时间；抑或敌对作战之计划、指挥、结果与终结。”苏联军事百科全书则叙述：“军团的战斗行动样式，根据统一的企图和计划，为解决战略任务、战役-战略任务而在战区或战略（战役）方向上实施的在目的、地点和时间上协调一致并互相联系的交战、战斗与突击的总和。” </p> <h2>参考文献</h2> <h2>参见</h2> <ul><li><a>世界战争列表</a></li></ul>",
+    "navboxes": []
+  }
+}

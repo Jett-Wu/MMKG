@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "美国陆军特种作战司令部",
+    "keyword": "美国陆军特种作战司令部",
+    "qid": "Q1342591"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "美国陆军特种作战司令部",
+    "article_title": "美国陆军特种作战司令部",
+    "page_id": 4491263,
+    "revision_id": 93853507,
+    "revision_time": "2026-08-11T15:32:32Z",
+    "revision_sha1": "5db7e38bc67975219f026dc3a6f1d98985de091e",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93853507&variant=zh-cn",
+    "collected_at": "2026-08-20T05:44:30+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国陆军特种作战司令部</span></span>",
+    "html": "<p><b>美国陆军特种作战司令部</b>（英语：United States Army Special Operations Command，字首缩写为USASOC）是<a>美国陆军</a>负责<a>特种作战</a>的司令部，总部位于<a>北卡罗来纳州</a><a title=\"布拉格堡 (北卡罗莱纳州)\">布拉格堡</a>，是<a>美国特种作战司令部</a>隶属的最大部门。其职责包括与陆军特种部队有关的组织、训练、教育、人员、装备、经费、管理、行动、部署等。 </p> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20130213211015/http://www.soc.mil/\">U.S. Army Special Operations Command</a> - official site</li></ul> <h2>相关条目</h2> <ul><li><a>美国陆军特种部队</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "美国特种作战司令部",
+        "format": "text/html",
+        "sha256": "4822463c16f824485b06d9c54580ad166f75d8e4dbf1a0a7dda0b1986975962c",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>美国特种作战司令部</a></th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"><a title=\"美国特种作战司令部领导层（页面不存在）\">领导层</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国联合特种作战司令部\">联合特种作战司令部</a><br>（<a>特别任务单位</a>）</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">陆军</th><td class=\"navbox-list\"> <ul><li><a title=\"三角洲部队\">D作战分遣队</a></li> <li><a title=\"美国陆军情报支援活动\">情报支援活动</a></li> <li><a title=\"美国陆军航空技术室\">航空技术室</a></li> <li><a title=\"美国陆军第75游骑兵团侦察连\">团侦察连</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">海军</th><td class=\"navbox-list\"> <ul><li><a title=\"美国海军特种作战开发群\">特种作战开发群</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">空军</th><td class=\"navbox-list\"> <ul><li><a title=\"美国空军第24特种战术中队（页面不存在）\">第24特种战术中队</a></li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"美国联合通讯单位（页面不存在）\">联合通讯单位</a></li></ul> </td></tr></tbody></table></td><td rowspan=\"6\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>陆军特种作战司令部</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"美国陆军特种部队\">特种部队</a></li> <li><a title=\"民政 (军事)（页面不存在）\">民政部队</a></li> <li><a title=\"美国心理作战（页面不存在）\">心理作战部队</a></li> <li><a title=\"美国陆军游骑兵\">游骑兵</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国陆军特种作战航空司令部\">航空司令部</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第160特种作战航空团\">第160航空团</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国陆军第1特种部队司令部\">第1特种部队司令部</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">特种部队群</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第1特种部队群\">第1群</a></li> <li><a title=\"美国陆军第3特种部队群（页面不存在）\">第3群</a></li> <li><a title=\"美国陆军第5特种部队群\">第5群</a></li> <li><a title=\"美国陆军第7特种部队群（页面不存在）\">第7群</a></li> <li><a title=\"美国陆军第10特种部队群（页面不存在）\">第10群</a></li> <li><a title=\"美国陆军第19特种部队群\">第19群</a></li> <li><a title=\"美国陆军第20特种部队群（页面不存在）\">第20群</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">心理作战群</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第4心理作战群\">第4群</a></li> <li><a title=\"美国陆军第8心理作战群\">第8群</a></li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"美国陆军第95民事旅（页面不存在）\">第95民事旅</a></li> <li><a title=\"美国陆军第528保障旅（页面不存在）\">第528保障旅</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国陆军第75游骑兵团\">第75游骑兵团</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军第1游骑兵营\">第1营</a></li> <li><a title=\"美国陆军第2游骑兵营\">第2营</a></li> <li><a title=\"美国陆军第3游骑兵营\">第3营</a></li> <li><a title=\"美国陆军第75游骑兵团军事情报营\">团军事情报营</a></li> <li><a title=\"美国陆军第75游骑兵团特种部队营\">团特种部队营</a></li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>肯尼迪特种作战训练中心</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国海军特种作战司令部\">海军特种作战司令部</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"海豹部队\">三栖特种部队</a></li> <li><a title=\"美国海军特种作战舟艇队（页面不存在）\">特种作战舟艇队</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特种作战群</th><td class=\"navbox-list\"> <ul><li>第1群</li> <li>第2群</li> <li>第4群</li> <li>第8群</li> <li>第11群</li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"美国海军特种作战中心（页面不存在）\">特种作战中心</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国海军陆战队特种作战司令部\">海军陆战队<br>特种作战司令部</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"美国海军陆战队关键技能操作员\">关键技能操作员</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国海军陆战队突袭兵团\">突袭兵团</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国海军陆战队第1突袭兵营（页面不存在）\">第1营</a></li> <li>第2营</li> <li>第3营</li> <li>突袭兵支援群</li> <li>突袭兵训练中心</li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国空军特种作战司令部\">空军特种作战司令部</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"美国空军伞降救援队员\">伞降救援队</a></li> <li><a title=\"美国空军特种侦察员\">特种侦察队</a></li> <li><a title=\"美国空军战斗控制组（页面不存在）\">战斗控制组</a></li> <li><a title=\"美国空军战斗救援官（页面不存在）\">战斗救援官</a></li> <li><a title=\"美国空军第137特种作战联队（页面不存在）\">特种战术官</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特种作战联队</th><td class=\"navbox-list\"> <ul><li><a title=\"美国空军第1特种作战联队（页面不存在）\">第1联队</a></li> <li><a title=\"美国空军第27特种作战联队（页面不存在）\">第27联队</a></li> <li><a title=\"美国空军第137特种作战联队（页面不存在）\">第137联队</a></li> <li><a title=\"美国空军第193特种作战联队（页面不存在）\">第193联队</a></li> <li><a title=\"美国空军第352特种作战联队（页面不存在）\">第352联队</a></li> <li><a title=\"美国空军第353特种作战联队（页面不存在）\">第353联队</a></li> <li><a title=\"美国空军第492特种作战联队（页面不存在）\">第492联队</a></li> <li><a title=\"美国空军第919特种作战联队（页面不存在）\">第919联队</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">战区特种作战司令部</th><td class=\"navbox-list\"> <ul><li><a title=\"美国非洲特种作战司令部（页面不存在）\">非洲</a></li> <li><a title=\"美国中央特种作战司令部（页面不存在）\">中央</a></li> <li><a title=\"美国欧洲特种作战司令部（页面不存在）\">欧洲</a></li> <li><a title=\"美国太平洋特种作战司令部\">太平洋</a> <ul><li><a title=\"美国驻韩特种作战司令部（页面不存在）\">韩国</a></li></ul></li> <li><a title=\"美国北方司令部\">北方</a></li> <li><a title=\"美国南方司令部\">南方</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

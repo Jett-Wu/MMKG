@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AVCATT",
+    "keyword": "AVCATT",
+    "qid": "Q4655033"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "AVCATT",
+    "article_title": "AVCATT",
+    "page_id": 7827175,
+    "revision_id": 1355625618,
+    "revision_time": "2026-05-22T23:21:36Z",
+    "revision_sha1": "b573df5d39880bd70df41765c9b851208b08865b",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1355625618",
+    "collected_at": "2026-08-21T04:09:54+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">AVCATT</span></span>",
+    "html": "<p><b>AVCATT</b> (<b>Aviation Combined Arms Tactical Trainer</b>) is a mobile <a title=\"Flight simulator\">aviation training simulator</a> developed by <a>L-3 Communications</a>, Link Simulation &amp; Training for the <a>United States Army</a> in 2001. Entire units (suites) have been fielded. </p><p>AVCATT is used by Active, Reserve and Army National Guard components. AVCATT supports unit collective and combined arms training for the <a>AH-64</a>, <a>UH-60</a>, <a>CH-47</a> and <a>OH-58</a> aircraft. Other AVCATT modules, such as the Non-Rated Crew-Member Manned Module (NCM3, a sub-system of AVCATT), can be linked to this base configuration to support specific unit training requirements. The NCM3 supports the training of non-rated crew members in crew coordination, flight, <a title=\"Air gunner\">aerial gunnery</a>, hoist and <a title=\"Cargo hook (helicopter)\">sling load</a>-related tasks. </p><p>AVCATT is a mobile, transportable, multi-station device that supports unit collective and <a title=\"Combined arms\">combined arms</a> training for helicopter aircrews. The AVCATT occupies two trailers with the NCM3 adding a third trailer containing two reconfigurable modules for the CH-47 and UH-60. Both the AVCATT and NCM3 use <a title=\"Helmet-mounted display\">helmet-mounted displays</a> (HMD). </p> <h2>Management</h2> <p>The Army Aviation Center (<a>Fort Novosel</a>) is a proponent. </p><p><a title=\"United States Army Training and Doctrine Command\">TRADOC</a> Capability Manager - Virtual &amp; Gaming (<a>Fort Leavenworth</a>) is the Capability Manager. PEO STRI PdM Maneuver Collective Training System, part of PM Integrated Training Environment is the Material Developer. </p><p>Cole Engineering Services, Inc, provides Post Deployment Software Support. </p><p>AVT Simulation provides concurrency upgrades as part of the AVCATT Reconnaissance Attack Contract. </p><p>It is interoperable with CCTT and VCCT. </p> <h2>Terrain data bases</h2> <ul><li>Afghanistan</li> <li><a>Fort Bliss</a></li> <li><a>Fort Campbell</a></li> <li><a>Fort Cavazos</a></li> <li><a>Fort Drum</a></li> <li><a>Fort Irwin National Training Center</a></li> <li><a>Fort Bragg</a></li> <li><a>Fort Benning</a></li> <li><a>Fort Stewart</a></li> <li><a title=\"Joint Multinational Command Training Center\">Grafenwoehr-Hohenfels</a></li> <li>Hawaii</li> <li>Iraq</li> <li><a>Joint Base Lewis McChord</a></li> <li>Korea</li></ul> <h2>References</h2> <ul><li><a href=\"https://web.archive.org/web/20161019213406/http://www.peostri.army.mil/PRODUCTS/AVCATT/\">PEO STRI Website for Aviation Combined Arms Tactical Trainer (AVCATT)</a></li></ul> <h2>External links</h2> <ul><li><a href=\"https://web.archive.org/web/20061018094521/http://www.link.com/avcatt.html\">L-3 Communications website for AVCATT</a></li> <li><a href=\"https://web.archive.org/web/20070930220341/http://www.link.com/videos/L3_AVCATT.mpg\">MPEG-video of the AVCATT collective training system</a></li> <li><a href=\"https://web.archive.org/web/20070928023007/http://www.link.com/videos/MPEGS/AVCATT.mpg\">Older MPEG-video demonstrating AVCATT's capabilities</a></li> <li><a href=\"http://coleengineering.com/\">Cole Engineering Services Inc</a></li> <li><a href=\"http://avtsim.com/\">AVT Simulation</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "L3Harris Technologies",
+        "format": "text/html",
+        "sha256": "23429b95b86ba2ced2bcfb5628a237ae2381c1334d4fe05b5412765fb16a18f6",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a title=\"L3Harris\">L3Harris Technologies</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">Divisions and<br>subsidiaries</th><td class=\"navbox-list\"> <ul><li><a>Aerojet Rocketdyne</a></li> <li><a>EDO Corporation</a></li> <li><a>L-3 Communication Combat Propulsion Systems</a></li> <li><a>Wescam</a></li></ul> </td><td rowspan=\"4\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">Products and<br>services</th><td class=\"navbox-list\"> <ul><li><a>AN/ALQ-99</a></li> <li><a>AN/ALQ-172</a></li> <li><a>AN/AQS-13</a></li> <li><a>AN/PEQ-15</a></li> <li><a>AN/PEQ-16</a></li> <li><a>AN/PRC-117</a></li> <li><a>AN/PRC-150</a></li> <li><a>AN/PRC-152</a></li> <li><a>AN/PRC-160</a></li> <li><a>AN/PRC-163</a></li> <li><a>AN/PSQ-42</a></li> <li><a>AN/PVS-14</a></li> <li><a>AN/PVS-17</a></li> <li><a>AVCATT</a></li> <li><a title=\"L3Harris EA-37B Compass Call\">EA-37B Compass Call</a></li> <li><a>EMARSS</a></li> <li><a title=\"L3Harris OA-1K Skyraider II\">OA-1K Skyraider II</a></li> <li><a title=\"Boeing RC-135\">RC-135 mission systems</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">People</th><td class=\"navbox-list\"> <ul><li><a>Chris Kubasik</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Places</th><td class=\"navbox-list\"> <ul><li><a>Melbourne, Florida</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"> <ul><li> <b><a title=\"Category:L3Harris Technologies\">Category</a></b></li> <li> <b><a href=\"https://commons.wikimedia.org/wiki/L3Harris_Technologies\">Commons</a></b></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

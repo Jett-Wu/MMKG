@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "中国人民解放军陆军后勤训练基地",
+    "keyword": "中国人民解放军陆军后勤训练基地",
+    "qid": "Q48896148"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "中国人民解放军陆军后勤训练基地",
+    "article_title": "中国人民解放军陆军后勤训练基地",
+    "page_id": 5763219,
+    "revision_id": 63187679,
+    "revision_time": "2020-12-12T06:40:50Z",
+    "revision_sha1": "50f75f2b8adbd60aaf6a6691b81f3e3adb8428c9",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=63187679&variant=zh-cn",
+    "collected_at": "2026-08-20T09:24:29+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国人民解放军陆军后勤训练基地</span></span>",
+    "html": "<table class=\"infobox\"><caption>中国人民解放军陆军后勤训练基地</caption><tbody><tr><td colspan=\"2\"><a>中国人民解放军军徽</a></td></tr><tr><th colspan=\"2\">主要领导</th></tr><tr><th colspan=\"2\">机构概况</th></tr><tr><th scope=\"row\">上级机构</th><td><a>中国人民解放军陆军后勤部</a></td></tr><tr><th scope=\"row\">机构类型</th><td>中国人民解放军陆军后勤部直属单位<br>中国人民解放军陆军训练机构</td></tr><tr><th colspan=\"2\">联络方式</th></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">总部</th></tr><tr><th scope=\"row\">实际地址</th><td><a>北京市</a></td></tr><tr><td colspan=\"2\"> </td></tr><tr><th colspan=\"2\">机构沿革</th></tr><tr><th scope=\"row\">成立时间</th><td>2017年</td></tr></tbody></table> <p><b>中国人民解放军陆军后勤训练基地</b>，位于<a>北京市</a>，是<a>中国人民解放军陆军后勤部</a>直属单位。 </p> <h2>沿革</h2> <p>2017年7月31日，中国人民解放军陆军后勤训练基地成立大会在北京召开，<a>中国人民解放军陆军后勤部</a>党委首长，机关官兵代表共120多人参加大会。中国人民解放军陆军后勤部部长向训练基地授予军旗，中国人民解放军后勤部政委代表部党委作主题讲话。 </p> <h2>历任领导</h2> <table class=\"multicol\"><tbody><tr> <td> <dl><dt>司令员</dt></dl> <ul><li>[[]]（2017年—）</li></ul> <p> </p> </td> <td> <dl><dt>政治委员</dt></dl> <ul><li>[[]]（2017年—）</li></ul> <p> </p> </td></tr></tbody></table> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

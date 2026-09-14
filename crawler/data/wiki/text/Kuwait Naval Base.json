@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "爱国者营",
+    "keyword": "爱国者营",
+    "qid": "Q6448859"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Kuwait Naval Base",
+    "article_title": "Kuwait Naval Base",
+    "page_id": 32881960,
+    "revision_id": 1364985174,
+    "revision_time": "2026-07-19T17:29:15Z",
+    "revision_sha1": "4f7fa1a7f562808604a700185799744a1a39fa29",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1364985174",
+    "collected_at": "2026-08-21T03:23:08+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Kuwait Naval Base</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Mohammed Al-Ahmad Kuwait Naval Base</th></tr><tr><td colspan=\"2\"><i>Mohammed Al-Ahmad Kuwait Naval Base<br>Camp Patriot</i></td></tr><tr><td colspan=\"2\">Al-Julaia'a, <a>Al Ahmadi District</a> </td></tr><tr><td colspan=\"2\"><a>United States Marine Corps</a> of the <a>31st Marine Expeditionary Unit</a> load up on a Landing Craft Utility</td></tr><tr><th colspan=\"2\">Site information</th></tr><tr><th scope=\"row\">Type</th><td>Naval base</td></tr><tr><th colspan=\"2\">Location</th></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">Site history</th></tr><tr><th scope=\"row\">In use</th><td>(2003-)</td></tr></tbody></table> <p><b>Mohammed Al-Ahmad Kuwait Naval Base</b> is a <a>Kuwaiti Navy</a> base on the eastern coast of <a>Kuwait</a>. It is named after <a>Mohammed Ahmad Al-Jaber Al-Sabah</a>, the first <a title=\"Ministry of Defense (Kuwait)\">Defense Minister of Kuwait</a>. The base is also used by the <a>United States Army</a>, <a title=\"United States Navy\">Navy</a> and <a title=\"United States Coast Guard\">Coast Guard</a>. A main deployment group of the US Navy, the <a>United States Fifth Fleet</a> using the name <b>Camp Patriot</b>, it is used by US Military and <a title=\"Military of Kuwait\">Kuwaiti Forces</a> to conduct military operations and training exercises. </p><p>The naval base also has a heliport with the <a title=\"International Civil Aviation Organization airport code\">ICAO designator</a> OKNB. </p> <h2>See also</h2> <ul><li><a>Chief of the General Staff (Kuwait)</a></li> <li><a>History of the United States Marine Corps</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

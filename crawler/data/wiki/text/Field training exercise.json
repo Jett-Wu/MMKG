@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "野战演习",
+    "keyword": "野战演习",
+    "qid": "Q1714297"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Field training exercise",
+    "article_title": "Field training exercise",
+    "page_id": 12693906,
+    "revision_id": 1357172284,
+    "revision_time": "2026-06-01T03:52:19Z",
+    "revision_sha1": "c36c56aa75ff29aba69e771280c3ec4d1a543cdd",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1357172284",
+    "collected_at": "2026-08-21T00:06:27+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Field training exercise</span></span>",
+    "html": "<p>A <b>field training exercise</b>, generally shortened to the acronym \"<b>FTX</b>\" or simply referred to as going to \"<b>the field</b>\", is a coordinated exercise conducted by <a title=\"Military\">military</a> units for training purposes. These are often <a title=\"Military simulation\">military simulations</a> conducted in open areas instead of training facilities or <a title=\"Military academy\">military academies</a>, such as <a title=\"Training area\">training areas</a>, <a title=\"Bombing range\">bombing ranges</a>, and even closed-off, typically publicly-accessible areas. </p> <h2>In active duty</h2> <p>Field training exercises are usually practice \"mini-battles\" which provide fairly realistic scenarios and situations based on actual situations a unit might face if deployed. While squad and <a title=\"Platoon\">platoon</a> sized units can conduct an FTX, most of these exercises involve units ranging from a <a title=\"Company (military unit)\">company</a> up to a <a title=\"Regiment\">regiment</a> or <a title=\"Brigade\">brigade</a>. Field training exercises rarely reach <a title=\"Division (military)\">division</a> strength. </p><p>The exercise is usually carefully planned out by <a title=\"Field officer\">field grade</a> or <a title=\"General officer\">general officers</a>, usually without disclosing plans or other information to <a title=\"Company-grade officer\">company-grade officers</a>. This makes the situation more unpredictable and realistic since company-grade officers make the majority of quick and immediate decisions on the battlefield. Nearly every possibility is considered during planning, and often the scenarios can be more difficult or more far-fetched than actual battles, thus sharpening the skills of those participating to a level which will surpass that of the enemy. </p> <h2>In basic training</h2> <p>Most nation's armed forces implement field training exercises into their <a title=\"Basic military training\">basic military training</a> courses. The purpose of this is to give soon-to-be soldiers a taste of battle before they leave basic training, and can act as a medium to perform <a title=\"Summative assessment\">summative</a> and <a title=\"Formative assessment\">formative</a> assessments. This also allows instructors to look for mistakes and correct them before their recruits graduate their course and potentially go to battle. </p> <h2>U.S. military examples</h2> <p>All branches of the <a>United States Armed Forces</a> utilise field training exercises in their basic training courses for enlistees and officers. In the <a title=\"United States Army\">Army</a> and often in other branches, the last few days of basic training are used to conduct a field training exercise where recruits can practice the skills they have learned over the past several weeks of training. </p> <ul><li>The <a>101st Airborne Division</a> is famous for its field training exercises. Most of its brigades or regiments conduct their own field training exercises annually, and has conducted division wide exercises on occasion. These exercises generally consist of the entire unit deploying to the location by parachute, followed by multi-day engagements with the \"enemy\".</li></ul> <ul><li>The <a>United States Air Force</a> conducts <a title=\"Red Flag (USAF)\">Operation Red Flag</a> four to six times a year. This is a multifaceted field training exercise consisting of various things such as air-to-air and air-to-ground engagements, mid-air refueling, <a title=\"Reconnaissance\">reconnaissance</a>, <a title=\"Close air support\">close air support</a>, <a title=\"Airlift\">airlift</a>, rescue operations, and <a title=\"Special forces\">special forces</a> operations.</li></ul> <h2>See also</h2> <ul><li><a>Recruit training</a></li> <li><a>Composite Unit Training Exercise</a></li></ul> <h2>Notes</h2>",
+    "navboxes": []
+  }
+}

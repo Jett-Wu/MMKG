@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "战术空中导航系统",
+    "keyword": "战术空中导航系统",
+    "qid": "Q1332749"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "戰術空中導航系統",
+    "article_title": "戰術空中導航系統",
+    "page_id": 1238362,
+    "revision_id": 88085293,
+    "revision_time": "2025-07-04T13:10:53Z",
+    "revision_sha1": "63ab83b82ef3cfe08df0a133d05d290b1b7f4b07",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88085293&variant=zh-cn",
+    "collected_at": "2026-08-21T03:44:01+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">战术空中导航系统</span></span>",
+    "html": "<figure><figcaption><a>德国</a>的VORTAC TGO（TANGO），图中设施最高点就是战术空中导航系统的天线</figcaption></figure> <figure><figcaption><a>航图</a>上表示战术空中导航系统的符号</figcaption></figure> <p><b>战术空中导航系统</b>（英语：<b>Tactical Air Navigation</b>，<a>缩写</a>为<b>TACAN</b>，通称<b>塔康</b>），通常由<a>军队</a>使用，与民航用途<a title=\"测距仪\">DME</a>/<a>VOR</a>功能相近，可以为使用者（如<a title=\"航空母舰\">航母</a>、<a>空军基地</a>等）提供目的地的方位和斜距，但精确度比<a title=\"测距仪\">DME</a>/<a>VOR</a>更高。 当<a>塔康</a>与<a>VOR</a>并设时，两系统合称为“VORTAC”，在这一系统中，其他飞机可以使用该系统提供的<a title=\"测距仪\">DME</a>信息作为着陆参考，配备了塔康设备的飞机则可以以其作非精确进近着陆的导航 。<a>美国</a><a>NASA</a>的航天飞机就曾特别设计在返回着陆时以塔康设备作非精确进近着陆，但现在已由<a>GPS</a>系统取代。<a title=\"中华民国国军\">国军</a>就在<a>太平岛</a>配备了 塔康系统。装载在飞行器上的塔康系统可以调频以便接收目的地信号，起初塔康仅可以进行地对空的信号收发，但后来亦能够进行地对空/空对空的方位和斜距信息沟通。 </p> <h2>历史</h2> <p><a>第二次世界大战</a>时，<a>英國</a>曾开发一种<a title=\"仪表轰炸系统（页面不存在）\">仪表轰炸系统</a>，而<b>战术空中导航系统</b>就是这个系统的衍生、进化产品。 1955年起，美军开始采用战术空中导航系统。 </p> <h2>操作</h2> <figure><figcaption>一个美国空军的塔康发射器</figcaption></figure> <p><b>战术空中导航系统</b>为使用调频950-1215<a>MHz</a>，属于<a>特高频</a>（UHF）波段。 </p> <h3>精确度</h3> <ul><li><b>战术空中导航系统</b>的理论精确度是<a title=\"测距仪\">DME</a>的九倍以上，但实际上塔康仅比DME精确三倍左右。</li> <li>135 <a>Hz</a>的方位组件误差值是±1°或±0.0182（63/3470）米，而<a>DME</a>误差值是185米（±0.1<a>海里</a>）</li></ul> <h3>优点</h3> <figure><figcaption>位于<a>申雅岛</a>的塔康发射站</figcaption></figure> <ul><li>由于方位和范围的单位结合在一个系统中，因此比庞大而累赘<a>甚高频全向信标</a>（VOR）需要更少的空间，塔康系统理论上可被放置在大楼、卡车、飞机或船舶上，并在短期内运行。</li> <li>机载塔康接收器可用于空对空方式沟通，从而允许两辆相邻友机得悉两者相对方位和距离。</li></ul> <h3>缺点</h3> <figure><figcaption>相对于塔康，甚高频全向信标（VOR）显得非常累赘。</figcaption></figure> <ul><li>操作设计缺乏对播送能力和隐形功能，使飞机可以容易地找到船舶和土地。</li> <li>缺乏信息加密，敌人可以简单地以机载的塔康接收器撷取信息并对载体攻击。</li> <li>部分型号的塔康系统可以将军事信息发送给盟军飞机，塔康系统很可能被功能类似的<a title=\"JPALS（页面不存在）\">JPALS</a>或差分<a>GPS</a>系统（区域增强系统）取代。</li> <li>部分型号的塔康系统采用900 RPM的旋转天线。由于天线功率相当大，且必须每天24小时旋转，随使用时间增长精确度会降低。</li> <li>现代系统天线使用的是电子旋转而不是机械转动，没有移动部件。因此塔康系统在<a>美国</a>已渐渐被<a>全球定位系统</a>（GPS）取代。</li></ul> <figure><figcaption>美国海军拉利级两栖舰舰载的塔康系统（配有避雷针）</figcaption></figure> <h2>参见</h2> <ul><li><a title=\"Battle of Lima Site 85（页面不存在）\">Battle of Lima Site 85</a>（1968年，<a>SAC</a>的塔康组件被捕获）</li> <li><a>测距仪</a>（DME）</li> <li><a>甚高频全向信标</a>（VOR）</li> <li><a>全球定位系统</a>（GPS）</li> <li><a>广域增强系统</a>（WAAS）</li></ul> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Fast-roping",
+    "keyword": "Fast-roping",
+    "qid": "Q332223"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "快速游绳",
+    "article_title": "快速游绳",
+    "page_id": 1454198,
+    "revision_id": 84662016,
+    "revision_time": "2024-10-20T18:08:33Z",
+    "revision_sha1": "0017164f340f33ec2049ee66a8a8915667cce8b4",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=84662016&variant=zh-cn",
+    "collected_at": "2026-08-20T16:23:47+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">快速游绳</span></span>",
+    "html": "<figure><figcaption>一名飞行员正在做快速游绳</figcaption></figure> <p><b>快速游绳</b>（英语：Fast-roping）是用来描述从高处沿绳子快速滑落的技巧。对于<a>直升飞机</a>不能着陆时，用此法使人员着陆非常有效。此技巧先由英国一家名为“马洛制绳”（Marlow Ropes）的公司发明，在<a>马岛战争</a>中第一次使用。原先快速游绳是用很粗的<a>尼龙</a>作为绳子，类似于<a>消防员</a>用的快速通道的标杆。现在特质的绳子是编织而成从而加大摩擦，使之容易被抓紧。通常，第一个着陆的人会给第二个人抓稳绳子，直至所有人都已着陆。 </p><p>这种方法比登山用到的沿绳滑下法更快，但也更危险，特别是在下滑人员载着重物，因为绳子与人并不是用下降器（descender）相连。人员带着手套抓紧绳子，双脚并靠在一起滑下。（英国式方法建议不能下滑时用脚，因为靴子的皮或鞋蜡会使绳子变得非常滑。）几个人可以同时用一根绳子快速游绳，只要保持相互之间有3米的距离，这样每个人都有时间安全着陆。绳子必须很粗，一般直径为40毫米，以防止为保持人员稳定使绳子产生尾流而剧烈摇晃。带上手套是为了防止下滑时产生的热量烧伤手臂和避免擦伤。 </p><p><br> </p> <h2>注释</h2>",
+    "navboxes": []
+  }
+}

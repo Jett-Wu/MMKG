@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN-M8烟雾弹",
+    "keyword": "AN-M8烟雾弹",
+    "qid": "Q4653111"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "AN-M8煙霧彈",
+    "article_title": "AN-M8煙霧彈",
+    "page_id": 7017040,
+    "revision_id": 92627141,
+    "revision_time": "2026-05-12T04:54:35Z",
+    "revision_sha1": "01a268a6c45afc82a3332bfe6ae27c634637961f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92627141&variant=zh-cn",
+    "collected_at": "2026-08-21T03:59:58+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN-M8烟雾弹</span></span>",
+    "html": "<figure><figcaption>AN-M8烟雾弹的绘图</figcaption></figure> <p><b>AN-M8 HC 烟雾弹</b>（英语：Army/Navy Model 8 HC Smoke Grenade，陆军/海军8型烟雾弹）］，是一款美国军队使用的<a>烟雾弹</a>。它被用作地对地的掩护用途，设置烟幕或为空对地攻击、炮兵标示轰炸目标。 </p> <h2>历史</h2> <p>AN-M8烟雾弹研发于1940年代，使用钢制外壳包覆。它可以发出密集的白色烟雾，烟雾可以停留105至150秒。 </p><p>AN-M8烟雾弹由<a>第二次世界大战</a>起被美军和其他同盟国军队广泛地使用直至1990年代。2000年9月版本的FM 3-23.30 <i>Grenades and Pyrotechnic Signals</i>手册中，AN/M8烟雾弹被指出已经过时。 </p> <h2>技术细节</h2> <p>AN-M8烟雾弹能用于设置烟幕，标记目标区域以及是用作讯号传递。然而，士兵通常会使用能释放有颜色烟雾的<a title=\"AN-M18烟雾弹（页面不存在）\">AN-M18烟雾弹</a>来完成后两个种类的任务。 </p> <table class=\"wikitable\"> <tbody><tr> <th colspan=\"2\"><b>陆军/海军8型烟雾弹 (AN-M8)</b> </th></tr> <tr> <th>颜色/标示 </th> <td>浅绿色罐身，黑色标示，白色顶盖 </td></tr> <tr> <th>罐身材质 </th> <td>钢制罐身 </td></tr> <tr> <th>引信 </th> <td>M201A1拉环式引信- 一款以类似捕鼠夹原理运作的引信，提供1.2至2秒的延时 </td></tr> <tr> <th>填充物 </th> <td>19盎司（540克）C型<a>六氯乙烷</a> (HC)混合剂 </td></tr> <tr> <th>重量 </th> <td>24盎司（680克） </td></tr> <tr> <th>有否安全扣? </th> <td>没有 </td></tr> <tr> <th>射程 </th> <td>单兵投掷距离约为30英尺 </td></tr> <tr> <th>烟雾释放时长 </th> <td>AN-M8烟雾弹能释放105至150秒（1.75至2.5分钟）的密集白色或灰色烟雾 </td></tr></tbody></table> <p><br> </p> <h2>毒性</h2> <p>AN-M8 HC 烟雾弹释出的HC烟雾比M18烟雾弹的更具毒性。这些烟雾含有酸性的<a>氯化锌</a> (ZnCl<sub>2</sub>)，接触到水后会产生强烈的<a>氢氯酸</a>。 </p> <h2>流行文化</h2> <h3>电子游戏</h3> <ul><li>2021年《<a>应征入伍</a>》：为盟军使用。</li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

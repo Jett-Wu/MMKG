@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "中型机枪",
+    "keyword": "中型机枪",
+    "qid": "Q1192819"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "中型機槍",
+    "article_title": "中型機槍",
+    "page_id": 705524,
+    "revision_id": 86845805,
+    "revision_time": "2025-04-15T15:50:09Z",
+    "revision_sha1": "2e936dfbc316d50c25e0abf551eae7fb0a7fc0a1",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86845805&variant=zh-cn",
+    "collected_at": "2026-08-20T23:16:26+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">中型机枪</span></span>",
+    "html": "<p><b>中型机枪</b>（medium machine gun，简称<b>MMG</b>）是一个近代<a>枪械</a>用语，泛指发射<a title=\"全威力枪弹（页面不存在）\">全威力步枪弹</a>（例如<a title=\"7.62×51mm NATO\">7.62×51 NATO</a>及<a title=\"7.62×54mmR\">7.62×54R</a>）、<a>弹链</a>供弹、具全自动火力的<a>机枪</a>。中型机枪一般具有可拆式重枪管、气冷（少数为水冷）、<a>两脚架</a>，可由一至两名步兵直接携行及操作，通常装备<a>连</a>、<a>营</a>级单位，普遍重约15至40磅，火力、尺寸和重量界乎于<a>轻机枪</a>与<a>重机枪</a>之间。与之相对的发射专用大口径机枪弹的自动火器称为狭义的重机枪或大口径机枪。 </p><p>中型机枪比相同<a>口径</a>的<a title=\"自动步枪\">击发调变步枪</a>具有更佳的持续火力和稳定性，比重机枪灵活，可通用于两脚架、三脚架及机枪座上。 </p><p>由于战场需求的转变，中型机枪渐渐被更为轻巧的<a>通用机枪</a>（GPMG）取代。 </p> <h2>参见</h2> <ul><li><a>机枪</a></li> <li><a>机炮</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

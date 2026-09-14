@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Mine-clearing line charge",
+    "keyword": "Mine-clearing line charge",
+    "qid": "Q6864043"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "排雷线形装药",
+    "article_title": "排雷线形装药",
+    "page_id": 8297905,
+    "revision_id": 84139558,
+    "revision_time": "2024-09-08T11:52:45Z",
+    "revision_sha1": "7f44120923ddb8c65db295b6f85e81af5699b45b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=84139558&variant=zh-cn",
+    "collected_at": "2026-08-21T03:56:53+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">排雷线形装药</span></span>",
+    "html": "<figure><figcaption>在Exercise Bright Star 2001期间，线性装药在两辆装甲车前引爆</figcaption></figure> <p><b>排雷线形装药</b>（缩写为<b>MCLC</b>或<b>MICLIC</b> ；发音为<a title=\"Help:英语国际音标\">/mɪk.lɪk/</a>或“<i>mick-lick</i> ”）是一种用于在<a>战斗</a>条件下在<a title=\"地雷\">雷场</a>中制造缺口的装置。虽然种类繁多，但基本设计是将多个装药连成一条线，投射到雷区内爆炸，引爆所有埋设的地雷，为部队通过扫清道路。 </p><p>这类系统可以是车载的，也可以由士兵携带。便携式 MCLC主要用于为步行<a>步兵</a>扫清较小的路径，而较大的车载式MCLC则用于为<a title=\"战斗车辆\">战车</a>扫清路径。该系统并不能保证清除所有类型的地雷。 </p> <h2>历史</h2> <p>英国和英联邦在第二次世界大战期间开发了他们的系统。加拿大人在1941年至1942年开发了超大型的爆破筒，称为“蛇”。而一种更灵活的型号被称为“Conger”，它于 1944年开发，是一种可以被发射穿过雷区的管子，随后则能被充入炸药并引爆。 </p><p>Conger是一种 2 英寸（51 毫米）直径的织物软管，由5英寸（127 毫米）火箭拖带发射。管子和火箭安装在一辆被改造为由坦克（通常是<a title=\"丘吉尔 AVRE（页面不存在）\">丘吉尔 AVRE</a> ）拖曳的<a>通用载具</a>上。在使用时，火箭拖着软管穿过需要清理的区域。然后使用压缩空气将液态炸药——大约超过一吨“822C”硝化甘油——泵入软管，然后再引爆。 Conger曾在<a title=\"霸王行动\">诺曼底登陆</a>中使用，并曾那里出现过早引爆的情况 。 </p><p>在战后时期，英国引进了<a title=\"巨型毒蛇（页面不存在）\">Giant Viper</a> 。 </p><p>1991 年，在<a>第一次海湾战争</a>期间，长约100米，内含800公斤炸药的<a title=\"巨型毒蛇（页面不存在）\">Giant Viper</a>在内的排雷线形装药被联军用来穿越沙特-科威特边境沿线的大片<a>伊拉克</a>雷区 。 </p><p>在<a>南非边境战争</a>期间，南非军队使用 Plofadder 系统从安哥拉和古巴布设的雷区中清理出道路 。 </p> <h2>当前使用</h2> <figure><figcaption>布置线形装药用于销毁多余的弹药</figcaption></figure> <p>当前使用的系统包括英国的 Python ，它可以开辟出7.3-米（24-英尺）宽180—200-米（590—660-英尺）长路径，以及美国<a title=\"M58 MICLIC\">M58 排雷线形装药</a>，可以开辟出 8 m 宽乘 100 m 长的路径 。两者都是部署在车辆牵引的拖车中的重型系统。 </p><p>美国陆军还使用<a title=\"杀伤人员越障系统（页面不存在）\">反人员障碍破除系统</a>，它可以清除 0.6 到 1.0 米乘以 45 米的路径，而且重量很轻，可以由两名士兵携带。 </p><p>在叙利亚战争和乌俄战争期间，俄罗斯和叙利亚军队使用他们的UR-77 Meteorit MICLIC 系统作为进攻性武器，在城市战斗中摧毁建筑物 。 </p> <h2>对策</h2> <p>一些现代地雷，例如意大利的SB-33 地雷，有一个引信装置，如果地雷受到逐渐、稳定的压力，它就会引爆地雷，但如果受到突然的冲击，它就会锁定引信。这样的地雷可以防止被线形装药清除。 </p> <h2>例子</h2> <ul><li><a>M58 MICLIC</a></li> <li><a title=\"杀伤人员越障系统（页面不存在）\">反人员障碍破除系统</a>(APOBS)</li> <li>Python 雷区破坏系统</li> <li>Charge Line Mine Clearing（车辆）- 印度</li> <li><a title=\"UR-77 “陨石” 排雷车\">UR-77</a> 苏联扫雷系统（火箭发射的爆炸软管） 。用于替换基于<a title=\"BTR-50装甲车（页面不存在）\">BTR-50</a> PK底盘的UR-67 系统。 </li> <li>土耳其<a title=\"MKE TAMGEÇ（页面不存在）\">MKE TAMGEÇ</a>和 MKE TAMKAR。由<a title=\"FNSS ACV-15步兵战车（页面不存在）\">FNSS ACV-15</a>搭载。</li></ul> <h2>另见</h2> <ul><li><a>爆破筒</a></li> <li><a title=\"加拿大管雷（页面不存在）\">加拿大管雷</a></li></ul> <h2>参考</h2> <dl><dt>参考书目 </dt></dl>",
+    "navboxes": []
+  }
+}

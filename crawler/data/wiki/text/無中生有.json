@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "无中生有",
+    "keyword": "无中生有",
+    "qid": "Q4920216"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "無中生有",
+    "article_title": "無中生有",
+    "page_id": 532101,
+    "revision_id": 87142741,
+    "revision_time": "2025-05-05T03:00:49Z",
+    "revision_sha1": "f973608ee61fc043a9b9f766b9ecb788e8ab5c65",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87142741&variant=zh-cn",
+    "collected_at": "2026-08-20T08:24:56+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">无中生有</span></span>",
+    "html": "<p><b>无中生有</b>是<a>兵法</a><a>三十六计</a>的第七计。 </p><p>原文为：“诳也，非诳也，实其所诳也。少阴，太阴，太阳。”“无中生有”这个成语的字面意思是把没有的说成有的，意为胡说八道，是个贬义词。此计用在军事上的则非贬义，是指：先通过假的、虚的行动，使敌人放松警惕，受到迷惑，然后我方再利用这一有利的时机，迅速采取真的、实的行动，以迅猛的速度，攻击敌人，从而将其击溃。这个计的关键就在于真假变化，虚实结合，让敌人捉摸不透。 </p> <h2>注释</h2> <ul><li>诳也，非诳也，实其所诳也：运用假象欺骗对方，但是又并非一假到底，而是让对方把受骗的假象当成真象。</li> <li>少阴，太阴，太阳：利用大大小小各种假象来掩护背后的真象。</li></ul> <h2>按语</h2> <p>无而示有，诳也。诳不可久而易觉，故无不可以终无。无中生有，则由诳而真，由虚而实矣，无不可以败敌，生有则败敌矣，如：<a>令狐潮</a>围雍丘，<a>张巡</a>缚槁为人（稻草人之类）千余，披黑夜，夜缒城下；潮兵争射之，得箭数十万。其后复夜缒人，潮兵笑，不设备，乃以死士五百砍潮营，焚垒幕，追奔十余里。 </p> <h2>哲学观点</h2> <p>无中生有的假设：假如事物可以无中生有，这样的事物必然存在无限多个，且无时无刻不在产生。 </p>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

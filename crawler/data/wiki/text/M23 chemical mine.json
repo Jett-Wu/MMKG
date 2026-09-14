@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M23化学地雷",
+    "keyword": "M23化学地雷",
+    "qid": "Q6713700"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "M23 chemical mine",
+    "article_title": "M23 chemical mine",
+    "page_id": 6226903,
+    "revision_id": 1305317676,
+    "revision_time": "2025-08-11T10:22:24Z",
+    "revision_sha1": "d32765a6527bce1cb0e8006ba52c4a50e5c08021",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1305317676",
+    "collected_at": "2026-08-20T23:01:11+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">M23 chemical mine</span></span>",
+    "html": "<figure><figcaption>An image from a video showing a VX filled M23 mine.</figcaption></figure> <figure><figcaption>Last M23 mine destruction at ANCDF Site.</figcaption></figure> <p>The <b>M23</b> is a United States steel cased <a title=\"Chemical weapon\">chemical</a> <a title=\"Landmine\">landmine</a>. The mine was developed in the late 1950s and early 1960s, and approximately 100,000 units were produced. The U.S. completed its destruction of its stock at the <a>Umatilla Chemical Depot</a> in 2008 and the <a>Johnston Atoll Chemical Agent Disposal System</a> in 2000. </p><p>The mine is broadly similar to the <a title=\"M15 mine\">M15 anti-tank mine</a> in appearance, with the addition of four pairs of small ridges along the top surface. The mine has two secondary fuse wells in addition to the primary fuse well and can be set to operate either for anti-vehicle or anti-personnel purposes. It is normally fitted with either an M603 or M608 fuse. Upon activation, the bursting charge breaks open a thin steel casing, heating and spraying <a title=\"VX (nerve agent)\">VX nerve agent</a> to form an <a title=\"Aerosol\">aerosol</a>. </p> <h2>Specifications</h2> <ul><li>Diameter: 13 inches (0.33 m)</li> <li>Height: 5 inches (0.13 m)</li> <li>Weight unfused: 22+3⁄4 pounds (10.3 kg)</li> <li>Content: 10+1⁄2 pounds (4.8 kg) of VX nerve agent and 13 ounces (0.37 kilograms) <a>Composition B</a>4 bursting charge.</li></ul> <h2>References</h2> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "United States chemical weapons program",
+        "format": "text/html",
+        "sha256": "87cdd4631c5528538c55ae3246a664bc3eb607b6325cd55fb7ef79b99ea6d35d",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>United States chemical weapons program</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">Units, formations,<br>centers and institutes</th><td class=\"navbox-list\"> <ul><li><a title=\"2nd Chemical Battalion (United States)\">2nd Chemical Battalion</a></li> <li><a title=\"Chemical Corps\">U.S. Army Chemical Corps</a></li> <li><a title=\"Edgewood Chemical Biological Center\">U.S. Army Edgewood Chemical Biological Center</a></li> <li><a title=\"United States Army Medical Research Institute of Chemical Defense\">U.S. Army Medical Research Institute of Chemical Defense</a> (USAMRICD)</li> <li><a title=\"United States Army Chemical Materials Activity\">U.S. Army Chemical Materials Activity</a></li> <li><a>Program Executive Office, Assembled Chemical Weapons Alternatives</a></li> <li><a>Chemical mortar battalion</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Industrial facilities</th><td class=\"navbox-list\"> <ul><li><a>Anniston Army Depot</a></li> <li><a>Anniston Chemical Activity</a></li> <li><a>Blue Grass Army Depot</a></li> <li><a>Deseret Chemical Depot</a></li> <li><a>Edgewood Chemical Activity</a></li> <li><a>Hawthorne Army Depot</a></li> <li><a>Johnston Atoll Chemical Agent Disposal System</a></li> <li><a>Newport Chemical Depot</a></li> <li><a>Pine Bluff Chemical Activity</a></li> <li><a>Pueblo Chemical Depot</a></li> <li><a>Tooele Chemical Agent Disposal Facility</a></li> <li><a>Umatilla Chemical Depot</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Operations<br>and projects</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">Research</th><td class=\"navbox-list\"> <ul><li><a>Edgewood Arsenal human experiments</a></li> <li><a>Operation Top Hat</a></li> <li><a>Project 112</a></li> <li><a>Project SHAD</a></li> <li><a>Operation LAC</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Operational</th><td class=\"navbox-list\"> <ul><li><a>Operation Ranch Hand</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Disposal</th><td class=\"navbox-list\"> <ul><li><a>Operation CHASE</a></li> <li><a>Operation Davy Jones' Locker</a></li> <li><a>Operation Geranium</a></li> <li><a>Operation Steel Box</a></li> <li><a>Operation Red Hat</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"CB military symbol\">Agents</a></th><td class=\"navbox-list\"> <ul><li><a>3-Quinuclidinyl benzilate</a> (BZ)</li> <li><a>Chlorine</a></li> <li><a>Methylphosphonyl difluoride</a> (DF)</li> <li><a>Phosgene</a></li> <li><a title=\"QL (chemical)\">QL</a></li> <li><a>Sarin</a> (GB)</li> <li><a>Mustard gas</a> (HD)</li> <li><a title=\"VX (nerve agent)\">VX</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Munitions</th><td class=\"navbox-list\"> <ul><li><a>BLU-80/B Bigeye bomb</a></li> <li><a>M1 chemical mine</a></li> <li><a>M104 155 mm projectile</a></li> <li><a>M110 155 mm projectile</a></li> <li><a>M121 155 mm projectile</a></li> <li><a>M125 bomblet</a></li> <li><a>M134 bomblet</a></li> <li><a>M138 bomblet</a></li> <li><a>M139 bomblet</a></li> <li><a>M2 mortar</a></li> <li><a>M23 chemical mine</a></li> <li><a>M34 cluster bomb</a></li> <li><a>M360 105 mm projectile</a></li> <li><a>M426 8-inch shell</a></li> <li><a>M43 BZ cluster bomb</a></li> <li><a>M44 generator cluster</a></li> <li><a title=\"M55 (rocket)\">M55 rocket</a></li> <li><a>M60 105 mm projectile</a></li> <li><a>M687 155 mm projectile</a></li> <li><a>XM736 8-inch projectile</a></li> <li><a>MC-1 bomb</a></li> <li><a>M47 bomb</a></li> <li><a>Weteye bomb</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Protective equipment</th><td class=\"navbox-list\"> <ul><li><a title=\"Chemical Agent Identification Set\">CAIS</a></li> <li><a title=\"TPz Fuchs\">M93 Fox</a></li> <li><a title=\"MOPP (protective gear)\">MOPP</a></li> <li><a>People sniffer</a></li> <li><a title=\"M1135 nuclear, biological, and chemical reconnaissance vehicle\">M1135 NBCRV</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Related topics</th><td class=\"navbox-list\"> <ul><li><a>CB military symbol</a></li> <li><a>Dugway sheep incident</a></li> <li><a>Unethical human experimentation in the United States</a></li> <li><a>MKULTRA</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

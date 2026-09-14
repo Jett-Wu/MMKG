@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "垂直前握把",
+    "keyword": "垂直前握把",
+    "qid": "Q4108129"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "直角前握把",
+    "article_title": "直角前握把",
+    "page_id": 4018724,
+    "revision_id": 88292624,
+    "revision_time": "2025-07-15T16:17:06Z",
+    "revision_sha1": "8d9928dbdec5fb7f71c577e70a4e015008a636fb",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88292624&variant=zh-cn",
+    "collected_at": "2026-08-21T00:24:44+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "三角形前握把",
+    "html": "<figure><figcaption>装上了多个<a title=\"马格普工业公司\">马格普</a>生产的附件的<a title=\"AR-15半自动步枪\">AR-15</a>，当中包括由马格普生产的<b>三角形前握把</b></figcaption></figure> <p><b>三角形前握把</b>（英语：Angled forward grip）是一种可以安装在<a>枪械</a><a>护木</a>上提供额外稳定功能的<a>辅助握把</a>。 </p> <h2>使用</h2> <p>这类别的一个流行产品是<a title=\"马格普工业公司\">马格普</a><a>动力学</a>AFG（英语：MagPul Dynamics AFG；AFG，全称：<b>A</b>ngled <b>F</b>ore <b>G</b>rip）。 </p><p>这类别的前握把让操作者自身的手掌在放置到前握把上的时候，以放在枪械顶端的<a>拇指</a>推动向下，在使用“拇指压枪管”的射击姿势的时候比紧握<a>护木</a>或<a>垂直前握把</a>更为自然。 </p><p>前握把有助于提高枪械的机动性，因为人的伸出的手的自然角度更适合垂直角度抓握物体，而不是与身体垂直的水平角度。如果射手倾向于“用力控制武器”，握把可能会降低精密步枪射击的准确性。 </p><p>垂直前握把内部直径内可以具备一些功能，例如握把外壳内的可展开双脚架。 握把还可能配备战术灯以及嵌入握把组件的控制开关。其他设计可能包括备用零件的存储空间、光学器件的备用电池、武器灯或小型急救装备。有些设计可能底部配有O型圈螺纹，以使存储隔间防水。 </p> <h2>流行文化</h2> <h3>电影</h3> <ul><li>2016年—《<a title=\"自杀突击队\">X特遣队</a>》：为第一代马格普AFG，加装于HK416以上，被<a title=\"瑞克·弗莱格（页面不存在）\">瑞克·弗莱格</a>（Rick Flag，<a>乔尔·金纳曼</a>饰演）所使用。</li></ul> <h3>游戏</h3> <ul><li>2012年—《<a>战争前线</a>》：作为武器固定配件（不可拆卸改装）安装于<a title=\"莫斯伯格500泵动式霰弹枪\">Mossberg 500 Custom</a>与<a title=\"Saiga-12半自动霰弹枪\">Saiga H.G.C Custom</a>上以及作为武器可选配件（可拆卸改装）安装于<a title=\"AK Alpha突击步枪（页面不存在）\">AK Alpha突击步枪</a>上。</li> <li>2013年—《<a>战地风云4</a>》：可安装于部分冲锋枪、突击步枪、轻机枪、卡宾枪、精确射手步枪及霰弹枪上。</li> <li>2015年—《<a title=\"战地：硬仗\">战地风云：强硬路线</a>》：可安装于部分冲锋枪、突击步枪、战斗步枪、卡宾枪及半自动狙击步枪上。</li> <li>2018年—《<a>绝地求生</a>》：可安装于部分冲锋枪、突击步枪、精确射手步枪上。</li></ul> <h2>参见</h2> <ul><li><a>护木</a></li> <li><a>辅助握把</a></li> <li><a>垂直前握把</a></li> <li><a>宽型前握把</a></li> <li><a>两脚架</a></li> <li><a>三脚架</a></li></ul> <h2>资料来源</h2> <h2>外部链接</h2> <ul><li>（英文）—<a href=\"http://www.thefirearmblog.com/blog/2014/12/02/comparing-magpul-afgs/\">The Firearm Blog.com—Comparing the MagPul AFG’s</a> （<a href=\"//web.archive.org/web/20201024095427/http://www.thefirearmblog.com/blog/2014/12/02/comparing-magpul-afgs/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

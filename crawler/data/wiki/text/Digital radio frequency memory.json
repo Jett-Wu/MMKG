@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Digital radio frequency memory",
+    "keyword": "Digital radio frequency memory",
+    "qid": "Q3707600"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Digital radio frequency memory",
+    "article_title": "Digital radio frequency memory",
+    "page_id": 7168838,
+    "revision_id": 1192613169,
+    "revision_time": "2023-12-30T10:00:27Z",
+    "revision_sha1": "aacc2e05841f913b04f244c4afcfebc61d18bb16",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1192613169",
+    "collected_at": "2026-08-20T16:37:01+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Digital radio frequency memory</span></span>",
+    "html": "<p><b>Digital Radio Frequency Memory</b> (DRFM) is an electronic method for <a title=\"Digital data\">digitally</a> capturing and retransmitting <a title=\"Radio frequency\">RF</a> signals. DRFM systems are typically used in <a title=\"Radar jamming\">radar jamming</a>, although applications in <a title=\"Mobile phone\">cellular</a> communications are becoming more common. </p> <h2>Overview</h2> <p>A DRFM system is designed to digitize an incoming RF input signal at a <a title=\"Frequency\">frequency</a> and <a title=\"Bandwidth (signal processing)\">bandwidth</a> necessary to adequately represent the signal, then reconstruct that RF signal when required. The most significant aspect of DRFM is that as a digital \"duplicate\" of the received signal, it is coherent with the source of the received signal. As opposed to analog \"memory loops\", there is no signal degradation caused by continuously cycling the energy through a front-end amplifier which allows for greater range errors for reactive jamming and allows for predictive jamming. A DRFM system may modify the signal prior to retransmitting which can alter the signature of the false target; adjusting its apparent <a title=\"Radar cross section\">radar cross section</a>, range, velocity, and angle. DRFMs present a significant obstacle for radar sensors. </p> <h2>History</h2> <p>The earliest reference to a digital means of storage of RF pulse signals is an article in the Jan/Feb 1975 issue of Electronic Warfare, a publication of the <a>Association of Old Crows</a>, written by Sheldon C. Spector, entitled \"A Coherent Microwave Memory Using Digital Storage: The Loopless Memory Loop\". </p> <h2>Examples</h2> <h3>Jamming</h3> <p><b> An example of the application of DRFM in jammers</b>: The DRFM digitizes the received signal and stores a coherent copy in digital memory. As needed, the signal is replicated and retransmitted. Being a coherent representation of the original signal, the transmitting radar will not be able to distinguish it from other legitimate signals it receives and processes as targets. As the signal is stored in memory, it can be used to create false targets both behind (reactive jamming) and ahead of (predictive jamming) the target intended for protection. Slight variations in frequency can be made to create Doppler (velocity) errors in the victim receiver as well. DRFM can also be used to create distorted phase-fronts at the victim receive antenna which is essential for countering <a title=\"Monopulse\">monopulse</a> radar angular measurement techniques. </p> <h3>Telecommunications</h3> <h2>Use in hardware-in-the-loop (HWIL) simulation</h2> <p>Since a DRFM system is designed to create a false target to a <a title=\"Radar\">radar</a> system, this technology can be employed to perform <a title=\"Hardware-in-the-loop simulation\">hardware-in-the-loop simulation</a>. Hardware-in-the-loop simulation is an aid to the development of new radar systems, which allows for testing and <a title=\"Evaluation\">evaluation</a> of the radar system earlier in the <a title=\"Systems development life-cycle\">design cycle</a>. This type of testing reduces the cost of development, for example, expensive initial flight trials for airborne radars can now be moved to the laboratory. The radar can be tested either through direct coupling, or through air coupling with antennas. Testing the radar in a closed loop HWIL environment with a DRFM allows test case scenarios to be simulated that covers a larger number of test parameters than would be possible in open-air test ranges. </p> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://web.archive.org/web/20110517202722/http://ftp.rta.nato.int/public//PubFullText/RTO/MP/RTO-MP-SET-080///MP-SET-080-P07.pdf\">Related NATO article</a></li> <li><a href=\"http://www.hscott.net/projects-2/drfm-radar-jammer/\">DRFM Senior Design Project</a></li></ul>",
+    "navboxes": []
+  }
+}

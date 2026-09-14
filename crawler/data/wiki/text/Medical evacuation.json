@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Medical evacuation",
+    "keyword": "Medical evacuation",
+    "qid": "Q655177"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Medical evacuation",
+    "article_title": "Medical evacuation",
+    "page_id": 146346,
+    "revision_id": 1369520116,
+    "revision_time": "2026-08-15T13:50:55Z",
+    "revision_sha1": "210fb2a89e0539d4293c44e4051498ba3c0fec6f",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1369520116",
+    "collected_at": "2026-08-20T16:23:43+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Medical evacuation</span></span>",
+    "html": "<figure><figcaption>An <a title=\"AgustaWestland AW109\">AW109</a> helicopter evacuates a patient from the <a>Tatra Mountains</a> in <a>Slovakia</a></figcaption></figure> <p><b>Medical evacuation</b>, often shortened to <b>medevac</b> or <b>medivac</b>, is the timely and efficient movement and en route care provided by medical personnel to patients requiring evacuation or transport using medically equipped <a title=\"Air ambulance\">air ambulances</a>, <a title=\"Helicopter\">helicopters</a> and other means of emergency transport including ground ambulance and maritime transfers. </p><p>Examples include civilian <a title=\"Emergency medical services\">EMS</a> vehicles, civilian aeromedical helicopter services, and military air ambulances. This term also covers the transfer of patients from the battlefield to a treatment facility or from one treatment facility to another by medical personnel, such as from a local hospital to another medical facility which has adequate medical equipment. </p> <h2>History</h2> <figure><figcaption>USAF <a title=\"Sikorsky H-5\">Sikorsky R-5</a> Helicopter evacuates casualties during the <a>Korean War</a></figcaption></figure> <figure><figcaption>An aeromedical evacuation of injured patients by a <a title=\"C-17 Globemaster III\">C-17</a> from <a>Balad, Iraq</a> to <a>Ramstein Air Base</a>, Germany, in 2007</figcaption></figure> <p>The first medical transport by air was recorded in <a title=\"Kingdom of Serbia\">Serbia</a> in the autumn of 1915 during the <a>First World War</a>. One of the ill soldiers in that first medical transport was <a>Milan Rastislav Štefánik</a>, a Slovak pilot-volunteer who was flown to safety by French aviator <a>Louis Paulhan</a>. </p><p>The <a>United States Army</a> used this lifesaving technique in <a title=\"British rule in Burma\">Burma</a> toward the end of <a>World War II</a> with <a>Sikorsky R-4B</a> helicopters. The first helicopter rescue was by 2nd Lt <a>Carter Harman</a>, in <a title=\"State of Burma\">Japanese-held Burma</a>, who had to make several hops to get his Sikorsky YR-4B to the <a>1st Air Commando Group</a>'s secret airfield in enemy territory and then made four trips from there between April 25 and 26 to recover the American pilot and four injured British soldiers, one at a time. The first medivac under fire happened in Manila in 1945 when five pilots evacuated 75–80 soldiers one or two at a time. </p> <h2>See also</h2> <ul><li><a>Aeromedical evacuation</a></li> <li><a>Air ambulance</a></li> <li><a>Air medical services</a></li> <li><a>Casualty evacuation</a></li> <li><a title=\"Immigration detention in Australia\">\"Medevac bill\" (Australia, 2019)</a></li> <li><i><a title=\"Medivac (TV series)\">Medivac</a></i>, Australian television series</li> <li><a>Shock Trauma Air Rescue Society</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"http://www.aams.org\">Association of Air Medical Services</a></li> <li><a href=\"http://www.life.com/image/first/in-gallery/44971/landing-in-hell-army-medevac-today\">Landing in Hell: Army Medevac Today</a> - slideshow by <i><a>Life magazine</a></i></li></ul>",
+    "navboxes": []
+  }
+}

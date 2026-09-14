@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "隔岸观火",
+    "keyword": "隔岸观火",
+    "qid": "Q986705"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "隔岸觀火",
+    "article_title": "隔岸觀火",
+    "page_id": 536384,
+    "revision_id": 87361751,
+    "revision_time": "2025-05-20T02:21:42Z",
+    "revision_sha1": "8fffdd75db826c342f25b311c8ef6a17918344ff",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87361751&variant=zh-cn",
+    "collected_at": "2026-08-20T08:24:58+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">隔岸观火</span></span>",
+    "html": "<p><b>隔岸观火</b>是<a>兵法</a><a>三十六计</a>（亦称三十六策）的第九计。 </p><p>原文为：“阳乖序乱，阴以待逆。暴戾恣睢，其势自毙。顺以动豫，豫顺以动。”（敌方内部矛盾区域激化和表面化，秩序混乱。这时，我方一定要静静等待敌人发生暴乱。等敌人反目成仇，穷凶恶及，势必自取灭亡。这就是豫卦的原理：能够顺应实际而行动，就会得到好的结果。） </p> <h2>按语</h2> <p>敌人内部的倾轧气氛已经暴露出来了，再继续逼迫他，就会使敌人抛开内乱而齐心还击。如果远远地避开，他便会自行发生暴乱。 </p> <h2>典故</h2> <p><a>三国</a>时，<a>袁绍</a>的儿子<a>袁尚</a>、<a>袁熙</a>被<a>曹操</a>打败了，带领几千名骑兵投奔了辽东太守<a>公孙康</a>。公孙康原先一直仗着自己所处的地方远，而不肯服从曹操。待到曹操击败了乌丸的东胡族以后，有人建议曹操立即乘胜远征公孙康，顺便抓住袁氏兄弟。曹操说：“我正要公孙康杀掉袁尚、袁熙并把它们的人头送来呢，用不着烦师劳众去远征了。”9月，曹操率领大军从柳城（今辽宁省锦县西北）回来，公孙康立即杀了袁尚、袁熙后把脑袋送来了。诸将很惊讶，向曹操请教。曹操说：“公孙康素来害怕袁氏兄弟吞并他，如果我急于用兵，他们一定合力抗拒；如果放松一下，他们就会自相火并。这是必然的发展趋势。” </p>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

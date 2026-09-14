@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/PSQ-20热融合夜视仪",
+    "keyword": "AN/PSQ-20热融合夜视仪",
+    "qid": "Q4652872"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "AN/PSQ-20夜視儀",
+    "article_title": "AN/PSQ-20夜視儀",
+    "page_id": 7318227,
+    "revision_id": 87584170,
+    "revision_time": "2025-06-04T10:15:54Z",
+    "revision_sha1": "ed9c6c8b82755ed3e8ba6e9238b395318fa8c082",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87584170&variant=zh-cn",
+    "collected_at": "2026-08-20T23:15:13+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/PSQ-20夜视仪</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> AN/PSQ-20增强型夜视仪 </th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">类型</th><td>单筒式<a>夜视仪</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>2008年—</td></tr><tr><th scope=\"row\">参与战争／冲突</th><td><a title=\"阿富汗战争 (2001年)\">2001年阿富汗战争</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td><a title=\"ITT Exelis（页面不存在）\">ITT Exelis</a><br><a>雷神公司</a><br><a title=\"Harris（页面不存在）\">Harris</a>（现为L3Harris）</td></tr><tr><th scope=\"row\">生产商</th><td>ITT Exelis（Exelis现为<a title=\"L3Harris（页面不存在）\">L3Harris</a>子公司）</td></tr><tr><th scope=\"row\">单位成本</th><td><a title=\"美元\">$</a>18,000</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>约 2磅（0.91千克）</td></tr></tbody></table> <p><b>AN/PSQ-20增强型夜视仪</b>（英语：Enhanced Night Vision Goggle，<b>ENVG</b>）是一款由<a title=\"ITT Exelis（页面不存在）\">ITT Exelis</a>为美军开发的第三代单筒式夜视仪。它同时结合了影像增强和<a>热成像</a>两个技术，配有一个直径16毫米的<a title=\"影像增强管（页面不存在）\">影像增强管</a>和一个320x240高分辨率<a title=\"热阻式微辐射感测器（页面不存在）\">热阻式微辐射感测器</a>，并利用了视觉融合将两个影像重叠，让佩戴者能够在光线非常少的环境下更容易辨识目标。AN/PSQ-20、AN/PSQ-20A只有影像增强和视觉融合两个模式，而AN/PSQ-20B则加入了单独使用热成像的模式。 ENVG于2004年被<a>美国陆军</a>选定为<a title=\"未来部队勇士（页面不存在）\">未来部队勇士</a>项目的辅助装备，正式定名为“AN/PSQ-20”，并预定取代<a title=\"AN/PVS-7夜视仪\">AN/PVS-7</a>及<a title=\"AN/PVS-14夜视仪\">AN/PVS-14</a>等旧式夜视仪。尽管相比起旧型号成本更昂贵和更重，<a>美国特种作战部队</a>最早已于2008年开始采用PSQ-20，陆军的<a>第10山地师</a>亦于2009年采用该夜视仪。生产商亦对ENVG作出各种改良，包括减轻重量及新增数字图像传送功能。除了ENVG-I项目的标准型外，共有两款改进型分别为ENVG-II项目的AN/PSQ-20A SENVG（Spiral Enhanced Night Vision Goggle）和AN/PSQ-20B，还有以ENVG-III项目进一步开发的AN/PSQ-39/40，而美国陆军也正在进行ENVG-B项目研发测试的<a title=\"AN/PSQ-42（页面不存在）\">AN/PSQ-42</a>是以AN/PSQ-20为基础开发的下一代双筒夜视仪预计在未来真正取代现有全军配发的<a>AN/PVS-14</a>。 </p> <h2>用户</h2> <ul><li> <a>俄罗斯</a> <ul><li><a>联邦安全局特别用途中心</a></li></ul></li> <li> <a>美国</a> <ul><li><a>美国陆军</a></li></ul></li></ul> <h2>参考文献</h2> <p> </p>",
+    "navboxes": []
+  }
+}

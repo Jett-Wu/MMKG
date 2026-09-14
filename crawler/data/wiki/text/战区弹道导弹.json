@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "战区弹道导弹",
+    "keyword": "战区弹道导弹",
+    "qid": "Q392410"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "战区弹道导弹",
+    "article_title": "战区弹道导弹",
+    "page_id": 3328892,
+    "revision_id": 91193874,
+    "revision_time": "2026-01-21T07:14:59Z",
+    "revision_sha1": "dcbe24ac84a935b0a22f0092d65f9e9fcbca8938",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91193874&variant=zh-cn",
+    "collected_at": "2026-08-20T23:24:41+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">战区弹道导弹</span></span>",
+    "html": "<figure><figcaption>一牧战区弹道导弹被发射</figcaption></figure> <p><b>战区弹道导弹</b>（Theatre ballistic missiles，TBM）是指任何射程在3500公里之内的弹道导弹，用来对付<a>战区</a>中的目标。它介于战术弹道导弹和洲际弹道导弹之间，涵盖了短程、中程<a>弹道导弹</a>，但实际其核心指谓是<a>中程导弹</a>，只是范围较宽松。例如：1960年代的苏联的<a>RT-15</a>导弹、美国的<a title=\"PGM-17雷神导弹\">PGM-17 Thor</a>导弹。 </p> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "各种类型导弹",
+        "format": "text/html",
+        "sha256": "22f961dd0339b98625c64675720df41d50b90bd2fd81514e4562fa7d357ada9c",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">各种类型<a>导弹</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">依发射平台<br>分类</th><td class=\"navbox-list\"> <ul><li><a>巡航导弹</a> <ul><li><a title=\"陆射巡航导弹（页面不存在）\">陆射巡航导弹</a>（GLCM）</li></ul></li> <li><a>面对空导弹</a>（SAM） <ul><li><a>便携式防空导弹</a></li></ul></li> <li><a>面对面导弹</a>（SSM） <ul><li><a>舰对舰导弹</a></li> <li><a>战术弹道导弹</a>（TBM）</li> <li><a>弹道导弹</a> <ul><li><a>战区弹道导弹</a>（TBM）</li></ul></li> <li><a>洲际弹道导弹</a>（ICBM）</li> <li><a>远程弹道导弹</a>（IRBM）</li> <li><a>中程弹道导弹</a>（MRBM）</li> <li><a>短程弹道导弹</a>（SRBM）</li></ul></li> <li><a>空对空导弹</a>（AAM） <ul><li><a title=\"超视距作战\">超视距导弹</a></li></ul></li> <li><a>空对面导弹</a>（ASM） <ul><li><a>空射弹道导弹</a>（ALBM）</li> <li><a>空射巡航导弹</a>（ALCM）</li> <li><a>空对舰导弹</a></li></ul></li> <li><a>潜射弹道导弹</a>（SLBM）</li> <li><a>潜射巡航导弹</a>（SLCM）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依攻击目标<br>分类</th><td class=\"navbox-list\"> <ul><li><a>反弹道导弹</a>（ABM）</li> <li><a>反辐射导弹</a>（ARM）</li> <li><a>反卫星武器</a>（ASAT）</li> <li><a>反舰弹道导弹</a>（ASBM）</li> <li><a>反舰导弹</a>（AShM）</li> <li><a>反潜导弹</a>（ASuM）</li> <li><a>反坦克导弹</a>（ATGM）</li> <li><a title=\"对地攻击导弹（页面不存在）\">对地攻击导弹</a>（LAM）</li> <li><a title=\"便携式防空导弹\">人携式防空导弹系统</a>（MANPADS）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依<a>导弹制导</a><br>方式分类</th><td class=\"navbox-list\"> <ul><li><a title=\"火箭弹\">无制导</a></li> <li><a>雷达制导</a> <ul><li><a>雷达高度计</a></li> <li><a>主动雷达制导</a>（ARH）</li> <li><a>半主动雷达制导</a>（SARH）</li> <li><a title=\"被动雷达（页面不存在）\">被动雷达</a></li></ul></li> <li><a title=\"导弹制导\">被动制导</a></li> <li><a title=\"经导弹中继制导（页面不存在）\">经导弹中继制导</a>（TVM）</li> <li><a title=\"反辐射导弹\">反辐射制导</a></li> <li><a title=\"指令制导（页面不存在）\">指令制导</a></li> <li><a title=\"视线内指令制导（页面不存在）\">视线内指令制导</a>（CLOS）</li> <li><a title=\"视线外指令制导（页面不存在）\">视线外指令制导</a>（COLOS）</li> <li><a title=\"手动瞄准线指令\">人工视线内指令制导</a>（MCLOS）</li> <li><a title=\"瞄准线半自动指令\">半自动视线内指令制导</a>（SACLOS）</li> <li><a title=\"全自动视线内指令制导（页面不存在）\">全自动视线内指令制导</a>（ACLOS）</li> <li><a>比例制导</a></li> <li><a>追踪制导</a></li> <li><a title=\"乘波制导\">波束制导</a>（LOSBR）</li> <li><a>红外线制导</a></li> <li><a title=\"激光制导（页面不存在）\">激光制导</a></li> <li><a title=\"有线制导导弹\">有线制导</a></li> <li><a title=\"制导炸弹\">卫星制导</a> <ul><li><a>全球定位系统</a>（GPS）</li> <li><a>格洛纳斯系统</a></li></ul></li> <li><a title=\"惯性导航系统\">惯性制导</a></li> <li><a title=\"星光-惯性制导（页面不存在）\">星光-惯性制导</a></li> <li>地形制导 <ul><li><a title=\"地形比对导航（页面不存在）\">地形比对导航</a></li> <li><a title=\"数位场景比对相关（页面不存在）\">数位场景比对相关</a></li></ul></li> <li><a title=\"自动目标识别\">自动目标辨识</a>（ATR）</li> <li><a>无线电制导</a></li> <li><a>电视制导</a></li> <li><a title=\"对比制导头（页面不存在）\">对比制导头</a></li> <li><a>预测视线制导</a>（PLOS）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">相关列表</th><td class=\"navbox-list\"> <ul><li><a title=\"军用火箭列表（页面不存在）\">军用火箭列表</a></li> <li><a title=\"导弹列表（页面不存在）\">导弹列表</a></li> <li><a title=\"各国导弹列表（页面不存在）\">各国导弹列表</a></li> <li><a title=\"反舰导弹列表（页面不存在）\">反舰导弹列表</a></li> <li><a title=\"反坦克导弹列表（页面不存在）\">反坦克导弹列表</a></li> <li><a title=\"洲际弹道导弹列表（页面不存在）\">洲际弹道导弹列表</a></li> <li><a title=\"地对空导弹列表（页面不存在）\">地对空导弹列表</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><i>另见：</i> <a>探空火箭</a></td></tr></tbody></table>"
+      },
+      {
+        "title": "航空列表",
+        "format": "text/html",
+        "sha256": "395166a9fcb65b286c00aa28f79067654ebda8089f01b7c97a10a560e33974d6",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>航空</a>列表</th></tr><tr><th scope=\"row\" class=\"navbox-group\">综合</th><td class=\"navbox-list\"> <ul><li><a title=\"飞行器列表\">飞行器</a> <ul><li><a title=\"飞行器制造商列表\">制造商</a></li> <li><a title=\"民用飞机列表\">民用</a></li></ul></li> <li><a title=\"飞机发动机列表（页面不存在）\">飞机发动机</a> <ul><li><a title=\"飞行器发动机制造商列表\">制造商</a></li></ul></li> <li><a title=\"航空航天飞行试验中心列表（页面不存在）\">飞行试验中心</a></li> <li><a title=\"试飞员学校列表（页面不存在）\">试飞员学校</a></li> <li><a title=\"航空公司列表\">航空公司</a> <ul><li><a title=\"已歇业航空公司列表\">已歇业</a></li> <li><a title=\"直升机航空公司列表（页面不存在）\">直升机</a></li></ul></li> <li><a title=\"机场列表\">机场</a> <ul><li><a title=\"多于一座机场的城市列表\">多机场城市</a></li></ul></li> <li><a title=\"世界飞行特技表演队列表\">飞行特技表演队</a></li> <li><a title=\"民用航空管理部门列表\">民航管理部门</a></li> <li><a title=\"滑翔机列表（页面不存在）\">滑翔机</a></li> <li><a title=\"航空航天博物馆列表\">博物馆</a></li> <li><a title=\"空中航行和运输法案（页面不存在）\">法案</a></li> <li><a title=\"航空器注册编号\">注册编号</a></li> <li><a title=\"喷气客机列表\">喷气客机</a></li> <li><a title=\"货机列表\">货机</a></li> <li><a title=\"旋翼航空器列表\">旋翼航空器</a> <ul><li><a title=\"按国家分类的旋翼航空器制造商列表（页面不存在）\">制造商</a></li></ul></li> <li><a title=\"航空年表（页面不存在）\">年表</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">军用</th><td class=\"navbox-list\"> <ul><li><a title=\"空军列表\">空军</a></li> <li><a title=\"试验机列表\">试验机</a></li> <li><a title=\"导弹列表（页面不存在）\">导弹</a></li> <li><a title=\"无人航空载具列表（页面不存在）\">无人航空载具</a></li> <li><a title=\"飞机武器列表（页面不存在）\">飞机武器</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"空难列表\">事故</a></th><td class=\"navbox-list\"> <ul><li><a title=\"商业客机事故列表\">商业客机</a> <ul><li><a title=\"按位置排列涉及客机事故和事件列表（页面不存在）\">按位置</a></li></ul></li> <li><a title=\"航空事故死亡人数列表（页面不存在）\">死亡人数</a> <ul><li><a title=\"造成至少50人死亡的空难列表\">至少50人</a></li></ul></li> <li><a title=\"涉及通用航空事故和事件列表（页面不存在）\">通用航空</a></li> <li><a title=\"军用飞机空难列表\">军用飞机</a></li> <li><a title=\"航空器注册号列表（页面不存在）\">航空器注册号</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">记录</th><td class=\"navbox-list\"> <ul><li><a title=\"飞行速度记录\">飞行速度</a></li> <li><a title=\"飞行高度纪录\">飞行高度</a></li> <li><a title=\"飞行距离记录\">飞行距离</a></li> <li><a title=\"飞行续航记录（页面不存在）\">飞行续航</a></li> <li><a title=\"航空中首次记录列表（页面不存在）\">首次</a></li> <li><a title=\"大型飞机列表（页面不存在）\">大型飞机</a></li> <li><a title=\"航空器最高制造数量列表\">最高产量飞机</a></li> <li><a title=\"旋翼航空器最高制造数量列表（页面不存在）\">最高产量旋翼航空器</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

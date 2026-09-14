@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "艾斯科防爆墙",
+    "keyword": "艾斯科防爆墙",
+    "qid": "Q610439"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "艾斯科防爆牆",
+    "article_title": "艾斯科防爆牆",
+    "page_id": 1423920,
+    "revision_id": 90698474,
+    "revision_time": "2025-12-15T12:58:41Z",
+    "revision_sha1": "f5818e4bb8c2ac39ccfc0450b4fc6c8974d96866",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90698474&variant=zh-cn",
+    "collected_at": "2026-08-20T23:01:21+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">艾斯科防爆墙</span></span>",
+    "html": "<figure><figcaption>艾斯科防爆墙</figcaption></figure> <figure><figcaption><a>中华民国陆军</a>艾斯科防爆墙</figcaption></figure> <p><b>艾斯科防爆墙</b>（英语：HESCO bastion），是一款由艾斯科防爆墙公司（Hesco Bastion Ltd）制作的现代<a>蛇笼</a>，它由可折叠的金属丝网容器和重型织物内衬制成，用作临时或半永久性的<a>堤坝</a>或防爆墙，以抵御小型武器射击和/或<a>爆炸物</a>。它曾在<a>伊拉克</a>和<a>阿富汗</a>的反恐战争中使用。 </p><p>它最初是设计用于海滩和沼泽的防侵蚀和防洪。 </p> <h2>历史</h2> <p>艾斯科防爆墙的发明人是<a>吉米·赫塞尔登</a>，他在1989年成立艾斯科防爆墙公司（Hesco Bastion Ltd）来制造这个产品。 </p> <h2>部件</h2> <p>HESCO 装置的组装包括将其展开，然后通常使用前端装载机向其中填充沙子、土壤或砾石。 </p><p>HESCO防护栏有多种尺寸和型号。大多数防护栏可以堆叠，并以折叠状态紧凑包装运输。 </p> <h2>相关条目</h2> <ul><li><a title=\"布雷默墙（页面不存在）\">布雷默墙</a></li></ul> <h2>参考资料</h2> <h2>外部链接</h2> <ul><li><a href=\"http://www.hesco.com/\">HESCO Bastion Ltd</a> （<a href=\"//web.archive.org/web/20071226011424/http://www.hesco.com/\">页面存档备份</a>，存于<a>互联网档案馆</a>）—HESCO company site</li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "战术轰炸",
+    "keyword": "战术轰炸",
+    "qid": "Q1422289"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "战术轰炸",
+    "article_title": "战术轰炸",
+    "page_id": 305121,
+    "revision_id": 89754828,
+    "revision_time": "2025-10-31T14:43:35Z",
+    "revision_sha1": "3007a7c143460210149b813ae9394316de3a73bb",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89754828&variant=zh-cn",
+    "collected_at": "2026-08-20T06:13:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">战术轰炸</span></span>",
+    "html": "<figure><figcaption><a>韩国空军</a>的<a>F-4</a>战机轰炸演习</figcaption></figure> <p><b>战术轰炸</b>（英语：Tactical Bombing）是指通过<a>战术轰炸机</a>、<a>战斗机</a>、<a>攻击机</a>等军用飞机攻击敌方武装或<a>后勤</a>部队的小规模轰炸，和<a>战略轰炸</a>相对，后者攻击的是敌方城市和工厂等战略目标的大规模轰炸，以消灭敌方的作战能力。 </p><p>战术轰炸主要有两种作用，一是提供近距离空中火力支援，直接支援地面行动，另一个是进行火力封锁，这是所攻击的目标并没有和友军接触。 </p><p>战术轰炸始于<a>第一次世界大战</a>，当时飞行员向敌方阵地投掷小型炸弹。在<a>第二次世界大战</a>之前，发展出了一些特殊的军用飞机来执行此任务，但经常使用的是<a>攻击战斗机</a>（Strike Fighter）和<a>战斗轰炸机</a>（Fighter-Bomber）。例如在<a>朝鲜战争</a>中，战术任务是由如<a title=\"F4U海盗式战斗机\">F4U</a>这样的二战期间的战斗机来完成的。 </p><p>在<a>越南战争</a>期间，战术轰炸任务常由前线空中管制飞机（Forward Air Controllers）引导。FAC将目标以烟火标记，通常和地面<a>步兵</a>相配合，然后在上空的轰炸机会击中目标。 </p><p>在现代，<a>精确导引武器</a>（灵巧炸弹）可以非常精确地命中目标。 </p> <h2>参见</h2> <ul><li><a>战术轰炸机</a></li> <li><a>俯冲轰炸机</a></li> <li><a>攻击机</a></li> <li><a>战略轰炸</a></li> <li><a>精确导引武器</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "军事战术",
+        "format": "text/html",
+        "sha256": "24ad57d14ab71518c75aa0bd1840679b6e1e66ed0bf8041e537da0e9235763ca",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">军事战术</th></tr><tr><th scope=\"row\" class=\"navbox-group\">基本战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力运用（页面不存在）\">火力</a></li> <li><a title=\"侦察与监视（页面不存在）\">侦察</a></li> <li><a title=\"协同作战（页面不存在）\">协同</a></li> <li><a title=\"步兵战术（页面不存在）\">步兵战术</a></li> <li><a title=\"装甲战术（页面不存在）\">装甲战术</a></li> <li><a title=\"炮兵支援（页面不存在）\">炮兵支援</a></li> <li><a title=\"空中支援（页面不存在）\">空中支援</a></li> <li><a title=\"密接空中支援\">近距离空中支援</a></li> <li><a>制空权</a></li> <li><a>战术轰炸</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特殊地形战术</th><td class=\"navbox-list\"> <ul><li><a title=\"城镇战\">城市战</a></li> <li><a>山地战</a></li> <li><a>丛林战</a></li> <li><a title=\"沙漠战（页面不存在）\">沙漠战</a></li> <li><a title=\"寒带战（页面不存在）\">寒带战</a></li> <li><a title=\"水面战术（页面不存在）\">海上作战</a></li> <li><a>反潜作战</a></li> <li><a title=\"两栖突击（页面不存在）\">两栖作战</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">机动与攻防战术</th><td class=\"navbox-list\"> <ul><li><a title=\"包围\">包围战</a></li> <li><a>侧翼机动</a></li> <li><a title=\"突穿（页面不存在）\">突穿</a></li> <li><a title=\"迂回（页面不存在）\">迂回</a></li> <li><a title=\"防御阵地（页面不存在）\">防御</a></li> <li><a>主动式防御</a></li> <li><a>反击</a></li> <li><a title=\"袭击\">突袭</a></li> <li><a title=\"埋伏\">伏击</a></li> <li><a>闪电战</a></li> <li><a>游击战</a></li> <li><a title=\"反游击战（页面不存在）\">反游击战</a></li> <li><a>机动战</a></li> <li><a>密集攻击</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">支援与辅助战术</th><td class=\"navbox-list\"> <ul><li><a title=\"电子作战\">电子战</a></li> <li><a>无人机作战</a></li> <li><a title=\"情报支援（页面不存在）\">情报</a></li> <li><a title=\"心理战\">心理作战</a></li> <li><a title=\"错误资讯\">假讯息</a></li> <li><a title=\"欺敌（页面不存在）\">欺敌</a></li> <li><a title=\"军事伪装\">伪装</a></li> <li><a>低可侦测性技术</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">战略与高阶手段</th><td class=\"navbox-list\"> <ul><li><a>战略轰炸</a></li> <li><a>以战养战</a></li> <li><a>斩首行动</a></li> <li><a>非对称作战</a></li> <li><a>封锁</a></li> <li><a>反介入/区域拒止</a></li> <li><a>力量投射</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他常见战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力压制（页面不存在）\">火力压制</a></li> <li><a>纵深防御</a></li> <li><a>消耗战</a></li> <li><a title=\"夜间作战\">夜战</a></li> <li><a title=\"反装甲战术（页面不存在）\">反装甲战术</a></li> <li><a>特种作战</a></li> <li><a title=\"反恐战术（页面不存在）\">反恐战术</a></li> <li><a title=\"空降作战（页面不存在）\">空降作战</a></li> <li><a title=\"撤退\">撤离/撤退</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li> <b><a title=\"Category:军事战术\">分类:军事战术</a></b></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

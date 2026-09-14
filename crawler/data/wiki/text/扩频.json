@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "扩频通信",
+    "keyword": "扩频通信",
+    "qid": "Q958957"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "扩频",
+    "article_title": "扩频",
+    "page_id": 275693,
+    "revision_id": 93643197,
+    "revision_time": "2026-07-25T13:01:39Z",
+    "revision_sha1": "b1d12fac29d1355a8f33aeceb116d568a701effc",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93643197&variant=zh-cn",
+    "collected_at": "2026-08-20T08:19:05+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">扩频</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">调制方式</th></tr><tr><th colspan=\"2\">连续调制</th></tr><tr><td colspan=\"2\"><table> <tbody><tr><th></th><th>调幅</th><th>调频</th><th>调角</th></tr><tr><td><b>模拟</b></td><td><a title=\"幅度调制\">AM</a><br><small>（<a title=\"单边带调制\">SSB</a> · <a title=\"双边带抑制载波传输\">DSB</a>）</small></td><td><a title=\"频率调制\">FM</a></td><td><a title=\"相位调制\">PM</a></td></tr><tr><td><b>数字</b></td><td><a title=\"幅移键控\">ASK</a><br><small>（<a>OOK</a> · <a title=\"正交幅度调制\">QAM</a>）</small></td><td><a title=\"频率偏移调制\">FSK</a><br><small>（<a title=\"最小频移键控\">MSK</a> · <a>GFSK</a>）</small></td><td><a title=\"相位偏移调制\">PSK</a><br><small>（<a title=\"连续相位调制\">CPM</a>）</small></td></tr><tr><td><b>其他</b></td><td><a title=\"空间调制（页面不存在）\">SM</a> （模拟）</td></tr> </tbody></table></td></tr><tr><th colspan=\"2\">脉冲调制</th></tr><tr><th scope=\"row\">模拟</th><td><a title=\"脉冲幅度调制\">PAM</a> · <a title=\"脉冲密度调制\">PDM</a> · <a title=\"脉冲位置调制\">PPM</a></td></tr><tr><th scope=\"row\">数字</th><td><a title=\"脉冲编码调制\">PCM</a> · <a title=\"脉冲宽度调制\">PWM</a></td></tr><tr><th colspan=\"2\"><a>扩频</a></th></tr><tr><td colspan=\"2\"><a title=\"线性调频扩频（页面不存在）\">CSS</a> · <a title=\"直接串行扩频\">DSSS</a> · <a title=\"跳时扩频（页面不存在）\">THSS</a> · <a title=\"跳频扩频\">FHSS</a></td></tr><tr><th colspan=\"2\">另见</th></tr><tr><td colspan=\"2\"><a>调制</a> · <a>线路码</a> · <a>调制解调器</a> · <a>ΔΣ调制</a> · <a title=\"正交频分复用\">OFDM</a> · <a title=\"频分多路复用\">FDM</a></td></tr><tr><td colspan=\"2\"></td></tr></tbody></table> <p><b>扩频</b>（Spread Spectrum，SS）是将传输信号的<a>频谱</a>（spectrum）打散到较其原始带宽更宽的一种通信技术，常用于无线通信领域。比较严格的定义则分成两个部分： </p> <ol><li>扩频调制之后，其信号传输带宽应远大于原始信号；</li> <li>传输端会采用一个独特的码（code），此码与发送资料是无关的，接收端也必须使用这个独特的码才能解扩频以获得传输端的资料。</li></ol> <p>代表性的扩频方式有两种： </p> <ul><li><b><a>直接串行扩频</a></b>（简称<b>直序扩频</b>，Direct-sequence spread spectrum，DSSS）</li> <li><b><a>跳频</a></b>（Frequency-hopping spread spectrum，FHSS）</li></ul> <h2>发展历史</h2> <p>扩频原本应用在军事和情报系统，主要的概念是将资料信号扩展成较宽的频谱，使得信号不易被干扰和截取。后来技术开放，便应用到<a>CDMA</a>（2G手机通信）、<a title=\"WLAN\">无线局域网</a>（WLAN，也就是<a>IEEE</a> <a>802.11</a>系列）等领域。 </p> <h2>优点与用途</h2> <figure><figcaption>Wi-Fi、Bluetooth的扩频</figcaption></figure> <ul><li>对背景的<a>噪声</a>（noise）、<a>干扰</a>（interference）以及自体<a>多路径干扰</a>（Multipath interference）有免疫力。</li> <li>对人为的刻意干扰（jamming）信号有良好的抵御能力，这也是扩频最早应用于军方通信系统中对抗人为的干扰重要原因其一。</li> <li>较良好的隐密性，通信过程被截收的可能性较低。这是因为扩频后，单位频率的功率值降低，截收者不易透过频谱分析仪获得敌方通信的信息；即使电波被接收了，由于截收者不知道扩频码的内涵，因此无法恢复编码的信息。所以扩频通信亦具有简单的保密通信能力。</li> <li>降低<a>电磁干扰</a>（Electromagnetic Interference，EMI）</li></ul> <dl><dd>若对电子设备的<a title=\"主频产生器（页面不存在）\">主频产生器</a>（Clock generator）做扩频，也就是刻意在<a>时钟信号</a>（Clock signal）中添加<a>抖动</a>（jitter），则可以将特定造成电磁干扰的能量由特定频率打散，进而减轻其干扰程度，本质上和通信技术的扩频是相同的。</dd> <dd>在<a>个人计算机</a>的<a>BIOS</a>设置中常常可以看到“Spread Spectrum”的选项。此处这个选项的主要目的是用于降低电磁干扰，依据不同的系统配置可能能够有效降低电磁辐射的量。但是副作用是降低了信号的清晰度，对<a>超频</a>之后的系统稳定性影响较大。</dd></dl> <ul><li>借由扩频技术，可以达成<a title=\"CDMA\">码分多址</a>（CDMA）通信，让多个用户能够独立地同时使用更大的<a>带宽</a>。</li></ul> <h2>参考文献</h2> <h2>参考文献</h2> <ul><li> 本条目引用的<a title=\"美国政府作品版权\">公有领域材料</a>来自<a>联邦总务署</a>的文档<a href=\"http://www.its.bldrdoc.gov/fs-1037/fs-1037c.htm\">《Federal Standard 1037C》</a> （<a title=\"MIL-STD-188（页面不存在）\">MIL-STD-188</a>提供支持）。</li> <li><a title=\"NTIA Manual of Regulations and Procedures for Federal Radio Frequency Management（页面不存在）\">NTIA Manual of Regulations and Procedures for Federal Radio Frequency Management</a></li> <li><a title=\"National Information Systems Security Glossary（页面不存在）\">National Information Systems Security Glossary</a></li> <li>History on spread spectrum, as given in \"Smart Mobs, The Next Social Revolution\", <a title=\"Howard Rheingold（页面不存在）\">Howard Rheingold</a>, <a>ISBN 0-7382-0608-3</a></li> <li><a title=\"Władysław Kozaczuk（页面不存在）\">Władysław Kozaczuk</a>, <i>Enigma: How the German Machine Cipher Was Broken, and How It Was Read by the Allies in World War Two</i>, edited and translated by <a title=\"Christopher Kasparek（页面不存在）\">Christopher Kasparek</a>, Frederick, MD, University Publications of America, 1984, <a>ISBN 0-89093-547-5</a>.</li> <li>Andrew S. Tanenbaum and David J. Wetherall, <i>Computer Networks</i>, Fifth Edition.</li></ul>",
+    "navboxes": []
+  }
+}

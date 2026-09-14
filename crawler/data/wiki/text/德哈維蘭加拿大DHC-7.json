@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "EO-5C",
+    "keyword": "EO-5C",
+    "qid": "Q178487"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "德哈維蘭加拿大DHC-7",
+    "article_title": "德哈維蘭加拿大DHC-7",
+    "page_id": 9377065,
+    "revision_id": 90972318,
+    "revision_time": "2026-01-03T20:37:28Z",
+    "revision_sha1": "84298f9acd15a7b7ba9d5afab6fbd5965697915f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90972318&variant=zh-cn",
+    "collected_at": "2026-08-21T04:09:40+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">德哈维兰加拿大DHC-7</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Dash 7</th></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">概况</th></tr><tr><th scope=\"row\">类型</th><td><a>支线飞机</a>（<a title=\"STOL（页面不存在）\">STOL</a>）</td></tr><tr><th scope=\"row\">原产国</th><td> <a>加拿大</a></td></tr><tr><th scope=\"row\">制造商</th><td><a>德哈维兰加拿大</a></td></tr><tr><th scope=\"row\">状态</th><td>服役中</td></tr><tr><th scope=\"row\">主要用户</th><td>多家航空公司 <a>加拿大空军</a><br><a>美国空军</a> </td></tr><tr><th scope=\"row\">制造数量</th><td>114</td></tr><tr><th colspan=\"2\">历史</th></tr><tr><th scope=\"row\">生产年份</th><td>1975–1988</td></tr><tr><th scope=\"row\">起役日期</th><td>1978年2月3日</td></tr><tr><th scope=\"row\">首飞</th><td>1975年3月27日</td></tr><tr><th scope=\"row\">发展自</th><td><a>德哈维兰加拿大DHC-6</a></td></tr><tr><th scope=\"row\">发展为</th><td><a>德哈维兰加拿大DHC-8</a></td></tr></tbody></table> <p><b>德哈维兰加拿大 DHC-7</b>（英语：de Havilland Canada DHC-7，通称 <b>Dash 7</b>）是一款具备短距起降（STOL）能力的<a title=\"涡轮螺旋桨发动机\">涡轮螺旋桨</a>支线<a title=\"民航飞机\">客机</a>。该机型提供50至54座的多种配置，于1975年首飞，并持续生产至1988年。<a>德哈维兰加拿大</a>公司于1986年先由<a>波音</a>公司收购，随后转手至<a>庞巴迪宇航</a>。2006 年，庞巴迪将该机型的型号合格证出售予<a title=\"维京航空 (加拿大)\">维京航空</a>，该公司后来重新更名，并组建为现今的德哈维兰加拿大公司。 </p> <h2>简介</h2> <p>DHC-7采用四<a>发动机</a>配置，其设计目标是一款具备短距起降（STOL）能力的50座级支线飞机，能在长度仅915米（3000呎）的跑道上运作。该机型旨在服务如<a>伦敦城市机场</a>这类噪音限制极其严格的小型城市机场，并采用四具低转速螺旋桨以降低噪音。 </p><p>为了实现卓越的短距起降特性，DHC-7应用了多种气动装置。其<a>襟翼</a>为双缝翼设计，涵盖了机翼后缘约75%的区域。在典型的STOL降落中，襟翼会在着陆前设定为45°，以实现更慢的进近速度（通常为70–85节）与更陡的下滑率。触地后，襟翼会立即回到 25°位置，减少机翼产生的升力，进而提升制动效能。此外，机翼每侧各配备两具地面扰流板与两具滚转扰流板。滚转扰流板的主要功能是辅助副翼，但在触地后，全部四具滚转扰流板会与四具地面扰流板同时启动，以消除大部分机翼升力。 </p><p>在加拿大政府的资金支持下，DHC-7计划于1970年代初期启动，原型机于1975年3月27日完成首飞。第一架量产机于1977年3月3日试飞，该机型于1977年5月2日获得认证，并于1978年2月3日由洛矶山航空（Rocky Mountain Airways）投入运营。该机型于1983年在<a>伦敦码头区</a>的海伦码头（Heron Quays）完成了史上首次降落，为伦敦城市机场的建立铺平了道路。1987年，由<a title=\"布莱蒙航空（页面不存在）\">布莱蒙航空</a>（Brymon Airways）执飞的DHC-7开启了伦敦城市机场的航线服务。尽管城市间往返机型的市场未完全成熟，但伦敦城市机场见证了布莱蒙航空自1987年起利用DHC-7卓越的STOL能力提供服务。 </p><p>标准型DHC-7客机为100系列，同时也提供纯货机版本的101系列，最大起飞重量为42,00磅。随后推出的102系列（客机）与103系列（客货两用机）则换装了功率更大的发动机，最大起飞重量增至44,000磅。DHC-7唯一的重大改进型号是150系列，其特点是更高的最大起飞重量与燃油容量，从而提升了航程；其对应的货机版本则为151系列，最大起飞重量达47,000磅。在波音公司收购德哈维兰加拿大后，Dash 7于1988年停产。 </p> <h2>系列型号</h2> <figure><figcaption><a title=\"全美航空\">全美快运航空</a>的DHC-7-102</figcaption></figure> <dl><dt>DHC-7-1</dt> <dd>原型机，共制造两架</dd> <dt>DHC-7-100</dt> <dd>量产客机，最多可容纳 54 名乘客（起飞重量43,000磅或20,000千克）</dd> <dt>DHC-7-101</dt> <dd>量产型客货两用机，最多可搭载50名乘客，左侧前部设有货舱门（起飞重量43,000磅或20,000千克）</dd> <dt>DHC-7-102</dt> <dd>量产客机，最多可容纳54名乘客（起飞重量44,000磅或20,000千克）</dd></dl> <figure><figcaption>DHC-7-150IR</figcaption></figure> <dl><dt>DHC-7-103</dt> <dd>量产型客货两用机，最多可搭载50名乘客，左侧前货舱门（起飞重量44,020磅或19,970千克）</dd> <dt>DHC-7-110</dt> <dd>DHC-7-102为符合英国民航法规的衍生型号</dd> <dt>DHC-7-111</dt> <dd>DHC-7-103为符合英国民航法规的衍生型号</dd> <dt>DHC-7-150</dt> <dd>1978年改进型，总重更高、燃油容量更大，乘客舒适度也得到提升。</dd> <dt>DHC-7-150IR</dt> <dd>1986年，<a>加拿大运输部</a>改装了一架150系列消防机，用于在<a title=\"加拿大北部\">加拿大北极地区</a>进行冰雪/污染巡逻。</dd></dl> <figure><figcaption>CC-132</figcaption></figure> <dl><dt>CC-132</dt> <dd><a>加拿大空军</a>对102/103系列的命名</dd> <dt>O-5A ARL-I（低空空中侦察-图像情报）</dt> <dd>由加州微波公司于1991-92年改造</dd> <dt>EO-5B ARL-C（低空空中侦察 - 通信情报）</dt> <dd><a>美军</a>对102系列的命名</dd> <dt>EO-5C ARL-M（机载低空多传感器侦察机）</dt> <dd>由加州微波公司于1996年改造</dd> <dt>RC-7B ARL-M（低空多传感器机载侦察机）</dt> <dd>2004年重新命名为EO-5C</dd></dl> <h2>相关条目</h2> <dl><dt>涡轮螺旋桨支线飞机</dt></dl> <ul><li><a>ATR 42</a></li> <li><a>ATR 72</a></li> <li><a>比奇1900</a></li> <li><a>巴西航空工业EMB 120</a></li> <li><a>德哈维兰加拿大DHC-6</a></li> <li><a>德哈维兰加拿大DHC-8</a></li> <li><a>Let L-410</a></li> <li><a>萨博340</a></li> <li><a>费尔柴尔德梅特罗</a></li></ul> <h2>参考资料</h2> <h3>注释</h3> <h2>外部链接</h2> <ul><li><a href=\"http://dash7.at\">Dash 7 主页</a></li> <li><a href=\"https://web.archive.org/web/20150512201852/http://www.xdh.ca/DHC_Aircraft/DHC-7/dhc-7.html\">德哈维兰DHC-7 Dash-7</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "德哈维兰加拿大生产机型",
+        "format": "text/html",
+        "sha256": "3ab2bf61918a1a95c1d78abb2caaac9489c7dd5222df25f7105aae06fe1957fa",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>德哈维兰加拿大</a>生产机型</th></tr><tr><th scope=\"row\" class=\"navbox-group\">独立研发</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"德哈维兰加拿大DHC-1\">DHC-1 花栗鼠</a></li> <li><a title=\"德哈维兰加拿大DHC-2\">DHC-2 海狸</a></li> <li><a title=\"德哈维兰加拿大DHC-3\">DHC-3 水獭</a></li> <li><a title=\"德哈维兰加拿大DHC-4\">DHC-4 驯鹿</a></li> <li><a title=\"德哈维兰加拿大DHC-5\">DHC-5 水牛</a></li> <li><a title=\"德哈维兰加拿大DHC-6\">DHC-6 双水獭</a></li> <li><a>DHC-7 (Dash 7)</a></li> <li><a title=\"德哈维兰加拿大DHC-8\">DHC-8 (Dash 8)</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">授权生产</th><td class=\"navbox-list\"> <ul><li><a title=\"S-2搜索者巡逻机\">CS2F</a></li> <li><a title=\"De Havilland DH.60 Moth（页面不存在）\">吉普赛蛾</a></li> <li><a title=\"德哈维兰虎蛾机\">虎蛾</a></li> <li><a title=\"De Havilland Fox Moth（页面不存在）\">狐蛾</a></li> <li><a title=\"蚊式轰炸机\">蚊式</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">购入生产权利</th><td class=\"navbox-list\"> <ul><li><a title=\"Canadair CL-415（页面不存在）\">DHC-515</a></li> <li><a title=\"萧特C-23（页面不存在）\">萧特C-23</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

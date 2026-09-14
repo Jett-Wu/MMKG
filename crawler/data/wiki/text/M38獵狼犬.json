@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M38猎狼犬",
+    "keyword": "M38猎狼犬",
+    "qid": "Q717334"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M38獵狼犬",
+    "article_title": "M38獵狼犬",
+    "page_id": 510488,
+    "revision_id": 84560136,
+    "revision_time": "2024-10-12T17:28:47Z",
+    "revision_sha1": "acba7b83af05df8eef529b28e14ab6a0eed777b1",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=84560136&variant=zh-cn",
+    "collected_at": "2026-08-21T00:45:11+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M38猎狼犬</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> M38猎狼犬<br>M38 Wolfhound </th></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>6.9 吨</td></tr><tr><th scope=\"row\">长度</th><td>5.11 米</td></tr><tr><th scope=\"row\">宽度</th><td>2.44 米</td></tr><tr><th scope=\"row\">高度</th><td>1.98 米</td></tr><tr><th scope=\"row\">载员</th><td>4</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">装甲</th><td>6至12毫米</td></tr><tr><th scope=\"row\">主武器</th><td>37毫米<a title=\"M3反坦克炮\">M6</a></td></tr><tr><th scope=\"row\">副武器</th><td><a title=\"勃朗宁M1919中型机枪\">勃朗宁M1919A4</a>、<a title=\"勃朗宁M2重机枪\">勃朗宁M2</a></td></tr><tr><th scope=\"row\">发动机</th><td>凯迪拉克 42，V-8，<a>四冲程循环</a><br>148/110 匹（110/82 千瓦）</td></tr><tr><th scope=\"row\">悬挂</th><td>6 x 6，车轮</td></tr><tr><th scope=\"row\">作战范围</th><td>483 公里</td></tr><tr><th scope=\"row\">速度</th><td>97 公里／小时</td></tr></tbody></table> <p><b>M38猎狼犬</b>(M38 Wolfhound)是<a>二战</a><a>美军</a>的6x6<a>装甲车</a>，1944年由<a>通用汽车公司</a>的<a>雪佛兰</a>生产，原意用于替换<a title=\"M8灰狗\">M8灰狗装甲车</a>系列，但在1945年二战结束，M38计划取消，只有小量试验型。 </p> <h2>设计</h2> <p>M38可载4人，开顶式炮塔装有37毫米M6主炮，备弹93发，副武器为两把机枪，一把为<a>同轴机枪</a>，另一把为防空机枪。M38装有<a>凯迪拉克</a>（Cadillac）生产的8筒水冷引擎，车辆底盘及地台较低，车型优美，每边有3个对称车轮及特制弧型挡泥板。车头前面装有提高防护能力的倾斜装甲版，无线电通信器发射针装于车头倾斜装甲版的右边。在小量试验型中，其中1部M38被装上<a>M24霞飞坦克</a>的炮塔以测试装甲车装上坦克炮塔的可能性。 </p><p>M38的设计布局后来被用于二战后的英军<a title=\"阿尔维斯萨拉丁（页面不存在）\">阿尔维斯萨拉丁</a>（Alvis Saladin）装甲车上。 </p> <figure><figcaption>装上<a>M24霞飞坦克</a>炮塔的M38。</figcaption></figure> <h2>外部链接</h2> <ul><li>（英文）-<a href=\"https://web.archive.org/web/20170823184914/http://www.wwiivehicles.com/united-states/vehicle/armored-cars/m38-armored-car.asp\">二战车辆介绍</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "美国二战装甲战斗车辆",
+        "format": "text/html",
+        "sha256": "c5dc30f0ec8169575f9e750508a3c5d5319bff25759a58c08cea88cc678da69d",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>美国</a>二战装甲战斗车辆</th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"><a>美国陆军</a> · <a>美国海军陆战队</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>轻型坦克</a></th><td class=\"navbox-list\"><a>M2轻型战车</a> · <a title=\"M3/M5斯图亚特坦克\">M3/M5斯图亚特</a> · <a title=\"M22蝗虫式轻型坦克\">M22 “蝗虫”</a> · <a title=\"M24霞飞坦克\">M24霞飞</a> · <a title=\"玛蒙-赫林顿CTLS轻型坦克\">玛蒙-赫林顿CTLS</a></td><td rowspan=\"8\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>中型坦克</a>及<a>重型坦克</a></th><td class=\"navbox-list\"><a>M2中型坦克</a> · <a>M3李战车</a> · <a title=\"M4雪曼战车\">M4雪曼</a> · <a title=\"M26潘兴坦克\">M26潘兴</a> · <a title=\"T20中型战车\">M27蚱蜢</a> · <a title=\"M7中战车\">M28螳螂</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自走炮</a></th><td class=\"navbox-list\"><a title=\"M2半履带车\">M4自走迫击炮车</a> · <a title=\"M21式自行迫击炮\">M21自走迫击炮车</a> · <a>T30自走榴弹炮</a> · <a title=\"M7牧师式自走炮\">M7牧师自行火炮</a> · <a>M8自走炮</a> · <a>M12自走炮</a> · <a title=\"M37自走炮（页面不存在）\">M37自走炮</a> · <a>M40自走炮</a> · <a>M41自行榴弹炮</a> · <a title=\"M43自行火炮（页面不存在）\">M43自行火炮</a> · <a title=\"M44自行火炮（页面不存在）\">M44自行火炮</a> · <a title=\"M3半履带车\">M3自走炮</a> · <a title=\"M3半履带车\">M16自行火炮</a> · <a>T34风琴多管火箭炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"驱逐战车\">自行反坦克炮</a></th><td class=\"navbox-list\"><a title=\"M10驱逐战车\">M10自行反坦克炮</a> · <a title=\"M18驱逐战车\">M18自行反坦克炮</a> · <a title=\"M36驱逐战车\">M36自行反坦克炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>装甲车</a></th><td class=\"navbox-list\"><a title=\"M8装甲车\">M8灰狗</a> · <a>M3侦察车</a> · <a title=\"M8装甲车\">M20通用装甲车</a> · <a>T17猎鹿犬</a> · <a>T18猎猪犬</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>半履带车</a></th><td class=\"navbox-list\"><a>M2半履带车</a> · <a title=\"M3半履带车\">M3人员运输半履带车</a> · <a title=\"M2半履带车\">M4迫击炮运输半履带车</a> · <a title=\"M3半履带车\">M5人员运输半履带车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>两栖车辆</a></th><td class=\"navbox-list\"><a>履带登陆车</a> · <a>DUKW</a> · <a>福特GPA两栖吉普车</a> · <a>M29装甲车</a> · <a>DD战车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">实验性车辆</th><td class=\"navbox-list\"><a title=\"T1轻战车（页面不存在）\">T1轻战车</a> · <a>M38猎狼犬装甲车</a> · <a title=\"T18自走炮\">T18HMC</a> · <a title=\"M6重型坦克\">T1/M6重型坦克</a> · <a title=\"T28超重型坦克\">T28/T95 GMC坦克</a> · <a>T14突击坦克</a> · <a>T29重型坦克</a> · <a>T30重型坦克</a> · <a>T32重型坦克</a> · <a title=\"T57自走炮\">T56/57GMC</a> · <a title=\"T20中型战车\">T20中型坦克</a> · <a title=\"通用载具\">T16装甲运兵车</a> · <a title=\"M3半履带车\">T54自走炮</a> · <a title=\"T40/M9驱逐战车\">T40/M9自行反坦克炮</a> · <a title=\"T82自走炮（页面不存在）\">T82自走炮</a> · <a title=\"T92自走炮\">T84HMC</a> · <a title=\"T92自走炮\">T92/93HMC</a> · <a title=\"M7中战车\">M7中型坦克</a> · <a title=\"M8自走炮\">T88自走炮</a> · <a>T27装甲车</a> · <a>T55E1自走炮</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

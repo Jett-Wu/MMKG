@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "空降坦克",
+    "keyword": "空降坦克",
+    "qid": "Q11597419"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "空降戰車",
+    "article_title": "空降戰車",
+    "page_id": 5757715,
+    "revision_id": 93391117,
+    "revision_time": "2026-07-10T03:16:18Z",
+    "revision_sha1": "0ad241294b774ecd67d1b97e5a816d3929d7578e",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93391117&variant=zh-cn",
+    "collected_at": "2026-08-20T23:38:13+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">空降战车</span></span>",
+    "html": "<p><b>空降战车</b>，又称为<b>伞兵战车</b>、<b>空投战车</b>，这种军用车辆可由<a>运输机</a>或大型<a>直升机</a>运载，到达指定地点放置甚至挂上<a>降落伞</a>空投而下。其作为<a>空降部队</a>的一部分，替缺乏装甲和重火力掩护的<a>伞兵</a>给予支援。由于飞行载具的载重和空间有限，且车辆空降过程中重心和重量会严重影响着地安全，空降战车通常是以<a>小战车</a>、<a>轻型战车</a>或<a>装步战车</a>为基础设计，也有部分空降战车是以<a title=\"自行火炮\">自走炮</a>为基础，以提供火力支援为主。 </p> <figure><figcaption>前<a>苏联</a>研发的BMD-1空降战车</figcaption></figure> <h2>运输方式</h2> <p>空降战车有以下这些方法运输 </p> <dl><dt>机舱运载</dt> <dd>将战车运进运输机或直升机的内部货舱运送。这种运输方法战车的重量与体积得符合运输机的载重和空间限制，必要时得设计成可拆卸式的将无法运载的部件拆除。空降战车多以轻型战车为基础，且设计时会考量自身运输机的空间作调整，正常来讲不会因此受限。</dd></dl> <dl><dt>外部悬吊</dt> <dd>将战车悬挂在运输机或直升机底部运送，可直接悬挂或以车台固定后悬挂。这种运输方法战车只要重量符合运输机的载重限制即可，因此可让较多种战车被运输，但外挂战车会造成大量风阻妨碍高速飞行，而且也妨碍定翼式运输机的起降作业，加上这种方式能运载的车辆通常只有一两辆，一般多是由直升机做紧急运送时才会采用。</dd></dl> <h2>空降方式</h2> <p>空降战车可由以下这些方法空运至目的地 </p> <dl><dt>降落释放</dt> <dd>运输机或直升机直接降落将战车送至地点，这是最安全的做法。然而降落地点限制最多，必需得在安全且空旷可降落的地点，定翼式运输机更需要足够的跑道才可安全降落。这种做法未必限制空降战车可使用，只要运输机载重和空间足够，任何车辆皆可由这种方式运载。</dd></dl> <dl><dt>直接投放</dt> <dd>运输机或直升机在空中直接将战车空投，战车被投放后释放车上的降落伞降落至目的地。这种做法对飞机投放限制最少，投放地点也可选在较前线的位置，但战车直接空降地面容易损坏车身跟伤及成员，空降地点也较难精准掌控，安全降落失败的风险性高，一般多采低空投放以提高成功率。能使用这种投放方式的战车设计上除了要注意车体结构跟重心，车身也得有可装置降落伞的设计。</dd></dl> <dl><dt>车台投放</dt> <dd>将战车固定在空降用车台上，运输机或直升机在空中直接将战车连同车台空投，战车被投放后释放车台上的降落伞降落至目的地。这种做法对飞机投放限制也很少，投放地点也可选在较前线的位置，而且有车台保护战车空降地面车身较不易损坏，但得先设计适合的车台（但这难度通常没很高）。空降过程一样难精准掌控，因此也多采低空投放以提高成功率，但投放速度可比直接投放略快。</dd></dl> <h2>军用空降战车</h2> <h3>二战时期</h3> <ul><li><a>M22蝗虫式轻型坦克</a></li> <li><a>一号坦克</a></li> <li><a>Mk.VII领主式轻型坦克</a></li> <li><a>Mk.VIII哈里·霍普金斯轻型坦克</a></li> <li><a>T-60坦克</a></li> <li><a>二式轻战车</a></li></ul> <h3>二战后至今</h3> <ul><li><a>M8-AGS</a></li> <li><a>M56蝎式自走炮</a></li> <li><a>M551谢里登轻型坦克</a></li> <li><a>T92轻型坦克</a></li> <li><a>𫚉鱼式轻型坦克</a></li> <li><a>M10布克战车</a></li> <li><a title=\"鼬鼠 (装甲车)\">鼬鼠</a></li> <li><a>AMX-13轻型坦克</a></li> <li><a>WZ141空降战车</a></li> <li><a>ZBD-03伞兵战车</a></li> <li>BMD<a title=\"两栖车辆\">两栖</a>／空降战车系列(<a title=\"BMD-1步兵战车\">BMD-1</a>、<a title=\"BMD-2步兵战车\">BMD-2</a>、<a title=\"BMD-3步兵战车\">BMD-3</a>、<a title=\"BMD-4步兵战车\">BMD-4</a>)</li> <li><a>ASU-57空降自走炮</a></li> <li><a>ASU-85</a></li> <li><a>2S25反战车自走炮</a></li></ul> <h2>飞行坦克</h2> <figure><figcaption>A-40飞行战车</figcaption></figure> <p>飞行坦克与空降坦克略有不同，虽然两者皆是让<a>坦克</a>从天而降的设计，飞行坦克则是直接将坦克添加机翼改造成<a>滑翔机</a>，利用<a>轰炸机</a>等其他有力的军用飞机做牵引，将坦克拖曳到指定地点附近抛下，坦克可利用机翼滑翔至目的地。这种设计跟空降坦克比它可以调整降落位置提高作战成功率，同时坦克被飞机牵引在外面不占用机内空间，不需要限定由运输机来运载。然而这种做法一机也仅能牵引一辆坦克，而且多数坦克重心跟外型<a>空气动力学</a>都不利用来飞行，这种设计未比空降坦克实用，难度也很高。日本和苏联皆曾尝试开发飞行坦克如<a title=\"特三号战车（页面不存在）\">特三号战车</a>与<a title=\"A-40飞行坦克（页面不存在）\">A-40飞行坦克</a>，但皆证实这种想法过于天马行空而放弃。 </p>",
+    "navboxes": [
+      {
+        "title": "装甲战斗车辆列表",
+        "format": "text/html",
+        "sha256": "b85ad618bc46c504f25164e5869edf8d454d11841e9cd868edcefaa1bdf85fbd",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>装甲战斗车辆</a>列表</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"坦克\">战车</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>巡航战车</a></li> <li><a title=\"步兵坦克\">步兵战车</a></li> <li><a>驱逐战车</a></li> <li><a title=\"主战坦克\">主力战车</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">吨重分级</th><td class=\"navbox-list\"> <ul><li><a>小战车</a></li> <li><a>轻型战车</a></li> <li><a title=\"中型坦克\">中型战车</a></li> <li><a>重型战车</a></li> <li><a title=\"超重型坦克\">超重型战车</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特殊</th><td class=\"navbox-list\"> <ul><li><a title=\"Mark I 坦克\">菱形战车</a></li> <li><a>防空战车</a></li> <li><a title=\"两栖坦克\">两栖战车</a></li> <li><a>空降战车</a></li> <li><a>多炮塔战车</a></li> <li><a>火焰喷射战车</a></li> <li><a title=\"地雷处理战车（页面不存在）\">地雷处理战车</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自走炮</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"自行防空武器\">自走式防空炮</a></li> <li><a title=\"榴弹炮\">自行榴弹炮</a></li> <li>自行<a>无后座力炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>突击炮</a></li> <li>自走式<a title=\"反坦克炮\">战防炮</a></li> <li><a>列车炮</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>装甲车</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>半履带车</a></li> <li><a title=\"装甲输送车\">装甲运兵车</a></li> <li><a>火炮牵引车</a></li> <li><a title=\"步兵战车\">步兵战斗车</a></li> <li><a title=\"侦察车（页面不存在）\">侦察车</a></li> <li><a>两栖车辆</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"轮式装甲车\">轮式</a></th><td class=\"navbox-list\"> <ul><li><a>步兵机动车辆</a></li> <li><a>防地雷反伏击车</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a title=\"装甲架桥车\">架桥战车</a></li> <li><a>装甲救济车</a></li> <li><a title=\"战斗工程车（页面不存在）\">战斗工程车</a></li> <li><a title=\"核生化侦察车（页面不存在）\">核生化侦察车</a></li> <li><a>装甲列车</a></li> <li><a title=\"武装改装车\">枪卡车</a></li> <li><a>导弹发射车</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">列表</th><td class=\"navbox-list\"> <ul><li>战车 <ul><li><a title=\"坦克列表\">按年代</a></li> <li><a title=\"依世代划分的主力战车列表\">按世代</a></li></ul></li> <li><a>火炮列表</a></li> <li>装甲车 <ul><li><a title=\"履带式装甲车列表（页面不存在）\">履带式</a></li> <li><a title=\"轮式（页面不存在）\">轮式</a></li></ul></li> <li><a title=\"非装甲战车（页面不存在）\">非装甲战车</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li><a>Category:装甲战斗车辆</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

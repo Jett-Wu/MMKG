@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "未来战斗系统",
+    "keyword": "未来战斗系统",
+    "qid": "Q1479670"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "未来战斗系统",
+    "article_title": "未来战斗系统",
+    "page_id": 896264,
+    "revision_id": 79210601,
+    "revision_time": "2023-10-04T12:22:27Z",
+    "revision_sha1": "495f76c3778e58938efadae433fc2893d8c238fc",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=79210601&variant=zh-cn",
+    "collected_at": "2026-08-20T15:46:53+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">未来战斗系统</span></span>",
+    "html": "<figure><figcaption></figcaption></figure> <figure><figcaption>无人战车</figcaption></figure> <figure><figcaption>班用无人侦察机</figcaption></figure> <p><b>未来战斗系统</b> （Future Combat Systems，FCS）是<a>美国陆军</a>之前发展的现代化项目。 </p><p>FCS 共有十四个单独的子系统，包括： </p> <ul><li>无人值守地面传感器 （Unattended Ground Sensors，UGS)</li> <li>非瞄准线发射系统 （Non-Line-of-Sight Launch System，NLOS-LS)</li> <li>无人飞行器 （Unmanned Aerial Vehicle，UAV)两款</li> <li>小型无人地面车 （Small Unmanned Ground Vehicle，SUGV）两款</li> <li>多功能功用／后勤和装备载具 （Multifunctional Utility Logistics Equipment，MULE)</li> <li>有人地面载具 （Manned Ground Vehicle，MGV)八款</li> <li>联系所有这些子系统的网络 （14+1)，以及士兵本身 （14+1+1)</li></ul> <p>该项目已于2009年4月宣布取消，验证成果转至<b><a title=\"旅级战斗队\">旅级战斗队现代化计划</a></b>（Brigade Combat Teams Modernization Plan）继续发展。 </p> <h2>参看</h2> <ul><li><a>网络中心战</a></li> <li><a>战术数位资讯链路</a></li> <li><a>大地勇士单兵作战系统</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "波音",
+        "format": "text/html",
+        "sha256": "63ed9c563cd55d090c11c21b294681556f14e4b96116b9b905b3e3e577d13d5b",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>波音</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">部门</th><td class=\"navbox-list\"> <ul><li><a>波音民用飞机集团</a></li> <li><a>波音国防太空安全</a></li> <li><a title=\"波音全球服务（页面不存在）\">波音全球服务</a></li></ul> </td><td rowspan=\"6\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">子公司</th><td class=\"navbox-list\"> <ul><li><a title=\"Argon ST（页面不存在）\">Argon ST</a></li> <li><a title=\"Aurora Flight Sciences（页面不存在）\">Aurora Flight Sciences</a></li> <li><a title=\"澳洲波音公司（页面不存在）\">澳洲波音公司</a></li> <li><a title=\"加拿大波音公司（页面不存在）\">加拿大波音公司</a></li> <li><a title=\"Boeing Capital（页面不存在）\">Boeing Capital</a></li> <li><a>波音鬼怪工厂</a></li> <li><a>波音旋翼机系统</a></li> <li><a title=\"Boeing UK（页面不存在）\">Boeing UK</a></li> <li><a title=\"HRL Laboratories（页面不存在）\">HRL Laboratories</a></li> <li><a title=\"Insitu（页面不存在）\">Insitu</a></li> <li><a>杰普逊公司</a></li> <li><a>麦克唐纳-道格拉斯公司</a></li> <li><a title=\"Narus Inc.（页面不存在）\">Narus公司</a></li> <li><a title=\"Spectrolab（页面不存在）\">Spectrolab公司</a></li> <li><a>联合发射联盟</a></li> <li><a>威斯克航空</a></li> <li><a>势必锐航空系统</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">工程</th><td class=\"navbox-list\"> <ul><li><a title=\"BCT Modernization（页面不存在）\">BCT Modernization</a></li> <li><a title=\"Boeing Black（页面不存在）\">Boeing Black</a></li> <li><a title=\"Boeing hydrofoils（页面不存在）\">Boeing hydrofoils</a></li> <li><a>波音929</a></li> <li><a title=\"Connexion by Boeing（页面不存在）\">Connexion by Boeing</a></li> <li><a>未来战斗系统</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">工厂</th><td class=\"navbox-list\"> <ul><li>商用飞机工厂 <ul><li><a>波音埃弗里特工厂</a></li> <li><a>波音伦顿工厂</a></li> <li><a title=\"波音南卡罗来纳州工厂（页面不存在）\">波音南卡罗来纳州工厂</a></li></ul></li> <li><a title=\"未来飞​​行航空中心与波音之旅（页面不存在）\">未来飞行航空中心与波音之旅</a></li> <li><a title=\"Boeing Store（页面不存在）\">Boeing Store</a></li> <li>历史 <ul><li><a title=\"Boeing Plant 1（页面不存在）\">Plant 1</a></li> <li><a title=\"Boeing Plant 2（页面不存在）\">Plant 2</a></li></ul></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">人士</th><td class=\"navbox-list\"> <ul><li><a>威廉·爱德华·波音</a> (founder)</li> <li><a title=\"James Albaugh（页面不存在）\">James Albaugh</a></li> <li><a>威廉·麦花臣·亚伦</a></li> <li><a title=\"James A. Bell（页面不存在）\">James A. Bell</a></li> <li><a title=\"John H. Biggs（页面不存在）\">John H. Biggs</a></li> <li><a title=\"Robert A. Bradway（页面不存在）\">Robert A. Bradway</a></li> <li><a>约翰·布赖森</a></li> <li><a title=\"Dave Calhoun（页面不存在）\">Dave Calhoun</a></li> <li><a title=\"Leanne Caret（页面不存在）\">Leanne Caret</a></li> <li><a title=\"Arthur D. Collins Jr.（页面不存在）\">Arthur D. Collins Jr.</a></li> <li><a>菲利普·康迪特</a></li> <li><a title=\"Raymond Conner（页面不存在）\">Raymond Conner</a></li> <li><a>威廉·M·戴利</a></li> <li><a title=\"Kenneth Duberstein（页面不存在）\">Kenneth Duberstein</a></li> <li><a title=\"Edmund Giambastiani（页面不存在）\">Edmund Giambastiani</a></li> <li><a title=\"Lynn Good（页面不存在）\">Lynn Good</a></li> <li><a title=\"Edgar Gott（页面不存在）\">Edgar Gott</a></li> <li><a title=\"Philip G. Johnson（页面不存在）\">Philip G. Johnson</a></li> <li><a title=\"Larry Kellner（页面不存在）\">Larry Kellner</a></li> <li><a>卡罗琳·肯尼迪</a></li> <li><a title=\"Ed Liddy（页面不存在）\">Ed Liddy</a></li> <li><a title=\"Kevin G. McAllister（页面不存在）\">Kevin G. McAllister</a></li> <li><a title=\"John McDonnell (businessman)（页面不存在）\">John McDonnell</a></li> <li><a title=\"James McNerney（页面不存在）\">James McNerney</a></li> <li><a>丹尼斯·米伦伯格</a></li> <li><a>艾伦·穆拉利</a></li> <li><a title=\"Brendan Nelson（页面不存在）\">Brendan Nelson</a></li> <li><a>苏珊·施瓦布</a></li> <li><a>帕特里克·沙纳汉</a></li> <li><a>弗兰克·施龙兹</a></li> <li><a>哈里·斯通西弗</a></li> <li><a title=\"Malcolm T. Stamper（页面不存在）\">Malcolm T. Stamper</a></li> <li><a title=\"Ron Williams（页面不存在）\">Ron Williams</a></li> <li><a>桑顿·威尔逊</a></li> <li><a title=\"Mike Zafirovski（页面不存在）\">Mike Zafirovski</a></li> <li><a>王助</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其它</th><td class=\"navbox-list\"> <ul><li><a title=\"波音公司历史（页面不存在）\">波音公司历史</a></li> <li><a title=\"1948年波音公司罢工（页面不存在）\">1948年波音罢工</a></li> <li><a title=\"波音员工储蓄互助社（页面不存在）\">波音员工储蓄互助社</a></li> <li><a>波音机场</a></li> <li><a title=\"波音技术奖学金（页面不存在）\">波音技术奖学金</a></li> <li><a title=\"波音-巴西航空工业公司合资企业（页面不存在）\">波音-巴航工业</a></li> <li><a>波音737 MAX停飞事件</a></li> <li><a title=\"波音737方向舵问题（页面不存在）\">波音737方向舵问题</a></li> <li><a title=\"2013 Boeing 787 Dreamliner grounding（页面不存在）\">2013 Boeing 787 Dreamliner grounding</a></li> <li><a title=\"空客波音竞争（页面不存在）\">空客波音竞争</a></li> <li><a title=\"涉及波音737的事故和事件列表（页面不存在）\">涉及波音737的事故和事件列表</a></li> <li><a>机动特性增强系统</a></li> <li><a title=\"波音制造问题（页面不存在）\">波音制造问题</a></li> <li><a title=\"波音737尾舵问题（页面不存在）\">波音737尾舵问题</a></li> <li><a title=\"波音787电池问题（页面不存在）\">波音787电池问题</a></li> <li><a>波音载人飞行测试</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

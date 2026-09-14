@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Northrop Grumman Bat",
+    "keyword": "Northrop Grumman Bat",
+    "qid": "Q7059673"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "諾斯洛普·格魯曼蝙蝠無人偵察機",
+    "article_title": "諾斯洛普·格魯曼蝙蝠無人偵察機",
+    "page_id": 7458251,
+    "revision_id": 86702756,
+    "revision_time": "2025-04-05T10:16:33Z",
+    "revision_sha1": "73379c66edd67d4d2139b7cfd10bd7c1287fe60e",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86702756&variant=zh-cn",
+    "collected_at": "2026-08-20T16:41:57+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">诺斯洛普·格鲁曼蝙蝠无人侦察机</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Bat</th></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">概况</th></tr><tr><th scope=\"row\">类型</th><td><a title=\"无人机\">无人</a><a>侦察机</a></td></tr><tr><th scope=\"row\">原产国</th><td> <a>美国</a></td></tr><tr><th scope=\"row\">制造商</th><td><a title=\"诺斯洛普·格鲁门\">诺斯洛普·格鲁曼</a></td></tr><tr><th scope=\"row\">设计者</th><td><a title=\"Swift Engineering（页面不存在）\">Swift Engineering</a></td></tr><tr><th colspan=\"2\">历史</th></tr><tr><th scope=\"row\">首飞</th><td>2006年3月14日</td></tr></tbody></table> <p><b>诺斯洛普·格鲁曼蝙蝠无人侦察机</b>（英文：Northrop Grumman Bat）是<a title=\"诺斯洛普·格鲁门\">诺斯洛普·格鲁曼</a>为<a>美军</a>开发的中空域<a title=\"无人机\">无人</a><a>侦察机</a>。 </p> <h2>规格</h2> <p><b>基本资讯</b> </p> <ul><li><b>机组：</b>None</li> <li><b>容量：</b>75 lb (34 kg) payload</li> <li><b>长度：</b>12.0英尺（3.7米）</li> <li><b>翼展：</b>14英尺（4.3米）</li> <li><b>总重：</b>350磅（159千克）</li></ul> <p><b>性能</b> </p> <ul><li><b>最大速度：</b>104英里每小时（167千米每小时；90节）</li> <li><b>续航时间：</b>18 hours</li> <li><b>升限：</b>17,000英尺（5,200米）</li></ul> <p><br> </p> <h2>参见</h2> <ul><li><a>RQ-170</a></li> <li><a>鳐鱼无人机</a></li></ul> <h2>参考资料</h2> <h2>外部链接</h2> <p> <a>维基共享资源</a>上的相关多媒体资源：<a href=\"https://commons.wikimedia.org/wiki/Category:Northrop_Grumman_Bat\">诺斯洛普·格鲁曼蝙蝠无人侦察机</a> </p>",
+    "navboxes": [
+      {
+        "title": "格鲁门和诺斯洛普·格鲁门飞机",
+        "format": "text/html",
+        "sha256": "e28e226ca6b5e786f59f19963732c0210d9f4b0e8c44005e6a6f6b25610e765e",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"格鲁门公司\">格鲁门</a>和<a>诺斯洛普·格鲁门</a>飞机</th></tr><tr><th scope=\"row\" class=\"navbox-group\">活塞引擎战斗机</th><td class=\"navbox-list\"> <ul><li><a title=\"FF战斗机（页面不存在）\">FF</a></li> <li><a title=\"F2F战斗机（页面不存在）\">F2F</a></li> <li><a title=\"F3F战斗机\">F3F</a></li> <li><a title=\"F4F战斗机\">F4F</a></li> <li><a title=\"XF5F战斗机\">XF5F</a></li> <li><a title=\"XP-50战斗机（页面不存在）\">XP-50/XP-65</a></li> <li><a title=\"F6F地狱猫战斗机\">F6F</a></li> <li><a title=\"F7F虎猫战斗机\">F7F</a></li> <li><a title=\"F8F熊猫战斗机\">F8F</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">喷射战斗机</th><td class=\"navbox-list\"> <ul><li><a title=\"格鲁曼F9F/F-9美洲狮\">F9</a></li> <li><a title=\"F9F黑豹战斗机\">F9F</a></li> <li><a title=\"XF10F美洲虎式战斗机（页面不存在）\">XF10F</a></li> <li><a title=\"F11F虎式战斗机（页面不存在）\">F11F</a></li> <li><a title=\"F12F超级虎式战斗机（页面不存在）\">F12F</a></li> <li><a title=\"G-118式战斗机（页面不存在）\">G-118</a></li> <li><a title=\"F-111战斗轰炸机\">F-111B</a></li> <li><a title=\"F-14雄猫式战斗机\">F-14</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻击机/巡逻机</th><td class=\"navbox-list\"> <ul><li><a title=\"SBF（页面不存在）\">SBF</a></li> <li><a title=\"TBF复仇者式轰炸机\">TBF</a></li> <li><a title=\"XTSF（页面不存在）\">XTSF</a></li> <li><a title=\"TB2F（页面不存在）\">TB2F</a></li> <li><a>AF</a></li> <li><a title=\"S-2搜索者巡逻机\">S-2</a></li> <li><a title=\"A-6入侵者式攻击机\">A-6</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">侦察机/预警机</th><td class=\"navbox-list\"> <ul><li><a>SF</a></li> <li><a title=\"E-1（页面不存在）\">E-1</a></li> <li><a title=\"OV-1（页面不存在）\">OV-1</a></li> <li><a title=\"EA-6徘徊者式电子作战机\">EA-6</a></li> <li><a title=\"E-2空中预警机\">E-2</a></li> <li><a title=\"E-8指挥机\">E-8</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">多用途机/运输机</th><td class=\"navbox-list\"> <ul><li><a title=\"UC-103（页面不存在）\">UC-103</a></li> <li><a>JF</a></li> <li><a title=\"J2F（页面不存在）\">J2F</a></li> <li><a title=\"OA-12（页面不存在）\">OA-12</a></li> <li><a>JRF</a></li> <li><a title=\"J3F（页面不存在）\">J3F</a></li> <li><a title=\"OA-9（页面不存在）\">OA-9</a></li> <li><a title=\"OA-13（页面不存在）\">OA-13</a></li> <li><a title=\"J4F（页面不存在）\">J4F</a><br><a title=\"OA-14（页面不存在）\">OA-14</a></li> <li><a title=\"JR2F（页面不存在）\">JR2F</a></li> <li><a title=\"UF（页面不存在）\">UF</a></li> <li><a title=\"U-16（页面不存在）\">U-16</a></li> <li><a title=\"C-1（页面不存在）\">C-1</a></li> <li><a title=\"C-2灰狗式运输机\">C-2</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>阿波罗登月舱</a></li> <li><a title=\"MQ-8火力侦察兵无人机\">MQ-8</a></li> <li><a title=\"RQ-180隐形无人侦察机\">RQ-180</a></li> <li><a>X-29</a></li> <li><a title=\"X-47 飞马试验机\">X-47</a></li> <li><a>蝙蝠</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "铅径",
+    "keyword": "铅径",
+    "qid": "Q2330873"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "铅径",
+    "article_title": "铅径",
+    "page_id": 5494987,
+    "revision_id": 93611419,
+    "revision_time": "2026-07-23T00:14:34Z",
+    "revision_sha1": "5ac5370a9501ca912650b475725e98afff7c5135",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93611419&variant=zh-cn",
+    "collected_at": "2026-08-21T03:45:07+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">铅径</span></span>",
+    "html": "<p><b>铅径</b>（英语：Gauge）是度量<a>霰弹枪</a><a>枪膛</a><a>膛径</a>的单位。<b>铅径</b>是<a>直径</a>为所测枪膛径的<a>铅</a>制<a>球体</a>的以<a>磅</a>为单位的<a>质量</a>的<a>倒数</a>，也就是一<a>磅</a>的<a>铅</a>可制造的直径为所测枪膛径的球体的个数。例如，一个1/12<a>磅</a>的铅球的直径对应一把12铅径的枪的膛径。因此一把枪的铅径越小，其膛径越大。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

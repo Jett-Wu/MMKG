@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "装甲抢救车",
+    "keyword": "装甲抢救车",
+    "qid": "Q819577"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "装甲救济车",
+    "article_title": "装甲救济车",
+    "page_id": 635092,
+    "revision_id": 93596835,
+    "revision_time": "2026-07-21T18:07:09Z",
+    "revision_sha1": "54bbbe09d0849e252bfd4532fcbe2677b52f7c0f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93596835&variant=zh-cn",
+    "collected_at": "2026-08-20T23:19:21+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "装甲抢救车",
+    "html": "<figure><figcaption><a title=\"百夫长坦克\">百夫长装甲抢救车Mk II</a></figcaption></figure> <figure><figcaption>德国的<a title=\"豹2型坦克\">BPz3 “Büffel”</a></figcaption></figure> <p><b>装甲抢修车</b>（英语：<b>armoured recovery vehicle</b>，简称<b>ARV</b>），或称<b>装甲救济车</b>，是指在战场上救济及修理被破坏或失去动力的<a>装甲车辆</a>的<a>车辆</a>。 </p><p>大部分装甲抢修车通常以<a>坦克</a>底盘改装而成，以坦克改装成的装甲抢救车主要修理同级重量的坦克，亦有以装甲战斗车辆（多数是<a>装甲运兵车</a>）改装作维修同级车辆。 </p> <h2>发展历史</h2> <p>世界上第一架装甲抢修车出现<a>二战</a>时期，以一架废弃的坦克拆除炮塔并加装了重型吊臂、绞盘及维修工具而成。其后因为战场需求提高，一些兵工厂以全新的坦克底盘来生产，并设计了可配合维修工具的特制车壳及可吊起坦克引擎的专用吊臂。二战后，各国多以他们的主战坦克改装成装甲抢救车，并且加装了推土铲、油泵，甚至可携带后备<a>引擎</a>。 </p> <h2>参考</h2> <h2>相关条目</h2> <ul><li><a>坦克</a></li> <li><a>装甲运兵车</a></li></ul> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "装甲战斗车辆列表",
+        "format": "text/html",
+        "sha256": "f865c7ff7869478aae973c17875795677e7da69a1b73f3475320ea1764e472ee",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>装甲战斗车辆</a>列表</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>坦克</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>巡航坦克</a></li> <li><a title=\"步兵坦克\">步兵战车</a></li> <li><a>驱逐坦克</a></li> <li><a>主战坦克</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">吨重分级</th><td class=\"navbox-list\"> <ul><li><a>小坦克</a></li> <li><a>轻型坦克</a></li> <li><a>中型坦克</a></li> <li><a>重型坦克</a></li> <li><a>超重型坦克</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特殊</th><td class=\"navbox-list\"> <ul><li><a title=\"Mark I 坦克\">菱形坦克</a></li> <li><a>防空坦克</a></li> <li><a>两栖坦克</a></li> <li><a>空降坦克</a></li> <li><a>多炮塔坦克</a></li> <li><a>火焰喷射坦克</a></li> <li><a title=\"地雷处理坦克（页面不存在）\">地雷处理坦克</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自走炮</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"自行防空武器\">自走式防空炮</a></li> <li><a title=\"榴弹炮\">自行榴弹炮</a></li> <li>自行<a>无后座力炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>突击炮</a></li> <li>自走式<a title=\"反坦克炮\">战防炮</a></li> <li><a>列车炮</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>装甲车</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>半履带车</a></li> <li><a title=\"装甲输送车\">装甲运兵车</a></li> <li><a>火炮牵引车</a></li> <li><a title=\"步兵战车\">步兵战斗车</a></li> <li><a title=\"侦察车（页面不存在）\">侦察车</a></li> <li><a>两栖车辆</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"轮式装甲车\">轮式</a></th><td class=\"navbox-list\"> <ul><li><a>步兵机动车辆</a></li> <li><a>防地雷反伏击车</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a title=\"装甲架桥车\">架桥坦克</a></li> <li><a>装甲抢救车</a></li> <li><a title=\"战斗工程车（页面不存在）\">战斗工程车</a></li> <li><a title=\"核生化侦察车（页面不存在）\">核生化侦察车</a></li> <li><a>装甲列车</a></li> <li><a title=\"武装改装车\">枪卡车</a></li> <li><a>导弹发射车</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">列表</th><td class=\"navbox-list\"> <ul><li>坦克 <ul><li><a title=\"坦克列表\">按年代</a></li> <li><a title=\"依世代划分的主战坦克列表\">按世代</a></li></ul></li> <li><a>火炮列表</a></li> <li>装甲车 <ul><li><a title=\"履带式装甲车列表（页面不存在）\">履带式</a></li> <li><a title=\"轮式（页面不存在）\">轮式</a></li></ul></li> <li><a title=\"非装甲坦克（页面不存在）\">非装甲坦克</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li><a>Category:装甲战斗车辆</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

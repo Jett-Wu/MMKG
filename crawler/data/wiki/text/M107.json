@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M107 projectile",
+    "keyword": "M107 projectile",
+    "qid": "Q297994"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M107",
+    "article_title": "M107",
+    "page_id": 673511,
+    "revision_id": 75916285,
+    "revision_time": "2023-02-10T14:23:52Z",
+    "revision_sha1": "28190d025896312ef91d2b98fe07cde4da8e4304",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=75916285&variant=zh-cn",
+    "collected_at": "2026-08-21T02:28:39+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M107</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"3\">导航 </th></tr> <tr> <td> </td> <td><a title=\"L107（页面不存在）\">L107</a> </td> <td> </td></tr> <tr> <td><a>M106</a> </td> <td><b>M107</b> </td> <td><a>M108</a> </td></tr> <tr> <td> </td> <td><a title=\"N107（页面不存在）\">N107</a> </td> <td> </td></tr> <tr> <td><b>M107</b> </td> <td>- </td> <td><a title=\"107M（页面不存在）\">107M</a><b></b> </td></tr></tbody></table> <p><b>M107</b>可以指： </p> <ul><li><a>M107自走炮</a></li> <li><a title=\"M107高爆弹（页面不存在）\">M107高爆弹</a></li> <li><a title=\"巴雷特M82狙击步枪\">巴雷特XM107/M107</a>（Barrett M107）</li> <li><a title=\"M107 (球状星团)\">M107</a>，一个<a>梅西耶天体</a></li></ul>",
+    "navboxes": []
+  }
+}

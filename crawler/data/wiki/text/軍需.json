@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "军需",
+    "keyword": "军需",
+    "qid": "Q2359118"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "軍需",
+    "article_title": "軍需",
+    "page_id": 233019,
+    "revision_id": 93852498,
+    "revision_time": "2026-08-11T14:21:47Z",
+    "revision_sha1": "2a57e53cacf4c928170558c9e8c7c4623d71a6bf",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93852498&variant=zh-cn",
+    "collected_at": "2026-08-21T00:36:23+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">军需</span></span>",
+    "html": "<p><br> </p> <figure><figcaption>港口运补的油罐补给车，该车上岸后又可以运补其他车辆</figcaption></figure> <figure><figcaption>美军一个连的补给兵在搬运军需品</figcaption></figure> <p><b>军需</b>泛指军队在和平或者是<a>战争</a>时期所需要的物资的总称。这些物资当中可以概略分成日常生活和战备所需两类。 </p> <h2>日常生活所需</h2> <p><a>军队</a>在日常生活当中，无论是在平时或者是战时，许多物资是绝对必要的。譬如各种<a>食物</a>、衣服布料、各种清洁与<a>医疗</a>用品，各类办公与事务相关的消耗品或者是器材、各种相关电器产品、各种<a>运输</a>或者是储存器具等等。许多人一般人日常生活中需要使用到的物品，也都包含在军需品当中。有些类型的物品虽然与一般平民使用的相似，但是在规格或者是品质要求上可能比较特殊或者是严格。譬如说军队中使用的<a>衣服</a>、布料或者毛巾类的产品，在<a>颜色</a>上有固定的需求，无法任由使用者自由选择。亦泛指能形成战术、战略目的胜利成功所运用之物品，亦属之。 </p> <h2>战备所需</h2> <p>有关军队准备或者是进行作战需要的各种物资都包含在这个项目之下。这些物品不一定在日常生活中都会使用到，可是对于军队的作战准备有相当密切的关系，也需要在作战时持续补充。这一类的物品包含各种<a>武器</a>、配合的<a>弹药</a>、相关的保存或者是维护设备、作战上需要的运输与通讯器材等等。许多战备所需要的物资与武器装备有很大的关系，体积与重量也会偏高，需要配合其他的装备或者是物资一起使用。 </p> <h2>相关条目</h2> <ul><li><a>后勤</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

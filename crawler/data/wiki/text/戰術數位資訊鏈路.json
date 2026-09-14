@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "战术数位资讯链路",
+    "keyword": "战术数位资讯链路",
+    "qid": "Q1465394"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "戰術數位資訊鏈路",
+    "article_title": "戰術數位資訊鏈路",
+    "page_id": 236642,
+    "revision_id": 91101414,
+    "revision_time": "2026-01-13T21:11:58Z",
+    "revision_sha1": "b69a6b0852d1d238568b346d5f64f622557efda0",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91101414&variant=zh-cn",
+    "collected_at": "2026-08-20T22:51:04+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">战术数位资讯链路</span></span>",
+    "html": "<figure><figcaption>美国海军TADIL终端机</figcaption></figure> <figure><figcaption>陆战TADIL资产调度画面</figcaption></figure> <p><b>战术数位资讯链路</b>（TADIL）是一种美军传递资料的系统（<a>数据链路</a>标准，以<a title=\"无线电频谱\">无线电波</a>或<a title=\"网线\">电缆</a>提供由<a title=\"美国军事\">美军</a>和<a title=\"北大西洋公约组织\">北约国家</a>使用的通信沟通），能将各种敌人位置，我方位置等等“战场景图”资料简单转换成统一格式再快速传递接收，提供美军（海陆空三军）的许多指挥管制系统使用。原为所有军事上的C3系统（今<a>C4ISR</a>）运用TDL标准进行传输，中继和接收<a title=\"军事战术\">战术</a>数据。这个系统的许多部分都需要电脑辅助。<a>北约</a>盟国以及<a>日本</a>也有使用此系统之一部分，并且使用简单代号称呼此系统。每一个此类链路都是由美军<a title=\"联合参谋首长（页面不存在）\">联合参谋首长</a>核准的标准通讯链路，能够传送机器可判读的数位资讯。此类链路又可分为以下几种： </p> <ul><li><a title=\"Link 11\">TADIL-A/Link 11</a></li> <li><a title=\"TADIL-B（页面不存在）\">TADIL-B</a>/<a title=\"Link 11B（页面不存在）\">Link 11B</a></li> <li><a title=\"TADIL-C（页面不存在）\">TADIL-C</a>/<a title=\"Link 4（页面不存在）\">Link 4</a></li> <li><a title=\"Army tactical data link 1（页面不存在）\">Army tactical data link 1</a> (<a title=\"ATDL-1（页面不存在）\">ATDL-1</a>)</li> <li><a title=\"Interim JTIDS message specification（页面不存在）\">Interim JTIDS message specification</a> (<a title=\"IJMS（页面不存在）\">IJMS</a>)</li> <li><a title=\"TADIL-J（页面不存在）\">TADIL-J</a>：由美国海军使用。（北约称为<a>Link 16</a>）</li> <li><a title=\"Patriot digital information link（页面不存在）\">Patriot digital information link</a> (<a title=\"PADIL（页面不存在）\">PADIL</a>)</li> <li><a title=\"Forward area air defense data link（页面不存在）\">Forward area air defense data link</a></li> <li><a title=\"NATO Link 1（页面不存在）\">NATO Link 1</a></li></ul> <p>没有使用战术数位资讯链路或类似系统的单位，敌人位置，我方位置等等资料是由<a title=\"无线电操作员（页面不存在）\">无线电操作员</a>口传。 </p> <h2>术语演变</h2> <p>军事术语“战术数位资讯链（英语：Tactical Digital Information Link，TADIL）”如今已经过时（根据<a title=\"国防资讯系统局（页面不存在）\">DISA</a>指南），现在改为更常见的“战术资料链（英语：Tactical Data Link，TDL）”。 </p> <h2>北约战术资料链标准</h2> <p>参见<a>标准化协议</a> </p> <h2>参考文献</h2> <h2>外部链接</h2> <ul><li><a href=\"http://www.fas.org/irp/program/disseminate/tadil.htm\">Tactical Digital Information Links (TADIL)</a> （<a href=\"//web.archive.org/web/20150808113005/http://www.fas.org/irp/program/disseminate/tadil.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>），<a>美国科学家联盟</a>提供。</li></ul>",
+    "navboxes": []
+  }
+}

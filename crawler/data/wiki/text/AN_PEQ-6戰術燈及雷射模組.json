@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/PEQ-6战术灯及激光模组",
+    "keyword": "AN/PEQ-6战术灯及激光模组",
+    "qid": "Q3601048"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "AN/PEQ-6戰術燈及雷射模組",
+    "article_title": "AN/PEQ-6戰術燈及雷射模組",
+    "page_id": 1080370,
+    "revision_id": 87584168,
+    "revision_time": "2025-06-04T10:15:48Z",
+    "revision_sha1": "423d28c70d86e64f923c76e31e501bc60066caaa",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87584168&variant=zh-cn",
+    "collected_at": "2026-08-21T00:36:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/PEQ-6战术灯及激光模组</span></span>",
+    "html": "<figure><figcaption>装上<a title=\"抑制器\">微声器</a>和<b>AN/PEQ-6</b>（枪管之下）的<a title=\"HK Mk 23 Mod 0半自动手枪\">Mark 23</a></figcaption></figure> <p><b>AN/PEQ-6</b>是1991年由<a>透视科技公司</a>设计和生产的<a>激光瞄准器</a>（英语：Laser Aiming Module，简称：LAM）。主要是安装在<a title=\"HK Mk 23 Mod 0半自动手枪\">HK Mk 23 Mod 0</a>及其衍生型或是其他许可的手枪以下。 </p> <h2>历史</h2> <p>1991年年底，按照<a>美国</a><a title=\"美国特种作战司令部\">特种作战司令部</a>（英语：United States Special Operations Command，简称：USSOCOM）的要求，被提交到USSOCOM，并在略为修改后被编为AN/PEQ-6，作为进攻型手枪武器系统（英语：Offensive Handgun Weapon System，简称：OHWS）的LAM部分。后来经过修改以后，以<b>AN/PEQ-14</b>的编号获<a title=\"美国武装部队\">美军</a>大量采用，用于<a title=\"贝雷塔M9手枪\">M9手枪</a>和其他武器以上。 </p> <h2>简介</h2> <p>这战术配件必需利用<a>手枪</a><a title=\"手枪套筒\">套筒</a>前方、<a>枪管</a>下方设有的导轨以便安装，另外还要在<a>扳机护环</a>前部装上螺纹孔以便容纳在后方的固定<a title=\"螺丝\">螺柱</a>。 </p><p>使用<a>肉眼</a>不可见的<a>红外线</a><a>激光</a>时，目标上会产生一个非常小的红色激光点，该激光点出现的位置附近的范围就会是弹著点。但只适合阴暗处或<a>晚上</a>使用，而且必需利用<a title=\"夜视仪\">夜视装备</a>才能看到。<a>美国</a><a title=\"美国特种作战司令部\">特种作战司令部</a>“官方”使用的激光瞄准器都是由<a>透视科技公司</a>生产。 </p> <h2>参见</h2> <ul><li><a>激光瞄准器</a></li> <li><a>AN/PAQ-1激光目标指标器</a></li> <li><a>AN/PEQ-1激光指标器</a></li> <li><a>AN/PEQ-2激光瞄准器</a></li> <li><a title=\"AN/PEQ-3模块化通用激光瞄准器（页面不存在）\">AN/PEQ-3模块化通用激光瞄准器</a></li> <li><a title=\"AN/PAQ-4激光瞄准器（页面不存在）\">AN/PAQ-4激光瞄准器</a></li> <li><a>AN/PEQ-5激光瞄准器</a></li> <li><a>AN/PEQ-15激光瞄准器</a></li> <li><a>AN/PEQ-16A战术灯及激光模组</a></li> <li><a title=\"绯红轨迹（页面不存在）\">绯红轨迹</a></li> <li><a title=\"透视科技ISM一体化瞄准镜（页面不存在）\">透视科技ISM一体化瞄准镜</a></li> <li><a title=\"Laserlyte CM-15激光瞄准器（页面不存在）\">Laserlyte CM-15激光瞄准器</a></li> <li><a>LLM01战术灯及激光模组</a></li></ul>",
+    "navboxes": []
+  }
+}

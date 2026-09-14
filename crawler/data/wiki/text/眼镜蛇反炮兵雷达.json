@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "反炮兵雷达",
+    "keyword": "反炮兵雷达",
+    "qid": "Q712948"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "眼镜蛇反炮兵雷达",
+    "article_title": "眼镜蛇反炮兵雷达",
+    "page_id": 8213757,
+    "revision_id": 78930698,
+    "revision_time": "2023-09-15T12:54:43Z",
+    "revision_sha1": "1526eb8090b1149bc3c4bd01427dbc1a988620af",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=78930698&variant=zh-cn",
+    "collected_at": "2026-08-20T08:22:25+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">眼镜蛇反炮兵雷达</span></span>",
+    "html": "<figure><figcaption> <a>德国联邦国防军</a>的一个眼镜蛇反炮兵雷达</figcaption></figure> <p><b>眼镜蛇反炮兵雷达</b>（ COunter Battery RADar，简称COBRA）是<a>泰雷兹集团</a> 、<a>空中客车国防航天</a>和<a>洛克希德·马丁</a>联合为<a>法国军队</a>、<a>英国军队</a>和<a>德国联邦国防军</a>开发的<a>迫击炮定位雷达</a>系统。 眼镜蛇反炮兵雷达能够在距离敌方火炮很远的地方就能定位敌方火炮的位置。 2001年至2005年期间，三家公司共交付了29台眼镜蛇反炮兵雷达（法国：10 台，德国：12 台，英国：7 台）。 </p> <h2>使用国</h2> <figure><figcaption>蓝色的国家为眼镜蛇反炮兵雷达的使用国</figcaption></figure> <ul><li> <a>法国</a></li> <li> <a>德国</a></li> <li> <a>土耳其</a></li> <li> <a>乌克兰</a></li> <li> <a>英国</a></li> <li> <a>约旦</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

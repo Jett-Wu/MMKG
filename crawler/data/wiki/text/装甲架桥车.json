@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M104装甲架桥车",
+    "keyword": "M104装甲架桥车",
+    "qid": "Q996525"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "装甲架桥车",
+    "article_title": "装甲架桥车",
+    "page_id": 113633,
+    "revision_id": 88306527,
+    "revision_time": "2025-07-16T14:12:21Z",
+    "revision_sha1": "8712ab47f7b44bd3d914f35cdd79085aa3b10c34",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88306527&variant=zh-cn",
+    "collected_at": "2026-08-20T16:29:20+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">装甲架桥车</span></span>",
+    "html": "<figure><figcaption><a>以色列</a>的<a title=\"MTU-20（页面不存在）\">MTU-20</a>装甲架桥车，使用<a>苏联</a>的<a>T-55坦克</a>底盘。</figcaption></figure> <figure><figcaption><a title=\"M48A2（页面不存在）\">M48A2</a>装甲架桥车</figcaption></figure> <figure><figcaption><a title=\"M48巴顿战车\">M48A5 履带机动桥</a></figcaption></figure> <p><b>装甲架桥车</b>（英语：Armoured Vehicle-launched Bridge，简称：<b>AVLB</b>），指装有车桥及其架设、撤收装置的<a>装甲车辆</a>，主要用于快速架设桥梁，令部队迅速通过河流，普遍装备于<a>工兵</a>部队。装甲架桥车可由一般<a>坦克</a>或<a>自走炮</a>底盘改装而成，部分会保留<a>机枪</a>作防卫用途。 </p><p>桥身从折叠状态展开，在几分钟内跨过障碍物形成可通行的桥面，然后AVLB车辆脱离桥身移动到一边，让车流通过桥面。当所有车辆完成通过，AVLB跨过桥面，重新附在桥身另一头，把桥身重新折叠、驮载，跟随坦克部队继续进攻。 因此，AVLB底盘具有与主战坦克相同的越野通过能力是必要的。第二次世界大战期间，英国使用了<a>瓦伦丁战车</a>底盘的架桥坦克、邱吉尔桥柱式坦克架桥车（架桥时先开到沟壕的底部，把自身底盘当桥墩，将桥面升起并搭在两岸）。二战后，美国陆军陆续使用了M48、M60、M1坦克底盘开发了架桥坦克。1973年10月<a>第四次中东战争</a>中，叙利亚坦克部队进攻<a>戈兰高地</a>时，大量使用苏制坦克架桥车以克服那条著名的“<a title=\"戈兰沟（页面不存在）\">戈兰沟</a>”。 </p><p>技术分为： </p> <ul><li>剪刀桥（scissors bridge）：具有跨度大的优点。已经从两节折叠发展到三节。如俄罗斯MTU-90</li> <li>双层叠放平推跳板式：先将叠在下方的桥节推出，尔后通过连桥机构将两个半桥连成一个整桥，再继续向对岸平推。苏联以T-55为底盘的МТУ-20；西德于1973年11月正式装备了“海狸”式装甲架桥车。</li> <li>三节桥柱式剪刀桥，如英国酋长式战车衍生型FV4205架桥车，苏联MTU-72。两端的桥节可以向下弯过去当桥墩用，另一台坦克架桥车驶上桥面去后再继续向前架桥。</li></ul> <p>车辙桥就是指桥面只有两条车辙道，桥面中央是空的。每个半桥分为两个桥节，每个桥节有主桥、副桥等机构。主桁架构成的主桥（外车道），用于坦克和装甲车辆通过；焊有悬臂副桁架构成副桥（内车道），用于通过小型车辆。 </p><p>架桥坦克通常在两条主桥面之间的车体中央安装1挺自卫机枪，在架桥之前拆除。 </p> <h2>参见</h2> <ul><li><a>M3浮门桥</a></li> <li><a title=\"M60装甲架桥车（页面不存在）\">M60装甲架桥车</a></li> <li><a title=\"M104装甲架桥车（页面不存在）\">M104装甲架桥车</a></li> <li><a title=\"84式坦克架桥车（页面不存在）\">84式坦克架桥车</a></li></ul> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "装甲战斗车辆列表",
+        "format": "text/html",
+        "sha256": "7c09273d84339c47781bd179081a5875e38041f25a8e1d1531a73f1c308f09f9",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>装甲战斗车辆</a>列表</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"坦克\">战车</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>巡航战车</a></li> <li><a title=\"步兵坦克\">步兵战车</a></li> <li><a>驱逐战车</a></li> <li><a title=\"主战坦克\">主力战车</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">吨重分级</th><td class=\"navbox-list\"> <ul><li><a>小战车</a></li> <li><a>轻型战车</a></li> <li><a title=\"中型坦克\">中型战车</a></li> <li><a>重型战车</a></li> <li><a title=\"超重型坦克\">超重型战车</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特殊</th><td class=\"navbox-list\"> <ul><li><a title=\"Mark I 坦克\">菱形战车</a></li> <li><a>防空战车</a></li> <li><a title=\"两栖坦克\">两栖战车</a></li> <li><a>空降战车</a></li> <li><a>多炮塔战车</a></li> <li><a>火焰喷射战车</a></li> <li><a title=\"地雷处理战车（页面不存在）\">地雷处理战车</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自走炮</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"自行防空武器\">自走式防空炮</a></li> <li><a title=\"榴弹炮\">自行榴弹炮</a></li> <li>自行<a>无后座力炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>突击炮</a></li> <li>自走式<a title=\"反坦克炮\">战防炮</a></li> <li><a>列车炮</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>装甲车</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>半履带车</a></li> <li><a title=\"装甲输送车\">装甲运兵车</a></li> <li><a>火炮牵引车</a></li> <li><a title=\"步兵战车\">步兵战斗车</a></li> <li><a title=\"侦察车（页面不存在）\">侦察车</a></li> <li><a>两栖车辆</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"轮式装甲车\">轮式</a></th><td class=\"navbox-list\"> <ul><li><a>步兵机动车辆</a></li> <li><a>防地雷反伏击车</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>架桥战车</a></li> <li><a>装甲救济车</a></li> <li><a title=\"战斗工程车（页面不存在）\">战斗工程车</a></li> <li><a title=\"核生化侦察车（页面不存在）\">核生化侦察车</a></li> <li><a>装甲列车</a></li> <li><a title=\"武装改装车\">枪卡车</a></li> <li><a>导弹发射车</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">列表</th><td class=\"navbox-list\"> <ul><li>战车 <ul><li><a title=\"坦克列表\">按年代</a></li> <li><a title=\"依世代划分的主力战车列表\">按世代</a></li></ul></li> <li><a>火炮列表</a></li> <li>装甲车 <ul><li><a title=\"履带式装甲车列表（页面不存在）\">履带式</a></li> <li><a title=\"轮式（页面不存在）\">轮式</a></li></ul></li> <li><a title=\"非装甲战车（页面不存在）\">非装甲战车</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li><a>Category:装甲战斗车辆</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

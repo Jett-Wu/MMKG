@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "激光制导炸弹",
+    "keyword": "激光制导炸弹",
+    "qid": "Q1160533"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "雷射導引炸彈",
+    "article_title": "雷射導引炸彈",
+    "page_id": 7419452,
+    "revision_id": 90613209,
+    "revision_time": "2025-12-09T16:59:56Z",
+    "revision_sha1": "40eb5f056899e4fe039303eac56c4b756b5ca120",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90613209&variant=zh-cn",
+    "collected_at": "2026-08-20T23:46:58+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">激光导引炸弹</span></span>",
+    "html": "<figure><figcaption><a title=\"GBU-24铺路三式激光制导炸弹\">GBU-24</a>在演习中攻击小船前的瞬间</figcaption></figure> <p><b>激光导引炸弹</b>（英语：laser-guided bomb, LGB）是一种<a>导引炸弹</a>，与<a>非导引炸弹</a>相比，它使用半主动<a title=\"激光导引（页面不存在）\">激光导引</a>，以更高的精度打击指定目标。激光导引炸弹是<a>美国</a>在<a>越战</a>期间首先研制的，并很快就证明了其在对难以准确轰炸的目标进行精确打击方面的价值。这些武器使用机载电子设备来追踪激光标定的目标(通常是红外光谱中的目标)，并调整其滑行路径以准确打击目标。由于武器追踪的是激光信号，而不是物体本身，因此目标必须透过另一个独立的来源来做标定，通常可以是地面部队、攻击机的䇲舱或另一架支援的飞机。 </p><p>来自在越南投放的28,000枚激光导引炸弹的数据显示，尽管激光必须从另一架飞行中的飞机后座侧窗瞄准射出，但激光导引炸弹几乎有50％会直接命中。非制导炸弹的每次任务准确率仅为5.5％，通常包括大量弹药。由于具有如此高的精度，与非制导弹药相比，激光导引炸弹携带的爆炸物更少，造成的<a>附带损害</a>也更少。如今，激光导引炸弹是世界上许多<a>空军</a>最普遍使用的制导炸弹之一。 </p> <h2>参考资料</h2> <dl><dt>Citations</dt></dl> <dl><dt>Bibliography</dt></dl> <ul><li><cite>Clancy, Tom. Ordnance: How Bombs Got 'Smart'. <a href=\"https://archive.org/details/fighterwingguide0000clan_a6q7\">Fighter Wing</a>. London: HarperCollins, 1995. 1996. <a title=\"Special:BookSources/0-00-255527-1\">ISBN 0-00-255527-1</a>.</cite> </li></ul>",
+    "navboxes": []
+  }
+}

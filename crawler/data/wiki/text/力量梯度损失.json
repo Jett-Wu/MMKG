@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "力量梯度损失",
+    "keyword": "力量梯度损失",
+    "qid": "Q6683733"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "力量梯度损失",
+    "article_title": "力量梯度损失",
+    "page_id": 8304820,
+    "revision_id": 93553094,
+    "revision_time": "2026-07-20T06:30:24Z",
+    "revision_sha1": "2493b3ea4d977f0d38009fc65f26bfadc106bfac",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93553094&variant=zh-cn",
+    "collected_at": "2026-08-20T08:33:09+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">力量梯度损失</span></span>",
+    "html": "<p><b>力量梯度损失</b>（英语：Loss of Strength Gradient，LSG）是<a>肯尼思·博尔丁</a>在其1962年出版的《冲突与防御：一般理论》（<i>Conflict and Defense: A General Theory</i>）<i>一</i>书中提出的军事概念。他认为，国家在世界上一个地方<a title=\"力量投射\">可投射的军事力量</a>取决于地理距离。力量梯度损失形象地表明，攻击目标离得越远，可用的军力就越小。它还显示了如何通过前锋位置来减轻这种力量损失。 </p> <h2>重要性降低</h2> <p>博尔丁还认为，由于交通便利以及战略空中和<a>导弹</a>力量的崛起，力量梯度损失在现代战争中的重要性降低了。他声称20世纪的“<a title=\"军事革命（页面不存在）\">军事革命</a>”使得“各种有组织的暴力，特别是有组织的武装部队的运输成本大幅降低”，以及“致命炮弹射程的巨大增加”。 </p><p>但另一方面，另一位学者认为，力量梯度损失仍是重要的，就算这一概念的重要性有所降低，也只是暂时的，因为运输变得容易并非永久的变化，空中力量也不会永久取代前线部署地面部队的需要。 </p> <h2>参见</h2> <ul><li><a>蓝水海军</a></li> <li><a>纵深防御</a></li> <li><a>远征战</a></li> <li><a>力量投射</a></li> <li><a title=\"战略纵深（页面不存在）\">战略纵深</a></li> <li><a>距离衰减</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

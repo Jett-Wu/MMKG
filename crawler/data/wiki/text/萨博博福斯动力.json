@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "萨博博福斯动力",
+    "keyword": "萨博博福斯动力",
+    "qid": "Q1569414"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "萨博博福斯动力",
+    "article_title": "萨博博福斯动力",
+    "page_id": 3958972,
+    "revision_id": 91320470,
+    "revision_time": "2026-01-30T00:58:29Z",
+    "revision_sha1": "4422d194297d52c2c42d75841603b33a51a5364d",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91320470&variant=zh-cn",
+    "collected_at": "2026-08-20T09:25:48+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">萨博博福斯动力</span></span>",
+    "html": "<p><b>萨博博福斯动力公司</b>（Saab Bofors Dynamics），位于<a>瑞典</a><a>卡尔斯库加</a>，是<a>萨博</a>集团的一个分部，专精<a>导弹</a>和<a>反坦克武器</a>开发。 </p><p>前身是著名的<a>博福斯公司</a>，于1873年创立。1999年萨博集团买下了博福斯的母公司摄氏公司；2000年9月，<a>联合防务工业</a>（UDI）从萨博手中买下了博福斯系统的火炮部门，而萨博仍保有导弹部门。 </p><p>公司业务也包括<a>雷达</a>、<a>红外光</a>激光制导系统。 </p> <h2>产品</h2> <ul><li><a title=\"博福斯37.5cm反潜火箭发射器M/50\">M/50反潜导弹发射系统</a></li> <li><a title=\"RBS 23（页面不存在）\">RBS 23</a></li> <li><a title=\"RBS 70便携式防空导弹\">RBS 70</a></li> <li><a title=\"RBS 90（页面不存在）\">RBS 90</a></li> <li><a title=\"Lvrbv 701防空导弹车（页面不存在）\">Lvrbv 701</a></li> <li><a title=\"先进短程防空系统-RBS（页面不存在）\">ASRAD-R</a></li> <li><a title=\"RBS-15导弹\">RBS 15 AShM/LAM system反舰导弹</a></li> <li><a title=\"金牛座KEPD 350导弹\">金牛座巡航导弹</a></li> <li><a title=\"AT4反坦克火箭筒\">AT4/AT4 CS/AT4 CS AST反装甲火箭筒</a></li> <li><a title=\"卡尔·古斯塔夫无后座力炮\">M3 84毫米无后座力炮（M3 MAAWS）</a></li> <li><a>MBT LAW反坦克导弹</a></li> <li><a title=\"RBS 56B BILL2反战车导弹（页面不存在）\">RBS 56B BILL2反战车导弹</a></li> <li><a title=\"AMOS\">AMOS120毫米自走迫击炮</a></li> <li><a title=\"STRIX120毫米自走迫击炮（页面不存在）\">STRIX120毫米自走迫击炮</a></li> <li><a title=\"MK110 57毫米70倍径舰炮（页面不存在）\">MK110 57毫米70倍径舰炮</a></li> <li><a title=\"萨博博福斯动力CBJ-MS冲锋枪\">CBJ-MS个人防卫武器</a></li> <li><a title=\"Ak 5突击步枪\">Ak 5C/CF突击步枪</a></li></ul> <h2>外部连结</h2> <ul><li><a href=\"http://www.saabgroup.com\">Saab AB</a></li> <li><a href=\"https://web.archive.org/web/20061019180127/http://www.saabgroup.com/en/AboutSaab/organisation/SaabBoforsDynamics/\">Saab Bofors Dynamics</a></li></ul>",
+    "navboxes": []
+  }
+}

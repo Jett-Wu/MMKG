@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "低强度战争",
+    "keyword": "低强度战争",
+    "qid": "Q369799"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "低強度戰爭",
+    "article_title": "低強度戰爭",
+    "page_id": 3622011,
+    "revision_id": 88248179,
+    "revision_time": "2025-07-13T14:12:14Z",
+    "revision_sha1": "a35247729f0489a72cc4e66844ecbda69c8065f5",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88248179&variant=zh-cn",
+    "collected_at": "2026-08-20T08:18:13+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">低强度战争</span></span>",
+    "html": "<figure><figcaption><a>利比里亚</a>的游击叛军</figcaption></figure> <p><b>低强度战争</b>（英语：<b>L</b>ow-<b>I</b>ntensity <b>C</b>onflict, <b>LIC</b>）指介于国与国开战的大型<a>战争</a>与和平状态间的半战争事件。现可视为军事冲突。 </p><p>低强度战争通常由<a>轻兵器</a>的<a>步兵</a>实行，而不使用<a>战车</a>、<a>海军</a>、<a>空军</a>等重武器，可能是<a>特种部队</a>的潜入<a>暗杀</a>、制造动乱、破坏指定设施等，但是随着武器精密度上升，也有可能有外海<a>军舰</a>发射的<a>导弹</a>或是小数量<a>隐形战机</a>携带精准炸弹介入低强度战争事件。 </p><p>低强度战争通常出现在一国对另一国希望发动战争，但又因种种考量认为全面宣战代价太高，所以进行非武力型的电子战、舆论战等之虞，搭配进行几场小的武力攻击介入，意图形成一种局面的<a>政治</a>效果，达成接近大型战争的目的。好处在于事后可以否认和撇清自己的责任，中国学者认为低强度战争可能是未来<a>超限战</a>的一环，也有国际学者认为<a>恐怖攻击</a>是一种低强度战争。长期的低强度战争的不安全感会导致社会不稳和国力衰退、外资撤资等经济政治效果。 </p><p><a>美国</a>1978年国防权限法设立了国安保障委员会和低强度战争委员会。 </p> <h2>参考文献</h2> <h2>参看</h2> <ul><li><a>混合战争</a></li> <li><a>非对称作战</a></li> <li><a>游击战</a></li> <li><a>超限战</a></li></ul>",
+    "navboxes": []
+  }
+}

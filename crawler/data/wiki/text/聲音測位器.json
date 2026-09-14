@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "声音测位器",
+    "keyword": "声音测位器",
+    "qid": "Q217270"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "聲音測位器",
+    "article_title": "聲音測位器",
+    "page_id": 244503,
+    "revision_id": 78158021,
+    "revision_time": "2023-07-20T05:22:15Z",
+    "revision_sha1": "5e2826810728fe9901fa463e2ff17fde1fb8bb19",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=78158021&variant=zh-cn",
+    "collected_at": "2026-08-21T02:38:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">声音测位器</span></span>",
+    "html": "<figure><figcaption>美国陆军的声音测位器，1935年。</figcaption></figure> <p><b>声音测位器</b>（Acoustic location，或称sound mirrors，传音镬）是一种声波定位与扩大器，在<a>第一次世界大战</a>与<a>第二次世界大战</a>早期，被利用来侦测战机引擎噪音以达到早期预警的目的，被后人称为“声音雷达”。 </p> <h2>历史</h2> <p>它的工作原理类似于十九世纪时的助听器（ear horns），不过外型要大的多了。 这类装置在侦测缓慢移动的飞行器（包括飞机与飞船）时相当有效率，可以在二十英里以外的距离接收到飞行器的声音，从而达到提前发布警报的功能。可是因为新型飞机速度越来越快，当声音被声波定位器侦知时，飞机已经相当靠近本土：加上后来发明的<a>雷达</a>，在早期预警方面显的更有效率，因此在二战中期逐渐被淘汰。 </p> <h2>形式</h2> <p>虽然原理类似，但声音测位器随着发展国家的不同，有各种不同的形式，包括移动式的与固定式的。移动式的声波定位器有类似四脚锥状的，在<a>日本</a>则是类似管乐器的形状，下方有四个轮子便于移动。在<a>英国</a>沿岸则是有固定式，用<a>水泥</a>制作，抛物线状的测位器。<a>麦克风</a>设置在<a>抛物线</a>的中间，便于搜集声音。至今英国海岸边，如<a title=\"邓杰内斯（页面不存在）\">邓杰内斯</a>（Dungeness）等地和地中海的<a title=\"马尔它（页面不存在）\">马尔它</a>（Malta）还有一些这类型水泥制声音测位器的遗迹。 </p> <h2>发展</h2> <p>从前在英国沿岸的声音测位器，主要是侦测自欧陆起飞的飞机。不过基于这种可以扩大远方声音的特性，2004年就有艺术家提出在英法两岸分别架上两个传音镬，让两边的民众彼此通信的计划。 </p> <h2>另见</h2> <ul><li><a>声呐</a></li> <li><a>回声定位</a></li></ul> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20110112224410/http://www.aqpl43.dsl.pipex.com/MUSEUM/COMMS/ear/ear.htm\">声音测位器（英文）</a></li> <li><a href=\"https://web.archive.org/web/20060221021051/http://www.ajg41.clara.co.uk/mirrors/\">在英国的传音镬（英文）</a></li> <li><a href=\"https://web.archive.org/web/20040606102758/http://news.sina.com.hk/cgi-bin/news/show_news.cgi?date=2004-05-24&amp;type=global&amp;ct=global&amp;id=341391\">传音镬的新闻</a></li></ul>",
+    "navboxes": []
+  }
+}

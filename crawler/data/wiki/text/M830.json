@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M830",
+    "keyword": "M830",
+    "qid": "Q571129"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "M830",
+    "article_title": "M830",
+    "page_id": 9490886,
+    "revision_id": 1285036865,
+    "revision_time": "2025-04-11T08:42:35Z",
+    "revision_sha1": "8d9c6100243ee575498b4476e13930334482651b",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1285036865",
+    "collected_at": "2026-08-20T23:25:08+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">M830</span></span>",
+    "html": "<p>The <b>M830</b> is an American <a>120×570mm NATO</a> <a title=\"High explosive anti-tank\">high explosive anti-tank</a> multi purpose (HEAT MP-T) cartridge which has anti-armor and anti-personnel capabilities. This round is meant for the <a title=\"Rheinmetall 120mm Gun\">120 mm M256 main gun</a> of the <a title=\"M1 Abrams\">M1A1</a> and M1A2 Abrams. The round was praised for its performance during the <a title=\"Gulf War\">1991 Gulf War</a>. </p><p>The M830 HEAT-MP-T, 120-mm cartridge is a direct translation of the German DM12A1 round with the exception that a United States design fuze system and explosive (Composition A3, Type 11) is used. The propellant system utilizes a metal cartridge case base with a rubber obturator at the stub case mouth, M123A1 Primer, and a combustible casing which encapsulates stick propellant within six containment devices to prevent spillage should breakage or separation occur. The cartridge is black with yellow markings, weighs approximately 53.4 <a title=\"Pound (mass)\">lb</a> (24.2 <a title=\"Kilogram\">kg</a>), and has a length of 38.6 inches (981 mm). </p><p>M830 has been in the US inventory since the early 1980s. It is no longer manufactured and has been replaced by the M830A1. </p> <h2>M830A1</h2> <p>The M830A1 HEAT-MP-T, the M830's successor, provides greater lethality through a higher initial velocity and a multi-purpose fuse. It is capable of engaging helicopters thanks to its dual-purpose fuze that offers impact or proximity modes. </p><p>The M830A1 is a fin-stabilized round with a discarding sabot and tactical service round with tracer. The aluminum sabot allows for a lighter projectile and hence a higher initial velocity. </p><p>The baseline design contains a propulsion system consisting of a metal case base, a combustible cartridge case, case adapter, nineteen perforated hexagonal JA2 propellant, a propellant containment device (cloth bag), and an M129 primer (all are currently used on the <a>M829A1</a>). The conical nose of the projectile consists of the frontal impact switch assembly (FISA) coupled to the warhead body and the M74 Proximity Switch coupled to the FISA. The FISA is a secondary switch which closes upon impact against ground target. The M74 Proximity Switch (primary switch) contains two parallel \"switches\", either of which, when closed, will complete the M774 firing circuit. One switch closes upon direct impact with a target. The other is an electronic switch (a transistor) which \"closes\" when the proximity switch senses the presence of an air target. For all modes, a flexible electrical cable provides a path between the switches and M774 base element. In any of the functioning modes of the M830A1 fuzing system, the J1 connector of the M774 fuze is returned to \"ground potential\" which completes the fuze firing circuit. The cartridge is black with yellow markings, weighs 49.2 lb (22.3 kg), with the projectile accounting for 25.1 lb (11.4 kg), and has a length of 38.74 inches (98.4 cm). </p><p>The M830A1 was first fielded in 1994. </p> <h2>Replacement</h2> <p>The <a>M1147</a> Advanced Multi-Purpose (AMP) round to replace the M830A1 has been in development since 2012. In January 2017, <a title=\"Northrop Grumman Innovation Systems\">Orbital ATK</a> was selected to complete development of the AMP. </p> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"http://www.globalsecurity.org/military/systems/munitions/m830a1.htm\">GlobalSecurity.org: M830A1 High Explosive Anti-Tank-Multi Purpose - Tracer (HEAT-MP-T)</a></li> <li><a href=\"http://www.defense-update.com/products/digits/120he-mp.htm\">Defense-Update.com: 120mm Tank Gun HE Ammunition</a></li> <li><a href=\"https://www.militarynewbie.com/wp-content/uploads/2013/11/TM-43-0001-28-Army-Ammunition-Data-Sheets1.pdf:\">TM 43-0001-28</a></li> <li><a href=\"https://cdn2.hubspot.net/hubfs/208537/assets/PDF/Direct%20Fire%20Munitions%20Sheets/120mmTankM830%20OK.pdf:\">M830/M830A1</a></li> <li><a href=\"https://www.liberatedmanuals.com/TM-9-1300-251-20-and-P.pdf:\">TM-9-1300-251-20&amp;P</a></li></ul>",
+    "navboxes": []
+  }
+}

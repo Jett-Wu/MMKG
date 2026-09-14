@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "T-10 parachute",
+    "keyword": "T-10 parachute",
+    "qid": "Q7667747"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "T-10 parachute",
+    "article_title": "T-10 parachute",
+    "page_id": 26313717,
+    "revision_id": 1345510809,
+    "revision_time": "2026-03-26T12:55:36Z",
+    "revision_sha1": "31d2cb34c6f07fd6ac2b6a52ce65d6e5488c2539",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1345510809",
+    "collected_at": "2026-08-21T02:02:28+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">T-10 parachute</span></span>",
+    "html": "<figure><figcaption><a title=\"United States\">US Army</a> <a title=\"Paratrooper\">paratroopers</a> utilizing the T-10D Parachute during an airborne operation from a <a title=\"Lockheed C-130 Hercules\">C-130</a>.</figcaption></figure> <p>The <b>T-10 Parachute</b> is a series of <a title=\"Static line\">static line</a>-deployed <a title=\"Parachute\">parachutes</a> used by the <a title=\"Militaries\">militaries</a> for combat mass-assault <a title=\"Airborne forces\">airborne operations</a> and training. The <b>T-10 parachute</b> was introduced in the early 1950s. In 1976, the B model introduced the anti-inversion net; in 1986, the C model was introduced, which changed the pocket band free length from 4\" to 7½\". The T-10D, adopted in 2000, includes the detachable pack tray, which in itself includes the 15' universal static line and 5' extension static line. The T-10D is currently being replaced by the <a title=\"T-11 parachute\">T-11</a> parachute system. In 2006, all T-10C parachutes were revised by adding one static line stow bar to each side of the pack tray; the material for the T-10C was also changed to the Army's Foliage Green #504. </p> <h2>Design</h2> <p>Depending upon <a title=\"Density of air\">air density</a> and the jumper's total weight, the parachute's average rate of descent is from 22 to 24 feet per second (6.7 to 7.3 m/s); total suspended weight limitation is 360 pounds (160 kg). The parachute is deployed using either a 15 or 20 feet (4.6 or 6.1 m) static line, allowing the parachutist to be delivered by either <a title=\"Lockheed C-130 Hercules\">C-130</a> or <a title=\"Boeing C-17 Globemaster III\">C-17</a> aircraft. The T-10D main parachute is a <a title=\"Parabola\">parabolic</a>-shape and has a nominal diameter of 35 feet (11 m) with 30 suspension lines. The entire assembly weighs 31 pounds (14 kg). Paratroopers can be dropped from an aircraft at a maximum speed of 173 mph (150 kn), at a minimum height of 500 ft (150 m). Maximum jump wind speed is 15 mph (13 kn). </p><p>The T-10D Parachute assembly consists of five components: pack tray, troop harness, deployment bag, risers, and <a title=\"Canopy (parachute)\">canopy</a>. The parachute has a combined service life of 16.5 years; service life is 12 years and shelf life is 4.5 years. The T-10D Parachute must be repacked every 120 days. The T-10D Parachute is made of <a title=\"Nylon\">nylon</a> materials commonly used in the manufacturing of parachutes. </p><p>The Modified Improved Reserve Parachute System (MIRPS) includes a standard T-10 reserve parachute canopy assembly, integrated with a commercial deployment assistance device composed of a bridle line, <a title=\"Drogue parachute\">pilot parachute</a>, and spring. The pack tray includes a line bag for stowing suspension lines and an inner staging flap that holds the reserve parachute until sufficient tension is achieved through the bridle/pilot parachute assembly during deployment. The MIRPS pack tray is slightly larger than that of the T-10 reserve pack tray so it can accommodate a larger <a title=\"Pilot chute\">pilot chute</a>, spring, and bridle. The pack tray has a yellow stripe along the rip cord protector flap and is made of nylon textile materials commonly used to make parachute systems. </p><p>There are derivates using this general design, like the MC1-1B parachute. The basic canopy is the same as the T-10B assembly, except that there are orifices or cut-out areas in 11 of the 30 gores, creating a gliding type descent. The canopy has two control lines, each extending from an outboard orifice to toggles which may be manipulated in such a way as to make 360° turns. It has a 3 3/4inch mesh anti-inversion net attached to the skirt of the canopy that extends 18- inches below the canopy shirt. </p> <h2>References</h2> <ul><li> This article incorporates <a title=\"Copyright status of works by the federal government of the United States\">public domain material</a> from the <a href=\"https://peosoldier.army.mil/newpeo/Equipment/Temp.asp?id=CIE_T10DP\">United States Army</a></li> <li><cite><a href=\"https://www.millsmanufacturing.com/products/t-10-parachute/\">\"T-10 Parachutes\"</a>. <i>Mills Manufacturing Military Parachutes</i>. Retrieved 2026-02-16.</cite></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": ".32 WSL弹",
+    "keyword": ".32 WSL弹",
+    "qid": "Q4545270"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": ".32 Winchester Self-Loading",
+    "article_title": ".32 Winchester Self-Loading",
+    "page_id": 20930399,
+    "revision_id": 1260643634,
+    "revision_time": "2024-12-01T21:51:53Z",
+    "revision_sha1": "9573fb714f3dd3c78a1119da7080b92b53beec71",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1260643634",
+    "collected_at": "2026-08-21T00:04:08+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">.32 Winchester Self-Loading</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">.32 Winchester Self-Loading</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Type</th><td><a>Rifle</a></td></tr><tr><th scope=\"row\">Place of origin</th><td>United States</td></tr><tr><th colspan=\"2\">Production history</th></tr><tr><th scope=\"row\">Designer</th><td><a>Winchester Repeating Arms Company</a></td></tr><tr><th colspan=\"2\">Specifications</th></tr><tr><th scope=\"row\">Case type</th><td>Semi-rimmed, straight</td></tr><tr><th scope=\"row\">Bullet diameter</th><td>.321 in (8.2 mm)</td></tr><tr><th scope=\"row\">Neck diameter</th><td>.347 in (8.8 mm)</td></tr><tr><th scope=\"row\">Base diameter</th><td>.349 in (8.9 mm)</td></tr><tr><th scope=\"row\"><a title=\"Rim (firearms)\">Rim diameter</a></th><td>.390 in (9.9 mm)</td></tr><tr><th scope=\"row\"><a title=\"Rim (firearms)\">Rim thickness</a></th><td>0.05 in (1.3 mm)</td></tr><tr><th scope=\"row\">Case length</th><td>1.24 in (31 mm)</td></tr><tr><th scope=\"row\">Overall length</th><td>1.88 in (48 mm)</td></tr><tr><th scope=\"row\">Primer type</th><td>Small rifle</td></tr><tr><th scope=\"row\">Maximum pressure</th><td>28,000 to 30,000 PSI</td></tr><tr><th colspan=\"2\">Ballistic performance</th></tr><tr><td colspan=\"2\"></td></tr><tr><td colspan=\"2\"> </td></tr><tr><td colspan=\"2\"><table> <tbody><tr> <th scope=\"col\">Bullet mass/type</th> <th scope=\"col\">Velocity</th> <th scope=\"col\">Energy</th> </tr><tr> <td>165 gr (11 g) </td> <td>1,392 ft/s (424 m/s)</td> <td colspan=\"2\">710 ft⋅lbf (960 J)</td> </tr></tbody></table></td></tr><tr><td colspan=\"2\">Test barrel length: 22<br>Sources: Whelen, Townsend. <i>The American Rifle.</i> Century Co. 1918 p. 257</td></tr></tbody></table> <p>The <b>.32 Winchester Self-Loading (.32SL / .32SLR / .32WSL)</b> or <b>8.2x31mmSR</b> is an American <a title=\"Rifle\">rifle</a> <a title=\"Cartridge (firearms)\">cartridge</a>. </p> <h2>Description</h2> <p><a title=\"Winchester Repeating Arms Company\">Winchester</a> introduced the .32SL and <a title=\".35 Winchester Self-Loading\">.35SL</a> cartridges in the <a>Winchester Model 1905</a> <a title=\"Self-loading\">self-loading</a> rifle, a <a title=\"Centerfire\">centerfire</a> version of the <a>Winchester Model 1903</a>. The .32SL never gained popularity as a <a title=\"Hunting\">hunting</a> cartridge, although it may be suitable for the largest small game such as fox and coyote at ranges under 150 yards. Both the .32SL and .35SL were soon superseded by the introduction of the more powerful <a title=\".351 Winchester Self-Loading\">.351SL</a> in the <a>Winchester Model 1907</a>. </p><p>When first introduced, however, the notable firearm expert <a>Townsend Whelen</a> noted the .32SL cartridge as displaying similar <a title=\"Ballistics\">ballistics</a> as the <a>.32-40 Winchester</a> <a title=\"Black powder\">black powder</a>, low-pressure cartridge. He further suggests the best use of the .32 SL as being for rapid-fire <a title=\"Target shooting\">target shooting</a> for ranges up to 300 yards. Within such ranges, it is quite an accurate cartridge. </p><p>In October 1940, an Army Ordnance circular suggested development of a light rifle using a .30 caliber cartridge similar to the \"Winchester Self-loading Cartridge, Caliber .32\" to replace the pistol and submachine gun. This led to the production of the \"<a title=\".30 Carbine\">Caliber .30 SL, M1</a>\" cartridge directly based on the .32 SL in February 1941 and, after a design competition, adoption of the Winchester-designed <a>M1 carbine</a> in October 1941. </p> <h2>Dimensions</h2> <figure><figcaption></figcaption></figure> <h2>See also</h2> <ul><li><a>8 mm caliber</a></li> <li><a>List of cartridges by caliber</a></li> <li><a>List of rifle cartridges</a></li> <li><a>Table of handgun and rifle cartridges</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"http://www.ammo-one.com/32WSLs.html\">.32 W.S.L.</a> <a href=\"https://web.archive.org/web/20200218201744/http://www.ammo-one.com/32WSLs.html\">Archived</a> 2020-02-18 at the <a>Wayback Machine</a></li> <li><a href=\"http://www.cartridgecollector.net/32-winchester-self-loading\">.32 Winchester Self Loading</a></li> <li><a href=\"http://ps-2.kev009.com/ohland/Cast_Bullet/Vault/Winchester_Self_Loading_Rifles.html\">Winchester Self-Loading Rifles</a></li> <li><a href=\"https://www.iwm.org.uk/collections/item/object/30026820\">7.65x33R: Kynoch; .32 Winchester Self-Loading</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "Carbine cartridges",
+        "format": "text/html",
+        "sha256": "b62359e9a1117986260c4ffc5bfaea59cd628e6ca1a9edd2315c709c0e1e0f68",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a title=\"Carbine\">Carbine cartridges</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">Carbine cartridges</th><td class=\"navbox-list\"> <ul><li><a>.30 Carbine</a></li> <li><a>7×33mm Sako</a></li> <li><a>7.92×33mm Kurz</a></li> <li><a>.35 Remington</a></li> <li><a>.351 Winchester Self-Loading</a></li> <li><a>.345 Winchester Self-Loading</a></li> <li><a>.401 Winchester Self-Loading</a></li></ul> </td><td rowspan=\"3\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">Carbine capable handgun</th><td class=\"navbox-list\"> <ul><li><a>7.62×38mmR</a></li> <li><a>9×21mm Gyurza</a></li> <li><a>9×30mm Grom</a></li> <li><a>9×23mm Largo</a></li> <li><a>9×25mm Dillon</a></li> <li><a>9mm Major</a></li> <li><a>10mm Auto</a></li> <li><a>11.3×36mmR</a></li> <li><a>.22 Remington Jet</a></li> <li><a>.220 Rook</a></li> <li><a>.221 Remington Fireball</a></li> <li><a>.297/250 Rook</a></li> <li><a>.38/.45 Clerke</a></li> <li><a>.38 Super</a></li> <li><a>.380 Long</a></li> <li><a>.356 TSW</a></li> <li><a>.357 SIG</a></li> <li><a>.32-20 Winchester</a></li> <li><a>.38-40 Winchester</a></li> <li><a>.44-40 Winchester</a></li> <li><a>.40 S&amp;W</a></li> <li><a>.40 Super</a></li> <li><a>.400 Cor-Bon</a></li> <li><a>.41 AE</a></li> <li><a>.429 DE</a></li> <li><a>.45 NAACO</a></li> <li><a>.45 Remington–Thompson</a></li> <li><a>.45 Super</a></li> <li><a>.454 Casull</a></li> <li><a>.460 Rowland</a></li> <li><a>.475 Linebaugh</a></li> <li><a>.480 Ruger</a></li> <li><a>.50 AE</a></li> <li><a>.500 Bushwhacker</a></li> <li><a>.500 Linebaugh</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Other</th><td class=\"navbox-list\"> <ul><li><a>Overpressure ammunition</a></li> <li><a title=\"Personal defense weapon\">PDW</a></li></ul> </td></tr></tbody></table>"
+      },
+      {
+        "title": "Cartridges derived from the .32 Winchester Self-Loading or its derivatives",
+        "format": "text/html",
+        "sha256": "a5a7423bca945b65f8c57e109aba233713b2c61b55737362b950a050dd6a48c3",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\">Cartridges derived from the <a>.32 Winchester Self-Loading</a> or its derivatives</th></tr><tr><th scope=\"row\" class=\"navbox-group\">First generation derivatives</th><td class=\"navbox-list\"> <ul><li><a>.30 carbine</a></li></ul> </td><td rowspan=\"2\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">Second generation derivatives (based on .30 carbine)</th><td class=\"navbox-list\"> <ul><li><a title=\"Calhoon cartridges\">.19 Badger</a></li> <li><a>.22 Spitfire</a></li> <li><a title=\"7.92×24mm (page does not exist)\">7.92×24mm</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

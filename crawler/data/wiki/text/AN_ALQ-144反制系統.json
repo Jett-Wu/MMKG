@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/ALQ-144",
+    "keyword": "AN/ALQ-144",
+    "qid": "Q928740"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "AN/ALQ-144反制系統",
+    "article_title": "AN/ALQ-144反制系統",
+    "page_id": 658310,
+    "revision_id": 86061634,
+    "revision_time": "2025-02-11T23:23:00Z",
+    "revision_sha1": "1d7b7cfa32573eed935b5c48d275c422a425e373",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86061634&variant=zh-cn",
+    "collected_at": "2026-08-20T16:37:59+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/ALQ-144反制系统</span></span>",
+    "html": "<figure><figcaption></figcaption></figure> <p><b>AN/ALQ-144反制系统</b>是<a>美国</a><b>BAE系统公司</b>旗下山德斯（Sanders）公司研发的<a title=\"红外线反制系统（页面不存在）\">红外线反制系统</a>，主要是提供给<a>直升机</a>反制<a>红外线导引</a>的<a>地对空导弹</a>，其衍生型包含<b>AN/ALQ-147</b>与<b>AN/ALQ-157</b>。 </p> <h2>系统概述</h2> <p><a>红外线导引</a>导弹问世后，用来欺瞒寻标器的热焰弹也随之问世；虽然热焰弹可以诱骗寻标器，但它是一次性消耗品，战场上<a>便携式防空导弹</a>密度趋增，且旋翼机需要久待火线，可以持续使用的干扰手段成为工程师下一步研制目标。 </p><p>AN/ALQ-144可以安装在直升机的顶部或这是机身下方，系统的外观呈圆桶形，有许多镜片以多角形围绕在外侧。这个圆桶形的装置在启动时，透过<a>电力</a>加热<a>碳化硅</a>的方式产生红外线讯号。早期红外线导引导弹需要仰赖射手将目标与瞄准仪的十字瞄准线对准，生成稳定追踪信号，进而确保导弹命中目标；ALQ-144产生的热辐射讯号可以混淆瞄准仪，进而迷惑导弹的寻标头而达到欺骗与干扰的效果。衍生型AN/ALQ-147是提供给<a>定翼机</a>使用的反制系统。 </p><p>不过，在红外线寻标器增加玫瑰花瓣式扫描（rosette-pattern image scanning）模式功能后，这款干扰器逐渐失去功效，直到ALQ-144A研发后才扳回一成。目前已经有超过8000套系统使用在包括<a>美国</a>三军以及其它23个国家的直升机及固定翼机上，2004年的采购价格为40000<a>美元</a>一套。 </p><p><a title=\"海湾战争\">1991年波斯湾战争</a>期间，ALQ-141A紧急运交给驻沙特阿拉伯的美军直升机上，并有成功诱骗伊军使用的<a title=\"9K34箭-3便携式防空导弹\">9K34防空导弹</a>与<a title=\"9K38针式防空导弹\">9K38防空导弹</a>，到战争结束前约有2／3的<a>AH-64阿帕契直升机</a>完成升级。但在战争中还是有AH-64遭9K34击落。 </p><p>由于ALQ-144的多角柱与<a>迪斯科球</a>有异曲同工之妙，因此美军也用迪斯可球称呼这款装备。 </p> <h2>衍生型</h2> <dl><dt>ALQ-144</dt> <dd> <dl><dd>基本型</dd></dl></dd></dl> <dl><dt>ALQ-144A</dt> <dd> <dl><dd>1980年研发，对应第二世代红外线寻标器的性能升级型</dd></dl></dd> <dd>(V)1：旋翼机配备，包括<a title=\"UH-1直升机\">UH-1H</a>、<a title=\"AH-1眼镜蛇直升机\">AH-1F/G</a>、<a title=\"AH-1超级眼镜蛇\">AH-1W</a>、<a title=\"OH-58奇奥瓦侦察直升机\">OH-58D</a>、<a>UH-60</a>、<a>韦斯特兰山猫直升机</a>、<a>SA330美洲狮直升机</a>、<a>欧直AS332超级美洲狮直升机</a>等</dd> <dd>(V)3：主要配备在攻击直升机上，包括AH-64、<a>奥古斯塔伟士兰A129野马直升机</a></dd> <dd>(V)5：主要配备于特战直升机，较(V)1的输出功率增加，且可手动选择干扰模式。配备在<a title=\"SH-3海王直升机\">VH-3D</a><a>海军陆战队一号</a>专机、<a title=\"SH-60海鹰直升机\">MH-60R</a>、VH-60等</dd> <dd>(V)6：主要配备在MH-60S</dd> <dt>ALQ-144B</dt> <dd>(V)1/3：由A(V)1、(V)3升级</dd> <dd>(V)5：由A(V)5升级</dd> <dt>ALQ-144C：</dt> <dd> <dl><dd>改善高砂尘环境下讯号产生效果</dd></dl></dd></dl> <dl><dt>ALQ-147</dt> <dd> <dl><dd>固定翼机版本，安装在150加仑油箱，由航空燃油提供热讯号燃料，主要由OV-10安装</dd></dl></dd></dl> <dl><dt>ALQ-147A</dt> <dd> <dl><dd>固定翼机版本，同144A改良内容</dd></dl></dd></dl> <dl><dt>ALQ-157</dt> <dd> <dl><dd>大型机<a>C-130运输机</a>、<a>CH-47 契努克</a>使用版本，因应掩护载体较大，干扰器分成2具设于掩护前后半球</dd></dl></dd></dl> <dl><dt>ALQ-157M</dt> <dd> <dl><dd>反制新型红外线导引导弹的近代化改良版本</dd></dl></dd></dl> <h2>相关条目</h2> <ul><li><a>红外线导引</a></li> <li><a>便携式防空导弹</a></li></ul> <h2>外部链接</h2> <ul><li><a href=\"http://www.fas.org/man/dod-101/sys/ac/equip/an-alq-144.htm\">FAS</a>（<a href=\"//web.archive.org/web/20071022083935/http://www.fas.org/man/dod-101/sys/ac/equip/an-alq-144.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"https://www.baesystems.com/en/download-en/20151124114043/1434554726391.pdf\">BAE Systems：an/alq-144 infrared countermeasures set</a>（<a href=\"//web.archive.org/web/20180126012607/https://www.baesystems.com/en/download-en/20151124114043/1434554726391.pdf\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <h2>参考资料</h2> <ul><li>Norman Friedman，The Naval Institute Guide to World Naval Weapons Systems 第5版，USNI， <a>ISBN 1557502525</a></li></ul>",
+    "navboxes": []
+  }
+}

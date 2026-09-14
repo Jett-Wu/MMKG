@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "瞭望塔",
+    "keyword": "瞭望塔",
+    "qid": "Q947103"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "烽堠",
+    "article_title": "烽堠",
+    "page_id": 5114568,
+    "revision_id": 93097266,
+    "revision_time": "2026-06-17T06:19:22Z",
+    "revision_sha1": "55472a753132eba6bdc4060a3669e0788fb3d116",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93097266&variant=zh-cn",
+    "collected_at": "2026-08-21T01:47:09+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">烽堠</span></span>",
+    "html": "<figure><figcaption><a>邦劳岛</a>上的瞭望台。</figcaption></figure> <p><b>烽堠</b>又称<b>墩堠</b>、<b>瞭望台</b>、<b>瞭望塔</b>、<b>望楼</b>、<b>监视塔</b>、<b>烽火台</b>，是高耸而可以供人瞭望周围环境的塔楼式建筑。 </p><p>中国明代墩堠备有草材（作用如烽火台）、大铳、黑旗、白旗、灯笼等等。 </p> <h2>参考</h2> <h2>其他条目</h2> <ul><li><a>邮局</a></li> <li><a>驿站</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "太平洋师",
+    "keyword": "太平洋师",
+    "qid": "Q7122603"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Pacific Ocean Division",
+    "article_title": "Pacific Ocean Division",
+    "page_id": 36547691,
+    "revision_id": 1333976648,
+    "revision_time": "2026-01-20T21:04:34Z",
+    "revision_sha1": "cbbd05ce87c36a0fdeed126c204ff0b8ee0e06c0",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1333976648",
+    "collected_at": "2026-08-20T16:21:46+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pacific Ocean Division</span></span>",
+    "html": "<figure><figcaption>Division emblem</figcaption></figure> <figure><figcaption>USACE Pacific Ocean Division, in purple</figcaption></figure> <p>The <a>United States Army Corps of Engineers</a> <b>Pacific Ocean Division</b> (<b>POD</b>) is an <a title=\"United States Army\">Army</a> organization providing Military and Host Nation Construction services, and civil works in the American states and territories in the Pacific: Alaska, Hawaii, Guam, American Samoa and the Commonwealth of the Northern Mariana Islands. Projects include navigation, flood damage reduction, shore protection, and environmental restoration. </p><p>The division is headquartered in <a>Honolulu, Hawaii</a>. The Division Commander is directly responsible to the USACE <a>Chief of Engineers</a>. </p><p>The Pacific Ocean Division has four districts: </p> <ul><li>the Alaska district, at <a>Elmendorf Air Force Base</a> in <a>Anchorage, Alaska</a></li> <li>the Honolulu District, at <a>Fort Shafter</a> in <a>Honolulu, Hawaii</a></li> <li>the Far East district, based in <a>Seoul, Korea</a>, which administers \"a multi-billion dollar construction program for U.S. Forces in the Republic of Korea\"</li> <li>the Japan District, in <a>Camp Zama</a> in the <a>Kanagawa Prefecture</a> of Japan</li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://www.pod.usace.army.mil/\">Official website</a> </li> <li><a href=\"https://www.poa.usace.army.mil/\">Alaska district website</a></li> <li><a href=\"https://www.poh.usace.army.mil/\">Honolulu District website</a></li> <li><a href=\"https://www.pof.usace.army.mil/\">Far East district website</a></li> <li><a href=\"https://www.poj.usace.army.mil/\">Japan district website</a></li></ul> <p><i>This page incorporates public domain text from the United States Army Corps of Engineers website.</i> </p> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "Divisions of the United States Army Corps of Engineers",
+        "format": "text/html",
+        "sha256": "713e96cc29684c7441b27ce21d6c02f59714493f3bd27d87b930367dd3e52698",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> Divisions of the <a>United States Army Corps of Engineers</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"Great Lakes and Ohio River Division\">Great Lakes and Ohio River</a></li> <li><a title=\"Mississippi Valley Division\">Mississippi Valley</a></li> <li><a title=\"North Atlantic Division\">North Atlantic</a></li> <li><a title=\"Northwestern Division\">Northwestern</a></li> <li><a>Pacific Ocean</a></li> <li><a title=\"South Atlantic Division\">South Atlantic</a></li> <li><a title=\"South Pacific Division\">South Pacific</a></li> <li><a title=\"Southwestern Division\">Southwestern</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

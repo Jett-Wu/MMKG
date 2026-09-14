@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "乌兰布和沙漠",
+    "keyword": "乌兰布和沙漠",
+    "qid": "Q2474546"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "乌兰布和沙漠",
+    "article_title": "乌兰布和沙漠",
+    "page_id": 98428,
+    "revision_id": 87503419,
+    "revision_time": "2025-05-29T23:59:30Z",
+    "revision_sha1": "1fe59e57564dcea9f4543dd233ab1b6bfa4c57a7",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87503419&variant=zh-cn",
+    "collected_at": "2026-08-20T08:37:38+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">乌兰布和沙漠</span></span>",
+    "html": "<figure><figcaption>乌兰布和大沙漠中的盐碱</figcaption></figure> <p><a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E4%B9%8C%E5%85%B0%E5%B8%83%E5%92%8C%E6%B2%99%E6%BC%A0&amp;params=40_00_N_106_25_E_\">40°00′N 106°25′E / 40.000°N 106.417°E / 40.000; 106.417</a> <b>乌兰布和沙漠</b>（<a>蒙古语</a>：ᠤᠯᠠᠭᠠᠨᠪᠤᠬ᠎ᠠ<br>ᠴᠥᠯ，<small>罗马化：</small>Ulaanbuh tsöl）是<a>中华人民共和国</a><a>内蒙古自治区</a>的一个<a>沙漠</a>，分布在<a>河套平原</a>西南、<a>黄河</a>西岸、<a title=\"狼山 (内蒙古)\">狼山</a>以南、<a>贺兰山</a>以北、<a>吉兰泰盐池</a>以东，地处<a>阿拉善盟</a>和<a>巴彦淖尔市</a>境内。乌兰布和沙漠面积大约0.99到1.03万平方公里，按面积计算位列中国八大沙漠之一。“乌兰布和”蒙古语意思是“红色公牛”。 </p> <h2>参考资料</h2> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20090702131349/http://www.china-guide.de/china/provinzen/1.landeskunde/w_ue_sten.html\">Ulanbuh-Wüste</a></li> <li><a href=\"https://web.archive.org/web/20070616062412/http://www.forestry.ac.cn/newcaf/english/desert.htm\">Experimental Centre of Desert Forestry</a> - Englisch</li> <li><a href=\"https://web.archive.org/web/20110822185221/http://archive.idrc.ca/library/document/090916/\">Agroforestry Systems in China</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "阿拉善盟荒漠（自西向东）",
+        "format": "text/html",
+        "sha256": "82502b6c0bf1efff90031ab5f190142e4a8fffabd318329c52bbd9437b883cd5",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>阿拉善盟</a><a>荒漠</a>（自西向东）</th></tr><tr><td colspan=\"2\" class=\"navbox-list\"><a title=\"中央戈壁（页面不存在）\">中央戈壁</a> - <a title=\"吉格德查干戈壁（页面不存在）\">吉格德查干戈壁</a> - <a>巴丹吉林沙漠</a> - <a>腾格里沙漠</a> - <a title=\"亚玛雷克沙漠（页面不存在）\">亚玛雷克沙漠</a> - <a>乌兰布和沙漠</a></td></tr></tbody></table>"
+      },
+      {
+        "title": "中国沙漠和沙地",
+        "format": "text/html",
+        "sha256": "39ca3305666c72e3f66ae6688528cb893c9262305b7c87b46ab6ee1d46c662b9",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"中国沙漠和沙地列表\">中国沙漠和沙地</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">八大<a>沙漠</a></th><td class=\"navbox-list\"><a>塔克拉玛干沙漠</a> - <a>巴丹吉林沙漠</a> - <a>古尔班通古特沙漠</a> - <a>腾格里沙漠</a> - <a>库姆塔格沙漠</a> - <a title=\"柴达木盆地\">柴达木盆地沙漠</a> - <a>库布齐沙漠</a> - <a>乌兰布和沙漠</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">四大<a title=\"沙地（页面不存在）\">沙地</a></th><td class=\"navbox-list\"><a>浑善达克沙地</a> - <a>科尔沁沙地</a> - <a title=\"毛乌素沙漠\">毛乌素沙地</a> - <a>呼伦贝尔沙地</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

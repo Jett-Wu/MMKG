@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "跳频",
+    "keyword": "跳频",
+    "qid": "Q1136013"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "跳频扩频",
+    "article_title": "跳频扩频",
+    "page_id": 345216,
+    "revision_id": 83272007,
+    "revision_time": "2024-07-04T03:32:01Z",
+    "revision_sha1": "e59b43743ea7d96a2206eea36a34fdc6a5b094ea",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=83272007&variant=zh-cn",
+    "collected_at": "2026-08-20T08:19:02+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">跳频扩频</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">调制方式</th></tr><tr><th colspan=\"2\">连续调制</th></tr><tr><td colspan=\"2\"><table> <tbody><tr><th></th><th>调幅</th><th>调频</th><th>调角</th></tr><tr><td><b>模拟</b></td><td><a title=\"幅度调制\">AM</a><br><small>（<a title=\"单边带调制\">SSB</a> · <a title=\"双边带抑制载波传输\">DSB</a>）</small></td><td><a title=\"频率调制\">FM</a></td><td><a title=\"相位调制\">PM</a></td></tr><tr><td><b>数字</b></td><td><a title=\"幅移键控\">ASK</a><br><small>（<a>OOK</a> · <a title=\"正交幅度调制\">QAM</a>）</small></td><td><a title=\"频率偏移调制\">FSK</a><br><small>（<a title=\"最小频移键控\">MSK</a> · <a>GFSK</a>）</small></td><td><a title=\"相位偏移调制\">PSK</a><br><small>（<a title=\"连续相位调制\">CPM</a>）</small></td></tr><tr><td><b>其他</b></td><td><a title=\"空间调制（页面不存在）\">SM</a> （模拟）</td></tr> </tbody></table></td></tr><tr><th colspan=\"2\">脉冲调制</th></tr><tr><th scope=\"row\">模拟</th><td><a title=\"脉冲幅度调制\">PAM</a> · <a title=\"脉冲密度调制\">PDM</a> · <a title=\"脉冲位置调制\">PPM</a></td></tr><tr><th scope=\"row\">数字</th><td><a title=\"脉冲编码调制\">PCM</a> · <a title=\"脉冲宽度调制\">PWM</a></td></tr><tr><th colspan=\"2\"><a>扩频</a></th></tr><tr><td colspan=\"2\"><a title=\"线性调频扩频（页面不存在）\">CSS</a> · <a title=\"直接串行扩频\">DSSS</a> · <a title=\"跳时扩频（页面不存在）\">THSS</a> · <a>FHSS</a></td></tr><tr><th colspan=\"2\">另见</th></tr><tr><td colspan=\"2\"><a>调制</a> · <a>线路码</a> · <a>调制解调器</a> · <a>ΔΣ调制</a> · <a title=\"正交频分复用\">OFDM</a> · <a title=\"频分多路复用\">FDM</a></td></tr><tr><td colspan=\"2\"></td></tr></tbody></table> <p><b>跳频扩频</b>（Frequency-hopping spread spectrum, <b>FHSS</b>）是<a>扩频</a>技术的一种；经由载波快速在不同<a title=\"频率 (物理学)\">频率</a>中切换，并在接收与发射端使用一种<a title=\"伪随机性\">伪随机</a>的过程。 </p> <h2>军方的使用</h2> <p>如果频道串行的变换对于潜在对手是未知的，跳频信号可以非常有效抵御蓄意的<a>干扰</a>。军用无线电使用<a>加密</a>技术，在共享于发送端与接收端之间的<a>传输</a><a>密钥</a>（Transmission Security Key，TRANSEC）的控制下变更频道串行。但对于它自身，跳频通信仅提供对<a>窃听</a>的有限防护，所以军用跳频通信经常使用独立的加密设备，诸如<a>KY-57</a>。军用无线电使用的跳频方式包括<a title=\"HAVE QUICK（页面不存在）\">HAVE QUICK</a>和<a title=\"SINCGARS（页面不存在）\">SINCGARS</a>。 </p> <h2>技术考量</h2> <p>跳频所需要的总带宽比使用单一载频传输同样信息所需的带宽要大得多。但是，因为在给定得时间内，传输仅使用一小部分带宽，所以实际有效占用的带宽是一样的。<a>信息论</a>显示，当传输带宽变大时，载波于背景噪声的信噪比将会有所降低。我们甚至可以构建一个拥有负信噪比（-dBs）的系统，在这个系统中，不管位于任何频率，期望信号的电平都比噪声低。 </p><p>跳频系统所面临的挑战之一是发送方与接收方的同步。一个可行的方法是确保发送方要在固定的时间段内用到所有的信道，这样一来，接收方可以随机地选择一个信道并从中读取有效信息。 </p><p><br> </p> <h2>变种</h2> <p>适应性跳频与扩频（Adaptive Frequency-hopping spread spectrum，AFH）应用在<a>蓝牙</a>系统中。 </p> <h2>参见</h2> <ul><li><a title=\"N-sequence\">n-sequence</a></li></ul> <h2>参考文献</h2> <ul><li><a title=\"Władysław Kozaczuk（页面不存在）\">Władysław Kozaczuk</a>, <i>Enigma: How the German Machine Cipher Was Broken, and How It Was Read by the Allies in World War Two</i>, edited and translated by <a title=\"Christopher Kasparek（页面不存在）\">Christopher Kasparek</a>, Frederick, MD, University Publications of America, 1984, <a>ISBN 0-89093-547-5</a>.</li></ul> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20070928205216/http://www.adapt4.com/\">Adapt4's XG1 cognitive radio</a> uses a patent-pending form of frequency hopping that uses a smaller set of frequencies at any given instant and only uses frequencies that are not in use.</li> <li><a href=\"http://www.tolep.com/bluetooth/10/Frequency+Hopping+Spread+Spectrum+%28FHSS%29.html\">Bluetooth Frequency Hopping Spread Spectrum</a> （<a href=\"//web.archive.org/web/20160304173006/http://www.tolep.com/bluetooth/10/Frequency+Hopping+Spread+Spectrum+%28FHSS%29.html\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"https://web.archive.org/web/20110605172152/http://www.access.gpo.gov/nara/cfr/waisidx_05/47cfr15_05.html\">FCC Part 15 Rules that cover frequency hopping </a></li> <li><a href=\"https://web.archive.org/web/20090227070459/http://kom.aau.dk/~petarp/papers/DAFH-AFR.pdf\">Frequency hopping in unlicensed spectrum</a> describes strategies for adaptive hopping in crowded spectrum, while considering the issues of radio etiquette and compliance with FCC Part 15 Rules</li></ul>",
+    "navboxes": []
+  }
+}

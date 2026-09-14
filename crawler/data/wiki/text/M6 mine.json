@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M6反坦克地雷",
+    "keyword": "M6反坦克地雷",
+    "qid": "Q2040620"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "M6 mine",
+    "article_title": "M6 mine",
+    "page_id": 6495695,
+    "revision_id": 1305318044,
+    "revision_time": "2025-08-11T10:26:18Z",
+    "revision_sha1": "82fb766ab754e990fdb9b7afcfdf721a4a75c6a2",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1305318044",
+    "collected_at": "2026-08-20T23:01:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">M6 mine</span></span>",
+    "html": "<p>The <b>M6</b>, <b>M6A1</b> and <b>M6A2</b> are a series of metal-cased, circular, heavy <a title=\"Anti-tank landmine\">anti-tank landmines</a> produced by the United States from May 1944 to May 1945. </p><p>Work on the M6 mine began in 1943, after the <a title=\"North African campaign\">campaigns in North Africa</a>. Testing had revealed the smaller <a>M1 mine</a>, filled with 2.70 kilograms (6.0 lb) of <a>TNT</a>, had difficulties breaking the tracks of heavy tanks such as the <a>Tiger I</a>, and it was desired that in addition to correcting technical defects with the M1, a heavy mine similar to the German <a>Teller mine</a> (with 5.5 kilograms (12 lb) of explosives) be available to American forces. After correction of defects in the T6E1, contracts were issued before the mine was standardized, and it began production in May 1944. The T6E1 was standardized as the M6 in September 1944. Because of a lessening need for antitank mines as the Allies went on the offensive in 1944, the T6E1/M6 was not deployed to the European theater. They were superseded in service after WWII by the larger <a>M15 mine</a>. </p><p>The mine is normally painted olive green and has a large central pressure plate. In the center of the pressure plate is an arming plug that has an arming lever with three settings: ARMED, DANGER and SAFE. The pressure plate rests on a concertina-like structure, which when enough force is applied is compressed. Compression results in a transfer plate under the arming plug pressing downwards onto a <a title=\"Belleville spring\">belleville spring</a> which inverts, flipping the <a title=\"Firing pin\">firing pin</a> into the <a title=\"Detonator\">detonator</a>, which triggers the adjacent <a title=\"Explosive booster\">explosive booster</a> and main explosive charge. </p><p>The mine is fitted with two secondary fuze wells on the side and bottom to enable <a title=\"Anti-handling device\">anti-handling devices</a> to be fitted. The M6 and M6A1 variants were fitted with chemical fuzes, the M600 and M601, the later M6A2 used the mechanical M603 fuze. The mines are found in <a>Angola</a>, <a>Cyprus</a>, Korea, <a>Lebanon</a>, <a>Rwanda</a>, <a>Thailand</a>, the <a>Western Sahara</a>, although these may in fact have been M15 mines that were misidentified. </p> <h2>Specifications</h2> <ul><li>Diameter: 13 inches (330 mm)</li> <li>Height: 3.6 inches (91 mm) with arming plug</li> <li>Weight: 20 pounds (9.1 kg)</li> <li>Explosive content: 12 pounds (5.4 kg) of <a title=\"TNT (explosive)\">TNT</a></li> <li>Operating pressure: 350 pounds (160 kg)</li></ul> <h2>References</h2> <ul><li>Jane's Mines and Mine Clearance 2005-2006</li> <li><a href=\"https://ordata.info/ordnance?id=7553\">M6 series</a> at <a>ORDATA</a></li></ul>",
+    "navboxes": []
+  }
+}

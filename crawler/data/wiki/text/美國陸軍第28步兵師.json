@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "28th Infantry Division",
+    "keyword": "28th Infantry Division",
+    "qid": "Q2640018"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "美國陸軍第28步兵師",
+    "article_title": "美國陸軍第28步兵師",
+    "page_id": 7121830,
+    "revision_id": 93853502,
+    "revision_time": "2026-08-11T15:32:13Z",
+    "revision_sha1": "fcf970e91f179892b82296b83a9f7d271f161fa4",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93853502&variant=zh-cn",
+    "collected_at": "2026-08-20T15:50:41+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国陆军第28步兵师</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">第28步兵师</th></tr><tr><td colspan=\"2\">28th Infantry Division</td></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">存在时期</th><td>1879–1919<br>1921－现在</td></tr><tr><th scope=\"row\">部门</th><td><a>美国陆军</a></td></tr><tr><th scope=\"row\">种类</th><td>轻步兵<br>史崔克步兵</td></tr><tr><th scope=\"row\">规模</th><td>师</td></tr><tr><th scope=\"row\">别称</th><td>Keystone（基石）<br>Iron Division（铁师）</td></tr><tr><th scope=\"row\">格言</th><td>Fire and Movement（火与移动）<br>Roll on（继续）</td></tr><tr><th scope=\"row\">参与战役</th><td><a>第一次世界大战</a><br><a>美西战争</a><br><a>美菲战争</a><br><a>海湾战争</a><br><a>反恐战争</a></td></tr><tr><th colspan=\"2\">指挥官</th></tr><tr><th scope=\"row\">现任指挥官</th><td>MG Andrew P. Schafer, Jr.</td></tr></tbody></table> <p><b>第28步兵师</b>（英语：28th Infantry Division），外号为Keystone，是<a>美国陆军国民警卫队</a>的部队，同时是<a>美国陆军</a>历史最悠久的<a title=\"师 (军队)\">师级单位</a>。这个师的某些旅可以追溯到<a title=\"本杰明·富兰克林\">富兰克林</a>的营，宾州协会（1747–1777）。这师于1879年正式成立，在<a>美国</a>加入<a>第一次世界大战</a>后，于1917年改名为第28师。现在是宾州陆军国民警卫队，马里兰州陆军国民警卫队，俄亥俄州陆军国民警卫队和新泽西州陆军国民警卫队的一部分。 </p> <h2>编组</h2> <ul><li>师指挥本部营</li> <li><b>第2步兵旅战斗小队</b> <ul><li>指挥本部连</li> <li>第1中队，第104骑兵团</li> <li>第1营，第109步兵团</li> <li>第1营，第110步兵团</li> <li>第1营，第175步兵团</li> <li>第1营，第107野战炮兵团</li> <li>旅工兵营</li> <li>第128旅支援营</li></ul></li> <li><b>第56史崔克旅战斗小队</b> <ul><li>指挥本部连</li> <li>第2中队，第104骑兵团</li> <li>第1营，第111步兵团</li> <li>第1营，第112步兵团</li> <li>第2营，第112步兵团</li> <li>第1营，第108野战炮兵团</li> <li>第103旅工兵营</li> <li>第328旅支援营</li></ul></li> <li><b>28远征战斗航空旅</b> <ul><li>指挥本部连</li> <li>第2营（一般支援），第104航空团</li> <li>第628航空支援营</li></ul></li></ul> <p>附属单位： </p> <ul><li><b>第55策略增强旅</b></li></ul> <h2>参考一览</h2>",
+    "navboxes": []
+  }
+}

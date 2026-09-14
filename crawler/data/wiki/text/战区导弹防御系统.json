@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "战区导弹防御系统",
+    "keyword": "战区导弹防御系统",
+    "qid": "Q24841112"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "战区导弹防御系统",
+    "article_title": "战区导弹防御系统",
+    "page_id": 3257941,
+    "revision_id": 91875678,
+    "revision_time": "2026-03-13T17:38:32Z",
+    "revision_sha1": "27464dfaa2c090d24d5a26ff955aacf71faa7c58",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91875678&variant=zh-cn",
+    "collected_at": "2026-08-21T02:59:22+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">战区导弹防御系统</span></span>",
+    "html": "<p><b>战区导弹防御系统</b>（英语：Theater Missile Defense System，缩写：TMD）或称<b>美国战区导弹防御系统</b>（英语：United States Theater Missile Defense System）是由美国总统<a title=\"比尔·克林顿\">克林顿</a>于1993年提出的概念。战区导弹防御系统与<a>国家导弹防御系统</a>（NMD）组成了<a title=\"美国弹道导弹防御系统（页面不存在）\">美国弹道导弹防御系统</a>（BMD）构想的两大内容。TMD是世界上起步最早、规模最大、影响最深远的战区导弹防御系统。 </p><p>相对以色列的飞箭（Arrow）弹道导弹防御系统和俄罗斯的S-400，美国目前是以<a>战区高空防御导弹</a>（THAAD）系统作为这个计划的防卫武器，防卫目标为速度约3公里/秒的中程弹道导弹，并具有侦测范围达2000公里的广域雷达，部署在前线盟友国家以及美洲本土，如此一来，可以具备同时拦截上下行的能力。 </p> <table class=\"wikitable\"> <tbody><tr> <td>导弹阶段 </td> <td>上升段/下降段 </td> <td>中段 </td> <td>下降段 </td></tr> <tr> <td>计划</td> <td><a>战区导弹防御系统</a>(TMD)</td> <td><a>星战计划</a>→ <a>国家导弹防御系统</a>(NMD)<br> →<a>陆基中段防御系统</a></td> <td>战术导弹防御 </td></tr> <tr> <td>内容</td> <td>1993年提出一种前沿抵近部属于潜在敌国的上升段侦测与拦截系统，防卫目标为速度约3公里/秒的目标。而随后开发的萨德系统基于此更进一步，侦测范围极大，也能拦截下降段，不过配置的拦截弹射程较短，主要是能勾到大气层高度约100公里内目标，进行拦截。</td> <td>已经飞出大气层外目标速度约7公里/秒的洲际导弹，中段拦截计划美国有较长时间研制，最初提出的星战计划未能实行，现状演变为依赖地面雷达与海面<a>神盾系统</a>导引发射的长程拦截弹。</td> <td>防卫目标为短程战术导弹或是已经逼近目标下降中的洲际导弹，美国以<a>爱国者导弹</a>作为最后工具。 </td></tr> <tr> <td>现有工具</td> <td><a>萨德系统</a>(THAAD)</td> <td><a title=\"陆基拦截弹（页面不存在）\">陆基拦截弹</a><br><a>标准三型导弹</a></td> <td><a>爱国者导弹</a> </td></tr></tbody></table> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

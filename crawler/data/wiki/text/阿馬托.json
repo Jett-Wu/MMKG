@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "阿马托炸药",
+    "keyword": "阿马托炸药",
+    "qid": "Q140030"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "阿馬托",
+    "article_title": "阿馬托",
+    "page_id": 3508425,
+    "revision_id": 83866156,
+    "revision_time": "2024-08-18T15:58:29Z",
+    "revision_sha1": "6b053cd97ae2eddba17c389ed84a51eb48bca34c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=83866156&variant=zh-cn",
+    "collected_at": "2026-08-20T23:22:23+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">阿马托</span></span>",
+    "html": "<p><b>阿马托炸药</b>是由<a>TNT</a>和<a>硝酸铵</a>合成的高<a title=\"炸药\">爆炸性物质</a>。英国原名<b>Amatol</b>是由<a>铵</a>（Ammonium）和<a>甲苯</a>（Toluene）合成的。在<a>第一次世界大战</a>和<a>第二次世界大战</a>中，阿马托作为空投<a>炸弹</a>、<a>弹药</a>、<a>深水炸弹</a>和<a>水雷</a>的原材料被广泛使用。它最终被<a>B炸药</a>、<a>铝末混合炸药</a>和<a>H6炸药</a>替代。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

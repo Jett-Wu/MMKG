@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "涡轮轴发动机",
+    "keyword": "涡轮轴发动机",
+    "qid": "Q943162"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "渦輪軸發動機",
+    "article_title": "渦輪軸發動機",
+    "page_id": 288504,
+    "revision_id": 66400784,
+    "revision_time": "2021-07-03T08:01:04Z",
+    "revision_sha1": "414573f8c8d4bdeccf3d0e599d696ab366b88c0c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=66400784&variant=zh-cn",
+    "collected_at": "2026-08-21T03:13:09+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">涡轮轴发动机</span></span>",
+    "html": "<figure><figcaption>涡轮轴发动机原理图</figcaption></figure> <p><b>涡轮轴发动机</b>（<a>英文</a>：<b>Turboshaft</b>），是<a>涡轮发动机</a>的一种，利用<a>燃烧室</a>产生的气流带动<a title=\"自由涡轮（页面不存在）\">自由涡轮</a>输出<a title=\"轴功率（页面不存在）\">轴功率</a>，而不是喷气推力。结构上类似于<a>涡轮螺旋桨发动机</a>，但主要区别在于涡轮螺旋桨发动机排出的尾气还会产生一些残余推进力。另外对于涡轮螺旋桨发动机，传动系统的主减速器是集成在发动机上的，而对于涡轮轴发动机，则是分离开的。涡轮轴发动机多用于<a>直升机</a>、<a>坦克</a>、<a>水翼船</a>等，也有摩托车制造商将涡轮轴发动机安装在摩托车上作为发动机（<a>MTT涡轮超级机车</a>）。 </p><p>最早由法国发动机制造商Turbomeca于1948年设计制造。 </p> <h2>参见</h2> <ul><li><a>涡轮喷气发动机</a></li> <li><a>涡轮扇发动机</a></li> <li><a>涡轮螺旋桨发动机</a></li> <li><a>桨扇发动机</a></li> <li><a>冲压式喷气发动机</a></li></ul> <h2>外部链接</h2> <ul><li><a href=\"https://en.wikibooks.org/wiki/Jet_Propulsion\">Wikibooks: Jet propulsion</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "喷射发动机和飞机燃气涡轮",
+        "format": "text/html",
+        "sha256": "8f154ae53ee9d7a31bf642bbeaa97d2a735f62ca59b994f242e86f4bba77f5b4",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"喷气发动机\">喷射发动机</a>和<a title=\"飞机发动机（页面不存在）\">飞机</a><a>燃气涡轮</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>燃气涡轮发动机</a><br> 和<a title=\"喷气推进（页面不存在）\">喷气推进</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">种类</th><td class=\"navbox-list\"> <ul><li><a>桨扇发动机</a></li> <li><a>涡轮风扇发动机</a></li> <li><a>涡轮喷气发动机</a></li> <li><a>涡轮螺旋桨发动机</a></li> <li><a>涡轮轴发动机</a></li> <li><a>冲压发动机</a></li> <li><a>火箭发动机</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">机械<br> 部件</th><td class=\"navbox-list\"> <ul><li><a title=\"辅机驱动（页面不存在）\">辅机驱动</a></li> <li><a title=\"进气口（页面不存在）\">进气口</a></li> <li><a>加力燃烧室</a></li> <li><a title=\"轴流式压气机\">压气机</a></li> <li><a title=\"离心式压缩机（页面不存在）\">离心式压缩机</a></li> <li><a title=\"燃烧器（页面不存在）\">燃烧器</a></li> <li><a title=\"恒速传动装置（页面不存在）\">恒速传动装置</a></li> <li><a title=\"推进喷管（页面不存在）\">推进喷管</a></li> <li><a>涡轮叶片</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">原理</th><td class=\"navbox-list\"> <ul><li><a>推力</a></li> <li><a>排气</a></li> <li><a>布雷顿循环</a></li> <li><a title=\"喷气发动机性能（页面不存在）\">喷气发动机性能</a></li> <li><a title=\"总压比（页面不存在）\">总压比</a></li> <li><a title=\"推进效率（页面不存在）\">推进效率</a></li> <li><a title=\"推力耗油率（页面不存在）\">推力耗油率</a></li> <li><a>比冲</a></li> <li><a title=\"推力失效（页面不存在）\">推力失效</a></li> <li><a>推力重量比</a></li> <li><a title=\"变循环发动机（页面不存在）\">变循环发动机</a></li> <li><a title=\"飞机发动机启动（页面不存在）\">飞机发动机启动</a></li> <li><a>涵道比</a></li> <li><a title=\"压缩机失速（页面不存在）\">压缩机失速</a></li> <li><a title=\"发动机压缩比（页面不存在）\">发动机压缩比</a></li> <li><a>熄火</a></li> <li><a title=\"帆叶重启（页面不存在）\">帆叶重启</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>螺旋桨飞机</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">部件</th><td class=\"navbox-list\"> <ul><li><a title=\"推进器调速器（页面不存在）\">推进器调速器</a></li> <li><a title=\"螺旋桨减速单元（页面不存在）\">螺旋桨减速单元</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">原理</th><td class=\"navbox-list\"> <ul><li><a title=\"自动顺桨系统（页面不存在）\">自动顺桨系统</a></li> <li><a title=\"桨距（页面不存在）\">桨距</a></li> <li><a title=\"定速螺旋桨（页面不存在）\">定速螺旋桨</a></li> <li><a>同轴反转螺旋桨</a></li> <li><a>反向旋转螺旋桨</a></li> <li><a>旋翼</a></li> <li><a title=\"弯刀式螺旋桨（页面不存在）\">弯刀式螺旋桨</a></li> <li><a title=\"变距螺旋桨（页面不存在）\">变距螺旋桨</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">发动机<br> 仪器</th><td class=\"navbox-list\"> <ul><li><a>告警面板</a></li> <li><a title=\"电子中央飞机监测器（页面不存在）\">电子中央飞机监测器</a></li> <li><a>电子飞行仪表系统</a></li> <li><a>发动机显示和机组警告系统</a></li> <li><a>飞行记录仪</a></li> <li><a>玻璃驾驶舱</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"发动机控制系统（页面不存在）\">发动机控制系统</a></th><td class=\"navbox-list\"> <ul><li><a>自动油门</a></li> <li><a>全权数字发动机控制</a></li> <li><a title=\"推力杆（页面不存在）\">推力杆</a></li> <li><a>推力反向器</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"飞机燃料系统（页面不存在）\">燃料</a>和进气<br> 系统</th><td class=\"navbox-list\"> <ul><li><a>航空煤油</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他系统</th><td class=\"navbox-list\"> <ul><li><a title=\"空气启动系统（页面不存在）\">空气启动系统</a></li> <li><a>辅助动力系统</a></li> <li><a>引气</a></li> <li><a>液压液</a></li> <li><a title=\"防冰系统（页面不存在）\">防冰系统</a></li></ul> </td></tr></tbody></table>"
+      },
+      {
+        "title": "飞机设计及结构",
+        "format": "text/html",
+        "sha256": "7f6c5a4c46d24fc10a1fa40cf2215d2baa303b1e791c3e6d2795288e92b1000a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"固定翼飞机\">飞机</a>设计及结构</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a>机翼</a></b></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">类型</th><td class=\"navbox-list\"><a title=\"单翼机\">单翼</a> · <a title=\"双翼机\">双翼</a> · <a title=\"平直翼（页面不存在）\">平直翼</a> · <a>前掠翼</a> · <a>后掠翼</a> · <a>可变后掠翼</a> · <a>三角翼</a> · <a>前翼</a> · <a>垂直尾翼</a> · <a>水平尾翼</a> · <a>超临界机翼</a> · <a title=\"梯形翼（页面不存在）\">梯形翼</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">设计</th><td class=\"navbox-list\"><a>前缘</a> · <a>后缘</a> · <a>翼展</a> · <a>翼弦</a> · <a>展弦比</a> · <a>渐缩比</a> · <a>掠角</a> · <a title=\"弧度 (空气动力学)\">弧度</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>翼型</a></th><td class=\"navbox-list\"><a title=\"克拉克Y翼型\">克拉克Y翼</a> · <a>层流翼</a> · <a>NACA翼型</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">结构</th><td class=\"navbox-list\"><a>襟翼</a> · <a>前缘缝翼</a> · <a>副翼</a> · <a title=\"襟副翼（页面不存在）\">襟副翼</a> · <a title=\"扰流板 (航空)\">扰流板</a> · <a>配平片</a> · <a>翼尖小翼</a> · <a>翼刀</a> · <a>方向舵</a> · <a>升降舵</a></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a>机身</a></b></th><td class=\"navbox-list\"><a>尾翼</a> · <a>鼻锥</a> · <a>翼身融合</a> · <a>升力体</a> · <a>起落架</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a title=\"航空发动机\">发动机</a></b></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">类型</th><td class=\"navbox-list\"><a title=\"往复式发动机\">活塞发动机</a>（往复式发动机） · <a>涡轮螺旋桨发动机</a> · <a>涡轮轴发动机</a> · <a>喷气发动机</a>：<a>涡轮喷气发动机</a> · <a>涡轮风扇发动机</a> · <a title=\"冲压发动机\">冲压式喷气发动机</a> · <a>脉冲喷气式发动机</a> · <a>火箭发动机</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">设计</th><td class=\"navbox-list\"><a>推力</a> · <a title=\"推力重量比\">推重比</a> · <a title=\"推力燃料消耗比（页面不存在）\">推力燃料消耗比</a> · <a>推力反向器</a> · <a>推力矢量</a> · <a>矢量喷管</a> · <a>航空燃油</a> · <a>加力燃烧室</a> · <a>同轴反转螺旋桨</a> · <a>反向旋转螺旋桨</a></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b>飞行</b></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">飞行仪器</th><td class=\"navbox-list\"><a>驾驶舱</a> · <a>飞行员</a> · <a>飞行仪表</a> · <a>电子飞行仪表系统</a> · <a>抬头显示器</a> · <a>仪表着陆系统</a> · <a>无线电高度表</a> · <a>测距仪</a> · <a>甚高频全向信标</a> · <a>飞行管理系统</a> · <a>自动驾驶</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"飞行操纵面\">飞行操纵</a></th><td class=\"navbox-list\"><a>升降舵</a> · <a>方向舵</a> · <a>飞行力学</a> · <a title=\"配平（页面不存在）\">配平</a> · <a title=\"电传操纵系统\">电传操纵</a> · <a>目视飞行</a> · <a>仪表飞行</a> · <a>自动着陆</a> · <a>超音速巡航</a> · <a>V速度</a> · <a>失速</a> · <a>尾旋</a> · <a>迎角</a></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><b><a title=\"航空安全\">安全</a></b></th><td class=\"navbox-list\"><a>空中防撞系统</a> · <a>地面迫近警告系统</a> · <a>航行灯</a> · <a>飞行记录器</a> · <a>弹射椅</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

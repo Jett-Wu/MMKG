@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "反坦克武器",
+    "keyword": "反坦克武器",
+    "qid": "Q10912680"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "反坦克武器",
+    "article_title": "反坦克武器",
+    "page_id": 606465,
+    "revision_id": 92297287,
+    "revision_time": "2026-04-16T02:49:31Z",
+    "revision_sha1": "d4bcbf3d98ea29d1d80fd8fec3c8e073e415856c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92297287&variant=zh-cn",
+    "collected_at": "2026-08-20T23:41:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">反坦克武器</span></span>",
+    "html": "<p><b>反坦克武器</b>（英语：antitank weapon），也称<b>反装甲武器</b>，是指在设计上专门考虑对付<a>坦克</a>等<a>装甲车辆</a>的武器系统。其他能够对坦克产生破坏力，但是设计上并非以此为主要目标或者是目的的不在这个范围以内。 </p> <h2>专门类</h2> <p>专门设计用于<a>反坦克</a>的武器包括： </p> <ul><li><a>反坦克步枪</a></li> <li><a>反坦克炮</a>，又称<b>战防炮</b>。</li> <li><a>火箭弹发射器</a>，轻型步兵反坦克武器。</li> <li><a>反坦克火箭</a>，无制导型态，专门用来对付装甲目标的火箭，有别于反坦克导弹。</li> <li><a>火箭推进榴弹</a></li> <li><a>无后座力炮</a>，轻型的步兵火炮。</li></ul> <p>专门设计于反坦克任务的<a>弹药</a>包括： </p> <ul><li><a title=\"手榴弹\">反坦克手榴弹</a>，又称<b>反装甲手榴弹</b>、<b>战防手榴弹</b>。</li> <li><a>反坦克地雷</a>，又称<b>反装甲地雷</b>、<b>战防雷</b>。</li> <li><a>反坦克导弹</a>，又称反装甲导弹或者是<b>战防导弹</b>。</li> <li><a>穿甲弹</a>（AP）</li> <li><a>黏着榴弹</a>（HESH）</li> <li><a>高爆反坦克弹</a>（HEAT）</li></ul> <h2>非专门类</h2> <ul><li>各种大<a>口径</a>火炮，利用弹药的高爆炸力达到破坏的效果。</li> <li>各种<a>空用炸弹</a>，利用炸弹的威力达到破坏效果。</li></ul> <h2>相关条目</h2> <ul><li><a>反坦克战</a></li> <li><a>反坦克榴弹发射器</a></li> <li><a>坦克杀手</a></li> <li><a>巴祖卡火箭筒</a></li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

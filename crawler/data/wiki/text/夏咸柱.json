@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "军事兽医研究所",
+    "keyword": "军事兽医研究所",
+    "qid": "Q9124409"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "夏咸柱",
+    "article_title": "夏咸柱",
+    "page_id": 1343058,
+    "revision_id": 68636900,
+    "revision_time": "2021-11-13T03:31:01Z",
+    "revision_sha1": "3342c4364118b549ae707d5685da9db986cf0ec0",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=68636900&variant=zh-cn",
+    "collected_at": "2026-08-21T02:40:28+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">夏咸柱</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">夏咸柱</th></tr><tr><th scope=\"row\">性别</th><td>男</td></tr><tr><th scope=\"row\">出生</th><td>1939年1月10日<br>江苏省建湖县</td></tr><tr><th scope=\"row\">职业</th><td><a>军事医学科学院</a>军事兽医研究所教授、博士生导师</td></tr><tr><th scope=\"row\">政党</th><td> <a>中国共产党</a></td></tr><tr><th scope=\"row\">奖项</th><td><a>国家科技进步奖</a>二等奖2项、三等奖1项<br>军队(省部级)科技进步二等奖7项、三等奖9项</td></tr></tbody></table> <p><b>夏咸柱</b>（1939年1月10日—），<a>江苏</a><a>建湖</a>人，中国<a title=\"动物病毒学（页面不存在）\">动物病毒学</a>家，<a>军事医学科学院</a>军事兽医研究所教授、博士生导师。2003年当选为<a>中国工程院</a>农业学部院士。夏咸柱长期从事<a title=\"家畜传染病学（页面不存在）\">家畜传染病学</a>相关工作，主要研究<a>军用动物</a>、<a>野生动物</a>重大疫病与<a>人畜共患病</a>的防治。 </p><p>1965年8月，夏咸柱毕业于<a>南京农业大学</a><a>兽医</a>专业。同年，夏咸柱入伍并被分配到军马卫生研究所。 </p> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "中国工程院农业学部院士",
+        "format": "text/html",
+        "sha256": "bdef171e59af8e6f0bb7913c8ed5b705a0c871c73b739cb880799dabefd4f411",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a>中国工程院</a>农业学部院士</th></tr><tr><th scope=\"row\" class=\"navbox-group\">1994年</th><td class=\"navbox-list\"> <ul><li><a>刘更另</a>†</li> <li><a>卢良恕</a>†</li> <li><a>石元春</a></li> <li><a>王明庥</a>†</li> <li><a title=\"王涛 (林学家)\">王 涛</a>†</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">1995年</th><td class=\"navbox-list\"> <ul><li><a>方智远</a>†</li> <li><a>傅廷栋</a></li> <li><a>关君蔚</a>†</li> <li><a>管华诗</a></li> <li><a>黄耀祥</a>†</li> <li><a>李光博</a>†</li> <li><a title=\"刘筠 (生理学家)\">刘 筠</a>†</li> <li><a>马建章</a>†</li> <li><a>任继周</a></li> <li><a title=\"山仑\">山 仑</a></li> <li><a>沈国舫</a></li> <li><a>沈荣显</a>†</li> <li><a>石玉林</a></li> <li><a>汪懋华</a>†</li> <li><a>向仲怀</a></li> <li><a>辛德惠</a>†</li> <li><a>旭日干</a></li> <li><a title=\"殷震\">殷 震</a>†</li> <li><a>袁隆平</a>†</li> <li><a>曾德超</a>†</li> <li><a>曾士迈</a>†</li> <li><a>赵法箴</a>†</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">1997年</th><td class=\"navbox-list\"> <ul><li><a>陈俊愉</a>†</li> <li><a>范云六</a></li> <li><a>黄宗道</a>†</li> <li><a>蒋亦元</a>†</li> <li><a title=\"李文华 (生态学家)\">李文华</a>†</li> <li><a>李振岐</a>†</li> <li><a>林浩然</a></li> <li><a>余松烈</a>†</li> <li><a>张齐生</a>†</li> <li><a title=\"张子仪 (动物营养学家)\">张子仪</a>†</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">1999年</th><td class=\"navbox-list\"> <ul><li><a>董玉琛</a>†</li> <li><a title=\"冯宗炜 (生态学家)\">冯宗炜</a>†</li> <li><a title=\"侯锋\">侯 锋</a>†</li> <li><a title=\"刘大钧 (小麦遗传育种学家)\">刘大钧</a>†</li> <li><a title=\"刘守仁 (羊与羊毛学专家)\">刘守仁</a>†</li> <li><a>宋湛谦</a></li> <li><a>唐启升</a></li> <li><a>吴明珠</a></li> <li><a>熊远著</a>†</li> <li><a title=\"徐洵\">徐 洵</a></li> <li><a>张福绥</a>†</li> <li><a>周开达</a>†</li> <li><a>朱之悌</a>†</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2001年</th><td class=\"navbox-list\"> <ul><li><a>戴景瑞</a></li> <li><a>盖钧镒</a></li> <li><a>官春云</a></li> <li><a>郭予元</a>†</li> <li><a title=\"林鹏 (生态学家)\">林 鹏</a>†</li> <li><a>束怀瑞</a></li> <li><a>孙九林</a>†</li> <li><a>夏德全</a>†</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2003年</th><td class=\"navbox-list\"> <ul><li><a>陈焕春</a></li> <li><a>陈宗懋</a></li> <li><a>李佩成</a>†</li> <li><a>荣廷昭</a></li> <li><a>夏咸柱</a></li> <li><a>辛世文</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2005年</th><td class=\"navbox-list\"> <ul><li><a>程顺和</a></li> <li><a>雷霁霖</a>†</li> <li><a>刘秀梵</a></li> <li><a>尹伟伦</a></li> <li><a>朱英国</a>†</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2007年</th><td class=\"navbox-list\"> <ul><li><a>邓秀新</a></li> <li><del><a title=\"李宁 (生物学家)\">李 宁</a></del></li> <li><a>刘兴土</a>†</li> <li><a>颜龙安</a></li> <li><a>于振文</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2009年</th><td class=\"navbox-list\"> <ul><li><a>陈温福</a></li> <li><a title=\"李玉 (菌物学家)\">李 玉</a></li> <li><a title=\"刘旭 (植物种质资源学家)\">刘 旭</a></li> <li><a>罗锡文</a></li> <li><a>麦康森</a></li> <li><a>南志标</a></li> <li><a>张改平</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2011年</th><td class=\"navbox-list\"> <ul><li><a>陈剑平</a></li> <li><a>康绍忠</a></li> <li><a title=\"李坚 (1943年)\">李 坚</a></li> <li><a>吴孔明</a></li> <li><a>喻树迅</a>†</li> <li><a>朱有勇</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2013年</th><td class=\"navbox-list\"> <ul><li><a>陈学庚</a></li> <li><a>李德发</a></li> <li><a>印遇龙</a></li> <li><a title=\"赵振东 (小麦遗传育种专家)\">赵振东</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2015年</th><td class=\"navbox-list\"> <ul><li><a>曹福亮</a></li> <li><a>金宁一</a></li> <li><a>李天来</a></li> <li><a>沈建忠</a></li> <li><a>宋宝安</a></li> <li><a>唐华俊</a></li> <li><a>万建民</a></li> <li><a>张洪程</a></li> <li><a>张新友</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2017年</th><td class=\"navbox-list\"> <ul><li><a>包振民</a></li> <li><a>蒋剑春</a></li> <li><a>康振生</a></li> <li><a>王汉中</a></li> <li><a>张福锁</a></li> <li><a>张守攻</a></li> <li><a>赵春江</a></li> <li><a>邹学校</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2019年</th><td class=\"navbox-list\"> <ul><li><a>胡培松</a></li> <li><a>李培武</a></li> <li><a>刘少军</a></li> <li><a title=\"刘仲华 (茶学家)\">刘仲华</a></li> <li><a title=\"姚斌 (1967年)\">姚 斌</a></li> <li><a>张佳宝</a></li> <li><a title=\"张涌 (动物胚胎工程专家)\">张 涌</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2021年</th><td class=\"navbox-list\"> <ul><li><a>尹飞虎</a></li> <li><a>许为钢</a></li> <li><a>吴义强</a></li> <li><a>陈松林</a></li> <li><a>沈其荣</a></li> <li><a title=\"周卫\">周 卫</a></li> <li><a>侯水生</a></li> <li><a>柏连阳</a></li> <li><a>喻景权</a></li> <li><a>谯仕彦</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2023年</th><td class=\"navbox-list\"> <ul><li><a>杜官本</a></li> <li><a>金梅林</a></li> <li><a>康相涛</a></li> <li><a>刘世荣</a></li> <li><a>孙其信</a></li> <li><a>徐明岗</a></li> <li><a>薛长湖</a></li> <li><a>张绍铃</a></li> <li><a>张献龙</a></li> <li><a>朱教君</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">2025年</th><td class=\"navbox-list\"> <ul><li><a>范国强</a></li> <li><a>何中虎</a></li> <li><a>李洪文</a></li> <li><a>路战远</a></li> <li><a>王红宁</a></li> <li><a>王立春</a></li> <li><a>张友军</a></li> <li><a>赵书红</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\">†：已逝世；<s>删除线</s>：表示称号被撤销 <ul><li><a>机械与运载工程学部</a></li> <li><a>信息与电子工程学部</a></li> <li><a>化工、冶金与材料工程学部</a></li> <li><a>能源与矿业工程学部</a></li> <li><a>土木、水利与建筑工程学部</a></li> <li><a>环境与轻纺工程学部</a></li> <li><b>农业学部</b></li> <li><a>医药卫生学部</a></li> <li><a>工程管理学部</a></li></ul></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

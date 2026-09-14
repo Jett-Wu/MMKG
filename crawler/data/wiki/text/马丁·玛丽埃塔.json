@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "马丁·玛丽埃塔",
+    "keyword": "马丁·玛丽埃塔",
+    "qid": "Q626800"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "马丁·玛丽埃塔",
+    "article_title": "马丁·玛丽埃塔",
+    "page_id": 263687,
+    "revision_id": 92373586,
+    "revision_time": "2026-04-22T11:30:00Z",
+    "revision_sha1": "f907f2ebf6ff181bc7637a7fea5c8dfcd8a30fa6",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92373586&variant=zh-cn",
+    "collected_at": "2026-08-21T03:23:45+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "马丁·玛丽埃塔",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">马丁·玛丽埃塔公司<br>Martin Marietta Corporation</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\"><a title=\"Category:公司\">公司类型</a></th><td><a>股份有限公司</a> </td></tr><tr><th scope=\"row\">公司前身</th><td><a>马丁公司</a><br>美国玛丽埃塔公司</td></tr><tr><th scope=\"row\">公司结局</th><td>与<a>洛克希德公司</a>合并</td></tr><tr><th scope=\"row\">后继机构</th><td><a>洛克希德·马丁</a></td></tr><tr><th scope=\"row\">成立</th><td>1961年 (1961)</td></tr><tr><th scope=\"row\">结束</th><td>1995年</td></tr><tr><th scope=\"row\">总部</th><td> <a>美国</a><a>马里兰州</a><a title=\"贝塞斯达 (马里兰州)\">贝塞斯达</a></td></tr><tr><th scope=\"row\"><a>产业</a></th><td><a>制造业</a><br><a>国防承包商</a></td></tr></tbody></table> <p><b>马丁·玛丽埃塔公司</b>（Martin Marietta Corporation），创建于1961年，是由<a>马丁公司</a>和美国玛丽埃塔公司（American-Marietta Corporation）合并而成。马丁·玛丽埃塔公司在混凝土及相关材料、化工、航空航天和和电子等方面都是名列美国市场前矛的企业。 </p> <h2>历史</h2> <ul><li>1961年，由两家前身公司所合并的新公司成立。</li> <li>1982年，雷达和飞机设备制造商Bendix公司对马丁·玛丽埃塔进行恶意收购，马丁·玛丽埃塔反之对Bendix公司进行了恶意收购，最终Bendix公司被Allied公司收购，马丁·玛丽埃塔幸存。</li> <li>1986年，获得制造太阳神II型导弹的合约，马丁公司制造了太阳神I型。</li> <li>1987年，电子与导弹集团成立</li> <li>1991年，电子与导弹集团重组为电子，信息与导弹集团。</li> <li>1993年，收购<a>通用电气</a>航空航天。</li> <li>1993年，收购散迪亚公司管理合同</li> <li>1993年，收购<a>通用动力</a>空间系统部分</li> <li>1994年，在<a>纽约证券交易所</a>上市。</li> <li>1995年，与<a>洛克希德公司</a>合并为<a>洛克希德·马丁</a></li> <li>1996年，<a>洛克希德·马丁</a>剥离主要经营碎石、混凝土、化工产品和高分子产品的部门为马丁·玛丽埃塔材料公司。</li></ul> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

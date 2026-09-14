@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "第780军事情报旅",
+    "keyword": "第780军事情报旅",
+    "qid": "Q16973960"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "780th Military Intelligence Brigade (United States)",
+    "article_title": "780th Military Intelligence Brigade (United States)",
+    "page_id": 34695696,
+    "revision_id": 1364700889,
+    "revision_time": "2026-07-18T01:24:55Z",
+    "revision_sha1": "56397c11f104a928dc4be53b544abd73a6dafe1b",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1364700889",
+    "collected_at": "2026-08-20T23:36:33+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">780th Military Intelligence Brigade (United States)</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">780th Military Intelligence Brigade</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Active</th><td>2011 - present</td></tr><tr><th scope=\"row\">Country</th><td> <a>United States</a></td></tr><tr><th scope=\"row\">Branch</th><td> <a>United States Army</a></td></tr><tr><th scope=\"row\">Type</th><td><a>Military intelligence</a><br><a>Cyberwarfare</a></td></tr><tr><th scope=\"row\">Role</th><td>Cyber Operations</td></tr><tr><th scope=\"row\">Size</th><td><a>Brigade</a></td></tr><tr><th scope=\"row\">Part of</th><td> <a>United States Army Cyber Command</a></td></tr><tr><th scope=\"row\">Headquarters</th><td><a title=\"Fort George G. Meade\">Fort Meade</a>, <a>Maryland</a></td></tr><tr><th scope=\"row\">Nickname</th><td>Praetorians</td></tr><tr><th scope=\"row\">Website</th><td><a href=\"https://www.usainscom.army.mil/MSCs/780th-MI/\">780th MI BDE website</a></td></tr><tr><th colspan=\"2\">Commanders</th></tr><tr><th scope=\"row\">Current Commander</th><td>Colonel Benjamin H. Klimkowski</td></tr><tr><th scope=\"row\">Command Sergeant Major</th><td>Command Sergeant Major Joseph Daniel</td></tr><tr><th colspan=\"2\">Insignia</th></tr><tr><th scope=\"row\">Distinctive Unit Insignia</th><td></td></tr><tr><th scope=\"row\">780th Military Intelligence Brigade Flag</th><td></td></tr></tbody></table> <p>The <b>780th Military Intelligence Brigade</b> conducts <a title=\"Cyberspace\">cyberspace</a> operations to deliver effects in support of Army and Joint requirements. The 780th MI BDE is the only offensive cyberspace operations brigade in the <a title=\"United States Army\">U.S. Army</a>. </p><p>The 11th Cyber Battalion (11th CYB) activated on October 16, 2022. </p> <h2>See also</h2> <ul><li><a>Military Intelligence Corps (United States Army)</a></li> <li><a>United States Army Intelligence and Security Command</a></li> <li><a>United States Army Cyber Command</a></li> <li><a>Battlefield surveillance brigades in the United States Army</a> – the United States Army is currently reorganizing its intelligence formations into Battlefield Surveillance Brigades (BfSB).</li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

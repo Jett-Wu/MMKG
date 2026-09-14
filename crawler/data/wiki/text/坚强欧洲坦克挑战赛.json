@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "坚强欧洲坦克挑战赛",
+    "keyword": "坚强欧洲坦克挑战赛",
+    "qid": "Q29862842"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "坚强欧洲坦克挑战赛",
+    "article_title": "坚强欧洲坦克挑战赛",
+    "page_id": 8086229,
+    "revision_id": 90538451,
+    "revision_time": "2025-12-06T17:47:50Z",
+    "revision_sha1": "045851b45e23fb608a31f48bec8c887b0dd6f326",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90538451&variant=zh-cn",
+    "collected_at": "2026-08-21T02:38:59+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">坚强欧洲坦克挑战赛</span></span>",
+    "html": "<figure><figcaption>2016年比赛奖杯</figcaption></figure> <p><b>坚强欧洲坦克挑战赛</b>（英语：Strong Europe Tank Challenge）是一项多国参加的年度<a>坦克</a>比赛。该比赛由<a title=\"美国欧洲与非洲陆军\">美国欧洲陆军</a>与<a>德国联邦国防军陆军</a>主办，于2016年至2018年间在德国<a title=\"格拉芬沃训练场（页面不存在）\">格拉芬沃训练场</a>举行，2018年后未有比赛。比赛由十二个小项目组成，按总积分排序决定奖杯。 </p> <h2>2016年</h2> <p>美国派出了两个排参赛，其他国家派出了一个排参赛。 </p> <table class=\"wikitable\"> <tbody><tr> <th>名次 </th> <th>国家 </th> <th>坦克 </th></tr> <tr> <td>1 </td> <td> <a>德国</a> </td> <td><a title=\"豹2型坦克\">豹2A6</a> </td></tr> <tr> <td>2 </td> <td> <a>丹麦</a> </td> <td><a title=\"豹2型坦克\">豹2A5 DK</a> </td></tr> <tr> <td>3 </td> <td> <a>波兰</a> </td> <td><a title=\"豹2型坦克\">豹2A5</a> </td></tr> <tr> <td>4 </td> <td> <a>意大利</a> </td> <td><a title=\"公羊主战坦克\">C1公羊</a> </td></tr> <tr> <td>5 </td> <td> <a>美国</a> </td> <td><a title=\"M1艾布兰主力战车\">M1A2 SEP v2</a> </td></tr> <tr> <td>6 </td> <td> <a>美国</a> </td> <td><a title=\"M1艾布兰主力战车\">M1A2 SEP v2</a> </td></tr> <tr> <td>7 </td> <td> <a>斯洛文尼亚</a> </td> <td><a title=\"M-84主战坦克\">M-84</a> </td></tr></tbody></table> <h2>2017年</h2> <table class=\"wikitable\"> <tbody><tr> <th>名次 </th> <th>国家 </th> <th>坦克 </th></tr> <tr> <td>1 </td> <td> <a>奥地利</a> </td> <td><a title=\"豹2型坦克\">豹2A4</a> </td></tr> <tr> <td>2 </td> <td> <a>德国</a> </td> <td><a title=\"豹2型坦克\">豹2A6</a> </td></tr> <tr> <td>3 </td> <td> <a>美国</a> </td> <td><a title=\"M1艾布兰主力战车\">M1A2 SEP v2</a> </td></tr> <tr> <td>4 </td> <td> <a>法国</a> </td> <td><a title=\"勒克莱尔主战坦克\">AMX勒克莱尔</a> </td></tr> <tr> <td>5 </td> <td> <a>乌克兰</a> </td> <td><a title=\"T-64主战坦克\">T-64BV</a> </td></tr> <tr> <td>6 </td> <td> <a>波兰</a> </td> <td><a title=\"豹2型坦克\">豹2A5</a> </td></tr></tbody></table> <h2>2018年</h2> <table class=\"wikitable\"> <tbody><tr> <th>名次 </th> <th>国家 </th> <th>坦克 </th> <th>积分 </th></tr> <tr> <td>1 </td> <td> <a>德国</a> </td> <td><a title=\"豹2型坦克\">豹2A6</a> </td> <td>1450 </td></tr> <tr> <td>2 </td> <td> <a>瑞典</a> </td> <td><a title=\"Stridsvagn 122（页面不存在）\">Strv 122</a> </td> <td>1411 </td></tr> <tr> <td>3 </td> <td> <a>奥地利</a> </td> <td><a title=\"豹2型坦克\">豹2A4</a> </td> <td>1321 </td></tr> <tr> <td>4 </td> <td> <a>法国</a> </td> <td><a title=\"勒克莱尔主战坦克\">AMX勒克莱尔</a> </td> <td>1186 </td></tr> <tr> <td>5 </td> <td> <a>波兰</a> </td> <td><a title=\"豹2型坦克\">豹2A5</a> </td> <td>1151 </td></tr> <tr> <td>6 </td> <td> <a>英国</a> </td> <td><a title=\"挑战者2坦克\">挑战者2</a> </td> <td>1140 </td></tr> <tr> <td>7 </td> <td> <a>美国</a> </td> <td><a title=\"M1艾布兰主力战车\">M1A2 SEP v2</a> </td> <td>1110 </td></tr> <tr> <td>8 </td> <td> <a>乌克兰</a> </td> <td><a title=\"T-84主战坦克\">T-84 Oplot</a> </td> <td>950 </td></tr></tbody></table> <h2>相关条目</h2> <ul><li><a>坦克两项</a></li></ul> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

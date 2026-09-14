@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "149th Aviation Regiment",
+    "keyword": "149th Aviation Regiment",
+    "qid": "Q28453155"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "149th Aviation Regiment",
+    "article_title": "149th Aviation Regiment",
+    "page_id": 52679221,
+    "revision_id": 1356814940,
+    "revision_time": "2026-05-30T00:12:47Z",
+    "revision_sha1": "9496aef67c53f94936995d7bd0f2c11ca894ce29",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1356814940",
+    "collected_at": "2026-08-21T03:14:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">149th Aviation Regiment</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">149th Aviation Regiment</th></tr><tr><td colspan=\"2\">Distinctive unit insignia</td></tr><tr><th scope=\"row\">Country</th><td> <a>United States</a></td></tr><tr><th scope=\"row\">Branch</th><td> <a>United States Army</a></td></tr><tr><th scope=\"row\">Type</th><td>Aviation</td></tr><tr><th colspan=\"2\">Insignia</th></tr><tr><th scope=\"row\">Coat of arms</th><td></td></tr><tr><th colspan=\"2\">Aircraft flown</th></tr><tr><th scope=\"row\"><a>Attack helicopter</a></th><td><a title=\"Boeing AH-64 Apache\">AH-64D Apache</a></td></tr><tr><th scope=\"row\"><a>Cargo helicopter</a></th><td><a title=\"Boeing CH-47 Chinook\">CH-47F Chinook</a></td></tr><tr><th scope=\"row\"><a>Utility helicopter</a></th><td><a title=\"Sikorsky UH-60 Black Hawk\">UH-60L Black Hawk</a></td></tr></tbody></table> <p>The <b>149th Aviation Regiment</b> is an aviation regiment of the U.S. Army. </p> <h2>Structure</h2> <figure><figcaption>CH-47 Chinook helicopter with Bravo Company, 2nd Battalion, 149th Aviation Regiment, Texas / Oklahoma National Guard</figcaption></figure> <ul><li>1st Battalion (TX ARNG) (Attack Reconnaissance) at Ellington Field, Joint Reserve Base, Houston. Due to move to Kelly Field, Joint Base San Antonio <ul><li>Company A (AH-64D) (MSARNG)</li> <li>Company B (AH-64D) - due to upgrade to AH-64E</li> <li>Company C (AH-64D) - due to upgrade to AH-64E</li></ul></li> <li>2nd Battalion (General Support) <ul><li>Headquarters and Headquarters Company <ul><li>Detachment 1 (<a title=\"Arkansas Army National Guard\">AR ARNG</a>)</li></ul></li> <li>Company A (AR ARNG)</li> <li>Company B (CH-47) <ul><li>Detachment 1 (<a title=\"Oklahoma Army National Guard\">OK ARNG</a>)</li></ul></li> <li>Company C (<a title=\"Texas Army National Guard\">TX ARNG</a>) (UH-60L MEDEVAC) - Due to move to Kelly Field, Joint Base San Antonio from Maritindale Army Airfield, San Antonio <ul><li>Detachment ?</li> <li>Detachment ?</li></ul></li> <li>Company D <ul><li>Detachment 1 (AR ARNG)</li></ul></li> <li>Company E <ul><li>Detachment 1 (AR ARNG)</li></ul></li> <li>Company F (TX ARNG)</li> <li>Company G (UH-60) (<a title=\"New Mexico Army National Guard\">NM ARNG</a>)</li></ul></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

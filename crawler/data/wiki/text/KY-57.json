@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "KY-57",
+    "keyword": "KY-57",
+    "qid": "Q6341720"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "KY-57",
+    "article_title": "KY-57",
+    "page_id": 6752280,
+    "revision_id": 93564624,
+    "revision_time": "2026-07-20T17:50:58Z",
+    "revision_sha1": "c957af97f51a5a847d74454bb0c4a3bcfead3719",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93564624&variant=zh-cn",
+    "collected_at": "2026-08-20T22:53:16+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">KY-57</span></span>",
+    "html": "<figure><figcaption>在美国国家密码博物馆展出的KY-57加密设备</figcaption></figure> <p><b>KY-57语音加密设备</b>是一种使用<a>美国国家安全局</a>研制之VINSON算法加密的便携式加密设备，该设备可为军队提供<a>通信</a>加密服务，例如：<a title=\"无线电\">无线发报</a>和<a title=\"电话\">通话业务</a>。 </p><p><a title=\"北大西洋公约组织\">北约</a>及其盟友一直使用KY-57使用到冷战结束。退役后该设备被归类为受控密码部件（CCI），如有需要接收涉密密钥的情况时，设备的涉密等级将提升为密钥的密级。该密钥有可代替的设备处理时，该机器将不被授权处理涉密信息。虽然KY-57已经解密，但其技术细节依旧未公开。 </p> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "密码学",
+        "format": "text/html",
+        "sha256": "66d53eb4cb8354e76bbcdbe42d0b7b216e3b3ea100b387f9cf298b3c5f308b54",
+        "html": "<table><tbody><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>密码学</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>密码学历史</a></li> <li><a>密码分析</a></li> <li><a>密码学主题列表</a></li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>对称密钥加密</a></li> <li><a>分组密码</a></li> <li><a>流密码</a></li> <li><a>公开密钥加密</a></li> <li><a>密码杂凑函数</a></li> <li><a>讯息鉴别码</a></li> <li><a title=\"密码学安全伪随机数生成器\">随机数</a></li> <li><a>隐写术</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li> <a title=\"Category:密码学\">分类</a></li> <li> <a title=\"Portal:密码学\">主题</a></li> <li> <a title=\"WikiProject:密码学\">专题</a></li></ul> </td></tr></tbody></table></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

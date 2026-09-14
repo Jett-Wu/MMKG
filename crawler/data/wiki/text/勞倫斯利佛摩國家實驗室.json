@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "劳伦斯利佛摩国家实验室",
+    "keyword": "劳伦斯利佛摩国家实验室",
+    "qid": "Q519826"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "勞倫斯利佛摩國家實驗室",
+    "article_title": "勞倫斯利佛摩國家實驗室",
+    "page_id": 563568,
+    "revision_id": 90974002,
+    "revision_time": "2026-01-03T22:51:30Z",
+    "revision_sha1": "a371e6a5a6d5a7f311f3b07a00ddf5d3c8345d96",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90974002&variant=zh-cn",
+    "collected_at": "2026-08-21T02:11:51+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "劳伦斯利弗莫尔国家实验室",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">劳伦斯利弗莫尔国家实验室<br>Lawrence Livermore National Laboratory</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">格言</th><td>肩负科技之使命<br>\"Science and Technology on a mission.\"</td></tr><tr><th scope=\"row\">成立时间</th><td>1952，74年前</td></tr><tr><th scope=\"row\">研究性质</th><td>核物理与基础科学</td></tr><tr><th scope=\"row\">所长</th><td>William H. Goldstein</td></tr><tr><th scope=\"row\">员工</th><td>5,800</td></tr><tr><th scope=\"row\">预算</th><td>$12.67 亿美元（2016年）</td></tr><tr><th scope=\"row\">主管机构</th><td>Lawrence Livermore National Security, LLC</td></tr><tr><th scope=\"row\">地理位置</th><td><a>美国</a><a>加利福尼亚州</a><a title=\"利弗莫尔 (加利福尼亚州)\">利弗莫尔</a></td></tr><tr><th scope=\"row\">面积</th><td>1平方英里（2.6平方千米）</td></tr><tr><th scope=\"row\">网址</th><td><a href=\"http://www.llnl.gov\">www.llnl.gov</a><br><a href=\"http://www.llnsllc.com\">www.llnsllc.com</a></td></tr></tbody></table> <p><b>劳伦斯利弗莫尔国家实验室</b>（英语：Lawrence Livermore National Laboratory，缩写：LLNL）为<a>美国能源部</a>所属的国家研究机构，位于<a>加利福尼亚州</a><a title=\"利弗莫尔 (加利福尼亚州)\">利弗莫尔</a>。 </p> <h2>历史</h2> <p>该实验室1952年由<a>伯克利加州大学</a>建立，原为<a>劳伦斯伯克利国家实验室</a>的分支实验室，1971年成为独立实验室、归<a>加州大学</a>管辖。 </p><p>劳伦斯利弗莫尔国家实验室与<a>洛斯阿拉莫斯国家实验室</a>是美国的两个为了核武设计而建立的部门。至2007年9月30日为止，该实验室的管理者为<a>加州大学</a>；从2007年10月1日起，此研究机构将会改由加州大学、Bechtel National、BWX Technologies、Washington Group International共同组成的保全机构来管理。 </p><p>LLNS 接管该实验室一直存在争议。 2013 年 5 月，阿拉米达县陪审团向 LLNS 2008 年解雇的430 名员工中的 5 名前实验室员工支付了超过 270 万美元的赔偿。陪审团发现 LLNS 违反了仅因“合理原因”而解雇员工的合同义务。 五名原告还对 LLNS 提出年龄歧视索赔，该索赔将由不同的陪审团在单独的审判中审理。 目前还有 125 名共同原告正在等待针对 LLNS 的类似索赔的审判。2008 年 5 月的裁员是该实验室近 40 年来的首次裁员。 </p><p>2011年3月14日，利弗莫尔市正式扩大城市边界，将LLNL并入城市范围内。 利弗莫尔市议会一致投票扩大了利弗莫尔的东南边界，涵盖 15 个地块，占地 1,057 英亩（4.28 平方公里），构成 LLNL 场地。 该地点以前是阿拉米达县的一个非建制地区。 LLNL 校园仍然归联邦政府所有。 </p> <h2>相关实验室</h2> <ul><li><a>国家点火设施</a>（NIF）</li> <li><a title=\"豪雅 (日本)（页面不存在）\">豪雅 (日本)</a></li></ul> <h2>参见</h2> <ul><li><a>𫟷</a></li></ul> <h2>参考文献</h2> <p><a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E5%8B%9E%E5%80%AB%E6%96%AF%E5%88%A9%E4%BD%9B%E6%91%A9%E5%9C%8B%E5%AE%B6%E5%AF%A6%E9%A9%97%E5%AE%A4&amp;params=37.69_N_121.71_W_type:landmark_region:US-CA\">37°41′N 121°43′W / 37.69°N 121.71°W / 37.69; -121.71</a> </p>",
+    "navboxes": [
+      {
+        "title": "美国能源部国家实验室",
+        "format": "text/html",
+        "sha256": "38c5624469b0b16e043decbdeae91b723d93c597ffa018eaf456127185e78976",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>美国能源部国家实验室</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"科学办公室（页面不存在）\">科学办公室</a>下属</th><td class=\"navbox-list\"> <ul><li><a title=\"劳伦斯伯克利国家实验室\">伯克利</a> <ul><li><a title=\"高等光源（页面不存在）\">ALS</a></li> <li><a title=\"分子铸造厂（页面不存在）\">MF</a></li> <li><a title=\"国家能源研究科学计算中心（页面不存在）\">NERSC</a></li> <li><a title=\"美国能源部联合基因组研究所\">JGI</a></li></ul></li> <li><a title=\"橡树岭国家实验室\">橡树岭</a> <ul><li><a title=\"散裂中子源（页面不存在）\">散裂中子源</a></li> <li><a title=\"纳米相材料科学中心（页面不存在）\">CNMS</a></li> <li><a title=\"高通量同位素反应堆（页面不存在）\">HFIR</a></li> <li><a title=\"国家计算科学中心（页面不存在）\">NCCS</a></li></ul></li> <li><a title=\"阿尔贡国家实验室\">阿尔贡</a> <ul><li><a title=\"新布朗斯威克实验室（页面不存在）\">新布朗斯威克</a></li> <li><a title=\"纳米尺度材料中心（页面不存在）\">纳米尺度材料</a></li> <li><a>先进光子源</a></li> <li><a title=\"阿贡串联直线加速器系统（页面不存在）\">ATLAS</a></li></ul></li> <li><a title=\"埃姆斯国家实验室\">埃姆斯</a></li> <li><a title=\"布鲁克黑文国家实验室\">布鲁克海文</a> <ul><li><a>交变梯度同步加速器</a></li> <li><a title=\"功能纳米材料中心（页面不存在）\">CFN</a></li> <li><a title=\"国家同步辐射光源（页面不存在）\">国家同步辐射光源</a></li> <li><a title=\"国家同步辐射光源二期（页面不存在）\">国家同步辐射光源二期</a></li> <li><a title=\"相对论性重离子对撞机\">RHIC</a></li></ul></li> <li><a title=\"普林斯顿等离子体物理实验室\">普林斯顿等离子体物理学</a> <ul><li><a title=\"国家球形环面实验（页面不存在）\">NSTX</a></li></ul></li> <li><a title=\"SLAC国家加速器实验室\">斯坦福线形加速器</a> <ul><li><a title=\"斯坦福同步辐射光源（页面不存在）\">SSRL</a></li></ul></li> <li><a title=\"西北太平洋国家实验室\">西北太平洋</a> <ul><li><a title=\"环境分子科学实验室（页面不存在）\">EMSL</a></li></ul></li> <li><a title=\"费米国立加速器实验室\">费米</a> <ul><li><a>兆电子伏特加速器</a></li></ul></li> <li><a title=\"托马斯·杰斐逊国家加速器装置\">杰斐逊</a></li></ul> </td><td rowspan=\"3\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"美国国家核安全局（页面不存在）\">国家核安全局</a><small>（NNSA）</small>下属</th><td class=\"navbox-list\"> <ul><li><a>利弗莫尔</a> <ul><li><a title=\"国家大气排放咨询中心（页面不存在）\">NARAC</a></li> <li><a>国家点火设施</a></li></ul></li> <li><a title=\"洛斯阿拉莫斯国家实验室\">洛斯阿拉莫斯</a> <ul><li><a title=\"双轴射线液力测试设施（页面不存在）\">DARHTF</a></li></ul></li> <li><a title=\"桑迪亚国家实验室\">桑迪亚</a> <ul><li><a title=\"Z脉冲功率设施\">Z机</a></li></ul></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他美国能源部下属实验室</th><td class=\"navbox-list\"> <ul><li><a title=\"国家能源技术实验室\">国家能源技术</a> <ul><li><a title=\"阿尔巴尼研究中心（页面不存在）\">阿尔巴尼</a></li></ul></li> <li><a title=\"爱达荷国家实验室\">爱达荷</a> <ul><li><a title=\"放射与环境科学实验室（页面不存在）\">RESL</a></li></ul></li> <li><a title=\"国家可再生能源实验室\">国家可再生能源</a></li> <li><a title=\"萨凡纳河国家实验室\">萨凡纳河</a> <ul><li><a title=\"萨凡纳河生态学实验室（页面不存在）\">SREL</a></li></ul></li></ul> </td></tr></tbody></table>"
+      },
+      {
+        "title": "加州大学系统",
+        "format": "text/html",
+        "sha256": "ed41d41ef73a8ec5c79152f4e16d68d314c77e556611f8332a97d0dfd1c81549",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"加州大学\">加州大学系统</a><br></th></tr><tr><th scope=\"row\" class=\"navbox-group\">校区</th><td class=\"navbox-list\"> <ul><li><a title=\"加州大学柏克莱分校\">伯克利 </a></li> <li><a title=\"加州大学戴维斯分校\">戴维斯</a></li> <li><a title=\"加州大学旧金山法学院\">旧金山法学院</a></li> <li><a title=\"加州大学尔湾分校\">欧文</a></li> <li><a title=\"加州大学洛杉矶分校\">洛杉矶</a></li> <li><a title=\"加州大学美熹德分校\">美熹德</a></li> <li><a title=\"加州大学河滨分校\">河滨</a></li> <li><a title=\"加州大学圣地亚哥分校\">圣迭戈</a></li> <li><a title=\"加州大学旧金山分校\">旧金山</a></li> <li><a title=\"加州大学圣塔芭芭拉分校\">圣塔芭芭拉</a></li> <li><a title=\"加州大学圣塔克鲁兹分校\">圣克鲁斯</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">医院</th><td class=\"navbox-list\"> <ul><li><a title=\"戴维斯加州大学医疗中心（页面不存在）\">戴维斯医疗中心</a></li> <li><a title=\"尔湾加州大学医疗中心（页面不存在）\">尔湾医疗中心</a></li> <li>洛杉矶 <ul><li><a title=\"罗纳德·里根加州大学洛杉矶分校医疗中心\">罗纳德·里根医疗中心</a></li> <li><a title=\"海港–加州大学洛杉矶分校医学中心\">海港医学中心</a></li> <li><a title=\"洛杉矶加州大学圣塔莫尼卡医疗中心（页面不存在）\">圣塔莫尼卡医疗中心</a></li></ul></li> <li><a title=\"圣地亚哥加州大学卫生系统（页面不存在）\">圣地牙哥医疗中心</a></li> <li><a title=\"旧金山加州大学医疗中心（页面不存在）\">旧金山医疗中心</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">研究机构</th><td class=\"navbox-list\"> <ul><li><a>劳伦斯伯克利国家实验室</a></li> <li><a>劳伦斯利弗莫尔国家实验室</a>（20%）</li> <li><a>洛斯阿拉莫斯国家实验室</a>（25%）</li> <li><a>凯克天文台</a>（50%）</li> <li><a>利克天文台</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">媒体</th><td class=\"navbox-list\"> <ul><li><a title=\"加州数位图书馆（页面不存在）\">加州数位图书馆</a></li> <li><a title=\"加州大学图书馆（页面不存在）\">加州大学图书馆</a></li> <li><a>加州大学出版社</a></li> <li><a title=\"加州大学电视台（页面不存在）\">加州大学电视台</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li><a title=\"加州大学董事会（页面不存在）\">加州大学董事会</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

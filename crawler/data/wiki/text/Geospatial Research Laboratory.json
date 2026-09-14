@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Geospatial Research Laboratory",
+    "keyword": "Geospatial Research Laboratory",
+    "qid": "Q27627998"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Geospatial Research Laboratory",
+    "article_title": "Geospatial Research Laboratory",
+    "page_id": 51161879,
+    "revision_id": 1366023315,
+    "revision_time": "2026-07-25T20:50:49Z",
+    "revision_sha1": "a2615e99c482ab45f17b7c11b477525ebe066e3a",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1366023315",
+    "collected_at": "2026-08-21T03:47:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Geospatial Research Laboratory</span></span>",
+    "html": "<table class=\"infobox\"><caption>Engineer Research and Development Center</caption><tbody><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Established</th><td>October 1999 (1999-10)</td></tr><tr><th scope=\"row\">Research type</th><td>Research in support of the Army Corps of Engineers mission</td></tr><tr><th scope=\"row\">Director</th><td>Gary W. Blohm</td></tr><tr><th scope=\"row\">Location</th><td>7701 Telegraph Road, Alexandria, Virginia, 22315-3864, U.S.A.<br><a href=\"https://geohack.toolforge.org/geohack.php?pagename=Geospatial_Research_Laboratory&amp;params=38.7467_N_77.1452_W_region:US\">38°44′48″N 77°08′43″W / 38.7467°N 77.1452°W / 38.7467; -77.1452</a></td></tr><tr><th scope=\"row\">Website</th><td><a href=\"https://www.erdc.usace.army.mil/Locations/GRL.aspx\">www.erdc.usace.army.mil/Locations/GRL.aspx</a></td></tr></tbody></table> <p>The <b>Geospatial Research Laboratory</b> (<b>GRL</b>) is a component of the <a>Engineer Research and Development Center</a> (ERDC), a <a>US Army Corps of Engineers</a> (USACE) laboratory organization whose mission is to \"Provide science, technology, and expertise in engineering and environmental sciences in support of our Armed Forces and the Nation to make the world safer and better.\" The laboratory is colocated with the <a>Army Geospatial Center</a> in the Humphreys Engineer Center adjacent to <a>Fort Belvoir</a>. The headquarters is located in <a>Vicksburg, Mississippi</a>, on the site of an antecedent organization, the <a>Waterways Experiment Station</a>. GRL conducts geospatial research, development, technology and evaluation of current and emerging geospatial technologies that will help characterize and measure phenomena within the physical (terrain) and social (cultural) environments encountered by the Army. </p><p>GRL research areas and capabilities include terrain analysis and reasoning; passive and active spectral signature analysis; fluorescence; photogrammetry; terrain visualization; precision surveying and mapping; image analysis; data management; geographic information systems; data/image fusion; and spatio-temporal reasoning and numerical analysis. </p> <h2>History</h2> <p>In October 1999, the Corps of Engineers established a system of laboratories, called the Engineer Research and Development Center (ERDC). The ERDC was a consolidation of seven, pre-existing laboratories, the Coastal and Hydraulics, Environmental, Geotechnical and Structures, and Information Technology Laboratories in <a>Vicksburg, Mississippi</a>; the Construction Engineering Research Laboratory in <a>Champaign, Illinois</a>; the <a>Cold Regions Research and Engineering Laboratory</a> in <a>Hanover, New Hampshire</a>; and the Topographic Engineering Center in <a>Alexandria, Virginia</a>, which became the <a>Army Geospatial Center</a> (AGC) and started reporting directly to the Corps of Engineers as of 2009. As of 2014, ERDC still maintained a Geospatial Research Laboratory (GRL) collocated in Alexandria with AGC. ERDC won the Army Research Laboratory of the Year award five times in its first eight years. </p> <h2>List of other ERDC laboratories</h2> <ul><li>Coastal and Hydraulics Laboratory, <a>Vicksburg, Mississippi</a></li> <li><a>Cold Regions Research and Engineering Laboratory</a>, <a>Hanover, New Hampshire</a></li> <li>Construction Engineering Research Laboratory, <a>Champaign, Illinois</a></li> <li>Environmental Laboratory, <a>Vicksburg, Mississippi</a></li> <li>Geotechnical and Structures Laboratory, <a>Vicksburg, Mississippi</a></li> <li>Information Technology Laboratory, <a>Vicksburg, Mississippi</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"http://www.erdc.usace.army.mil/\">ERDC Homepage</a></li> <li><a href=\"https://archive.today/20141206003504/http://acwc.sdp.sirsi.net/\">ERDC library</a>, with digitized copies of ERDC publications</li> <li><a href=\"https://www.usace.army.mil/\">US Army Corps of Engineers webpage</a></li> <li><a href=\"https://web.archive.org/web/20150724071154/http://www.erdc.hpc.mil/\">ERDC DoD Supercomputing Resource Center (DSRC)</a></li> <li><a href=\"http://hdl.loc.gov/loc.pnp/hhh.ms0176\">Survey number HAER MS-2</a> - Waterways Experiment Station, Hydraulics Laboratory, Halls Ferry Road, 2 miles south of I-20, Vicksburg, Warren County, MS</li></ul>",
+    "navboxes": []
+  }
+}

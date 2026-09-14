@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "9毫米 WM弹",
+    "keyword": "9毫米 WM弹",
+    "qid": "Q4646477"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "9mm Winchester Magnum",
+    "article_title": "9mm Winchester Magnum",
+    "page_id": 6774497,
+    "revision_id": 1205560406,
+    "revision_time": "2024-02-09T23:15:42Z",
+    "revision_sha1": "5701441269680853264e890939b5b12422414d54",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1205560406",
+    "collected_at": "2026-08-21T00:04:37+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">9mm Winchester Magnum</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">9mm Winchester Magnum</th></tr><tr><th scope=\"row\">Type</th><td>Handgun</td></tr><tr><th scope=\"row\">Place of origin</th><td><a>United States</a></td></tr><tr><th colspan=\"2\">Production history</th></tr><tr><th scope=\"row\">Designer</th><td>Winchester</td></tr><tr><th colspan=\"2\">Specifications</th></tr><tr><th scope=\"row\">Case type</th><td>Rimless, straight</td></tr><tr><th scope=\"row\">Bullet diameter</th><td>.355 in (9.0 mm)</td></tr><tr><th scope=\"row\">Neck diameter</th><td>.379 in (9.6 mm)</td></tr><tr><th scope=\"row\">Base diameter</th><td>.391 in (9.9 mm)</td></tr><tr><th scope=\"row\"><a title=\"Rim (firearms)\">Rim diameter</a></th><td>.394 in (10.0 mm)</td></tr><tr><th scope=\"row\"><a title=\"Rim (firearms)\">Rim thickness</a></th><td>.050 in (1.3 mm)</td></tr><tr><th scope=\"row\">Case length</th><td>1.160 in (29.5 mm)</td></tr><tr><th scope=\"row\">Overall length</th><td>1.575 in (40.0 mm)</td></tr><tr><th scope=\"row\">Maximum pressure (<a title=\"Small arms ammunition pressure testing\">CUP</a>)</th><td>45,000 psi (310 MPa)</td></tr><tr><th colspan=\"2\">Ballistic performance</th></tr><tr><td colspan=\"2\"></td></tr><tr><td colspan=\"2\"> </td></tr><tr><td colspan=\"2\"><table> <tbody><tr> <th scope=\"col\">Bullet mass/type</th> <th scope=\"col\">Velocity</th> <th scope=\"col\">Energy</th> </tr><tr> <td>115 gr (7 g) MC</td> <td>1,450 ft/s (440 m/s)</td> <td colspan=\"2\">537 ft⋅lbf (728 J)</td> </tr></tbody></table></td></tr><tr><td colspan=\"2\">Source: <i>SAAMI</i> </td></tr></tbody></table> <p>The <b>9mm Winchester Magnum</b>, which is also known as the <b>9×29mm</b>, is a <a title=\"Centerfire ammunition\">centerfire</a> <a title=\"Handgun\">handgun</a> <a title=\"Cartridge (firearms)\">cartridge</a> developed by <a title=\"Winchester Repeating Arms Company\">Winchester</a> in the late 1970s. The cartridge was developed to duplicate the performance of the <a title=\".357 Magnum\">.357 S&amp;W Magnum</a> in an auto-pistol cartridge. </p><p>The first handgun which chambered the cartridge was the <a>Wildey</a> pistol. Since then, <a>Thompson/Center</a> and <a>LAR Grizzly Win Mag</a> have produced barrels chambered for this cartridge and <a title=\"Arcadia Machine &amp; Tool\">AMT</a> chambered their <a title=\"AutoMag III\">Automag III</a> for it too, but the cartridge never reached the popularity enjoyed by other handgun cartridges. </p><p>Starline Brass in Sedalia, Missouri, still make brass for this cartridge, although much of its production is now used to make 9mm blank firing cartridges for firearms chambered for 9×19mm, as this is easier to accomplish than using <a>.223 Remington</a> (<a title=\"5.56×45mm NATO\">5.56×45mm</a>) cases, which may leave the neck area of the blank too thick to crimp properly. 9mm Winchester Magnum cases can also be trimmed and resized for reloading <a>9×25mm Mauser</a>. </p> <h2>See also</h2> <ul><li><a>9×30mm Grom</a></li> <li><a>Glossary of firearms terminology</a></li> <li><a>List of handgun cartridges</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

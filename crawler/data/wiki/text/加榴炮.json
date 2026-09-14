@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "加榴炮",
+    "keyword": "加榴炮",
+    "qid": "Q1047409"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "加榴炮",
+    "article_title": "加榴炮",
+    "page_id": 19905,
+    "revision_id": 86538096,
+    "revision_time": "2025-03-23T03:07:15Z",
+    "revision_sha1": "74bf64981baaf5b9bdfff42a6dace5be503f93c3",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86538096&variant=zh-cn",
+    "collected_at": "2026-08-21T02:35:25+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">加榴炮</span></span>",
+    "html": "<figure><figcaption>法国155毫米<a title=\"TRF1加榴炮（页面不存在）\">TRF1加榴炮</a></figcaption></figure> <p><b>加榴炮</b>是指兼有<a>加农炮</a>和<a>榴弹炮</a>弹道特性的<a>火炮</a>。 </p><p>加榴炮的特色是：可高<a>仰角</a>射击（超过60度），在使用小号装药接近于<a>榴弹炮</a>；超过30倍径的长炮管，使用大号发射装药及一般仰角时弹道特性接近于<a>加农炮</a>；且口径很大，多半超过120毫米。 </p><p>在<a>第二次世界大战</a>之前，使用加榴炮这个名词定义的火炮不多，主要为<a>苏联</a>的<a title=\"ML-20加榴炮（页面不存在）\">ML-20加榴炮</a>。在二战后加榴炮多半是在苏联等共产国家中采用，西方国家纵使火炮有类似性能，仍是以<a>榴弹炮</a>命名。即使是苏联到1980年代之后推出的新型火炮（如<a title=\"2A65榴弹炮（页面不存在）\">2A65榴弹炮</a>）虽然有加榴炮的特质，却也弃用加榴炮这个名词。 </p> <h2>各国的加榴炮</h2> <h3>二战前</h3> <ul><li><a title=\"Obusier de 12加榴炮（页面不存在）\">obusier de 12加榴炮</a></li></ul> <h3>二战</h3> <ul><li><a title=\"152毫米ML-20S榴弹炮\">ML-20加榴炮</a></li> <li><a>QF 25磅榴弹炮</a></li> <li><a>LeFH 18榴弹炮</a></li></ul> <h3>二战后</h3> <ul><li><a title=\"2A65榴弹炮（页面不存在）\">2A65榴弹炮</a></li> <li><a title=\"TRF1加榴炮（页面不存在）\">TRF1加榴炮</a></li> <li><a title=\"M84加榴炮（页面不存在）\">M84加榴炮</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "第111军事情报旅",
+    "keyword": "第111军事情报旅",
+    "qid": "Q48990174"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "111th Military Intelligence Brigade",
+    "article_title": "111th Military Intelligence Brigade",
+    "page_id": 56598859,
+    "revision_id": 1362311341,
+    "revision_time": "2026-07-03T03:30:12Z",
+    "revision_sha1": "f85da99d82d4c524e5829d4e8fad811b2e969d2b",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1362311341",
+    "collected_at": "2026-08-20T23:35:59+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">111th Military Intelligence Brigade</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">111th Military Intelligence Brigade (MIB)</th></tr><tr><td colspan=\"2\">111th MIB <a title=\"Shoulder sleeve insignia\">shoulder sleeve insignia</a></td></tr><tr><th scope=\"row\">Active</th><td>1946 - present</td></tr><tr><th scope=\"row\">Country</th><td> <a>United States</a></td></tr><tr><th scope=\"row\">Branch</th><td> <a>United States Army</a></td></tr><tr><th scope=\"row\">Type</th><td>Military Intelligence</td></tr><tr><th scope=\"row\">Role</th><td>Training</td></tr><tr><th scope=\"row\">Part of</th><td> <a title=\"United States Army Intelligence Center\">U.S. Army Intelligence Center of Excellence</a></td></tr><tr><th scope=\"row\">Garrison/HQ</th><td>Fort Huachuca</td></tr><tr><th colspan=\"2\">Commanders</th></tr><tr><th scope=\"row\">Brigade Commander</th><td>COL. Patrick Schorpp</td></tr><tr><th colspan=\"2\">Insignia</th></tr><tr><th scope=\"row\"><a>Distinctive unit insignia</a></th><td></td></tr><tr><th scope=\"row\">111th Military Intelligence Brigade Flag</th><td></td></tr></tbody></table> <p>The <b>111th Military Intelligence Brigade</b> is a training brigade of the <a title=\"United States Army Intelligence Center\">U.S. Army's Intelligence Center of Excellence</a> under <a title=\"United States Army Training and Doctrine Command\">U.S. Army Training and Doctrine Command</a> located at <a>Fort Huachuca</a>, <a>Arizona</a>. The brigade has overall responsibility for four battalions who focus primarily on training <a title=\"Military Intelligence Corps (United States Army)\">Military Intelligence Corps</a> soldiers. </p><p><b>Subordinate units:</b> </p> <ul><li> Headquarters &amp; Headquarters Company</li> <li> 304th Military Intelligence Battalion</li> <li> <a title=\"305th Military Intelligence Battalion (United States)\">305th Military Intelligence Battalion</a></li> <li> <a title=\"309th Military Intelligence Battalion (United States)\">309th Military Intelligence Battalion</a></li> <li> <a>344th Military Intelligence Battalion</a></li></ul> <h2>Lineage</h2> <ul><li>Constituted 10 May 1946 in the Army of the United States as the 111th <a>Counter Intelligence Corps</a> Detachment</li> <li>Activated 22 May 1946 at <a>Atlanta</a>, <a title=\"Georgia (U.S. state)\">Georgia</a></li> <li>Allotted 6 October 1950 to the Regular Army</li> <li>Redesignated 1 December 1958 as the 111th Counter Intelligence Corps Group</li> <li>Redesignated 25 July 1961 as the 111th Intelligence Corps Group</li> <li>Redesignated 15 October 1966 as the 111th Military Intelligence Group</li> <li>Inactivated 9 January 1973 at <a>Fort McPherson</a>, Georgia</li> <li>Redesignated 13 March 1987 as Headquarters, 111th Military Intelligence Brigade; concurrently transferred to the United States Army Training and Doctrine Command and activated at Fort Huachuca, Arizona</li></ul> <h2>References</h2> <p><br> </p>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "电子情报",
+    "keyword": "电子情报",
+    "qid": "Q836610"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "信号情报",
+    "article_title": "信号情报",
+    "page_id": 4510024,
+    "revision_id": 93258353,
+    "revision_time": "2026-06-30T11:22:24Z",
+    "revision_sha1": "69af9294c702ed3c0a74e2ecb98b72f94de8366b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93258353&variant=zh-cn",
+    "collected_at": "2026-08-20T08:31:56+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">信号情报</span></span>",
+    "html": "<p><b>信号情报</b>（SIGINT）是一个总称，包括通信情报（COMINT）、电子情报（ELINT）以及量度与特征情报（MASINT）系统。<a>美国国防部</a>的定义为： </p> <ul><li>通信情报：故意安排的信息接收器从外国通信中获得的技术信息和情报；</li> <li>电子情报：从外国的核爆炸或电磁辐射源发出的非通信<a>电磁辐射</a>中获得的技术情报和地理位置情报；</li> <li>量度与特征情报：由特殊的技术传感器提供的数据（包括量度、角度、空间、波长、时间相关、调制、等离子体和磁流体力学数据等）进行定量和定性分析而获得的科技情报，其用途是识别与目标、源和发射器有关的任何特征（探测到的特征可能是反射特征，也可能是发射特征）。</li></ul> <p>卫星拍摄或者航空摄影等手段获得的<a title=\"图像情报（页面不存在）\">图像情报</a>（IMINT），包括可见光、红外成像、紫外成像、<a>合成孔径雷达</a>（SAR）或<a title=\"活动目标指示器（页面不存在）\">活动目标指示器</a>（MTI）成像等，一般不算作信号情报。 </p><p>由于通信一般会加密，因此通信情报需要<a>密码分析</a>技术与<a title=\"通信量分析（页面不存在）\">通信量分析</a>技术。 </p> <h2>参考文献</h2> <h2>参见</h2> <ul><li><a title=\"澳洲通信管理局（页面不存在）\">澳洲通信管理局</a></li> <li><a>澳洲战略政策研究所</a></li> <li><a>猎户座卫星</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "谍报斗争",
+        "format": "text/html",
+        "sha256": "815afea777d04a6abf0d43ebf292092b57f5cb2af5741d8c4fccd8ef9d507ba8",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">谍报斗争</th></tr><tr><th scope=\"row\" class=\"navbox-group\">情报搜集</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"人力情报（页面不存在）\">人力情报</a></th><td class=\"navbox-list\"> <ul><li><a>间谍</a></li> <li><a>黑色行动</a></li> <li><a>黑袋行动</a></li> <li><a>密码学</a></li> <li><a title=\"死信箱（页面不存在）\">死信箱</a></li> <li><a>监视</a></li> <li><a>窃听</a></li> <li><a>假旗行动</a></li> <li><a>商业间谍</a></li> <li><a title=\"审问（页面不存在）\">审问</a></li> <li><a>数字电台</a></li> <li><a title=\"身份掩护\">官方掩护</a></li> <li><a title=\"非官方卧底\">非官方掩护</a></li> <li><a>隐写术</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>信号情报</a></th><td class=\"navbox-list\"> <ul><li><a>密码学</a></li> <li><a title=\"信号情报机构列表（页面不存在）\">信号情报机构列表</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"测量与特征识别情报（页面不存在）\">测量与特征识别情报</a></th><td class=\"navbox-list\"> <ul><li><a title=\"核情报（页面不存在）\">核情报</a></li> <li><a title=\"地球物理情报（页面不存在）\">地球物理情报</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其它情报</th><td class=\"navbox-list\"> <ul><li><a>公开来源情报</a></li> <li><a title=\"图像情报（页面不存在）\">图像情报</a></li> <li><a>地理空间情报</a></li> <li><a title=\"金融情报（页面不存在）\">金融情报</a></li> <li><a title=\"技术情报（页面不存在）\">技术情报</a></li> <li><a title=\"市场情报（页面不存在）\">市场情报</a></li> <li><a title=\"文化情报（页面不存在）\">文化情报</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">情报分析</th><td class=\"navbox-list\"> <ul><li><a>情报分析</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">反间谍</th><td class=\"navbox-list\"> <ul><li><a>反间谍</a></li> <li><a title=\"反情报机构列表（页面不存在）\">反情报机构列表</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

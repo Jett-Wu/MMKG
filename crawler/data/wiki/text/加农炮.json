@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "加农炮",
+    "keyword": "加农炮",
+    "qid": "Q81103"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "加农炮",
+    "article_title": "加农炮",
+    "page_id": 19486,
+    "revision_id": 93944385,
+    "revision_time": "2026-08-18T18:36:12Z",
+    "revision_sha1": "cb76849b4ac5ab0739309ed6016415cdad723f80",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93944385&variant=zh-cn",
+    "collected_at": "2026-08-20T16:04:21+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">加农炮</span></span>",
+    "html": "<figure><figcaption>固定式加农炮</figcaption></figure> <figure><figcaption>硫磺山要塞的加农炮</figcaption></figure> <p><b>加农炮</b>（英语：Cannon），为<a>火炮</a>的一种。目前来说，加农炮它较同口径<a>榴弹炮</a>相比，有着更长炮管的特色。 </p><p>利用长炮管因此炮弹可以获得更强的膛内压力、更快的初速，让炮弹可以射到更远的距离。同时因为初速较快，所以加农炮的投射弹道衰减较慢，火炮射击<a>弹道</a>较为平直，因此也可以作为直射炮使用。 </p><p>在20世纪<a>冷战</a>后，由于军队追求更远的火炮射程，称为榴弹炮的武器也开始具备长炮管，因此现在榴弹炮与加农炮已无明确分类，火炮趋于多功能化，不过战车等直接射击目标的武器，还是以偏向加农炮的设计为主。 </p> <h2>定义沿革</h2> <p>加农炮的命名源于英语：<i>Cannon</i>的译音，意为“空心圆筒”，此英文单词源出拉丁文<i>Canna</i>，意为“茎”、“杆”、“管”。在14世纪欧洲，凡发射弹丸的金属管形火器，全统称为“加农火器”。 </p><p>在16至17世纪时前膛火炮时代，加农炮指的是可投射弹重42磅以上的<a>滑膛炮</a>，但是这种火炮在当时遭嫌弃太过钝重，因此出现一款称为<a title=\"半加农炮（页面不存在）\">半加农炮</a>的武器。半加农炮除了火炮投射的实心弹药是32磅之外，在火炮的设计上与加农炮并无差别。到<a>三十年战争</a>时，由于开发出内部凿空填装炸药的<a>榴弹</a>，火炮从攻城武器转换为<a title=\"野外战\">野战</a>使用，要在野战有效率的活动，火炮就不能太重，因此出现了一种炮身较短，以中近距离作战为主要设计目标的<a>榴弹炮</a>。加农炮在大炮分类的形象中被定义为“较长炮管的火炮”，但依旧是作为直射武器使用。 </p><p>在19世纪<a>膛线</a>、后膛装填、制退复进机研发普及后，火炮从传统直射与小角度曲射进化到可以到45度仰角射击。当时将用于大仰角曲射的火炮称为榴弹炮、主要用于45度仰角以下射击的称为加农炮。在19世纪时加农炮的技术特征包含了：低仰角（45度以下）射击、射程远。主要用于反击敌军的炮兵。 </p><p>在中国，火炮多半通称<a>大炮</a>，加农炮是在19世纪末到20世纪初引入的<a>和制汉语</a>，特别指称炮管较长、射程较远的重型火炮；西方国家也在<a>第一次世界大战</a>后重新定义火炮称呼，法国定义炮管长20<a>倍径</a>以下称榴弹炮、20倍径以上称加农炮，美国则用25倍径作为定义分界点，从1920年代后中西对于加农炮的定义逐渐趋同。 </p><p>第二次世界大战后，随着军事科技发展与<a>战术</a>需求，先进国家开始将榴弹炮的炮管延长赋予更远的射程，因此后来的榴弹炮与加农炮倍径已差距不大，在军事定义中也不再有严谨的区分标准。对于混合了加农炮和榴弹炮特点的新型火炮，亦有“<a>加榴炮</a>”这种称呼。 </p> <h2>参见</h2> <ul><li><a>榴弹炮</a></li> <li><a>岸防炮</a></li> <li><a>坦克炮</a></li> <li><a>反坦克炮</a></li> <li><a>高射炮</a></li> <li><a>炮决</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "火炮",
+        "format": "text/html",
+        "sha256": "5994f642d4afdbc58fc5cc87ac9afa31fb01e1053b09d16ac721dc1d293b6f0b",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"大炮\">火炮</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">弹道形状分类</th><td class=\"navbox-list\"> <ul><li><a>高射炮</a></li> <li><a>加农炮</a></li> <li><a>榴弹炮</a></li> <li><a>迫击炮</a> <ul><li><a>臼炮</a></li></ul></li> <li><a title=\"曲射炮（页面不存在）\">曲射炮</a></li> <li><a>平射炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">使用目的分类</th><td class=\"navbox-list\"> <ul><li><a title=\"攻城炮（页面不存在）\">攻城炮</a></li> <li><a title=\"野战炮\">野炮</a></li> <li><a>山炮</a></li> <li><a>步兵炮</a></li> <li><a>反坦克炮</a></li> <li><a title=\"高射炮\">防空炮</a></li> <li><a title=\"原子炮（页面不存在）\">原子炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">平台分类</th><td class=\"navbox-list\"> <ul><li><a title=\"要塞炮（页面不存在）\">要塞炮</a> <ul><li><a title=\"沿岸炮（页面不存在）\">沿岸炮</a></li></ul></li> <li><a>列车炮</a></li> <li><a title=\"自行火炮\">自走炮</a></li> <li><a>坦克炮</a></li> <li><a>舰炮</a> <ul><li><a title=\"旋回炮（页面不存在）\">旋回炮</a></li> <li><a title=\"舷侧\">舷侧炮</a></li></ul></li> <li><a>航空机关炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">结构分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">炮身部分</th><td class=\"navbox-list\"> <ul><li><a title=\"滑膛枪炮\">滑膛炮</a></li> <li><a>线膛炮</a></li> <li><a title=\"格尔利希炮（页面不存在）\">格尔利希炮</a></li> <li><a title=\"多药室炮（页面不存在）\">多药室炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">炮尾部分</th><td class=\"navbox-list\"> <ul><li><a>速射炮</a></li> <li><a title=\"机炮\">机关炮</a></li> <li><a>无后座力炮</a></li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>火箭炮</a> <ul><li><a>多管火箭炮</a></li></ul></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">时代分类</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>中世纪</a></th><td class=\"navbox-list\"> <ul><li><a title=\"中世纪火炮（页面不存在）\">中世纪火炮</a> <ul><li><a>射石炮</a></li> <li><a>风琴炮</a></li> <li><a>隼炮</a></li> <li><a title=\"铸造炮（页面不存在）\">铸造炮</a> <ul><li><a title=\"青铜炮（页面不存在）\">青铜炮</a></li></ul></li> <li><a>佛郎机炮</a></li></ul></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>日本</a></th><td class=\"navbox-list\"> <ul><li><a title=\"石火矢（页面不存在）\">石火矢</a></li> <li><a>大筒</a></li> <li><a title=\"和制火炮（页面不存在）\">和制火炮</a></li></ul> </td></tr></tbody></table> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>近世</a></th><td class=\"navbox-list\"> <ul><li><a>蛇炮</a></li> <li><a title=\"卡隆炮（页面不存在）\">卡隆炮</a></li> <li><a title=\"哥伦比亚炮（页面不存在）\">哥伦比亚炮</a></li> <li><a>猎隼炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>近代</a></th><td class=\"navbox-list\"> <ul><li><a title=\"骆驼炮（页面不存在）\">骆驼炮</a></li> <li><a title=\"白克森炮（页面不存在）\">白克森炮</a></li> <li><a>阿姆斯特朗大炮</a></li> <li><a title=\"达尔格伦炮（页面不存在）\">达尔格伦炮</a></li> <li><a>帕洛特炮</a></li> <li><a>布鲁克炮</a></li></ul> </td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"> <ul><li><a>弹道</a></li> <li><a>弹道学</a></li> <li><a>炮弹</a></li> <li><a title=\"主舰炮\">主炮</a></li> <li><a>炮台</a></li> <li><a>炮塔</a></li> <li><a>炮廓</a></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">仪式用途</th><td class=\"navbox-list\"> <ul><li><a>礼炮</a></li> <li><a title=\"祝炮（页面不存在）\">祝炮</a></li> <li><a title=\"鸣枪礼\">吊炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"报时\">报时用途</a></th><td class=\"navbox-list\"> <ul><li><a title=\"怡和午炮\">午炮</a></li> <li><a title=\"午炮台（页面不存在）\">午炮台</a></li></ul> </td></tr></tbody></table> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <a title=\"Category:火炮\">分类</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

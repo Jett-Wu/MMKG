@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "交叉火力",
+    "keyword": "交叉火力",
+    "qid": "Q1423394"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Crossfire",
+    "article_title": "Crossfire",
+    "page_id": 7803,
+    "revision_id": 1367506921,
+    "revision_time": "2026-08-03T14:00:20Z",
+    "revision_sha1": "7ff0b0ffe1be2f316e4d662bdb9e74f1a1a69fe8",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1367506921",
+    "collected_at": "2026-08-20T06:15:45+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Crossfire</span></span>",
+    "html": "<figure><figcaption>Depiction of crossfire</figcaption></figure> <p>A <b>crossfire</b> (also known as <b>interlocking fire</b>) is a military term for the siting of weapons (often <a title=\"Automatic weapon\">automatic weapons</a> such as <a title=\"Assault rifle\">assault rifles</a> or <a title=\"Submachine gun\">submachine guns</a>) so that their <a title=\"Arc of fire\">arcs of fire</a> overlap. This tactic came to prominence in <a>World War I</a>. </p><p>Siting weapons this way is an example of the application of the defensive principle of <i>mutual support</i>. The advantage of siting weapons that mutually support one another is that it is difficult for an attacker to find a covered approach to any one defensive position. Use of <a title=\"Armoured fighting vehicle\">armour</a>, <a title=\"Close air support\">air support</a>, <a title=\"Indirect fire support\">indirect fire support</a>, and <a title=\"Military camouflage\">stealth</a> are tactics that may be used to assault a defensive position. </p> <h2>Early modern warfare</h2> <figure><figcaption>Swedish cavalry at Breitenfeld capture the Imperial artillery, turning them to crossfire bombardment of the main Imperial army.</figcaption></figure> <p>The concept of overlapping arcs of fire drove major developments in the use of <a title=\"Cannon\">cannon</a> in early modern Europe. The <a title=\"Star fort\">star fort</a> forced attackers approaching the walls into the overlapping <a title=\"Enfilade\">enfilade</a> of the protruding <a title=\"Bastion\">bastions</a>; attempts to achieve a similar effect through maneuver on the battlefield were limited by the weight and size of the artillery of the time. The earliest experiments in mobile artillery, such as the <a title=\"Leather cannon\">leather cannon</a>, were generally flawed due to the limitations of the materials science of the period, but eventually gave rise to the <a title=\"Regimental gun\">regimental gun</a>. </p><p>Perhaps the most famous example of crossfire tactics in early modern warfare occurred in the final stages of the <a title=\"Battle of Breitenfeld (1631)\">First Battle of Breitenfeld</a>. <a title=\"Swedish Empire\">Swedish</a> cavalry under <a>Gustavus Adolphus</a> outflanked and seized the artillery pieces of the <a title=\"Holy Roman Empire\">Imperial</a> army. As the battle had progressed, the Imperial guns were now well-positioned to fire upon the bulk of the Imperial army, and the crossfire of Swedish and captured cannon shattered the Imperial forces. </p> <h2>Trench warfare</h2> <p>The tactic of using overlapping arcs of fire came to prominence during World War I where it was a feature of <a title=\"Trench warfare\">trench warfare</a>. <a title=\"Machine gun\">Machine guns</a> were placed in groups, called <a title=\"Machine-gun nest\">machine-gun nests</a>, and they protected the front of the trenches. Many people died in futile attempts to charge across the <a title=\"No man&#x27;s land\">no man's land</a> where these crossfires were set up. </p> <h2>\"Caught in the crossfire\"</h2> <p>To be \"caught in the crossfire\" is an expression that often refers to unintended casualties (bystanders, etc.) who were killed or wounded by being exposed to the gunfire of a battle or gun fight, such as in a position to be hit by bullets of either side. The phrase has come to mean any injury, damage or harm (physical or otherwise) caused to a third party due to the action of belligerents (<a title=\"Collateral damage\">collateral damage</a>). </p> <h2>References</h2>",
+    "navboxes": []
+  }
+}

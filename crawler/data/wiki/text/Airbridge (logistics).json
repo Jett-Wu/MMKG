@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "空桥",
+    "keyword": "空桥",
+    "qid": "Q16002194"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Airbridge (logistics)",
+    "article_title": "Airbridge (logistics)",
+    "page_id": 11236091,
+    "revision_id": 1246218520,
+    "revision_time": "2024-09-17T16:44:08Z",
+    "revision_sha1": "4886cbbd70f733cb7dbdaca6c94427765453a2e5",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1246218520",
+    "collected_at": "2026-08-20T16:45:56+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Airbridge (logistics)</span></span>",
+    "html": "<p>An <b>airbridge</b> is the route and means of delivering material from one place to another by an <a title=\"Airlift\">airlift</a>. </p><p>An airbridge is the means by which an <a title=\"Airhead (warfare)\">airhead</a> is kept supplied by flying over enemy held territory. An airlift over an airbridge can also be used when the most convenient means of transport is by air, or as an additional supplement to other forms of transport. </p><p>During the <a>Second World War</a>, the Germans used air bridges on three major occasions: the <a>Demyansk Pocket</a>, the <a>Battle of Stalingrad</a> and the <a>Kuban bridgehead</a>. As Demyansk turned into a German victory with the success of the bridge, <a>Hermann Göring</a> convinced Hitler a similar method could be used to supply the Sixth Army at Stalingrad. However, the Luftwaffe was never able to send in the necessary 800 tons of supplies per day. The Kuban Airlift from February–March 1943 was much more successful as the German air units in the <a>Taman peninsula</a> had access to established airfields with good supply and maintenance facilities, the weather was more favorable and Soviet opposition was much weaker than at Stalingrad. In February 1943, the Germans evacuated 50,000 men by air from the northwestern Caucasus to the <a>Crimea</a> and <a>Ukraine</a>. German units within the Kuban bridgehead received by air a daily ration of 500 tons of ammunition, food, fuel and other supplies, which would have been enough to keep 6th Army in Stalingrad operational. Some 2,000 men were airlifted every day from the Kuban bridgehead. At maximum effort, the Caucasus airlift brought in 700 tons of supplies and evacuated 5,000 men on a daily basis. </p><p>During <a>Croatian War of Independence</a> and <a>Bosnian War</a>, Croatian government supplied <a title=\"5th Corps (Army of the Republic of Bosnia and Herzegovina)\">Bosnian 5th Corps</a> in <a title=\"Siege of Bihać (1992–95)\">Bihać enclave</a> surrounded by Serb forces. The Fifth Corps was supplied by <a title=\"Materiel\">materiel</a> using <a title=\"Mil Mi-8\">Mi-8</a>/<a title=\"Mil Mi-17\">17</a> helicopters and smaller airplanes. The missions were flown by foreign mercenary pilots from Ukraine, Russia and Hungary for a fee of <a title=\"Deutsche Mark\">5000 Deutsche Marks</a> per flight as these missions were considered very dangerous. Out of 101 organized flights, 91 were successful and 10 failed. </p><p>Two of the largest airbridges in history were: <a>The Hump</a>, (the name given by Allied pilots in the <a>Second World War</a> to the eastern end of the <a title=\"Himalaya\">Himalayan</a> Mountains over which they flew from <a>India</a> to <a>China</a> to resupply the <a title=\"Second Sino-Japanese War\">Chinese Government</a> forces of <a>Chiang Kai-shek</a>) and the US <a>XX Bomber Command</a> (during <a>Operation Matterhorn</a>); and the <a>Berlin Airlift</a>, to overcome the <a>Berlin Blockade</a> from 24 June 1948 through to 11 May 1949. </p><p>Following the 1982 <a>Falklands War</a>, the <a>United Kingdom</a> established the Falklands Airbridge (also known as the RAF Airbridge or South Atlantic Airbridge) between <a>RAF Brize Norton</a> in the UK and <a>RAF Mount Pleasant</a> in the <a>Falkland Islands</a> (via <a>RAF Ascension Island</a>). The service facilitates both civilian and tourist air connectivity and reinforces the <a>British Forces South Atlantic Islands</a> garrison. </p> <h2>See also</h2> <ul><li><a>Blockade runner</a>, a means of delivering material by ship to a port in naval blockade.</li> <li><a>Airlift</a>, an organized delivery of supplies or personnel primarily via aircraft.</li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

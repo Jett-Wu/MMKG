@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "中国兵器工业集团第201研究所",
+    "keyword": "中国兵器工业集团第201研究所",
+    "qid": "Q9384300"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "中國北方車輛研究所",
+    "article_title": "中國北方車輛研究所",
+    "page_id": 1696794,
+    "revision_id": 77473741,
+    "revision_time": "2023-05-29T16:16:52Z",
+    "revision_sha1": "c9ac1e7edba185ab32856da15fe36b679d0b2c99",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=77473741&variant=zh-cn",
+    "collected_at": "2026-08-20T15:55:52+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">中国北方车辆研究所</span></span>",
+    "html": "<p><b>中国北方车辆研究所</b>，简称<b>中国兵器工业集团第二〇一研究所</b>或<b>第201研究所</b>，是在1959年成立，总部位于<a>北京市</a><a>丰台区</a><a>北宫镇</a>槐树岭村，<a>中国兵器工业集团</a>旗下公司。现任所长<a>王玉林</a>，书记<a title=\"闫哲（页面不存在）\">闫哲</a>。 </p><p>主要业务坦克装甲车辆优势技术延伸到专用车、高铁等高端领域，研发了防暴车、路障车、移动电源车、野外抢修车、轮胎中央充放气系统、悬挂驾驶室、可调式油气悬挂系统、空气悬挂系统等多种民用产品等。除此之外，还有建有车辆传动重点实验室和包括整车道路模拟试验、车辆环境试验、电磁兼容测试、综合传动试验、动力电池实验等。 </p> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20190312123113/http://noveri.com.cn/\">中国北方车辆研究所</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "美国陆军预备军官训练团第7旅",
+    "keyword": "美国陆军预备军官训练团第7旅",
+    "qid": "Q4644176"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "美国陆军预备军官训练团第7旅",
+    "article_title": "美国陆军预备军官训练团第7旅",
+    "page_id": 5765704,
+    "revision_id": 93853095,
+    "revision_time": "2026-08-11T15:11:38Z",
+    "revision_sha1": "9586c0340788ad3e1394f46bee9e55c598980fea",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93853095&variant=zh-cn",
+    "collected_at": "2026-08-20T23:45:05+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "美国陆军预备军官训练团第7旅",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">陆军预备军官训练团第7旅</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">国家／地区</th><td> <a>美国</a></td></tr><tr><th scope=\"row\">效忠于</th><td><a>美国陆军</a></td></tr><tr><th scope=\"row\">功能</th><td>军官训练</td></tr><tr><th scope=\"row\">规模</th><td><a>旅</a></td></tr><tr><th scope=\"row\">驻军／总部</th><td> <a>美国</a><a>肯塔基州</a><a>诺克斯堡</a></td></tr><tr><th scope=\"row\">别称</th><td>猛士旅</td></tr></tbody></table> <p><b>美国陆军预备军官训练团第7旅</b>（英语：<b>7th Reserve Officers' Training Corps Brigade</b>），昵称<b>猛士旅</b>（英语：<b>Bold Warrior Battalion</b>），总部位于<a>肯塔基州</a>的<a>诺克斯堡</a>，负责管辖<a>密歇根</a>、<a>印第安纳</a>、<a>俄亥俄</a>、<a>肯塔基</a>和<a>田纳西州</a>各大学的陆军预备军官训练团。 </p> <h2>参考资料</h2> <figure><figcaption>陆军预备军官训练团各旅分布图</figcaption></figure> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "美国陆军预备军官训练团",
+        "format": "text/html",
+        "sha256": "bdf63753fb569d3ff421998465b254a2b76fc4ec2e532aa4d6217fd664496820",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a title=\"美国陆军预备军官训练团（页面不存在）\">美国陆军预备军官训练团</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">训练</th><td class=\"navbox-list\"> <ul><li><a>提前授衔计划</a></li> <li><a title=\"学员夏季训练（页面不存在）\">学员夏季训练</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">各旅</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军预备军官训练团第1旅\">第1旅</a></li> <li><a title=\"美国陆军预备军官训练团第2旅\">第2旅</a></li> <li><a title=\"美国陆军预备军官训练团第3旅\">第3旅</a></li> <li><a title=\"美国陆军预备军官训练团第4旅\">第4旅</a></li> <li><a title=\"美国陆军预备军官训练团第5旅\">第5旅</a></li> <li><a title=\"美国陆军预备军官训练团第6旅\">第6旅</a></li> <li><a>第7旅</a></li> <li><a title=\"美国陆军预备军官训练团第8旅\">第8旅</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">奖项</th><td class=\"navbox-list\"> <ul><li><a title=\"ROTC英勇勋章（页面不存在）\">ROTC英勇勋章</a></li> <li><a title=\"卓越学员奖章（页面不存在）\">卓越学员奖章</a></li> <li><a title=\"游骑兵挑战（页面不存在）\">游骑兵挑战</a></li> <li><a title=\"杰出军事毕业生（页面不存在）\">杰出军事毕业生</a></li> <li><a title=\"杰出军事学员（页面不存在）\">杰出军事学员</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><a>预备军官训练团</a> • <a title=\"美国高等军事院校\">高等军事院校</a> • <a title=\"美国军事初级院校\">军事初级院校</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

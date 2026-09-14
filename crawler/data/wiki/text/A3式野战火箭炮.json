@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "A3式野战火箭炮",
+    "keyword": "A3式野战火箭炮",
+    "qid": "Q16138202"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "A3式野战火箭炮",
+    "article_title": "A3式野战火箭炮",
+    "page_id": 3813460,
+    "revision_id": 56447300,
+    "revision_time": "2019-10-12T11:25:54Z",
+    "revision_sha1": "fb75dad8702bc4afa667442f4c3a5d91628f92c2",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=56447300&variant=zh-cn",
+    "collected_at": "2026-08-20T23:49:47+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">A3式野战火箭炮</span></span>",
+    "html": "<figure><figcaption>志愿军炮兵装备的A3式野战火箭炮</figcaption></figure> <table class=\"infobox\"><tbody><tr><th colspan=\"2\"> A3式野战火箭炮 </th></tr><tr><th scope=\"row\">类型</th><td>多管火箭</td></tr><tr><th scope=\"row\">原产地</th><td> <a>中华人民共和国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td><a title=\"1949（页面不存在）\">1949</a> - <a title=\"1956（页面不存在）\">1956</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td>解放区五二工厂</td></tr><tr><th scope=\"row\">研发日期</th><td>1948年代</td></tr><tr><th scope=\"row\">生产商</th><td>解放区五二工厂</td></tr><tr><th scope=\"row\">生产日期</th><td>1948年 - 1956年</td></tr><tr><th scope=\"row\">制造数量</th><td>两个营</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>不详</td></tr><tr><th scope=\"row\">长度</th><td>不详</td></tr><tr><th scope=\"row\">宽度</th><td>不详</td></tr><tr><th scope=\"row\">高度</th><td>不详</td></tr></tbody></table> <p><b>A3式野战火箭炮</b>是1948年<a>第二次国共内战</a>期间<a>解放区</a>兵工厂第五二工厂研制的一款<a>多管火箭</a>炮，1949年装备解放军，<a>朝鲜战争</a>爆发后该炮随志愿军入朝，在<a>云山战役</a>中被用来攻击美国陆军第一骑兵师。该炮有6个发射管，口径102毫米，发火装置以<a>蓄电池</a>为电源，射程5公里。 </p> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "海军陆战队一号",
+    "keyword": "海军陆战队一号",
+    "qid": "Q1125423"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "海軍陸戰隊一號",
+    "article_title": "海軍陸戰隊一號",
+    "page_id": 1793045,
+    "revision_id": 88111504,
+    "revision_time": "2025-07-05T11:05:54Z",
+    "revision_sha1": "8f56d6ee98bd7a0885344a139e20cc36ce8cc9d3",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88111504&variant=zh-cn",
+    "collected_at": "2026-08-21T00:10:47+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">海军陆战队一号</span></span>",
+    "html": "<figure><figcaption>2018年9月一架<a title=\"VH-92爱国者直升机\">VH-92A直升机</a>“海军陆战队一号”在<a>白宫</a>南草坪进行着陆和起飞测试。</figcaption></figure> <p><b>海军陆战队一号</b>（英语：Marine 1）是<a>美国总统</a>所搭乘的<a>美国海军陆战队</a>专机的<a>无线电台呼号</a>。不同于<a>空军一号</a>，海军陆战队一号是<a>直升机</a>，用于国内短途旅行。一般来说，美国总统从<a>白宫</a>出行时，都是先坐海军陆战队一号直升机到达相距约17千米（11英里）的<a>安德鲁斯空军基地</a>，然后再乘坐<a>空军一号</a>飞往全国乃至世界各地。 </p><p>当美国总统出国访问时，<a title=\"海军陆战队第一直升机中队（页面不存在）\">海军陆战队第一直升机中队</a>（HMX-1）的直升机也是随同空军一号一起行动的。通常是由美国空中机动司令部派诸如<a>C-5</a>或<a>C-17</a>之类的军用运输机负责将直升机及其配件还有机组成员运送到出访国。虽然美国总统在出访国并不乘坐HMX-1的直升机，但每次出访任务中，海军陆战队一号会临时驻扎在当地机场的机库中，并实施一等戒备，以便在总统需要时前往接应。 </p> <h2>副总统专机</h2> <p><b>海军陆战队二号</b>（Marine 2）则是相应的<a>美国副总统</a>专机。 </p> <h2>图库</h2> <ul> <li> <a title=\"隆纳·雷根总统图书馆\">雷根总统图书馆</a>陈列的前海军陆战队一号 </li> <li> 1987年<a>雷根</a>总统与第一夫人南希登上海军陆战队一号 </li> <li> 1987年<a>雷根</a>总统搭乘<a title=\"UH-1N双休伊直升机\">VH-1N</a>出席意大利的<a>七大工业国组织</a>会议 </li> <li> 运送<a>奥巴马</a>总统一行人的<a title=\"SH-3海王直升机\">VH-3D</a>内部 </li> <li> VH-3D从<a>白宫</a>南草坪起飞 </li> <li> 1961年一架<a title=\"H-34 乔克托直升机\">VH-34D</a>（BuNo 147201）停放在白宫南草坪 </li> <li> <a title=\"CH-53直升机\">VH-53F</a> </li> <li> 飞越<a>华盛顿特区</a>的<a title=\"UH-60黑鹰直升机\">VH-60N</a> </li> <li> 原定用于取代VH-60N的<a title=\"VH-71红隼直升机\">VH-71A</a>，后因成本超支与计划问题和延误而取消并终止交付 </li> <li> <a title=\"V-22鱼鹰式倾斜旋翼机\">MV-22B</a> </li> </ul> <h2>外部链接</h2> <ul><li><a href=\"http://www.popsci.com/popsci/aviationspace/fe69366fbff8a010vgnvcm1000004eecbccdrcrd.html\"><i>Popular Science</i> article on Marine One</a> （<a href=\"//web.archive.org/web/20060813135653/http://www.popsci.com/popsci/aviationspace/fe69366fbff8a010vgnvcm1000004eecbccdrcrd.html\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"http://sketchup.google.com/3dwarehouse/details?mid=9754fc47cc7b69c6faef8b73dcc55f99\">Google Sketchup Model and Tour of New Marine One</a> （<a href=\"//web.archive.org/web/20110709073307/http://sketchup.google.com/3dwarehouse/details?mid=9754fc47cc7b69c6faef8b73dcc55f99\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"http://sketchup.google.com/3dwarehouse/details?mid=155386c12d39a0c78b723fbbdd4cdc8\">Google Sketchup of the Sea King version of Marine One</a> （<a href=\"//web.archive.org/web/20110709073311/http://sketchup.google.com/3dwarehouse/details?mid=155386c12d39a0c78b723fbbdd4cdc8\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": [
+      {
+        "title": "美国总统及副总统专用载具",
+        "format": "text/html",
+        "sha256": "b3373bd581362eff00f18d300d52c36c2b6c31cf990194267aa2834977c1ec0f",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>美国总统</a>及<a title=\"美国副总统\">副总统</a>专用载具</th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li> <a>陆军一号</a></li> <li> <a>空军一号</a></li> <li> <a>海军一号</a></li> <li> <a>海军陆战队一号</a></li> <li> <a title=\"海岸警卫队一号（页面不存在）\">海岸警卫队一号</a></li> <li> <a title=\"行政一号（页面不存在）\">行政一号</a></li></ul> </td></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li> <a title=\"陆军一号\">陆军二号</a></li> <li> <a>空军二号</a></li> <li> <a title=\"海军一号\">海军二号</a></li> <li> <a title=\"海军陆战队二号（页面不存在）\">海军陆战队二号</a></li> <li> <a title=\"海岸警卫队二号（页面不存在）\">海岸警卫队二号</a></li> <li> <a title=\"行政二号（页面不存在）\">行政二号</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li><a>地面力量一号</a></li> <li><a title=\"美国空军第89空运联队\">第89空运联队</a> <ul><li><a title=\"波音VC-25\">VC-25</a></li> <li><a title=\"波音C-32\">C-32</a></li> <li><a title=\"波音C-40“飞剪船”运输机\">C-40</a></li></ul></li> <li><a title=\"HMX-1（页面不存在）\">HMX-1</a> <ul><li><a title=\"UH-1N双休伊直升机\">VH-1N</a></li> <li><a title=\"SH-3海王直升机\">VH-3A/D</a></li> <li><a title=\"塞考斯基 H-34（页面不存在）\">VH-34D</a></li> <li><a title=\"UH-60黑鹰直升机\">VH-60N</a></li> <li><a title=\"西科斯基S-92直升机\">VH-92</a></li></ul></li> <li><a>白宫交通局</a></li></ul> </td></tr></tbody></table>"
+      },
+      {
+        "title": "美国海军陆战队",
+        "format": "text/html",
+        "sha256": "43a869ca23fd93e5a2f8fe574b3c95e53d5e692f93283e6e4e1da07471f863c7",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>美国海军陆战队</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">领导</th><td class=\"navbox-list\"> <ul><li><a title=\"美国海军部长\">海军部长</a></li> <li><a title=\"美国海军副部长\">海军副部长</a></li> <li><a title=\"美国海军陆战队司令\">陆战队司令</a></li> <li><a title=\"美国海军陆战队副司令（页面不存在）\">陆战队副司令</a></li> <li><a title=\"美国海军陆战队总士官长（页面不存在）\">陆战队总士官长</a></li> <li><a title=\"美国海军陆战队上将列表（页面不存在）\">上将列表</a></li> <li><a title=\"美国众议院军事委员会\">众议院军事委员会</a>（<a title=\"美国众议院海上及远征部队小组委员会（页面不存在）\">海上及远征部队小组委员会</a>）</li> <li><a title=\"美国参议院军事委员会\">参议院军事委员会</a>（<a title=\"美国参议院海上及远征部队小组委员会（页面不存在）\">海上及远征部队小组委员会</a>）</li></ul> </td><td rowspan=\"6\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>主要司令部</a></th><td class=\"navbox-list\"> <ul><li><a title=\"美国海军陆战队军事单位与编制\">单位与编制</a></li> <li><a title=\"美国海军陆战队总部（页面不存在）\">总部</a></li> <li><a title=\"美国海军舰队陆战部队（页面不存在）\">舰队陆战部队</a>（<a title=\"美国大西洋舰队陆战队（页面不存在）\">大西洋</a>、<a title=\"美国太平洋舰队陆战队\">太平洋</a>）</li> <li><a title=\"美国海军陆战队部队司令部（页面不存在）\">部队司令部</a>（<a title=\"美国海军陆战队第二远征军\">第二远征军</a>）</li> <li><a title=\"美国太平洋海军陆战队\">太平洋海军陆战队</a>（<a title=\"美国海军陆战队\">第一远征军</a>、<a title=\"美国海军陆战队第三远征军\">第三远征军</a>）</li> <li><a title=\"美国海军陆战队预备役（页面不存在）\">预备役</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">架构</th><td class=\"navbox-list\"> <ul><li><a title=\"美国海军陆战队空地特遣队（页面不存在）\">空地特遣部队</a></li> <li><a title=\"美国海军陆战队设施列表（页面不存在）\">基地</a></li> <li><a title=\"美国海军陆战队营级单位列表（页面不存在）\">营级单位</a></li> <li><a title=\"美国海军陆战队航空兵\">航空兵</a></li> <li><a title=\"海军陆战队远征支队（页面不存在）\">陆战队远征支队</a></li> <li><a title=\"美国海军陆战队特种作战司令部\">特种作战司令部</a></li> <li><a title=\"美国海军陆战队空地特遣部队侦察队（页面不存在）\">特遣部队侦察队</a>（<a title=\"美国海军陆战队远征军侦察部队\">远征军侦察队</a>、<a title=\"美国海军陆战队侦察营（页面不存在）\">侦察营</a>）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">人事及训练</th><td class=\"navbox-list\"> <dl><dt>人事</dt> <dd><a title=\"美国海军陆战队军衔佩章（页面不存在）\">军衔佩章</a></dd> <dd><a title=\"美国海军陆战队军职专长列表（页面不存在）\">军职专长</a></dd> <dd><a title=\"美国海军陆战队刑事侦查（页面不存在）\">刑事侦查署</a></dd> <dd><a title=\"美国海军陆战队军法署（页面不存在）\">军法署</a></dd> <dd><a title=\"美国海军陆战队牧师（页面不存在）\">牧师</a></dd></dl> <dl><dt>训练</dt> <dd><a title=\"美国海军陆战队新兵训练（页面不存在）\">新兵训练</a></dd> <dd><a title=\"美国海军陆战队步兵学校（页面不存在）\">步兵学校</a></dd> <dd><a title=\"美国海军陆战队预备军官学校（页面不存在）\">预备军官学校</a></dd> <dd><a title=\"美国海军陆战队基础学校（页面不存在）\">基础学校</a></dd> <dd><a title=\"美国海军陆战队格斗课程（页面不存在）\">格斗课程</a></dd> <dd><a title=\"美国海军陆战队大学\">海军陆战队大学</a></dd></dl> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">制服及装备</th><td class=\"navbox-list\"> <ul><li><a title=\"美国海军陆战队制服（页面不存在）\">制服</a></li> <li><a title=\"美国海军部勋奖（页面不存在）\">勋奖</a></li> <li><a title=\"美国海军陆战队徽章\">徽章</a></li> <li><a title=\"美国海军陆战队武器列表（页面不存在）\">武器</a></li> <li><a title=\"美国海军陆战队车辆列表\">车辆与飞行器</a></li> <li><a title=\"美国海军陆战队单兵装备列表（页面不存在）\">单兵装备</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">历史及传统</th><td class=\"navbox-list\"> <ul><li><a title=\"老鹰、地球与船锚（页面不存在）\">老鹰、地球与船锚</a></li> <li><a title=\"美国海军陆战队军乐团\">军乐团</a></li> <li><a title=\"美国海军陆战队鼓号乐队（页面不存在）\">鼓号乐队</a></li> <li><a title=\"美国海军陆战队兵籍号码（页面不存在）\">兵籍号码</a></li> <li><a title=\"美国海军陆战队战争纪念雕像\">战争纪念雕像</a></li> <li><a title=\"美国海军陆战队军旗（页面不存在）\">军旗</a></li> <li><a>海军陆战队一号</a></li> <li><a>陆战队赞歌</a></li> <li><a>硫磺岛升旗</a></li> <li><a>步枪兵的信条</a></li> <li><a title=\"美国海军陆战队无声操枪排\">无声操枪排</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"> <ul><li><b> <a href=\"https://en.wikipedia.org/wiki/Portal:United_States_Marine_Corps\">美国海军陆战队</a> </b></li> <li><b> <a title=\"Category:美国海军陆战队\">美国海军陆战队</a></b></li> <li><a>主要单位模板</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

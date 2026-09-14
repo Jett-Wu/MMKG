@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "步兵小队战术",
+    "keyword": "步兵小队战术",
+    "qid": "Q17092417"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Individual movement techniques",
+    "article_title": "Individual movement techniques",
+    "page_id": 30862714,
+    "revision_id": 1285658844,
+    "revision_time": "2025-04-15T00:06:17Z",
+    "revision_sha1": "642f64e3d83d0769fde7594db9a895d06c954adf",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1285658844",
+    "collected_at": "2026-08-20T06:11:55+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Individual movement techniques</span></span>",
+    "html": "<p><b>Individual movement techniques</b> or <b>IMTs</b> (also known as <b>infantry minor tactics</b> in <a>Australia</a>) are the most basic tactics that are employed at the <a title=\"Fireteam\">fireteam</a>, <a title=\"Squad\">squad</a>, <a title=\"Section (military unit)\">section</a> or <a title=\"Platoon\">platoon</a> level. They are similar in most modern armies. </p><p>In most situations except <a title=\"Static defense\">static defense</a>, IMTs are based on the principle of <a title=\"Fire and movement\">fire and movement</a>. That is, firing and moving as fire teams, with one supporting team <a title=\"Suppressive fire\">suppressing</a> the enemy whilst the other moves either toward the enemy or to a more favourable position. The movement is often only 5–10 metres per move. When closing on the enemy position, the team breaks down into pairs for better angles of suppression, and this technique is referred to as \"pepper-potting\" (British/Commonwealth). The <a>United States Army</a> focuses on the three individual movement techniques of high crawl, low crawl, and 3-5 second rush. </p><p>Most IMTs are taught in the form of a <a title=\"Battle drill\">battle drill</a>, a series of choreographed steps that occur automatically in reaction to certain stimuli, such as sighting an enemy to the front, or being fired upon by an enemy from the <a title=\"Flanking maneuver\">flank</a>. The initial stages of the drill are always the same and therefore action does not require full appraisal of the situation. Such stimulus-response training allows coordinated responses without the need for direct orders. </p><p>In combat, this allows the first few moments of the engagement to occur almost automatically and gives the soldiers a way to respond appropriately and predictably while the unit commander evaluates the situation prior to issuing orders. </p> <h2>See also</h2> <ul><li><a>Tactic (method)</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

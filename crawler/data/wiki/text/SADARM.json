@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "SADARM",
+    "keyword": "SADARM",
+    "qid": "Q2271290"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "SADARM",
+    "article_title": "SADARM",
+    "page_id": 4378172,
+    "revision_id": 1285532281,
+    "revision_time": "2025-04-14T07:15:21Z",
+    "revision_sha1": "10e3650dd11d7f2d38c1956d4ee1200e49eb398a",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1285532281",
+    "collected_at": "2026-08-21T02:28:40+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">SADARM</span></span>",
+    "html": "<figure><figcaption>SADARM submunition<br> (top) ram air parachute deployed<br> (bottom) vortex ring parachute deployed</figcaption></figure> <p><b>Project Sense and Destroy Armor</b>, or <b>SADARM</b>, is a United States 'smart' <a title=\"Submunition\">submunition</a> capable of searching for, and destroying <a title=\"Tank\">tanks</a> within a given target area. </p> <h2>History</h2> <h3>Beginnings</h3> <p>SADARM development can be traced back to the early 1960s. The original platform for the submunition was the 203 mm M509 <a>Improved Conventional Munition</a> (ICM) projectile, and the concept was demonstrated in the late 1970s. By 1983 the project shifted focus to 155 mm caliber and the target set was changed to <a title=\"Self-propelled artillery\">self-propelled howitzers</a> and other lightly armored vehicles. With approval for engineering development in 1986 the scope was expanded to include larger diameter submunitions in <a>M270 Multiple Launch Rocket System</a> (MLRS) rockets. </p><p>Several successful live-fire tests were conducted in 1989, and production was scheduled for 1994; however, pre-production samples tested in 1993 gave poor results with only nine out of 42 submunitions hitting their targets. Fixes were applied and further testing resulted in 11 hits from 13 submunitions. </p><p>Low-rate production began in 1995, with further testing successfully conducted in April 1996. Low-rate production continued with a total of 836 projectiles produced, most being expended in various operational tests. With the target threat (howitzers) removed from probable conflict areas due to the <a title=\"Dissolution of the Soviet Union\">collapse of the Soviet Union</a> the SADARM program was terminated prior to full-rate production. </p> <h2>Description</h2> <p>The M898 155 mm SADARM shell is fired from a normal 155 mm artillery gun, with a nose-mounted M762/M767 <a title=\"Fuze\">fuze</a> set to burst at 1,000 m above the target to release two SADARM submunitions. Once the submunition is ejected from the projectile, an initial <a title=\"Ram-air parachute\">ram-air parachute</a> opens to de-spin and slow the submunition. A second \"vortex ring\" parachute then deploys to slowly spin the submunition, suspending it at approximately 30° from the vertical. As it spins, its sensors sweep a decreasing spiral track beneath the submunition to scan an area about 150 m in diameter. The sensors consist of a <a title=\"Millimeter-wave\">millimeter-wave</a> <a title=\"Radar\">radar</a>, a passive millimeter-wave <a title=\"Radiometer\">radiometer</a> and an <a title=\"Infrared\">infrared</a> telescope. A <a title=\"Magnetometer\">magnetometer</a> is used as an aid in arming and aiming. When the submunition detects a target, its 1.5 kg <a>LX-14</a> explosive charge is detonated to project an <a title=\"Explosively formed penetrator\">explosively formed penetrator</a> that has enough energy to penetrate the thin <a title=\"Top-attack\">top armor</a> of most <a title=\"Main battle tank\">main battle tanks</a> up to a range of around 152 m. If the submunition reaches the ground before it finds a target it self-destructs. However, exact penetration power is not listed, being classified in nature. </p><p>The submunition was also intended to be used in MLRS rockets, with four or six being carried. </p> <h2>Combat history</h2> <p>The system was used for the first time during combat during the <a>2003 Invasion of Iraq</a>, with a total of 121 rounds reported fired by the <a title=\"3d Infantry Division (United States)\">3rd Infantry Division</a> with 48 vehicle kills attributed to 108 M898 SADARM projectiles. </p> <h2>Specifications</h2> <ul><li>Projectile M898 <ul><li>Weight: 44 kg</li> <li>Length: 805 mm</li> <li>Caliber: 155 mm</li> <li>Range (fired from M109A6): 22,500 m</li></ul></li> <li>SADARM submunition <ul><li>Weight: 11.77 kg</li> <li>Warhead: 1.5 kg LX-14</li> <li>Length: 204.4 mm</li> <li>Diameter: 147 mm</li> <li>Descent rate: 17 m/s</li> <li>Scan rate: 456 rpm</li></ul></li></ul> <h2>Similar systems</h2> <ul><li><a>SMArt 155</a> – (Germany)</li> <li><a title=\"Bofors/Nexter Bonus\">Bofors/Nexter 155 Bonus</a> – (Sweden, France)</li> <li><a title=\"BM-30 Smerch\">9M55K1</a> – (Soviet Union)</li></ul> <h2>References</h2> <ul><li>Jane's Ammunition Handbook 2003–2004.</li> <li><a href=\"https://fas.org/man/dod-101/sys/land/sadarm.htm\">XM898 SADARM (Sense and Destroy Armor)</a></li></ul> <h2>External links</h2> <ul><li><a href=\"http://www.globalsecurity.org/military/systems/munitions/sadarm.htm\">M898 SADARM (Sense and Destroy Armor) - Global Security</a></li> <li><a href=\"https://web.archive.org/web/20110716165148/http://stinet.dtic.mil/cgi-bin/GetTRDoc?AD=ADA273372&amp;Location=U2&amp;doc=GetTRDoc.pdf\">Report on problems with the SADARM project</a></li></ul>",
+    "navboxes": []
+  }
+}

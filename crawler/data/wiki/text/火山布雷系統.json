@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "火山布雷系统",
+    "keyword": "火山布雷系统",
+    "qid": "Q4822152"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "火山布雷系統",
+    "article_title": "火山布雷系統",
+    "page_id": 8250334,
+    "revision_id": 93410221,
+    "revision_time": "2026-07-11T05:27:46Z",
+    "revision_sha1": "8fcf543f24559ed900fe2f55fd3a034d35c0a6df",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93410221&variant=zh-cn",
+    "collected_at": "2026-08-20T08:24:31+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">火山布雷系统</span></span>",
+    "html": "<figure><figcaption> M977 HEMTT 与 M136 火山布雷系统</figcaption></figure> <figure><figcaption>UH-60 直升机上装备的 M136 火山布雷系统</figcaption></figure> <p><b>火山布雷系统</b>（英语：Volcano mine system）又称<b>M136火山车载分散式地雷系统</b>是<a>美国陆军</a>在1980年代开发的一种自动布地雷运载系统。火山系统使用预先包装好的<a>地雷</a>筒，主要是大型的反车辆、<a>反坦克地雷</a>为主，以免次生危害，而这些地雷从筒中弹出时会散布在广阔的区域。火山系统也在其他军队使用。 </p> <h2>概况</h2> <figure><figcaption>美国陆军火山载车发射散布式地雷系统（VLSMS）的组成部分</figcaption></figure> <p>火山布雷系统主要目的是提高部队在各种条件下快速布设大型雷区的能力。火山布雷系统是为前进部队提供侧翼保护以及与空中和地面部队协同作战执行侧翼守卫或掩护任务的理想选择。 </p><p>该系统由用于分配预包装地雷罐的M139分配器、分配控制单元（DCU）和安装硬件组成，除了安装硬件不同外，其他部件都可以安装在地面或空中车辆上。该系统的设计目的是为了以最少的时间和劳动力将部件安装到车辆上和从车辆上拆除。分配系统的设计也是为了便于使用，可以由经过最少培训的人员来操作。该系统所使用的弹药是基于一个改良的 \"GATOR \"地雷。活性和惰性（训练）弹药均可使用，活性弹药罐为绿色，而惰性弹药罐为蓝色。 </p> <h2>设计</h2> <h2>操作</h2> <h2>布雷载具</h2> <ul><li><a title=\"M939 series 5-ton 6×6 truck（页面不存在）\">M939系列军用卡车</a> （<a href=\"//web.archive.org/web/20230525164734/https://en.wikipedia.org/wiki/M939_series_5-ton_6%C3%976_truck\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <ul><li><a>UH-60黑鹰直升机</a></li></ul> <h2>使用国</h2> <figure><figcaption>装备 Shielder（Volcano）系统的英国陆军 Alvis Stormer</figcaption></figure> <h3>现役使用国</h3> <ul><li> <a title=\"大韩民国\">韩国</a>：<a>大韩民国陆军</a>使用搭载于 M548 布撒车辆上的 Volcano 系统。</li> <li> <a>美国</a>：美国陆军于1990年代末期将该系统自现役部队除役并封存相关组件，但自2017年起重新启用该系统。</li> <li> <a>中华民国</a>：2022年，美国国务院批准向中华民国出售该系统。 将于2026年底完成14套交付。</li></ul> <h3>潜在使用国</h3> <ul><li> <a>波兰</a>：2019年与2020年间，美国陆军曾向<a>波兰陆军</a>展示该系统。</li></ul> <h3>曾使用国</h3> <ul><li> <a>英国</a>：自1999年起，<a>英国陆军</a>在其<a title=\"护盾布雷系统（页面不存在）\">护盾布雷系统</a>中使用 Volcano，并安装于改装的<a title=\"阿尔维斯 Stormer（页面不存在）\">阿尔维斯 Stormer</a>装甲战斗车辆上。这些车辆已于2013/14年退役。</li></ul> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

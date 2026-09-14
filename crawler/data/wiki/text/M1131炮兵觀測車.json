@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M1131炮兵观测车",
+    "keyword": "M1131炮兵观测车",
+    "qid": "Q6713508"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M1131炮兵觀測車",
+    "article_title": "M1131炮兵觀測車",
+    "page_id": 5206448,
+    "revision_id": 91920754,
+    "revision_time": "2026-03-17T06:13:59Z",
+    "revision_sha1": "8abbcee496877b65c0c1b14f1fc58d7da9466e88",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91920754&variant=zh-cn",
+    "collected_at": "2026-08-20T15:46:47+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M1131炮兵观测车</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> M1131炮兵观测车 <br><small>M1131 Fire Support Vehicle<small> </small></small></th></tr><tr><td colspan=\"2\">史崔克FSV</td></tr><tr><th scope=\"row\">类型</th><td>炮兵观测车</td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>2002年至今</td></tr><tr><th scope=\"row\">使用方</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td>通用陆地系统</td></tr><tr><th scope=\"row\">生产商</th><td>通用陆地系统</td></tr><tr><th scope=\"row\">单位成本</th><td>约4900万美元（2012年数据）</td></tr><tr><th scope=\"row\">生产日期</th><td>1999年</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>16.47吨</td></tr><tr><th scope=\"row\">长度</th><td>6.95米</td></tr><tr><th scope=\"row\">宽度</th><td>2.72米</td></tr><tr><th scope=\"row\">高度</th><td>2.64米</td></tr><tr><th scope=\"row\">操作人数</th><td>3人</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">装甲</th><td>可抵挡14.5毫米口径武器的射击</td></tr><tr><th scope=\"row\">主武器</th><td>1×<a>防御者M151遥控武器站</a><br>1×<a title=\"勃朗宁M2重机枪\">12.7毫米口径M2HB重机枪</a>或<br>1×<a title=\"40毫米榴弹\">40毫米口径</a><a>Mk 19自动榴弹发射器</a></td></tr><tr><th scope=\"row\">副武器</th><td>1×<a title=\"勃朗宁M2重机枪\">12.7毫米口径M2HB重机枪</a><br>1×<a title=\"7.62×51mm NATO\">7.62×51毫米NATO</a> <a title=\"M240通用机枪\">M240机枪</a></td></tr><tr><th scope=\"row\">发动机</th><td>柴油引擎<br>350匹<a>马力</a></td></tr><tr><th scope=\"row\">功率/重量</th><td>19.3匹马力/吨</td></tr><tr><th scope=\"row\">悬挂</th><td>8×8路轮（装有液压式叶片弹簧）</td></tr><tr><th scope=\"row\">作战范围</th><td>500公里</td></tr><tr><th scope=\"row\">速度</th><td>100公里/小时</td></tr></tbody></table> <p><b>M1131炮兵观测车</b>（解放军军语：火力支援车）（<a>英语</a>：<b>M1131 Fire Support Vehicle</b>, <b>FSV</b>）是<a>美国</a><a>史崔克装甲车</a>系列的炮兵观测车版本，主要用于提供自动化监视、目标搜索及辨识、定点定位以及通讯。一旦锁定目标后，资讯即会被立刻回传至火力支援系统，支援火炮的炮手亦可立即获得目标资讯。 </p> <h2>概述</h2> <p>M1131 FSV的功能为提供对目标的监视、搜索、辨识，并即时为旅级战斗队提供“首发”效力射的火力支援（即首发即命中并歼灭目标）。M1131 FSV装有M707史崔克任务装备套件。FSV亦为火力支援部队提供了自动指挥管理功能，并能规划火力支援，引导及控制火力覆盖区域。 </p> <h2>任务执行能力</h2> <p>M1131 FSV是<a title=\"M1126装甲运兵车\">M1126 ICV</a>的衍生型，因此两者除了装备有异外，基本上并无不同。然而，M1131 FSV是一种比<a title=\"M1126装甲运兵车\">M1126 ICV</a>更多样化的装甲平台，并能将火力支援部队执行支援任务的距离极大化，同时又能减少观测时所需的后勤支援以及被发现的可能。 </p><p>M1131 FSV装有4个无线电网络（Co Cmd、Mortar Plt、FECC、Fires 1-4），能够以加密数位通讯系统与首发火力支援系统（解放军军语：初始火力支援自动化系统）（<a>英语</a>：Initial Fire Support Automation System, IFSAS）及先进战场炮兵战术资讯系统（解放军军语：高级野战炮兵战术数据系统）（<a>英语</a>：Advanced Field Artillery Tactical Data System, AFATDS）联系，同时与战斗部队指挥部保持通讯，亦能自动搜寻所有可用的火力支援部队。另外，M1131 FSV亦装有21世纪旅及以下部队战斗指挥系统（<a>英语</a>：Force XXI Battle Command Brigade and Below, FBCB2）以增强情势感知。 </p><p>车内的车辆通讯对话系统（<a>英语</a>：Vehicular Intercom System, VIS）使M1130 FSV的每位乘员皆可透过先前提及的四个频道与僚车通话，并能任意监看最多4个讯息接收者，同时亦能在内部通讯系统外另外以无线电传输讯息。 </p><p>M1131 FSV的目标锁定资讯必须被零时差且零失误地以数位方式回传予炮兵单位。所有炮兵单位亦必须安装数位通讯系统以便将目标资讯传送至M1130 FSV的操作员端，以避免后者转录火力支援资讯，造成同一目标被重复轰炸。M1130 FSV能与所有炮兵单位通讯的能力使火力支援部队能将能用的火力完全发挥。 </p> <h2>资料来源</h2> <p><i>This article incorporates work from <a href=\"https://web.archive.org/web/20080516205911/http://www.sbct.army.mil/product_fsv.html\">https://web.archive.org/web/20080516205911/http://www.sbct.army.mil/product_fsv.html</a>, which is in the <a title=\"公有领域\">public domain</a> as it is a work of the United States Military.</i> </p>",
+    "navboxes": [
+      {
+        "title": "史崔克装甲车系列",
+        "format": "text/html",
+        "sha256": "6d4f3bce3929a1de0a110d3de7594f275d7bbbff9504568793959b8bd852dbfe",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a title=\"史崔克装甲车族\">史崔克装甲车</a>系列</th></tr><tr><td colspan=\"2\" class=\"navbox-list\"><a>M1126装甲运兵车</a> · <a>M1127侦察车</a> · <a>M1128机动炮车</a> · <a>M1129迫击炮车</a> · <a>M1130指挥车</a> · <a>M1131炮兵观测车</a> · <a>M1132工兵车</a> · <a>M1133野战急救车</a> · <a>M1134反战车导弹车</a> · <a>M1135核生化侦测车</a> · <a>M1296龙骑兵步兵运输车</a></td><td rowspan=\"1\"></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

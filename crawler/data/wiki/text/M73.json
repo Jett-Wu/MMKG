@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M73车载中型机枪",
+    "keyword": "M73车载中型机枪",
+    "qid": "Q548334"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M73",
+    "article_title": "M73",
+    "page_id": 3581271,
+    "revision_id": 75916078,
+    "revision_time": "2023-02-10T14:11:10Z",
+    "revision_sha1": "eabd21a560be3b205b260dbf97715438a7ab9231",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=75916078&variant=zh-cn",
+    "collected_at": "2026-08-20T16:20:46+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M73</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"3\">导航 </th></tr> <tr> <td> </td> <td><a title=\"L73（页面不存在）\">L73</a> </td> <td> </td></tr> <tr> <td><a>M72</a> </td> <td><b>M73</b> </td> <td><a>M74</a> </td></tr> <tr> <td> </td> <td><a title=\"N73（页面不存在）\">N73</a> </td> <td> </td></tr> <tr> <td><b>M73</b> </td> <td>- </td> <td><a title=\"73M（页面不存在）\">73M</a><b></b> </td></tr></tbody></table> <p><b>M73</b>可以指： </p> <ul><li><a>M73 (星群)</a>，位于宝瓶座内，以四颗恒星为主体的星群</li> <li><a>M73车载中型机枪</a>，美国通用电气为坦克研制的车载单管机枪</li></ul>",
+    "navboxes": []
+  }
+}

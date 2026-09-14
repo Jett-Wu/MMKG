@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "倾转旋翼机",
+    "keyword": "倾转旋翼机",
+    "qid": "Q1088655"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "倾转旋翼机",
+    "article_title": "倾转旋翼机",
+    "page_id": 362480,
+    "revision_id": 92395520,
+    "revision_time": "2026-04-24T04:59:33Z",
+    "revision_sha1": "e6cea5768898482bb9f0b51db725176f94eadd69",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92395520&variant=zh-cn",
+    "collected_at": "2026-08-20T08:39:17+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">倾转旋翼机</span></span>",
+    "html": "<figure><figcaption>正在投下伞兵的美军<a>V-22鱼鹰式倾转旋翼机</a>，请注意它的旋翼处于垂直和水平之间的状态。</figcaption></figure> <figure><figcaption><a>V-22鱼鹰式倾斜旋翼机</a>以<a>直升机</a>模式在甲板上起降</figcaption></figure> <figure><figcaption><a>V-22鱼鹰式倾斜旋翼机</a></figcaption></figure> <p><b>倾转旋翼机</b>（英语：<b>Tiltrotor</b>），也叫<b>可倾斜旋翼机</b>或<b>倾转旋翼飞机</b>），是一种同时具有旋翼和固定翼，并在机翼两侧翼梢处各安装有一套可在水平和垂直位置之间转动的可倾转旋翼系统的<a>飞行器</a>。倾转旋翼机在引擎旋转到垂直位置时相当于横列式<a>直升机</a>，可进行<a>垂直起降</a>、悬停、低速空中盘旋等直升机的飞行动作；而在引擎旋转至水平位置时相当于<a title=\"螺旋桨飞机\">螺旋</a><a title=\"固定翼飞机\">定翼机</a>，可实现比直升机更快的航速。以上特点使得倾转旋翼机兼具直升机和固定翼飞机的优点，应用前景十分看好。 </p><p><a title=\"贝尔直升机德事隆\">贝尔直升机</a>及<a title=\"波音国防太空安全\">波音</a>共同研发的<a>V-22鱼鹰式倾转旋翼机</a>是世界上唯一进入量产阶段的机型。 </p> <h2>可倾斜旋翼机列表</h2> <ul><li>1930 - George Lehberger patent</li> <li>1938 - <a title=\"L. E. Baynes（页面不存在）\">Baynes Heliplane</a></li> <li>194_ - <a title=\"Focke-Achgelis Fa 269（页面不存在）\">Focke-Achgelis Fa 269</a></li> <li>1950 - Havilland Platt patent 2,702,168</li> <li>1955 - Bell公司的<a>XV-3倾转旋翼机</a></li> <li>1957 - <a title=\"Doak VZ-4（页面不存在）\">Doak VZ-4</a></li> <li>1963 - <a title=\"Curtiss-Wright X-19（页面不存在）\">Curtiss-Wright X-19</a></li> <li>1963 - <a title=\"EWR VJ 101（页面不存在）\">EWR VJ 101</a></li> <li>1966 - <a title=\"Bell X-22（页面不存在）\">Bell X-22</a></li> <li>1967 - <a title=\"Aérospatiale N 500（页面不存在）\">Aérospatiale N 500</a></li> <li>1977 - <a>XV-15倾转旋翼机</a></li> <li>1989 - <a>V-22鱼鹰式倾转旋翼机</a></li> <li>1998 - <a title=\"Bell Eagle Eye（页面不存在）\">Bell Eagle Eye</a></li> <li>2003 - <a>奥古斯塔伟士兰AW609倾转旋翼机</a></li> <li>2010 - <a>IAI豹</a></li> <li>2017 - MV-75（前身为<a>V-280勇敢式</a>）</li> <li>2021 - <a title=\"彩虹-10（页面不存在）\">彩虹-10</a></li></ul> <h2>参考资料</h2> <h2>外部链接</h2> <ul><li><a href=\"http://www.pionnair-ge.com/spip1/article.php3?id_article=162\">First motorized Tiltrotor (1909)</a> （<a href=\"//web.archive.org/web/20180929112223/http://www.pionnair-ge.com/spip1/article.php3?id_article=162\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"https://www.youtube.com/watch?v=E-HeOGo3fOA\">北京卫视-中国垂直起降战机之谜</a> （<a href=\"//web.archive.org/web/20201227012310/https://www.youtube.com/watch?v=E-HeOGo3fOA\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": [
+      {
+        "title": "航空列表",
+        "format": "text/html",
+        "sha256": "21aced44c5f76bbcf10ef909a1da4aeaaa18a763515405d5b302008ee183eebb",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>航空</a>列表</th></tr><tr><th scope=\"row\" class=\"navbox-group\">综合</th><td class=\"navbox-list\"> <ul><li><a title=\"飞行器列表\">飞行器</a> <ul><li><a title=\"飞行器制造商列表\">制造商</a></li> <li><a title=\"民用飞机列表\">民用</a></li></ul></li> <li><a title=\"飞机发动机列表（页面不存在）\">飞机发动机</a> <ul><li><a title=\"飞行器发动机制造商列表\">制造商</a></li></ul></li> <li><a title=\"航空航天飞行试验中心列表（页面不存在）\">飞行试验中心</a></li> <li><a title=\"试飞员学校列表（页面不存在）\">试飞员学校</a></li> <li><a title=\"航空公司列表\">航空公司</a> <ul><li><a title=\"已歇业航空公司列表\">已歇业</a></li> <li><a title=\"直升机航空公司列表（页面不存在）\">直升机</a></li></ul></li> <li><a title=\"机场列表\">机场</a> <ul><li><a title=\"多于一座机场的城市列表\">多机场城市</a></li></ul></li> <li><a title=\"世界飞行特技表演队列表\">飞行特技表演队</a></li> <li><a title=\"民用航空管理部门列表\">民航管理部门</a></li> <li><a title=\"滑翔机列表（页面不存在）\">滑翔机</a></li> <li><a title=\"航空航天博物馆列表\">博物馆</a></li> <li><a title=\"空中航行和运输法案（页面不存在）\">法案</a></li> <li><a title=\"航空器注册编号\">注册编号</a></li> <li><a title=\"喷射客机列表\">喷射客机</a></li> <li><a title=\"货机列表\">货机</a></li> <li><a title=\"旋翼航空器列表\">旋翼航空器</a> <ul><li><a title=\"按国家分类的旋翼航空器制造商列表（页面不存在）\">制造商</a></li></ul></li> <li><a title=\"航空年表（页面不存在）\">年表</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">军用</th><td class=\"navbox-list\"> <ul><li><a title=\"空军列表\">空军</a></li> <li><a title=\"试验机列表\">试验机</a></li> <li><a title=\"导弹列表（页面不存在）\">导弹</a></li> <li><a title=\"无人航空载具列表（页面不存在）\">无人航空载具</a></li> <li><a title=\"飞机武器列表（页面不存在）\">飞机武器</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"空难列表\">事故</a></th><td class=\"navbox-list\"> <ul><li><a title=\"商业客机事故列表\">商业客机</a> <ul><li><a title=\"按位置排列涉及客机事故和事件列表（页面不存在）\">按位置</a></li></ul></li> <li><a title=\"航空事故死亡人数列表（页面不存在）\">死亡人数</a> <ul><li><a title=\"造成至少50人死亡的空难列表\">至少50人</a></li></ul></li> <li><a title=\"涉及通用航空事故和事件列表（页面不存在）\">通用航空</a></li> <li><a title=\"军用飞机空难列表\">军用飞机</a></li> <li><a title=\"航空器注册号列表（页面不存在）\">航空器注册号</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">记录</th><td class=\"navbox-list\"> <ul><li><a title=\"飞行速度记录\">飞行速度</a></li> <li><a title=\"飞行高度纪录\">飞行高度</a></li> <li><a title=\"飞行距离记录\">飞行距离</a></li> <li><a title=\"飞行续航记录（页面不存在）\">飞行续航</a></li> <li><a title=\"航空中首次记录列表（页面不存在）\">首次</a></li> <li><a title=\"大型飞机列表（页面不存在）\">大型飞机</a></li> <li><a title=\"航空器最高制造数量列表\">最高产量飞机</a></li> <li><a title=\"旋翼航空器最高制造数量列表（页面不存在）\">最高产量旋翼航空器</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

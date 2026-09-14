@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "胡志明小道",
+    "keyword": "胡志明小道",
+    "qid": "Q695916"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "胡志明小道",
+    "article_title": "胡志明小道",
+    "page_id": 271684,
+    "revision_id": 92857344,
+    "revision_time": "2026-05-30T16:06:09Z",
+    "revision_sha1": "52479f9108eccb8535d724886b6a653c0682c0a4",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92857344&variant=zh-cn",
+    "collected_at": "2026-08-21T03:56:41+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">胡志明小道</span></span>",
+    "html": "<figure><figcaption>1967年的胡志明小道</figcaption></figure> <figure><figcaption>一架美军<a title=\"UH-1直升机\">UH-1D</a>直升机正在向丛林喷洒<a>橙剂</a>(1969年)</figcaption></figure> <p><b>胡志明小道</b>（<a>越南语</a>：Đường mòn Hồ Chí Minh<small>／</small>塘𤷱胡志明，英语：Ho Chi Minh Trail，<a>老挝语</a>：ເສັ້ນທາງໂຮ່ຈີມິນ），又称<b>胡志明小徑</b>，<a>越南</a>亦称“<b><a title=\"安南山脉\">长山</a>道</b>”（<a>越南语</a>：Đường Trường Sơn<small>／</small>塘長山）是1959年由<a title=\"越南共产党\">越南劳动党</a>主席兼<a title=\"越南社会主义共和国主席\">北越国家主席</a><a>胡志明</a>下令开辟支援南方作战的通道，其路径绕道于<a>老挝</a>及<a>柬埔寨</a>境内，可从北部荣市经过中部非军事区通往南方战场，故称为“胡志明小道”，这也使<a>越战</a>扩大至<a>老挝</a>及<a>柬埔寨</a>境内。 </p> <h2>历史</h2> <p>长山西侧的部分道路很早就以原始小径的形式存在，永祚四年（1622年）割据越南中南部的阮主在广治的登昌县设立哀牢营，控制从万象、镇宁、归合等地来往的边民。1802年（嘉隆元年）困守归仁的西山军试图北上，也是从“上道”抵达乂安的<a title=\"香山县 (越南)\">香山县</a>。 </p><p>2013年，胡志明小道越南段由越南政府列为特别国家遗迹，而其在寮国的路段则于2025年列入寮国国家历史遗产。 </p> <h2>路线</h2> <p>路线1：上路 </p><p>路线2：东颂顺山路 </p><p>路线3：巴隆战区到第五区 </p><p>路线4：从第五区到南部 </p> <h2>注释</h2> <h2>参见</h2> <ul><li><a>越南战争</a></li> <li><a>橙剂</a></li> <li><a>补给线</a></li> <li><a href=\"https://www.vietnamesemotorbiketours.com/riding-along-the-historical-ho-chi-minh-trail-in-vietnam\">Ho Chi Minh Trail in English</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "越南特别国家遗迹",
+        "format": "text/html",
+        "sha256": "33d6164cc3ba7198127301f0b16c275b2956434b89e23cca79287afd38f8b58b",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"越南特别国家遗迹列表\">越南特别国家遗迹</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>河内市</a></th><td class=\"navbox-list\"> <ul><li><a title=\"香积寺 (越南)（页面不存在）\">香寺</a></li> <li><a title=\"西方寺 (越南)\">西方寺</a></li> <li><a title=\"师庙（页面不存在）\">师庙</a></li> <li><a title=\"二征夫人祠（页面不存在）\">二征夫人祠</a></li> <li><a title=\"二征夫人祠 (麊泠)（页面不存在）\">二征夫人祠 (麊泠)</a></li> <li><a title=\"喝门祠（页面不存在）\">喝门祠</a></li> <li><a title=\"扶董祠（页面不存在）\">扶董祠</a></li> <li><a title=\"朔祠（页面不存在）\">朔祠</a></li> <li><a title=\"下协亭（页面不存在）\">下协亭</a></li> <li><a title=\"翔飙亭（页面不存在）\">翔飙亭</a></li> <li><a title=\"摅亭（页面不存在）\">摅亭</a></li> <li><a title=\"大冯亭（页面不存在）\">大冯亭</a></li> <li><a title=\"占亭（页面不存在）\">占亭</a></li> <li><a title=\"西藤亭（页面不存在）\">西藤亭</a></li> <li><a title=\"栋多丘（页面不存在）\">栋多丘</a></li> <li><a>还剑湖</a>与<a>玉山祠</a></li> <li><a>昇龙皇城</a></li> <li><a>主席府遗迹区</a></li> <li><a>古螺城</a></li> <li><a>昇龙四镇</a> <ul><li><a>白马祠</a></li> <li><a>象伏祠</a></li> <li><a>金莲祠</a></li> <li><a title=\"镇武观\">冠圣祠</a></li></ul></li> <li><a title=\"大悲寺 (越南)（页面不存在）\">贝溪寺</a></li> <li><a title=\"河内文庙\">文庙—国子监</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>红河三角洲</a>（除河内以外）</th><td class=\"navbox-list\"> <ul><li><a>笔塔寺</a></li> <li><a>桑寺</a></li> <li><a title=\"队山寺（页面不存在）\">队山寺</a></li> <li><a title=\"神光寺 (宁平)（页面不存在）\">神光寺 (宁平)</a></li> <li><a>神光寺</a></li> <li><a>佛迹寺</a></li> <li><a>华闾古都</a></li> <li><a>山水山</a></li> <li><a>下龙湾</a></li> <li><a>普明寺</a></li> <li><a>榜祠</a></li> <li><a>李八帝庙</a></li> <li><a title=\"毛田文庙（页面不存在）\">毛田文庙</a></li> <li><a title=\"茶古亭（页面不存在）\">茶古亭</a></li> <li><a title=\"昌江胜利历史遗址区（页面不存在）\">昌江胜利历史遗址区</a></li> <li><a title=\"昆山-劫泊遗迹群（页面不存在）\">昆山-劫泊遗迹群</a></li> <li><a title=\"西天名胜遗迹区（页面不存在）\">西天</a>-<a title=\"三岛山\">三岛</a></li> <li>香粳亭群</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">北部山区</th><td class=\"navbox-list\"> <ul><li><a>雄王庙</a></li> <li><a>支棱关</a></li> <li><a>三海湖</a></li> <li><a title=\"新潮战区（页面不存在）\">新潮战区</a></li> <li><a title=\"北坡（页面不存在）\">北坡</a></li> <li><a>山罗监狱</a></li> <li><a title=\"木江界梯田（页面不存在）\">木江界梯田</a></li> <li><a title=\"奠边府战役遗迹区（页面不存在）\">奠边府战役遗迹区</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">北中部</th><td class=\"navbox-list\"> <ul><li><a>顺化京城</a></li> <li><a>广治古城</a></li> <li><a>西都城</a></li> <li><a>峰牙-己榜国家公园</a></li> <li><a>蓝京</a></li> <li><a>贤良桥</a></li> <li><a>金莲历史遗迹区</a></li> <li><a>胡志明小道</a></li> <li><a title=\"兽窟（页面不存在）\">兽窟</a></li> <li><a title=\"永木地道（页面不存在）\">永木地道</a></li> <li>梅黑帝祠</li> <li>阮攸纪念区</li> <li>潘佩珠纪念区</li> <li>黎有晫纪念区</li> <li>横山亭</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">南中部</th><td class=\"navbox-list\"> <ul><li><a>会安古镇</a></li> <li><a title=\"五行山 (越南)\">五行山</a></li> <li><a>美山圣地</a></li> <li><a>波那加塔</a></li> <li><a>波克朗加莱塔</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">南部</th><td class=\"navbox-list\"> <ul><li><a>吉仙国家公园</a></li> <li><a title=\"独立宫 (胡志明市)\">独立宫</a></li> <li><a>纠支地道</a></li> <li><a>昆仑岛监狱</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

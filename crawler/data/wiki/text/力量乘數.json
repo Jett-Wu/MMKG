@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "力量乘数",
+    "keyword": "力量乘数",
+    "qid": "Q5467476"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "力量乘數",
+    "article_title": "力量乘數",
+    "page_id": 6973289,
+    "revision_id": 62103633,
+    "revision_time": "2020-10-02T01:17:29Z",
+    "revision_sha1": "5bb0f2460716e9a7d5e6cd15beb60b253690e72c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=62103633&variant=zh-cn",
+    "collected_at": "2026-08-20T06:11:33+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">力量乘数</span></span>",
+    "html": "<p><b>力量乘数</b>(Force multiplication) 是军事<a>战术</a>名词，用以评估一个军事单位加上非人力因素后能获得或减少的战斗力。 </p><p>常见力量乘数来源为 </p> <ul><li>科技</li> <li>训练</li> <li>高速机动</li> <li>天气</li> <li>施展某种战略或战术</li> <li>地形</li></ul> <p>例如当一支军队拥有卫星定位装置时能击败没有此装置的五倍人数敌军，那卫星定位装置力量乘数为5，而一支军队即使有此装置但没经过装备训练课程导致使用不熟悉，只能击败2倍兵力敌军时在战斗力表上便记为乘数2。大量的运用力量乘数调查可以提供一种较为可视化的数字衡量标准，让最高指挥官一眼看出旗下各单位战斗力现况，方便调动任务。 </p> <h2>参考文献</h2> <h2>参见</h2> <ul><li><a>战术</a></li> <li><a>军事术语</a></li></ul>",
+    "navboxes": []
+  }
+}

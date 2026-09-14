@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "C4ISR",
+    "keyword": "C4ISR",
+    "qid": "Q91095354"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "C4ISR",
+    "article_title": "C4ISR",
+    "page_id": 3059467,
+    "revision_id": 91887092,
+    "revision_time": "2026-03-14T15:54:37Z",
+    "revision_sha1": "e9dc98e4ab11e06708af6b0f6a53f800283d2a09",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91887092&variant=zh-cn",
+    "collected_at": "2026-08-20T15:37:27+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "C<sup>4</sup>ISR",
+    "html": "<figure><figcaption>美军C4ISR海报</figcaption></figure> <p><b>C<sup>4</sup>ISR</b>是一个<a>军事学</a>术语，是由<b>C<sup>2</sup></b>（<b>C</b>ommand指挥、<b>C</b>ontrol控制）演化而来，通常译为指挥自动化系统。它由<a>英语</a>的指挥、控制、通信、计算机、情报、监视和侦察七个词（<b>C</b>ommand、<b>C</b>ontrol、<b>C</b>ommunications、<b>C</b>omputers、<b>I</b>ntelligence、<b>S</b>urveillance、<b>R</b>econnaissance）的首字母缩写而来，台湾也译为<b>指管通资情监侦</b>。 </p><p>C<sup>4</sup>ISR系统提供军事运讯息化指挥和管理系统，提高指挥效率。现今<b>C<sup>4</sup>ISR</b>已成为现代军队的神经中枢。 </p><p><a>科索沃战争</a>是美军第一次大规模实战运用<b>C<sup>4</sup>ISR</b>系统。 </p><p>这个系统是美国1962年组建的战略指挥控制系统，当时主要目的是应付核大战，所以在没有经过总体论证和整体设计的情况下，就匆匆忙忙地把各军兵种及国防部的现有系统和设备拼凑在一起，组成了最初的战略C3I系统。由于没有设立专门的管理机构，加上数据格式不统一，互连互通有困难，所以直到70年代初还是一个松散的联合体。之后，经过统一管理和规划，并改造了计算机等关键设备，统一了数据格式并实行了标准化，才使该系统处于良好的运行状态。1991年<a>海湾战争</a>中，美国启用了这套系统，在海湾发挥了重要作用，但也暴露了兼容性差、互通性和信息共享能力差和设备老化等缺陷。战争结束后，经过大规模更新和改进，成为如今的<b>C<sup>4</sup>ISR</b>系统。 </p><p>类似的词还有<b>C<sup>4</sup>ISTAR</b>，增加的两个字母指代目标定位（Target Acquisition）。<b>C<sup>5</sup>ISR</b>，增加的一个字母C指代作战系统（combat systems）。 </p> <h2>参见</h2> <ul><li><a title=\"情报、监视、目标获取和侦察\">ISR</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "T34风琴多管火箭炮",
+    "keyword": "T34风琴多管火箭炮",
+    "qid": "Q2272396"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "T34风琴多管火箭炮",
+    "article_title": "T34风琴多管火箭炮",
+    "page_id": 536395,
+    "revision_id": 73919707,
+    "revision_time": "2022-10-03T03:14:22Z",
+    "revision_sha1": "81b568570376517d5a42b6d30a69970d73427d5c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=73919707&variant=zh-cn",
+    "collected_at": "2026-08-21T00:44:43+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">T34风琴多管火箭炮</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> T34风琴式<br>T34 Calliope </th></tr><tr><td colspan=\"2\">法国战场上的T34风琴式</td></tr><tr><th scope=\"row\">类型</th><td><a>多管火箭炮</a></td></tr><tr><th scope=\"row\">原产地</th><td><a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发日期</th><td>1943年</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">主武器</th><td><a title=\"美军75毫米坦克炮\">主炮</a>（90发炮弹）<br>60×<a title=\"巴祖卡\">4.6寸(114毫米)火箭</a></td></tr><tr><th scope=\"row\">副武器</th><td>.30-06(7.62毫米)<a title=\"勃朗宁M1919中型机枪\">勃朗宁M1919机枪</a>（4,750发子弹）</td></tr></tbody></table> <p><b>T34风琴式多管火箭炮</b>（Rocket Launcher T34 Calliope）是<a>美军</a>在<a>二战</a>时期的装在<a title=\"M4谢尔曼\">M4谢尔曼战车</a>上的<a>多管火箭炮</a>。 </p><p>T34风琴式的火箭口俓为4.6寸，有36至60支炮管，美军在1943年开始装备，数量不详，在1944年8月<a>法国</a>战场上的美军第2装甲师亦有装备。 </p> <h2>改进型</h2> <ul><li><b>T34风琴式</b> - 4.6寸火箭，36管在炮架顶部，12管在炮架底部。</li> <li><b>T34E1风琴式</b> - 与T34相同，但炮架底部由12管改为14管。</li> <li><b>T34E2风琴式</b> - 在1944年至1945年出现，改为7.2寸火箭，增至60管。</li></ul> <h2>相关条目</h2> <ul><li><a>M4雪曼</a></li> <li><a>Wurfrahmen 40多管火箭炮</a></li> <li><a title=\"卡秋莎火箭炮\">BM-13 卡秋莎火箭炮</a></li></ul> <h2>资料来源</h2> <ul><li>（英文）-<a href=\"http://www.militaryfactory.com/armor/detail.asp?armor_id=40\">T34 Calliope</a>（<a href=\"//web.archive.org/web/20070617144520/http://www.militaryfactory.com/armor/detail.asp?armor_id=40\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li>（英文）-<a href=\"https://web.archive.org/web/20070427125135/http://www.752ndtank.com/RocketTanks.html\">Rocket Tanks in the 752nd Tank Battalion</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "美国二战装甲战斗车辆",
+        "format": "text/html",
+        "sha256": "73f521bb0db95cc3be0bf93065918ca2194e58a4f8086716687475da2173639f",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>美国</a>二战装甲战斗车辆</th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"><a>美国陆军</a> · <a>美国海军陆战队</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>轻型坦克</a></th><td class=\"navbox-list\"><a>M2轻型战车</a> · <a title=\"M3/M5斯图亚特坦克\">M3/M5斯图亚特</a> · <a title=\"M22蝗虫式轻型坦克\">M22 “蝗虫”</a> · <a title=\"M24霞飞坦克\">M24霞飞</a> · <a title=\"玛蒙-赫林顿CTLS轻型坦克\">玛蒙-赫林顿CTLS</a></td><td rowspan=\"8\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>中型坦克</a>及<a>重型坦克</a></th><td class=\"navbox-list\"><a>M2中型坦克</a> · <a>M3李战车</a> · <a title=\"M4雪曼战车\">M4雪曼</a> · <a title=\"M26潘兴坦克\">M26潘兴</a> · <a title=\"T20中型战车\">M27蚱蜢</a> · <a title=\"M7中战车\">M28螳螂</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自走炮</a></th><td class=\"navbox-list\"><a title=\"M2半履带车\">M4自走迫击炮车</a> · <a title=\"M21式自行迫击炮\">M21自走迫击炮车</a> · <a>T30自走榴弹炮</a> · <a title=\"M7牧师式自走炮\">M7牧师自行火炮</a> · <a>M8自走炮</a> · <a>M12自走炮</a> · <a title=\"M37自走炮（页面不存在）\">M37自走炮</a> · <a>M40自走炮</a> · <a>M41自行榴弹炮</a> · <a title=\"M43自行火炮（页面不存在）\">M43自行火炮</a> · <a title=\"M44自行火炮（页面不存在）\">M44自行火炮</a> · <a title=\"M3半履带车\">M3自走炮</a> · <a title=\"M3半履带车\">M16自行火炮</a> · <a>T34风琴多管火箭炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"驱逐战车\">自行反坦克炮</a></th><td class=\"navbox-list\"><a title=\"M10驱逐战车\">M10自行反坦克炮</a> · <a title=\"M18驱逐战车\">M18自行反坦克炮</a> · <a title=\"M36驱逐战车\">M36自行反坦克炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>装甲车</a></th><td class=\"navbox-list\"><a title=\"M8装甲车\">M8灰狗</a> · <a>M3侦察车</a> · <a title=\"M8装甲车\">M20通用装甲车</a> · <a>T17猎鹿犬</a> · <a>T18猎猪犬</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>半履带车</a></th><td class=\"navbox-list\"><a>M2半履带车</a> · <a title=\"M3半履带车\">M3人员运输半履带车</a> · <a title=\"M2半履带车\">M4迫击炮运输半履带车</a> · <a title=\"M3半履带车\">M5人员运输半履带车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>两栖车辆</a></th><td class=\"navbox-list\"><a>履带登陆车</a> · <a>DUKW</a> · <a>福特GPA两栖吉普车</a> · <a>M29装甲车</a> · <a>DD战车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">实验性车辆</th><td class=\"navbox-list\"><a title=\"T1轻战车（页面不存在）\">T1轻战车</a> · <a title=\"M38猎狼犬\">M38猎狼犬装甲车</a> · <a title=\"T18自走炮\">T18HMC</a> · <a title=\"M6重型坦克\">T1/M6重型坦克</a> · <a title=\"T28超重型坦克\">T28/T95 GMC坦克</a> · <a>T14突击坦克</a> · <a>T29重型坦克</a> · <a>T30重型坦克</a> · <a>T32重型坦克</a> · <a title=\"T57自走炮\">T56/57GMC</a> · <a title=\"T20中型战车\">T20中型坦克</a> · <a title=\"通用载具\">T16装甲运兵车</a> · <a title=\"M3半履带车\">T54自走炮</a> · <a title=\"T40/M9驱逐战车\">T40/M9自行反坦克炮</a> · <a title=\"T82自走炮（页面不存在）\">T82自走炮</a> · <a title=\"T92自走炮\">T84HMC</a> · <a title=\"T92自走炮\">T92/93HMC</a> · <a title=\"M7中战车\">M7中型坦克</a> · <a title=\"M8自走炮\">T88自走炮</a> · <a>T27装甲车</a> · <a>T55E1自走炮</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

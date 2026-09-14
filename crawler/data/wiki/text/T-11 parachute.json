@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "T-11 parachute",
+    "keyword": "T-11 parachute",
+    "qid": "Q1394436"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "T-11 parachute",
+    "article_title": "T-11 parachute",
+    "page_id": 26314431,
+    "revision_id": 1351687221,
+    "revision_time": "2026-04-29T14:24:04Z",
+    "revision_sha1": "bb64a2bbb5793e634b0741b82624c188bbcd3019",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1351687221",
+    "collected_at": "2026-08-21T02:02:32+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">T-11 parachute</span></span>",
+    "html": "<figure><figcaption>Parachutists utilizing the T-11 parachute</figcaption></figure> <p>The <b>Non-Maneuverable Canopy (T-11) Personnel <a>Parachute</a> System</b> is the newest personnel parachute system to be adopted by the <a>United States armed forces</a> and the <a>Canadian Army</a>. The T-11 replaces the <a title=\"T-10 parachute\">T-10</a>, introduced in 1955. The T-11 includes a completely redesigned main and reserve parachute and an integrated harness assembly that is suitable for a wider range of soldier weights than the previous system. </p> <h2>Design</h2> <figure><figcaption>T-11 Main Parachute System design</figcaption></figure> <figure><figcaption>Parachutists jumping from an <a title=\"Lockheed MC-130\">MC-130</a> using the T-11 Personnel Parachute System</figcaption></figure> <p>The main <a title=\"Canopy (parachute)\">canopy</a> is a modified version of a cross/cruciform platform. The canopy has an increased inflated <a title=\"Diameter\">diameter</a> of 14 percent and a 28 percent increase in surface area, when compared with the T-10D assembly. The T-11 main canopy utilizes a unique deployment sequence to reduce the opening shock and canopy <a title=\"Oscillation\">oscillation</a>. The T-11 is designed to have an average rate of descent of 19 feet per second (5.8 m/s) for the 95th percentile service member, compared with 24 feet per second (7.3 m/s) with the T-10C. This reduction is intended to result in significantly lower landing injury rates for jumpers. </p><p>The reserve canopy is a derivative of the British Low Level Parachute (LLP) aero-conical design that includes apex scoop pockets at the top of the reserve canopy and skirt assist lines at the system's hem to promote fast opening of the reserve system during low-speed malfunctions. Unlike the current reserve parachute system, the T-11R reserve uses an omni-directional, center-pull deployment system. The T-11 harness is designed to displace opening shock forces of the reserve parachute equally along the long axis of the jumper's body. </p><p>The main canopy and harness weighs 38 pounds (17 kg), and the reserve assembly 15 pounds (6.8 kg), for a total of 53 pounds (24 kg). The main canopy is 30.6 feet (9.3 m) inflated diameters at the hem. The reserve canopy has a 24 feet (7.3 m) nominal diameter. </p> <h2>Use</h2> <p>The T-11 parachute is in use by the United States armed forces. It is also being adopted by the Canadian and <a>Finnish Defence Forces</a>, first in Europe. It is in use with the <a>Australian Army</a>. </p><p>The system is authorized and certified for use on the <a title=\"Boeing C-17 Globemaster III\">Globemaster</a>, <a title=\"Lockheed C-130 Hercules\">Hercules</a> and <a title=\"Boeing CH-47 Chinook\">Chinook</a> aircraft. </p> <h2>History</h2> <p>During testing led by the US Army's Airborne and Special Operations Test Directorate, the 2nd Brigade Special Troops Battalion of the <a>82nd Airborne Division</a> conducted the first mass tactical jump using the T-11 parachute. </p><p>On July 12, 2011, the U.S. Army temporarily suspended use of all T-11 parachutes following a malfunction-related fatality at <a>Fort Bragg</a>, <a>North Carolina</a>. Incident investigators found potential issues with the packing, inspection, quality control and function of T-11 parachutes. <a>Secretary of the Army</a> <a title=\"John M. McHugh\">John McHugh</a> ordered that usage of the T-11 be suspended until a further investigation was completed and any necessary changes made. This ban was lifted on August 4, 2011. </p><p>On May 30, 2014, another fatality occurred involving the T-11 parachute during a nighttime jump at the Fort Bragg, North Carolina, Holland Drop Zone. The investigation found that the main contributing factor in the accident was the jumpmaster's failure to check the paratrooper's equipment prior to the jump, and the Army implemented policy changes as a result. </p><p>On July 14, 2016, Sgt. Arturo Godinez Valenzuela, 31, a paratrooper from the <a>Mexican Army</a>, died using the T-11 parachute in an 82nd Airborne Division training exercise at Fort Bragg. The cause of death was multiple blunt force injuries during a high-elevation fall. </p> <h2>References</h2> <p> This article incorporates <a title=\"Copyright status of works by the federal government of the United States\">public domain material</a> from the <a href=\"https://peosoldier.army.mil/newpeo/Equipment/Temp.asp?id=CIE_T11\">United States Army</a> </p> <ul><li>Article from Russian journal <a href=\"https://web.archive.org/web/20110810150340/http://18156berkut.livejournal.com/47595.html\">\"Foreign military reviews\" (\"Зарубежное военное обозрение\") №10, 2007г.</a> (in Russian)</li></ul>",
+    "navboxes": []
+  }
+}

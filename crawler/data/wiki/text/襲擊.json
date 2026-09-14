@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "袭击",
+    "keyword": "袭击",
+    "qid": "Q476807"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "襲擊",
+    "article_title": "襲擊",
+    "page_id": 589134,
+    "revision_id": 90327401,
+    "revision_time": "2025-11-28T02:47:48Z",
+    "revision_sha1": "304fd201506b5e71d5133182cbcfb1bea32e360b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90327401&variant=zh-cn",
+    "collected_at": "2026-08-20T06:14:13+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">袭击</span></span>",
+    "html": "<p><b>袭击</b>（英语：raiding；depredation），<b>突袭</b>，是一种<a>攻击</a>行动或军事手段，常常是趁目标不注意或无特别防范之处打击它。单字<b>袭</b>有时也是同样的意思。 </p> <h2>军事</h2> <p><b>袭击</b>是历史久远的军事<a>战术</a>，成功的袭击是<a>攻其不备</a>，是故，偷袭也是一种很常见的说法。 </p> <h3>史例</h3> <p>87年时的例子，东汉护羌校尉<a title=\"傅育（页面不存在）\">傅育</a>想要讨伐叛<a>羌</a>中以<a>迷吾</a>为首的<a>烧当羌</a>，组织了河西、陕西等几个郡准备合攻。但傅育没有等到联军会师就独自进军，夜晚追敌时便被迷吾<b>袭击</b>成功。“......育请发诸郡兵数万人共击羌。未及会，三月，育独进军。迷吾闻之，徙庐落去。育遣精骑三千穷追之，夜，至三兜谷，不设备，迷吾袭击，大破之，杀育及吏士八百八十人。......” </p> <h3>目标</h3> <p>袭击有各种不同的目标，这些目标是有价值且值得牺牲的： </p> <ul><li>杀死主要<a title=\"军事将领（页面不存在）\">军事将领</a>。</li> <li><a>抢劫</a>、掠夺物资，例如粮草或弹药。</li> <li>破坏物资，当条件无法掠夺为己用时便破坏以令敌人无法使用。</li> <li>打击敌人<a>士气</a>，使敌人未来的作战失去冲劲，例如偷袭敌人本营。</li> <li><a>绑架</a>或<a title=\"谋杀\">杀死</a>要员，让敌人失去<a title=\"护卫\">护卫的目标</a>。</li> <li>造成威胁，可令人认为不安全而避开。</li> <li>侵扰道路，使人不敢使用该路线，进而能制造<a>包围</a>机会。</li> <li>援救<a>人质</a>。</li> <li>探敌<a title=\"虚实（页面不存在）\">虚实</a>，获得<a title=\"军情\">情报</a>。</li></ul> <h3>进行</h3> <p>通常进行袭击的都是小规模部队，与大规模部队相比，移动速度较快，也容易隐藏行踪。如古代<a>骑兵</a>要避免产生烟尘被敌人发现，会减少规模，而且容易藏身在林中。为了能攻其不备，选择<a>夜间</a>或是晨昏时展开行动是相当普遍的。 </p><p>一再的确认敌人无防备之后，便可展开袭击行动。然而，达到目标便可立刻收兵。由于战况一直在变化，小规模部队也利于立即指挥。 </p> <h3>装备与技术</h3> <p>这些技术或新科技有利于进行一场袭击。 </p> <ul><li><a title=\"无线电波对讲机（页面不存在）\">无线电波对讲机</a></li> <li><a>夜视镜</a></li></ul> <h2>参考</h2> <h2>参见</h2> <ul><li><a>空袭</a>，空中发动的袭击，或是轰炸。</li> <li><a>突击队</a></li> <li><a>游击队</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "军事战术",
+        "format": "text/html",
+        "sha256": "5fdd526710250b5f3e1e61fa8bca13d20d922e24ce26657495a0608730ce4060",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">军事战术</th></tr><tr><th scope=\"row\" class=\"navbox-group\">基本战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力运用（页面不存在）\">火力</a></li> <li><a title=\"侦察与监视（页面不存在）\">侦察</a></li> <li><a title=\"协同作战（页面不存在）\">协同</a></li> <li><a title=\"步兵战术（页面不存在）\">步兵战术</a></li> <li><a title=\"装甲战术（页面不存在）\">装甲战术</a></li> <li><a title=\"炮兵支援（页面不存在）\">炮兵支援</a></li> <li><a title=\"空中支援（页面不存在）\">空中支援</a></li> <li><a title=\"密接空中支援\">近距离空中支援</a></li> <li><a>制空权</a></li> <li><a>战术轰炸</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特殊地形战术</th><td class=\"navbox-list\"> <ul><li><a title=\"城镇战\">城市战</a></li> <li><a>山地战</a></li> <li><a>丛林战</a></li> <li><a title=\"沙漠战（页面不存在）\">沙漠战</a></li> <li><a title=\"寒带战（页面不存在）\">寒带战</a></li> <li><a title=\"水面战术（页面不存在）\">海上作战</a></li> <li><a>反潜作战</a></li> <li><a title=\"两栖突击（页面不存在）\">两栖作战</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">机动与攻防战术</th><td class=\"navbox-list\"> <ul><li><a title=\"包围\">包围战</a></li> <li><a>侧翼机动</a></li> <li><a title=\"突穿（页面不存在）\">突穿</a></li> <li><a title=\"迂回（页面不存在）\">迂回</a></li> <li><a title=\"防御阵地（页面不存在）\">防御</a></li> <li><a>主动式防御</a></li> <li><a>反击</a></li> <li><a>突袭</a></li> <li><a title=\"埋伏\">伏击</a></li> <li><a>闪电战</a></li> <li><a>游击战</a></li> <li><a title=\"反游击战（页面不存在）\">反游击战</a></li> <li><a>机动战</a></li> <li><a>密集攻击</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">支援与辅助战术</th><td class=\"navbox-list\"> <ul><li><a title=\"电子作战\">电子战</a></li> <li><a>无人机作战</a></li> <li><a title=\"情报支援（页面不存在）\">情报</a></li> <li><a title=\"心理战\">心理作战</a></li> <li><a title=\"错误资讯\">假讯息</a></li> <li><a title=\"欺敌（页面不存在）\">欺敌</a></li> <li><a title=\"军事伪装\">伪装</a></li> <li><a>低可侦测性技术</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">战略与高阶手段</th><td class=\"navbox-list\"> <ul><li><a>战略轰炸</a></li> <li><a>以战养战</a></li> <li><a>斩首行动</a></li> <li><a>非对称作战</a></li> <li><a>封锁</a></li> <li><a>反介入/区域拒止</a></li> <li><a>力量投射</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他常见战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力压制（页面不存在）\">火力压制</a></li> <li><a>纵深防御</a></li> <li><a>消耗战</a></li> <li><a title=\"夜间作战\">夜战</a></li> <li><a title=\"反装甲战术（页面不存在）\">反装甲战术</a></li> <li><a>特种作战</a></li> <li><a title=\"反恐战术（页面不存在）\">反恐战术</a></li> <li><a title=\"空降作战（页面不存在）\">空降作战</a></li> <li><a title=\"撤退\">撤离/撤退</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li> <b><a title=\"Category:军事战术\">分类:军事战术</a></b></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

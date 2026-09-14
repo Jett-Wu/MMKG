@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "达比营",
+    "keyword": "达比营",
+    "qid": "Q1029796"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Darby Military Community",
+    "article_title": "Darby Military Community",
+    "page_id": 14746100,
+    "revision_id": 1365957994,
+    "revision_time": "2026-07-25T12:00:35Z",
+    "revision_sha1": "23bc3c9aa6668f3d90e68c237025ec1a295822f5",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1365957994",
+    "collected_at": "2026-08-21T03:22:37+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Darby Military Community</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Darby Military Community</th></tr><tr><td colspan=\"2\">Near <a>Pisa</a>, <a>Tuscany</a> in Italy</td></tr><tr><td colspan=\"2\"></td></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">Site information</th></tr><tr><th scope=\"row\">Type</th><td>Army base</td></tr><tr><th scope=\"row\">Owner</th><td><a title=\"Ministry of Defence (Italy)\">Ministry of Defence</a></td></tr><tr><th scope=\"row\">Operator</th><td><a>Italian Army</a> and <a>United States Army</a></td></tr><tr><th scope=\"row\">Controlled by</th><td><a title=\"Army Special Forces Command (Italy)\">Italian Army Special Forces Command</a> and US Army Garrison Italy</td></tr><tr><th scope=\"row\">Condition</th><td>Operational</td></tr><tr><th scope=\"row\">Website</th><td><a href=\"https://home.army.mil/italy/index.php/about/Garrison/public-affairs/camp-darby\">Official website (US Army Garrison Italy)</a></td></tr><tr><th colspan=\"2\">Location</th></tr><tr><td colspan=\"2\">DarbyLocation in Italy</td></tr><tr><th scope=\"row\">Coordinates</th><td><a href=\"https://geohack.toolforge.org/geohack.php?pagename=Darby_Military_Community&amp;params=43_38_N_10_19_E_type:landmark\">43°38′N 10°19′E / 43.633°N 10.317°E / 43.633; 10.317</a></td></tr><tr><th colspan=\"2\">Site history</th></tr><tr><th scope=\"row\">Built</th><td>1952 (1952)</td></tr><tr><th scope=\"row\">In use</th><td>1952 – present</td></tr></tbody></table> <p>The <b>Darby Military Community</b>, previously known as <b>Camp Darby</b>, is a <a>United States</a> military complex in <a>Italy</a> located between <a>Pisa</a> and <a>Livorno</a>. It is under Italian military control and can be managed anytime by Italian authorities. The Northern part of the base has been transferred to the <a>Italian Army</a>, which transferred its <a title=\"Army Special Forces Command (Italy)\">Special Forces Command</a> to Darby on 10 June 2020. </p><p>The base was formally dedicated on 15 November 1952 as Camp Darby, and is named in memory of Brigadier General <a title=\"William Orlando Darby\">William O. Darby</a>, Assistant Division Commander of the <a title=\"10th Mountain Division (United States)\">10th Mountain Division</a>, who was killed by enemy artillery on 30 April 1945 on the shore of <a>Lake Garda</a>, Italy. The main square on Camp Darby is dedicated to the memory of Pvt. <a title=\"Masato Nakae\">Masato “Curly” Nakae</a>, a Japanese-American soldier who fought during <a>World War II</a> in the vicinity of <a>Pisa</a> with the 442nd Regimental Combat Team and the 100th Infantry Battalion (Separate) who was awarded the <a>Medal of Honor</a> for his heroic acts. </p><p>Camp Darby is home to the Darby Military Community, the 405th Army Field Support Battalion- Africa, 839th Transportation Battalion, and 731st Munitions Squadron. </p><p>During the late 1980s and early 1990s, the 7th Medical Command had its United States Army Europe (USAREUR) Contingency Hospital warehoused here. The 100 bed Contingency Hospital was congressionally mandated after the 1983 <a title=\"1983 Beirut barracks bombing\">bombing of the Marine Corps barracks</a> in Beirut, Lebanon. Its mission was to be prepared upon 18 hours' notice from Congress to respond to any terrorist or <a title=\"Natural disaster\">natural disaster</a> in the eastern hemisphere. The unit drew its staff from hospitals throughout Europe and deployed in support of Display Determination exercises in Turkey (1987 and 1989) and northern Italy (1988). </p><p>In 2012 the U.S. Army announced that the Garrison at Camp Darby would be realigned as a satellite installation of USAG Vicenza at <a>Caserma Ederle</a> with some reduction in staffing and would be referred to in the future as Darby Military Community. </p> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://home.army.mil/italy/index.php/about/Garrison/public-affairs/camp-darby\">Official website</a></li></ul>",
+    "navboxes": []
+  }
+}

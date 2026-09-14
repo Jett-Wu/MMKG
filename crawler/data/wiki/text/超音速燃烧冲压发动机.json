@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "超燃冲压发动机",
+    "keyword": "超燃冲压发动机",
+    "qid": "Q60591"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "超音速燃烧冲压发动机",
+    "article_title": "超音速燃烧冲压发动机",
+    "page_id": 1097327,
+    "revision_id": 91412364,
+    "revision_time": "2026-02-06T01:14:57Z",
+    "revision_sha1": "d7a3a2ae243a59b80423955f49736c40d93e7267",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91412364&variant=zh-cn",
+    "collected_at": "2026-08-21T02:59:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">超音速燃烧冲压发动机</span></span>",
+    "html": "<figure><figcaption><a>X-43A</a>艺术效果图，超音速燃烧冲压发动机在其下面</figcaption></figure> <figure><figcaption> （a）涡轮喷气发动机，（b）冲压发动机，（c）超音速燃烧冲压发动机：压缩，燃烧和膨胀区域。</figcaption></figure> <p><b>超音速燃烧冲压发动机</b>（英语：<b>S</b>upersonic <b>c</b>ombustion <b>Ramjet</b>，缩写：<b>Scramjet</b>，中文简称<b>超燃冲压发动机</b>）是一种进气流速超过<a>音速</a>的航空用<a>冲压发动机</a>，属进气式<a>喷气发动机</a>的一类。超音速燃烧冲压发动机与一般的冲压发动机虽然都被使用在<a>超音速</a>飞行器上，但其关键的差异在于冲压发动机的进气在实际进入燃烧室之前，需经过适当的导流减速到<a>次音速</a>，但超音速燃烧冲压发动机的进气仍可保持在超音速状态，因此可达到更高的飞行速度。目前人类曾制造出、飞行速度最快的进气发动机飞行器——<a title=\"美国航太总署\">美国国家航空航天局</a>所开发的<a title=\"X-43A\">X-43A极音速无人实验机</a>，就是搭载超音速燃烧冲压发动机作为动力来源。 </p> <h2>参见</h2> <ul><li><a>冲压式喷气发动机</a></li> <li><a>X-7试验机</a></li> <li><a>X-43试验机</a></li> <li><a>X-51乘波者试验机</a></li> <li><a>WU-14高超音速飞行器</a></li> <li><a>东风-17高超音速弹道导弹</a></li> <li><a>锆石导弹</a></li> <li><a title=\"先锋 (高超音速滑翔飞行器)\">先锋</a></li> <li><a title=\"Hypersonic Technology Demonstrator Vehicle（页面不存在）\">Hypersonic Technology Demonstrator Vehicle</a></li> <li><a title=\"SABRE (rocket engine)（页面不存在）\">SABRE (rocket engine)</a></li></ul> <h2>外部链接</h2> <ul><li><a href=\"http://www.cnki.com.cn/Article/CJFDTotal-ZTPL199508018.htm\">开拓航空航天动力装置的新领域——评介《超音速燃烧与超音速燃烧冲压发动机》</a> （<a href=\"//web.archive.org/web/20160304113819/http://www.cnki.com.cn/Article/CJFDTotal-ZTPL199508018.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

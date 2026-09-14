@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "巴克纳堡",
+    "keyword": "巴克纳堡",
+    "qid": "Q8564711"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Fort Buckner",
+    "article_title": "Fort Buckner",
+    "page_id": 27442863,
+    "revision_id": 1326647772,
+    "revision_time": "2025-12-10T02:23:11Z",
+    "revision_sha1": "2234efe0c17423c998aab95a5e15f5ffe310048a",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1326647772",
+    "collected_at": "2026-08-20T08:34:14+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Fort Buckner</span></span>",
+    "html": "<p><b>Fort Buckner</b> is a <a>United States Army</a> base located immediately south of <a>Camp Foster</a>, near <a>Futenma</a>, on <a title=\"Okinawa Island\">Okinawa</a>, Japan, falling under control of <a>United States Army, Japan</a>. The <a title=\"78th Signal Battalion (United States)\">78th Signal Battalion</a> is the only unit on this small installation and assumed all <a>United States Army Signal Corps</a> duties in Japan after the 58th Signal Battalion was inactivated in 2012. The 78th Signal Battalion operates a part of the <a>Defense Satellite Communications System</a> from Fort Buckner. All local Army-specific support for the unit is located on <a>Torii Station</a>, but due to the joint force nature of United States military operations on <a title=\"Okinawa Island\">Okinawa</a>, many ancillary services for Fort Buckner units are located on Camp Foster and <a>Kadena Air Base</a>. Fort Buckner was named in honor of <a title=\"Lieutenant general (United States)\">Lieutenant General</a> <a>Simon Bolivar Buckner, Jr.</a>, who was killed in action while commanding the <a title=\"Tenth United States Army\">Tenth Army</a> during the <a>Battle of Okinawa</a> during <a>World War II</a>. </p><p>The Utility Tactical Transport Helicopter Company, the first <a title=\"Armed helicopter\">armed helicopter</a> company in the United States Army, was activated on July 25, 1961 at Fort Buckner. </p> <h2>References</h2> <p><a href=\"https://geohack.toolforge.org/geohack.php?pagename=Fort_Buckner&amp;params=26_17_39_N_127_46_41_E_\">26°17′39″N 127°46′41″E / 26.29417°N 127.77806°E / 26.29417; 127.77806</a> </p>",
+    "navboxes": [
+      {
+        "title": "United States Army Pacific",
+        "format": "text/html",
+        "sha256": "88cd8f3179385a6519300219ae87504f7e17a29680ed1a98236f22e3ef66076e",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>United States Army Pacific</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">Corps</th><td class=\"navbox-list\"> <ul><li><a title=\"I Corps (United States)\">I Corps</a></li></ul> </td><td rowspan=\"6\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">Field armies</th><td class=\"navbox-list\"> <ul><li><a title=\"Eighth Army (United States)\">Eighth Army</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Major bases</th><td class=\"navbox-list\"> <ul><li><a>Camp Humphreys</a></li> <li><a>Camp Zama</a></li> <li><a>Fort Shafter</a></li> <li><a>Joint Base Lewis–McChord</a></li> <li><a>Schofield Barracks</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Supporting bases</th><td class=\"navbox-list\"> <ul><li><a>Camp Henry</a></li> <li><a>Camp Walker</a></li> <li><a>Fort Buckner</a></li> <li><a>Joint Base Pearl Harbor–Hickam</a></li> <li><a>Torii Station</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Major units</th><td class=\"navbox-list\"> <ul><li><a title=\"United States Army, Japan\">United States Army Japan</a></li> <li><a>94th Army Air and Missile Defense Command</a></li> <li><a>8th Theater Sustainment Command</a></li> <li><a title=\"311th Signal Command (United States)\">311th Signal Command</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Other units</th><td class=\"navbox-list\"> <ul><li><a>9th Mission Support Command</a></li> <li><a title=\"196th Infantry Brigade (United States)\">196th Infantry Brigade</a></li> <li><a title=\"500th Military Intelligence Brigade (United States)\">500th Military Intelligence Brigade</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

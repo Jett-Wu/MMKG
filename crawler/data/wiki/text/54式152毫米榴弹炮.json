@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "54式152毫米榴弹炮",
+    "keyword": "54式152毫米榴弹炮",
+    "qid": "Q16078811"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "54式152毫米榴弹炮",
+    "article_title": "54式152毫米榴弹炮",
+    "page_id": 3834046,
+    "revision_id": 84513086,
+    "revision_time": "2024-10-08T16:27:52Z",
+    "revision_sha1": "fa827dab01be749dd6cfa6f7f03637eb455e467e",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=84513086&variant=zh-cn",
+    "collected_at": "2026-08-20T16:21:23+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">54式152毫米榴弹炮</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> 54式152毫米榴弹炮 </th></tr><tr><th scope=\"row\">类型</th><td>榴弹炮</td></tr><tr><th scope=\"row\">原产地</th><td> <a>中华人民共和国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>1954年-1980年</td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发日期</th><td>1954</td></tr><tr><th scope=\"row\">生产商</th><td>国营127厂</td></tr><tr><th scope=\"row\">生产日期</th><td>1954-1980</td></tr><tr><th scope=\"row\">制造数量</th><td>不详</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>战斗重量: 3649 kg</td></tr><tr><th scope=\"row\">长度</th><td>7558毫米（行军状态）</td></tr><tr><th scope=\"row\"><a>枪管</a>长度</th><td>7558mm</td></tr><tr><th scope=\"row\">宽度</th><td>不详</td></tr><tr><th scope=\"row\">高度</th><td>不详</td></tr><tr><th scope=\"row\">操作人数</th><td>7</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\"><a>炮弹</a>重量</th><td>39.9公斤</td></tr><tr><th scope=\"row\"><a>口径</a></th><td>152.4 mm</td></tr><tr><th scope=\"row\">后膛</th><td>间断式螺旋炮闩</td></tr><tr><th scope=\"row\"><a title=\"后座力\">后坐力</a></th><td>液压气动元件</td></tr><tr><th scope=\"row\">载具</th><td>纵向分离双炮尾拖架结构</td></tr><tr><th scope=\"row\">射击仰角</th><td>-3°到 63.5°</td></tr><tr><th scope=\"row\">回旋角度</th><td>35°</td></tr><tr><th scope=\"row\"><a>射速</a></th><td>每分钟4发</td></tr><tr><th scope=\"row\"><a>枪口初速</a></th><td>508米/秒（榴弹）</td></tr><tr><th scope=\"row\">最大射程</th><td>12.4 km</td></tr></tbody></table> <p><b>54式152毫米榴弹炮</b>是<a>中华人民共和国</a>设计制造的一款军属152毫米牵引式榴弹炮。该炮于1954年设计制造，1955年定型，1956年列装解放军。系苏联<a title=\"M1943（D-1式）152毫米榴弹炮（页面不存在）\">M1943（D-1式）152毫米榴弹炮</a>授权生产，54式152毫米榴弹炮在列装后在80年代前成为解放军军属炮兵团榴炮营的第一代大口径压制火炮。该炮在80年代开始逐步退出现役，被第二代大口径压制火炮<a>66式152毫米加榴炮</a>取代。 </p><p>倍径49.6，射程近。 </p> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/MSR-T4",
+    "keyword": "AN/MSR-T4",
+    "qid": "Q4652859"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "AN/MSR-T4",
+    "article_title": "AN/MSR-T4",
+    "page_id": 38290756,
+    "revision_id": 1331085207,
+    "revision_time": "2026-01-04T12:02:37Z",
+    "revision_sha1": "1de91c4f754fb3e0fe2636f2016a2e1b9c60495b",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1331085207",
+    "collected_at": "2026-08-20T16:37:37+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/MSR-T4</span></span>",
+    "html": "<p> The <b>AN/MSR-T4 Threat Reaction Analysis Indicator System</b> (TRAINS) is a <a title=\"Radar\">radar</a> receiver/data processing system to evaluate training performance of attack aircraft crews of the <a>United States Air Force</a>. TRAINS evaluated the crew's <a>Electronic Countermeasures</a> (ECM) against air defense radar by analyzing \"the accuracy and effectiveness of inflight ECM performance for combat aircraft ECM pods and internal ECM suite\". It captured, recorded, and analyzed transmissions (e.g., jamming against a ground radar) from aircraft responding to threats simulated by the <a title=\"US Dynamics AN/MST-T1 Multiple Threat Emitter Simulator (page does not exist)\">US Dynamics AN/MST-T1 Multiple Threat Emitter Simulator</a> (MUTES) to which the TRAINS was slaved for pointing toward the aircraft. TRAINS data identified the EWO's actions, response times, etc.; and the system included a VHF/UHF receiver and training set. </p><p>TRAINS was developed under <a>Electronic Systems Division</a> program 806L after the 1991 <a>Gulf War</a> which identified electronic warfare \"shortfalls\" and was funded for overhaul in 1999 (Defense Systems Inc.added narrowband receivers to the system in 2006.) In 1976, an MSQ-T4 [<i><a title=\"Sic\">sic</a></i>] was proposed as an \"emitter\" in the <a>General Dynamics</a> range design (Range Instrumentation System) for the electronic threat environment at the Hill/Westover/Dugway Ranges (\"AFLC Test Range Complex\"), and a TRAINS was at the Smoky Hill Air National Guard Range c. 2003. </p><p>In accordance with the <a>Joint Electronics Type Designation System</a> (JETDS), the \"<i>AN/MSR-T4</i>\" designation represents the 4th design of an Army-Navy electronic device for ground mobile special receiver training equipment. The JETDS system also now is used to name all <a>Department of Defense</a> electronic systems. </p> <h2>See also</h2> <ul><li><a>List of military electronics of the United States</a></li> <li><a>Joint Electronics Type Designation System</a> – Unclassified designation system for United States military electronic equipment</li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

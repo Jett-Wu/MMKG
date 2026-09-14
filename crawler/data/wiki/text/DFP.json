@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Defensive fighting position",
+    "keyword": "Defensive fighting position",
+    "qid": "Q234441"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "DFP",
+    "article_title": "DFP",
+    "page_id": 8059447,
+    "revision_id": 87740496,
+    "revision_time": "2025-06-14T00:55:33Z",
+    "revision_sha1": "6d22f8d5c14171ef943225f1dd4d704ee45c3233",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87740496&variant=zh-cn",
+    "collected_at": "2026-08-20T23:07:17+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">DFP</span></span>",
+    "html": "<p><b>DFP</b>可以指： </p> <h2>政党</h2> <ul><li><a>德国进步党</a>，Deutsche Fortschrittspartei</li> <li><a>自由联盟 (德国)</a>的前身，德国自由思想党，Deutsche Freisinnige Partei</li> <li><a title=\"多米尼克自由党（页面不存在）\">多米尼克自由党</a>，Dominica Freedom Party</li></ul> <h2>其它</h2> <ul><li><a>散兵坑</a>，Defensive fighting position</li> <li><a>二异丙基氟磷酸</a>，Diisopropyl fluorophosphate</li> <li><a>二氟苯酚</a>，Diflurophenol</li></ul>",
+    "navboxes": []
+  }
+}

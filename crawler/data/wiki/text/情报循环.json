@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "基本情报",
+    "keyword": "基本情报",
+    "qid": "Q3268831"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "情报循环",
+    "article_title": "情报循环",
+    "page_id": 1055576,
+    "revision_id": 75063965,
+    "revision_time": "2022-12-15T01:46:27Z",
+    "revision_sha1": "0a669fcfba49659f42eee5bf7bf10adf421184af",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=75063965&variant=zh-cn",
+    "collected_at": "2026-08-21T00:29:31+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">情报循环</span></span>",
+    "html": "<p>传统的<b>情报循环</b>（<b>intelligence cycle</b>，又译<b>情报过程</b>）的概念描述了<a>民事</a>或<a>军事</a><a>情报机构</a>或执法机构处理<a>情报</a>的一个基本循环过程，是一个有重复节点组成的封闭环路。 </p><p>情报循环包括以下阶段：识别决策者的情报需求、情报收集、情报处理、<a>情报分析</a>，并出版情报产品。然后，决策者提供反馈和提出修订的要求，于是这条环路就形成了。 </p> <h2>需求导向</h2> <p>情报需求是为了满足决策者的情报目标而制定的。在<a>美国</a>的<a>联邦政府</a>，情报需求可能出自<a>白宫</a>或<a>国会</a>。在<a>北约</a>系统中，指挥官使用“需求表”（有时称“情报基本要素”\"Essential Elements of Intelligence\"，简称 EEIs）启动一个情报循环。 </p> <h2>情报收集</h2> <p>为了响应情报需求，情报人员要制定一个情报收集计划，以便有效使用现有<a>资源</a>和<a>方法</a>，并从其他<a>情报机构</a>寻求<a>情报</a>。根据<a>组织</a>状况及其获得准入许可的<a>资源</a>状况，情报资源可能包括HUMINT（人力情报）， IMINT （图像情报），ELINT（电子情报），GIGINT（信号情报），OSINT（公开或开源情报）等 </p> <h2>情报整理</h2> <p>一旦成功执行了收集计划并且获得了信息，就要进入情报整理阶段。这涉及到翻译外文的原始情报资料、评价信息的相关性和可靠性、整理的原始情报，为情报开发做准备。 </p> <h2>情报分析</h2> <p><a>情报分析</a>揭示了被处理信息的意义和含义，并通过整合离散的信息将这种意义和含义集中表达出来，以识别隐含信息和模式，然后解释任何新开发的知识的意义。 </p> <h2>情报传播</h2> <p>情报产品产生后，会根据决策者的要求和报告要求采取多种表现形式。一个情报组织或情报团体通常将众多不同种类的情报分成不同的紧急层次。例如，一个迹象和预警（I&amp;W）报告需要比年度报告更高的优先级。 </p> <h2>信息反馈</h2> <p>情报循环是一个封闭环，所以信息反馈来自情报循环起始端的决策者。 </p> <ul><li><a href=\"http://www.imagery-intelligence.com/\">IMINT imagery intelligence</a> （<a href=\"//web.archive.org/web/20200513124114/http://www.imagery-intelligence.com/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": [
+      {
+        "title": "谍报斗争",
+        "format": "text/html",
+        "sha256": "815afea777d04a6abf0d43ebf292092b57f5cb2af5741d8c4fccd8ef9d507ba8",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">谍报斗争</th></tr><tr><th scope=\"row\" class=\"navbox-group\">情报搜集</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"人力情报（页面不存在）\">人力情报</a></th><td class=\"navbox-list\"> <ul><li><a>间谍</a></li> <li><a>黑色行动</a></li> <li><a>黑袋行动</a></li> <li><a>密码学</a></li> <li><a title=\"死信箱（页面不存在）\">死信箱</a></li> <li><a>监视</a></li> <li><a>窃听</a></li> <li><a>假旗行动</a></li> <li><a>商业间谍</a></li> <li><a title=\"审问（页面不存在）\">审问</a></li> <li><a>数字电台</a></li> <li><a title=\"身份掩护\">官方掩护</a></li> <li><a title=\"非官方卧底\">非官方掩护</a></li> <li><a>隐写术</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>信号情报</a></th><td class=\"navbox-list\"> <ul><li><a>密码学</a></li> <li><a title=\"信号情报机构列表（页面不存在）\">信号情报机构列表</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"测量与特征识别情报（页面不存在）\">测量与特征识别情报</a></th><td class=\"navbox-list\"> <ul><li><a title=\"核情报（页面不存在）\">核情报</a></li> <li><a title=\"地球物理情报（页面不存在）\">地球物理情报</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其它情报</th><td class=\"navbox-list\"> <ul><li><a>公开来源情报</a></li> <li><a title=\"图像情报（页面不存在）\">图像情报</a></li> <li><a>地理空间情报</a></li> <li><a title=\"金融情报（页面不存在）\">金融情报</a></li> <li><a title=\"技术情报（页面不存在）\">技术情报</a></li> <li><a title=\"市场情报（页面不存在）\">市场情报</a></li> <li><a title=\"文化情报（页面不存在）\">文化情报</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">情报分析</th><td class=\"navbox-list\"> <ul><li><a>情报分析</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">反间谍</th><td class=\"navbox-list\"> <ul><li><a>反间谍</a></li> <li><a title=\"反情报机构列表（页面不存在）\">反情报机构列表</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

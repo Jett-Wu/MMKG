@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "札甲",
+    "keyword": "札甲",
+    "qid": "Q574574"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "札甲",
+    "article_title": "札甲",
+    "page_id": 5068586,
+    "revision_id": 82300299,
+    "revision_time": "2024-04-17T10:48:43Z",
+    "revision_sha1": "d0e3bdae72160c5582d91fe8a7bfb088dd1022c1",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=82300299&variant=zh-cn",
+    "collected_at": "2026-08-21T00:00:43+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">札甲</span></span>",
+    "html": "<figure><figcaption>西汉时期的铁制札甲。</figcaption></figure> <p><b>札甲</b>（Lamellar armour）是用许多长方形甲片（材质包括<a>铁</a>片、<a>革</a>片或<a>青铜</a>片）排起而成盔甲。札甲在东欧、中东至远东地区皆被广泛使用。 </p> <figure><figcaption>札甲的其中一种编缀方式。</figcaption></figure> <h2>历史</h2> <p>东周时已有由皮革制成的札甲。考古发现过战国晚期的铁甲片，长6至7.8公分，宽5.3至6.9公分，《吕氏春秋·贵卒》记载“衣铁甲、操铁杖以战”。秦代时可能已经有金属札甲。西汉时铁制札甲已成为主流，以麻绳或皮条来编缀甲片。札甲在中国一直使用到清朝。 </p><p>拜占庭的重骑兵会穿着札甲。 </p> <ul> <li> 穿札甲的秦朝战车兵俑。 </li> <li> 日本的札甲。 </li> <li> 拜占庭绘画中的札甲。 </li> <li> 20世纪初穿着札甲的<a>科里亚克人</a>。 </li> </ul> <h2>参考</h2>",
+    "navboxes": [
+      {
+        "title": "盔甲类型",
+        "format": "text/html",
+        "sha256": "a8e25e14b54cd6f8715dab9435f35ce46608acf6f9e58524820a77b952bdb6b5",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>盔甲</a>类型</th></tr><tr><th scope=\"row\" class=\"navbox-group\">历史盔甲</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">按种类划分</th><td class=\"navbox-list\"> <ul><li><a>肌肉胸甲</a></li> <li><a>札甲</a></li> <li><a>层甲</a> <ul><li><a title=\"薄片甲（页面不存在）\">薄片甲</a></li></ul></li> <li><a>鳞甲</a></li> <li><a>锁子甲</a></li> <li><a>板链甲</a></li> <li><a>板甲</a></li> <li><a title=\"皮甲（页面不存在）\">皮甲</a></li> <li><a>环甲</a></li> <li><a>条板甲</a></li> <li><a>护心镜</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">中国盔甲</th><td class=\"navbox-list\"> <ul><li><a>商周甲胄</a></li> <li><a>髹漆甲</a></li> <li><a>玄甲</a></li> <li><a>筒袖铠</a></li> <li><a>两当甲</a></li> <li><a>明光铠</a></li> <li><a title=\"中国锁子甲\">环锁铠</a></li> <li><a>绢甲</a></li> <li><a title=\"山文甲（页面不存在）\">山文甲</a></li> <li><a>步人甲</a></li> <li><a>罩甲</a></li> <li><a>布面甲</a></li> <li><a>纸甲</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">日本盔甲</th><td class=\"navbox-list\"> <ul><li><a>短甲</a></li> <li><a>挂甲</a></li> <li><a>大铠</a></li> <li><a>胴丸</a></li> <li><a>腹卷</a></li> <li><a>母衣</a></li> <li><a title=\"卡鲁塔（页面不存在）\">卡鲁塔</a></li> <li><a title=\"龟甲 (盔甲)（页面不存在）\">龟甲</a></li> <li><a title=\"锁帷子（页面不存在）\">锁帷子</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">现代盔甲</th><td class=\"navbox-list\"> <ul><li><a title=\"Ceramic plate（页面不存在）\">Ceramic plate</a></li> <li><a title=\"Doron Plate（页面不存在）\">Doron Plate</a></li> <li><a>克维拉</a></li> <li><a title=\"Kevlar KM2（页面不存在）\">Kevlar KM2</a></li> <li><a title=\"Gold Flex（页面不存在）\">Gold Flex</a></li> <li><a title=\"Ballistic nylon（页面不存在）\">Ballistic nylon</a></li> <li><a>防弹背心</a></li> <li><a>防弹胸甲</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">虚构盔甲</th><td class=\"navbox-list\"> <ul><li><a>带链甲</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

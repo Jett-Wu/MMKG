@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Trijicon",
+    "keyword": "Trijicon",
+    "qid": "Q2909115"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "Trijicon",
+    "article_title": "Trijicon",
+    "page_id": 7090602,
+    "revision_id": 92847461,
+    "revision_time": "2026-05-30T00:39:33Z",
+    "revision_sha1": "0e2ffade834cedd115d0c361b026c9180872eb7f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92847461&variant=zh-cn",
+    "collected_at": "2026-08-20T23:46:15+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">Trijicon</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Trijicon</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\"><a title=\"Category:公司\">公司类型</a></th><td><a>私人公司</a></td></tr><tr><th scope=\"row\">公司前身</th><td>Armson USA</td></tr><tr><th scope=\"row\">成立</th><td>1981年（1981）</td></tr><tr><th scope=\"row\"><a title=\"组织创始人\">创办人</a></th><td>Glyn Bindon</td></tr><tr><th scope=\"row\">总部</th><td><a>密歇根州</a><a title=\"威克瑟姆（页面不存在）\">威克瑟姆</a></td></tr><tr><th scope=\"row\">业务范围</th><td>全球</td></tr><tr><th scope=\"row\"><a>产业</a></th><td>军用电子光学用品</td></tr><tr><th scope=\"row\">产品</th><td><a>先进战斗光学瞄准镜</a>、<a>红点镜</a>、<a title=\"瞄准镜\">精确倍率瞄具</a></td></tr><tr><th scope=\"row\">网站</th><td><a href=\"http://trijicon.com\">trijicon.com</a></td></tr><tr><th scope=\"row\">备注</th><td><a>美军</a>承包商</td></tr></tbody></table> <p><b>Trijicon</b>是一家位于<a>美国</a><a>密歇根州</a>威克瑟姆，设计并生产军用光学瞄具用品的公司。Trijicon专门研发使用<a title=\"氚管\">氚</a>、<a title=\"光导纤维\">光纤</a>、<a title=\"发光二极管\">LED</a>等发光方式的自发光瞄具及<a>夜视仪</a>。Trijicon的公司名来自于英文“<a>氚</a>”（<b>tri</b>tium）和“<a title=\"圣像画\">像画</a>”（<b>icon</b>）的结合，而字母“j”则是个起到方便连接作用的<a>辅音</a>。 </p><p>Trijicon亦是为美国军队提供<a>先进战斗光学瞄准镜</a>（ACOG）和RX01<a>红点镜</a>的承包商，其产品在军警、民用市场亦有销售。 </p> <h2>历史</h2> <p>Trijicon的创办人Glyn Bindon在1981年时成立<b>Armson USA</b>，主要进口销售<a>南非</a>生产的氚-光纤自发光瞄具Armson OEG。Armson OEG发明于1981年，并于1983年发售。此款瞄具因提供了多种手枪和霰弹枪的安装配件而十分受欢迎。 </p><p>1985年，Bindon将公司重组为Trijicon，并开始生产手枪的夜间瞄具。1987年，Trijicon发布了其最著名的产品——TA01 4x32<a>先进战斗光学瞄准镜</a>（ACOG）。 </p> <h2>争议</h2> <p>2010年1月18日，<a>ABC新闻</a>报导Trijicon在出售予<a>美军</a>的<a title=\"先进战斗光学瞄准镜\">ACOG</a>侧面刻上了<a>圣经</a>经文。此举遭到法律和宗教组织反对，Trijicon随后亦停止了该行为，并向客户提供移除经文刻印的工具组。 </p> <h2>参见</h2> <ul><li>Aimpoint AB</li> <li><a>EOTECH</a></li> <li><a title=\"雷神ELCAN光学技术\">ELCAN光学技术</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

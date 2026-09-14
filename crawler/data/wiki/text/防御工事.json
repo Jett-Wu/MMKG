@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "防御工事",
+    "keyword": "防御工事",
+    "qid": "Q57821"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "防御工事",
+    "article_title": "防御工事",
+    "page_id": 1132541,
+    "revision_id": 92072156,
+    "revision_time": "2026-03-28T09:38:32Z",
+    "revision_sha1": "3408f1c68dbfc03e7eb04304b498eafb32b7c7f3",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92072156&variant=zh-cn",
+    "collected_at": "2026-08-20T08:30:00+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">防御工事</span></span>",
+    "html": "<figure><figcaption><a title=\"故宫\">北京故宫</a>的<a>城墙</a>与<a>角楼</a></figcaption></figure> <figure><figcaption><a>万里长城</a></figcaption></figure> <figure><figcaption>地对空导弹隐藏在防御工事</figcaption></figure> <p><b>防御工事</b>，在<a>军事学</a>中，指的是为加强抵御军事攻击而建立的任何设施。防御工事通常有两种类型：永久防御工事和野战防御工事。永久性防御工事包含堡垒和部队掩体。野战工事是在与敌人接触或即将发生接触时建造，包含（使用武器之）工事阵地，清除地雷、铁丝网等障碍物。 </p><p>野战防御工事和永久性防御工事皆经常利用环境中的障碍物，如人工或天然河道，并通常进行伪装或以其他方式隐藏。这两种类型的目的都是帮助防御者自己方力量和武器中取得最大优势，同时防止敌人充分利用己方资源。 </p> <h2>参看</h2> <ul><li><a>马奇诺防线</a></li> <li><a>防卫战</a></li> <li><a>要塞</a></li> <li><a>城墙</a></li> <li><a>隘门</a></li> <li><a>壕沟</a></li> <li><a>城郭</a></li></ul> <h2>参考资料</h2> <h2>外部链接</h2> <ul><li><a href=\"http://www.fsgfort.com\">堡垒研究小组</a> （<a href=\"//web.archive.org/web/20100329081435/http://www.fsgfort.com/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"https://web.archive.org/web/20181205190113/http://www.militaryarchitecture.com\">军事建筑</a>，存档于<a title=\"Wayback Machine\">互联网档案馆</a>（存档日期 5 December 2018）</li> <li><a href=\"http://www.icofort.org\">ICOFORT</a> （<a href=\"//web.archive.org/web/20241218224308/http://www.icofort.org/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": [
+      {
+        "title": "日本城郭相关用语",
+        "format": "text/html",
+        "sha256": "1069d5f801cf67b1b60d4ebb3846499ca603dd1b904dc7a246b04da0c005d5e0",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">日本城郭相关用语</th></tr><tr><th scope=\"row\" class=\"navbox-group\">总论、一览</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>城 (日本)</a></li> <li><a>日本城堡列表</a></li> <li><a title=\"天守一览（页面不存在）\">天守一览</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">筑城</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">绳张 (设计)</th><td class=\"navbox-list\"> <ul><li><a>防御工事</a></li> <li><a title=\"山城 (城郭)\">山城</a></li> <li><a title=\"海城 (城郭)（页面不存在）\">海城</a></li> <li><a>平山城</a></li> <li><a title=\"平城 (城郭分类)\">平城</a></li> <li><a>居城</a></li> <li><a title=\"本城（页面不存在）\">本城</a></li> <li><a>支城</a></li> <li><a>曲轮</a></li> <li><a>本丸</a></li> <li><a title=\"总构（页面不存在）\">总构</a></li> <li><a>城下町</a></li> <li><a>南九州型城郭</a></li> <li><a>环濠城馆</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">普请 (土木)</th><td class=\"navbox-list\"> <ul><li><a title=\"普请（页面不存在）\">普请</a></li> <li><a>构 (建筑)</a></li> <li><a title=\"虎口 (城郭)（页面不存在）\">虎口</a></li> <li><a>堀</a></li> <li><a title=\"切岸（页面不存在）\">切岸</a></li> <li><a title=\"犬走（页面不存在）\">犬走</a></li> <li><a title=\"土垒（页面不存在）\">土垒</a></li> <li><a title=\"石墙\">石垣</a></li> <li><a title=\"登石垣（页面不存在）\">登石垣</a></li> <li><a title=\"石垣之积方（页面不存在）\">石垣之积方</a></li> <li><a title=\"转用石（页面不存在）\">转用石</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">作事 (建筑)</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">建筑</th><td class=\"navbox-list\"> <ul><li><a>城门</a></li> <li><a>大手门</a></li> <li><a title=\"搦手门（页面不存在）\">搦手门</a></li> <li><a title=\"塀 (城郭)（页面不存在）\">塀 (城郭)</a></li> <li><a title=\"橹 (城郭)（页面不存在）\">橹 (城郭)</a></li> <li><a>天守</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">部位</th><td class=\"navbox-list\"> <ul><li><a>𩾇</a></li> <li><a title=\"博风板\">破风</a></li> <li><a title=\"石落（页面不存在）\">石落</a></li> <li><a title=\"狭间（页面不存在）\">狭间</a></li> <li><a title=\"穴藏（页面不存在）\">穴藏</a></li> <li><a title=\"唐造（页面不存在）\">唐造</a></li></ul> </td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">历史</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">古代</th><td class=\"navbox-list\"> <ul><li><a title=\"环濠集落（页面不存在）\">环濠集落</a></li> <li><a>古代山城</a></li> <li><a title=\"神笼石（页面不存在）\">神笼石</a></li> <li><a>城栅</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">中世纪</th><td class=\"navbox-list\"> <ul><li><a title=\"防垒（页面不存在）\">防垒</a></li> <li><a>元寇防垒</a></li> <li><a title=\"守护所（页面不存在）\">守护所</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">近世</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">织丰时代</th><td class=\"navbox-list\"> <ul><li><a title=\"穴太众（页面不存在）\">穴太众</a></li> <li><a title=\"御土居（页面不存在）\">御土居</a></li> <li><a>倭城</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">江户时代</th><td class=\"navbox-list\"> <ul><li><a>一国一城令</a></li> <li><a>武家诸法度</a></li> <li><a title=\"城绘图（页面不存在）\">城绘图</a></li> <li><a title=\"正保国绘图（页面不存在）\">正保国绘图</a></li> <li><a title=\"正保城绘图（页面不存在）\">正保城绘图</a></li> <li><a title=\"破城（页面不存在）\">破城</a></li> <li><a title=\"废城（页面不存在）\">废城</a></li> <li><a title=\"天守\">御三阶橹</a></li> <li><a>阵屋</a></li> <li><a title=\"外城制（页面不存在）\">外城制</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">江户末期</th><td class=\"navbox-list\"> <ul><li><a>台场</a></li> <li><a>星形要塞</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">近现代</th><td class=\"navbox-list\"> <ul><li><a title=\"废城令（页面不存在）\">废城令</a></li> <li><a>现存天守</a></li> <li><a title=\"城迹（页面不存在）\">城迹</a></li> <li><a>日本100名城</a> <ul><li><a title=\"续日本100名城\">续</a></li></ul></li> <li><a title=\"御城祭（页面不存在）\">御城祭</a></li> <li><a title=\"全国城大会（页面不存在）\">全国城大会</a></li> <li><a title=\"全国山城大会（页面不存在）\">全国山城大会</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻城战</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>攻城战</a></li> <li><a title=\"一夜城（页面不存在）\">一夜城</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"茶志（页面不存在）\">茶志（阿伊努城堡）</a></li> <li><a>御城</a></li> <li><a>白米城</a></li> <li><a title=\"城主大名（页面不存在）\">城主大名</a></li> <li><a>城代</a></li> <li><a title=\"城番（页面不存在）\">城番</a></li></ul> </td></tr></tbody></table></td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li><a>Category:城堡</a></li> <li><a>Category:日本城堡</a></li> <li><a>Category:各都道府县城堡</a></li> <li><a title=\"Category:现存日本城迹（页面不存在）\">Category:现存日本城迹</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

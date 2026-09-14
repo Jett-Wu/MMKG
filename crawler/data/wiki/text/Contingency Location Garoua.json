@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "加鲁阿应急基地",
+    "keyword": "加鲁阿应急基地",
+    "qid": "Q55608361"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Contingency Location Garoua",
+    "article_title": "Contingency Location Garoua",
+    "page_id": 56795778,
+    "revision_id": 1363719690,
+    "revision_time": "2026-07-11T23:45:03Z",
+    "revision_sha1": "d35379dab2a9ed6540b200db68e38f828f7c14ae",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1363719690",
+    "collected_at": "2026-08-21T03:21:23+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Contingency Location Garoua</span></span>",
+    "html": "<p><b>Contingency Location Garoua</b> is a <a>United States Army</a> base in <a>Garoua</a>, <a>Cameroon</a>. Approximately 200 personnel work at the site. The site is located adjacent to <a>Cameroonian Air Force Base 301</a>. </p> <h2>Operations</h2> <p>The base is used to support military operations against <a>Boko Haram</a>. Soldiers from the <a>10th Mountain Division</a> were stationed at the base from October 2017. The task force provides security and logistics support for U.S. Africa Command's unmanned aerial vehicles, which gather intelligence, surveillance and reconnaissance of nearby hot spots to help the Cameroonians locate and defeat the enemy. </p> <h2>Facilities</h2> <p>The camp maintains a Role 1 aid station. </p> <h2>References</h2> <p> </p>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "安全部队援助",
+    "keyword": "安全部队援助",
+    "qid": "Q111165994"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "安全部隊援助",
+    "article_title": "安全部隊援助",
+    "page_id": 8057420,
+    "revision_id": 93433454,
+    "revision_time": "2026-07-12T12:07:56Z",
+    "revision_sha1": "133b2394253358641ab7af7ce343d498e7bf5046",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93433454&variant=zh-cn",
+    "collected_at": "2026-08-20T08:34:34+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">安全部队援助</span></span>",
+    "html": "<figure><figcaption><a>伊拉克战争</a>期间，伊拉克军队在美军的协助下完成训练。</figcaption></figure> <p><b>安全部队援助</b>（英语：Security Force Assistance，SFA）是指协助地主国创建、扶持、训练<a>国家安全</a>组织的<a title=\"军事战略\">战略</a>行为，包含军队、警察、海巡、边防、情报机构等，以达成援助国的利益。安全部队援助是现代军事学说中较新的一个概念，但实际上从古至今有着许多相关案例，例如<a title=\"美国独立战争中的法国\">法国支援美国独立</a>、<a title=\"朝鲜战争中的苏联\">苏联支援朝鲜</a>、<a>古巴对安哥拉的干预</a>，而此理论争真正形成是在<a>阿富汗战争</a>和<a>伊拉克战争</a>的后期都发展为<a>游击战</a>，以美国为首的联军必须进行<a title=\"反叛乱\">平叛</a>和国家建设，也就是<a>国际安全援助部队</a>和<a title=\"北约驻伊拉克训练特派团（页面不存在）\">北约训练特派团</a>，安全部队援助从此成为美国在<a>反恐战争</a>中重要的一部分，其他国家也开始积极发展安全部队援助能力。 </p> <p><br></p>安全部队援助：为支持合法权威而产生、使用和维持地方、地主国或地区安全部队的联合行动。美国陆军野战手册 3-07.1: 安全部队援助<p><br> </p><p>安全部队援助和<a title=\"外国内部防御（页面不存在）\">外国内部防御</a>相关却有所不同，安全部队援助主要讲求是常规部队的运作，是国家的战略力量，而后者通常是指特种部队的小规模作战，是<a title=\"非常规战争（页面不存在）\">非常规战争</a>的战术执行。外国内部防御在<a>冷战</a>期间有着数十年的历史，而安全部队援助是美国在2006年以后才开始发展出的理论。 </p> <h2>参见</h2> <ul><li><a>军事顾问</a></li> <li><a>美军顾问团</a></li> <li><a title=\"美国陆军安全部队援助旅（页面不存在）\">美国陆军安全部队援助旅</a></li> <li><a title=\"英国陆军第11安全部队援助旅（页面不存在）\">英国陆军第11安全部队援助旅</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

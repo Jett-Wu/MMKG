@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "EXACTO",
+    "keyword": "EXACTO",
+    "qid": "Q4037856"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "EXACTO",
+    "article_title": "EXACTO",
+    "page_id": 11378131,
+    "revision_id": 1331135176,
+    "revision_time": "2026-01-04T19:24:21Z",
+    "revision_sha1": "5062bf38f06e9d6bab214baa9417ee7bf5cdfbbd",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1331135176",
+    "collected_at": "2026-08-21T00:14:22+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">EXACTO</span></span>",
+    "html": "<p><b>EXACTO</b>, an <a title=\"Acronym and initialism\">acronym</a> of \"Extreme Accuracy Tasked Ordnance\", is a <a title=\"Sniper rifle\">sniper rifle</a> firing <a title=\"Smart bullet\">smart bullets</a> being developed for <a>DARPA</a> (Defense Advanced Research Projects Agency) by <a>Lockheed Martin</a> and <a>Teledyne</a> Scientific &amp; Imaging in November 2008. </p><p>The new <a>.50 BMG</a> gun and improved <a title=\"Telescopic sight\">scope</a> could employ \"<a title=\"Fire-and-forget\">fire-and-forget</a>\" technologies including \"fin-stabilized projectiles, spin-stabilized projectiles, internal and/or external aero-actuation control methods, projectile guidance technologies, tamper proofing, small stable power supplies, and advanced sighting, optical resolution and clarity technologies\". Its estimated availability at the time was 2015. </p><p>The DARPA EXACTO program may face competition from <a>Sandia National Laboratories</a> for creating a guided sniper round. The DARPA EXACTO program uses different methods from Sandia's guided round. It relies on remote-guidance tied to the optics, which may be more reliable than Sandia's <a title=\"Laser guidance\">laser guidance</a> method of painting the target with a laser for their projectile to follow, which can be detected, diffused, or blocked. EXACTO models on existing .50 BMG ammunition and rifles instead of needing new hardware, which the Sandia guided dart would need. Although EXACTO is specifically focused on military applications, Sandia is seeking to make commercial sales of their guided sniper projectile. </p><p>DARPA test fired the EXACTO in early 2014 and released video of demonstrations in July 2014. Exact technologies used in the bullets were not revealed, but the EXACTO uses a real-time optical guidance system with no visible fins or other steering mechanism on bullet illustrations. Footage released showed the rifle intentionally aiming off target so the bullets could correct their flight path. EXACTO technology is claimed to markedly extend the day and night-time range of current sniper systems. How the ammunition is designed to change direction in mid-air is classified. The second phase of the program was completed in summer 2014 with a number of improvements provided. The next phase included further refinements and a system-level live-fire test. </p><p>The EXACTO program completed another round of live-fire tests in February 2015. In the tests, an experienced shooter used the guided rounds to track and hit a moving target several times. Video showed the bullets maneuvering in-flight to achieve hits. Additionally, an inexperienced shooter used the system and was still able to hit the moving target. </p><p>In mid-2016, Russia revealed it was developing a similar \"smart bullet\" designed to hit targets at a distance of up to 10 kilometres (6.2 mi). </p><p>The price for one of these bullets has not been revealed to the public, but DARPA has estimated 10-100 US dollars per round. </p> <h2>See also</h2> <ul><li><a>Airburst round</a></li> <li><a>Barrett XM109</a></li> <li><a>XM25 CDTE</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"http://www.darpa.mil/program/extreme-accuracy-tasked-ordnance\">DARPA program web site</a></li></ul>",
+    "navboxes": []
+  }
+}

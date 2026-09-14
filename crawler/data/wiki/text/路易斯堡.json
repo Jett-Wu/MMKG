@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "路易斯堡",
+    "keyword": "路易斯堡",
+    "qid": "Q124364746"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "路易斯堡",
+    "article_title": "路易斯堡",
+    "page_id": 7354643,
+    "revision_id": 86419619,
+    "revision_time": "2025-03-13T00:24:40Z",
+    "revision_sha1": "b7e8ab254984aa64c7b4a07ba214928802897f07",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86419619&variant=zh-cn",
+    "collected_at": "2026-08-20T16:00:21+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">路易斯堡</span></span>",
+    "html": "<p><b>路易斯堡</b>可以指： </p> <ul><li><a title=\"路易斯堡 (诺华斯高沙)（页面不存在）\">路易斯堡 (诺华斯高沙)</a>，是加拿大诺华斯高沙省布雷顿角地区的一个非建制地区。</li> <li><a>路易斯堡 (华盛顿州)</a>，是美国陆军位于华盛顿州的基地。</li> <li><a>刘易斯堡 (宾夕法尼亚州)</a>，是美国宾夕法尼亚州尤宁县的一个自治市镇。</li> <li><a>路易斯堡 (巴西)</a>，是巴西米纳斯吉拉斯州的一个市镇。</li></ul>",
+    "navboxes": []
+  }
+}

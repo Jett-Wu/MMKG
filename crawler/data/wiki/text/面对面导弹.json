@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "地对地导弹",
+    "keyword": "地对地导弹",
+    "qid": "Q1143706"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "面对面导弹",
+    "article_title": "面对面导弹",
+    "page_id": 2963412,
+    "revision_id": 92690289,
+    "revision_time": "2026-05-17T09:28:33Z",
+    "revision_sha1": "b21d858e10d0f065d9edbd43caf300c3f2fb08be",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92690289&variant=zh-cn",
+    "collected_at": "2026-08-20T08:35:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">面对面导弹</span></span>",
+    "html": "<figure><figcaption>一枚<a title=\"MGM-5 伍长（页面不存在）\">MGM-5 伍长</a>在<a>白沙导弹靶场</a></figcaption></figure> <p><b>面对面导弹</b>（英文：Surface-to-Surface Missile；缩写：SSM）是从地面或海上发射并打击地面或海上目标的<a>导弹</a>。它由<a title=\"弹体（页面不存在）\">弹体</a>、<a>弹头</a>、<a title=\"动力装置（页面不存在）\">动力装置</a>、<a title=\"导弹制导\">制导系统</a>等部分组成。 </p><p><a>MGM-140 ATACMS</a>、<a>陆射小直径炸弹</a>（GLSDB）、<a title=\"Long Range Precision Fires（页面不存在）\">远程精确射击</a>（LRPF）和<a>东风系列导弹</a>等都属于面对面导弹。 </p> <h2>导弹种类</h2> <p>面对面导弹通常分为以下几种： </p> <ul><li><a>弹道导弹</a>在预定弹道上飞行，发动机在助推时工作，射程根据导弹种类各有不同 <ul><li><a>战术弹道导弹</a>：射程在150公里至300公里之间 <ul><li><a title=\"Battlefield range ballistic missile（页面不存在）\">战役战术弹道导弹</a>（BRBM）：射程小于200公里</li></ul></li> <li><a>战区弹道导弹</a>（TBM）：射程在300公里至3500公里之间 <ul><li><a>短程弹道导弹</a>（SRBM）：射程小于1000公里</li> <li><a>中程弹道导弹</a>（MRBM）：射程在1000公里至3500公里之间</li></ul></li> <li><a>远程弹道导弹</a>（IRBM）：射程在3500公里至5500公里之间</li> <li><a>洲际弹道导弹</a>（ICBM）：射程大于5500公里</li></ul></li> <li><a>巡航导弹</a>在地面低空飞行，整个飞行过程中发动机均正常工作，一般射程为2,500公里,各种巡航导弹的射程可能大不相同</li> <li><a>反坦克导弹</a>在地面低空飞行，发动机在飞行过程中不一定是否一直工作，一般射程为5公里</li></ul> <p>不同机构以不同的形式定义导弹类型。例如，<a>美国国防部</a>没有远程弹道导弹的定义，并将洲际弹道导弹定义为射程超过5,500公里（3500英里）的导弹。<a>国际战略研究所</a>也没有确定远程弹道导弹的射程范围，并且短程弹道导弹的定义射程范围为比国防部使用的定义范围更短。 </p> <h2>参考文献</h2> <h2>参见</h2> <ul><li><a title=\"和平卫士\">“和平卫士”地地战略导弹</a></li> <li><a title=\"飞毛腿导弹\">“飞毛腿”地地战术导弹</a></li> <li><a title=\"“大地”地地战术导弹（页面不存在）\">“大地”地地战术导弹</a></li> <li><a>青锋导弹</a></li> <li><a>流星4型导弹</a></li> <li><a>烈火-3弹道导弹</a></li> <li><a title=\"波吕芬导弹（页面不存在）\">波吕芬导弹</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "各种类型导弹",
+        "format": "text/html",
+        "sha256": "22f961dd0339b98625c64675720df41d50b90bd2fd81514e4562fa7d357ada9c",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">各种类型<a>导弹</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">依发射平台<br>分类</th><td class=\"navbox-list\"> <ul><li><a>巡航导弹</a> <ul><li><a title=\"陆射巡航导弹（页面不存在）\">陆射巡航导弹</a>（GLCM）</li></ul></li> <li><a>面对空导弹</a>（SAM） <ul><li><a>便携式防空导弹</a></li></ul></li> <li><a>面对面导弹</a>（SSM） <ul><li><a>舰对舰导弹</a></li> <li><a>战术弹道导弹</a>（TBM）</li> <li><a>弹道导弹</a> <ul><li><a>战区弹道导弹</a>（TBM）</li></ul></li> <li><a>洲际弹道导弹</a>（ICBM）</li> <li><a>远程弹道导弹</a>（IRBM）</li> <li><a>中程弹道导弹</a>（MRBM）</li> <li><a>短程弹道导弹</a>（SRBM）</li></ul></li> <li><a>空对空导弹</a>（AAM） <ul><li><a title=\"超视距作战\">超视距导弹</a></li></ul></li> <li><a>空对面导弹</a>（ASM） <ul><li><a>空射弹道导弹</a>（ALBM）</li> <li><a>空射巡航导弹</a>（ALCM）</li> <li><a>空对舰导弹</a></li></ul></li> <li><a>潜射弹道导弹</a>（SLBM）</li> <li><a>潜射巡航导弹</a>（SLCM）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依攻击目标<br>分类</th><td class=\"navbox-list\"> <ul><li><a>反弹道导弹</a>（ABM）</li> <li><a>反辐射导弹</a>（ARM）</li> <li><a>反卫星武器</a>（ASAT）</li> <li><a>反舰弹道导弹</a>（ASBM）</li> <li><a>反舰导弹</a>（AShM）</li> <li><a>反潜导弹</a>（ASuM）</li> <li><a>反坦克导弹</a>（ATGM）</li> <li><a title=\"对地攻击导弹（页面不存在）\">对地攻击导弹</a>（LAM）</li> <li><a title=\"便携式防空导弹\">人携式防空导弹系统</a>（MANPADS）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依<a>导弹制导</a><br>方式分类</th><td class=\"navbox-list\"> <ul><li><a title=\"火箭弹\">无制导</a></li> <li><a>雷达制导</a> <ul><li><a>雷达高度计</a></li> <li><a>主动雷达制导</a>（ARH）</li> <li><a>半主动雷达制导</a>（SARH）</li> <li><a title=\"被动雷达（页面不存在）\">被动雷达</a></li></ul></li> <li><a title=\"导弹制导\">被动制导</a></li> <li><a title=\"经导弹中继制导（页面不存在）\">经导弹中继制导</a>（TVM）</li> <li><a title=\"反辐射导弹\">反辐射制导</a></li> <li><a title=\"指令制导（页面不存在）\">指令制导</a></li> <li><a title=\"视线内指令制导（页面不存在）\">视线内指令制导</a>（CLOS）</li> <li><a title=\"视线外指令制导（页面不存在）\">视线外指令制导</a>（COLOS）</li> <li><a title=\"手动瞄准线指令\">人工视线内指令制导</a>（MCLOS）</li> <li><a title=\"瞄准线半自动指令\">半自动视线内指令制导</a>（SACLOS）</li> <li><a title=\"全自动视线内指令制导（页面不存在）\">全自动视线内指令制导</a>（ACLOS）</li> <li><a>比例制导</a></li> <li><a>追踪制导</a></li> <li><a title=\"乘波制导\">波束制导</a>（LOSBR）</li> <li><a>红外线制导</a></li> <li><a title=\"激光制导（页面不存在）\">激光制导</a></li> <li><a title=\"有线制导导弹\">有线制导</a></li> <li><a title=\"制导炸弹\">卫星制导</a> <ul><li><a>全球定位系统</a>（GPS）</li> <li><a>格洛纳斯系统</a></li></ul></li> <li><a title=\"惯性导航系统\">惯性制导</a></li> <li><a title=\"星光-惯性制导（页面不存在）\">星光-惯性制导</a></li> <li>地形制导 <ul><li><a title=\"地形比对导航（页面不存在）\">地形比对导航</a></li> <li><a title=\"数位场景比对相关（页面不存在）\">数位场景比对相关</a></li></ul></li> <li><a title=\"自动目标识别\">自动目标辨识</a>（ATR）</li> <li><a>无线电制导</a></li> <li><a>电视制导</a></li> <li><a title=\"对比制导头（页面不存在）\">对比制导头</a></li> <li><a>预测视线制导</a>（PLOS）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">相关列表</th><td class=\"navbox-list\"> <ul><li><a title=\"军用火箭列表（页面不存在）\">军用火箭列表</a></li> <li><a title=\"导弹列表（页面不存在）\">导弹列表</a></li> <li><a title=\"各国导弹列表（页面不存在）\">各国导弹列表</a></li> <li><a title=\"反舰导弹列表（页面不存在）\">反舰导弹列表</a></li> <li><a title=\"反坦克导弹列表（页面不存在）\">反坦克导弹列表</a></li> <li><a title=\"洲际弹道导弹列表（页面不存在）\">洲际弹道导弹列表</a></li> <li><a title=\"地对空导弹列表（页面不存在）\">地对空导弹列表</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><i>另见：</i> <a>探空火箭</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

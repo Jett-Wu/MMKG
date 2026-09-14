@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Enhanced Position Location Reporting System (EPLRS)",
+    "keyword": "Enhanced Position Location Reporting System (EPLRS)",
+    "qid": "Q5378782"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Enhanced Position Location Reporting System",
+    "article_title": "Enhanced Position Location Reporting System",
+    "page_id": 11262400,
+    "revision_id": 1343441498,
+    "revision_time": "2026-03-14T09:41:08Z",
+    "revision_sha1": "61e2659baf6c4e17dbfd0ba35cdb3ddb13cd19c6",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1343441498",
+    "collected_at": "2026-08-20T23:16:54+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Enhanced Position Location Reporting System</span></span>",
+    "html": "<p>The <b>Enhanced Position Location Reporting System</b> (EPLRS) is a secure, jam-resistant, computer-controlled communications network that distributes near real-time tactical information, generally integrated into radio sets, and coordinated by a Network Control Station. It is primarily used for data distribution, position location, and reporting. It enhances <a title=\"Command and control\">command and control</a> of <a title=\"Military unit\">tactical units</a> by providing commanders with the location of friendly units. It was first fielded by the <a>US Army</a> in 1987. </p><p>EPLRS is a <a>Time Division Multiple Access</a> System that uses a <a title=\"Frequency hopping\">frequency hopping</a>, spread spectrum <a title=\"Waveform\">waveform</a> in the <a>UHF</a> band. It incorporates the Thornton family of <a>COMSEC</a> devices, and has the capability for <a>Over the Air Rekeying</a> (OTAR). EPLRS uses the <a title=\"Army Data Distribution System (page does not exist)\">Army Data Distribution System</a> version of the <a>X.25</a> CCITT and IEEE 802.3 protocols to interface with <a title=\"Army Tactical Command and Control System (page does not exist)\">Army Tactical Command and Control System</a> (ATCCS). </p><p>Situation Awareness Data Link (SADL), installed on USAF <a title=\"General Dynamics F-16 Fighting Falcon\">F-16</a> and <a title=\"Fairchild Republic A-10 Thunderbolt II\">A-10</a> fighters, coordinates with EPLRS for ground support missions. </p> <h2>Network Control Station</h2> <p>Each network is controlled by a Network Control Station (NCS), <b>AN/TSQ-158</b>. These have gone through several iterations. </p> <h3>First Gen</h3> <ul><li>1 <a>AN/UYK-7</a> computer</li> <li>3 <a>AN/UYK-20</a> computers</li></ul> <h3>Second Gen</h3> <ul><li>1 <a>AN/UYK-7</a> computer</li> <li>3 <a>AN/UYK-44</a>(V) computers</li></ul> <h3>Third Gen</h3> <p>Downsized version to fit in <a>HMMWV</a>, first fielded in 1991. Dimensions: 8.5'x7'x6', 4000 lbs </p> <ul><li>1 <a>AN/UYK-44</a>(V) Enhanced Processor (EP) computer</li></ul> <h3>Fourth Gen</h3> <p>The AN/TSQ-158(V)4 is produced by <a>Raytheon</a>. Housed in a HMMWV replacing the AN/UYK-44 computer with a <a>Toughbook</a> laptop computer. Data is displayed through the <a>FBCB2</a> platform. </p> <h2>See also</h2> <ul><li><a>Joint Electronics Type Designation System</a> – Unclassified designation system for United States military electronic equipment</li> <li><a>List of military electronics of the United States</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

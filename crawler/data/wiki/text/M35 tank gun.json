@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "105毫米M35战车炮",
+    "keyword": "105毫米M35战车炮",
+    "qid": "Q118904831"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "M35 tank gun",
+    "article_title": "M35 tank gun",
+    "page_id": 73628845,
+    "revision_id": 1286766720,
+    "revision_time": "2025-04-21T21:19:11Z",
+    "revision_sha1": "bf8a6b96c42c298a653a4114e691d81928f7de91",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1286766720",
+    "collected_at": "2026-08-20T16:49:17+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">M35 tank gun</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> M35 </th></tr><tr><th scope=\"row\">Type</th><td><a>Tank gun</a></td></tr><tr><th scope=\"row\">Place of origin</th><td>United States</td></tr><tr><th colspan=\"2\">Production history</th></tr><tr><th scope=\"row\">Designer</th><td><a>Benét Laboratories</a>, <a>Watervliet Arsenal</a></td></tr><tr><th scope=\"row\">Designed</th><td>1983</td></tr><tr><th scope=\"row\">Manufacturer</th><td>Watervliet Arsenal</td></tr><tr><th colspan=\"2\">Specifications</th></tr><tr><th scope=\"row\">Mass</th><td>complete: 2,921 lb (1,325 kg)</td></tr><tr><th scope=\"row\"><a title=\"Cartridge (firearms)\">Cartridge</a></th><td><a>105×617mmR</a></td></tr><tr><th scope=\"row\"><a>Caliber</a></th><td>105 mm (4.1 in)</td></tr></tbody></table> <figure><figcaption>A prototype EX35 gun is mounted in the FMC XM4 Armored Gun System (CCVL) turret basket <abbr title=\"circa\">c.</abbr> 1984</figcaption></figure> <figure><figcaption>Firing the M35 gun of a <a>M10 Booker</a> in 2024</figcaption></figure> <p>The <b>M35</b>, known during development as the <b>EX35</b> and <b>XM35</b>, is an American <a>105 mm caliber</a> low-recoil <a title=\"Tank gun\">tank gun</a>. </p><p>The M35 was developed for the <a>U.S. Army</a> and <a>U.S. Marine Corps</a> Mobile Protected Gun Program of the early 1980s. It was integrated onto the Marine Corps <a title=\"LAV-25\">LAV-105</a>, and the U.S. Army's <a>M8 Armored Gun System</a> and <a>M10 Booker</a> vehicles. </p> <h2>History</h2> <p>The M35 was designed and developed by <a>Benét Laboratories</a>, <a>Watervliet Arsenal</a> in 1983 for the Mobile Protected Gun Program, a joint <a>U.S. Marine Corps</a> and <a>U.S. Army</a> program. The program was canceled the following year, however the Large Caliber Weapon System Laboratory (LCWSL) mounted the EX35 in an XM4 <a>Armored Gun System</a> (AGS) <a title=\"Gun turret\">turret</a> basket during FY1984. LCWSL fired 100 rounds from the gun. </p> <h3>Armored Gun System</h3> <p>In 1991, the Senate and <a title=\"House Armed Services Committee\">House Armed Services Committees</a> joined in directing the Army to integrate the <a title=\"Gun turret\">turret</a> and <a>Watervliet Arsenal</a> EX35 gun of the LAV-105 with an AGS chassis. This joint project never came to fruition. When the Army began its Armored Gun System (AGS) competition in 1991, the Army agreed to furnish the winning bidder with the EX35 gun. </p><p>In 1992, the Army selected <a title=\"FMC Corporation\">FMC</a>'s Close Combat Vehicle Light as the winner of the AGS competition. <a>United Defense</a> (created by a merger of FMC and BMY) built six prototypes of the CCVL under the designation XM8, later type-classified as the M8. The Army canceled the AGS in 1996 due to budget concerns. </p><p>United Defense proposed the AGS to meet the Army's <a>Interim Armored Vehicle</a> requirement, however the Army instead chose <a>General Motors</a>' proposal, later type classified as the <a>Stryker</a> <a>M1128 mobile gun system</a> armed with the <a title=\"M68 (tank gun)\">M68A2</a>. </p> <h3>M10 Booker</h3> <p>In January 2023, an Army report noted unexpectedly \"high levels of toxic fumes\" from the spent rounds were being vented into the <a>GDLS</a> <a>M10 Booker</a>. The Army's long-term solution is to add a purge system to clear the fumes. </p> <h2>Design</h2> <figure><figcaption>Exploded view of the XM35</figcaption></figure> <p>The M35 is about 1,800 lb (816 kg) lighter than the <a title=\"M68 (tank gun)\">M68</a> used on the <a>M60 tank</a>. </p><p>The XM35 has a <a title=\"Bore evacuator\">bore evacuator</a>. The M35 on the BAE Systems XM1302 Mobile Protected Firepower variant uses a bore evacuation fan. This is because the gun, autoloader, and associated components are isolated from the crew. </p> <h2>References</h2> <h2>Sources</h2> <ul><li><cite><a title=\"R. P. Hunnicutt\">Hunnicutt, Richard Pearce</a> (2015a) [1995]. <i>Sheridan: A History of the American Light Tank</i>. Vol. 2. Battleboro, VT: Echo Point Books &amp; Media. <a title=\"ISBN (identifier)\">ISBN</a> <a title=\"Special:BookSources/978-1-62654-154-2\">978-1-62654-154-2</a>.</cite></li></ul>",
+    "navboxes": [
+      {
+        "title": "Tank guns of American origin after World War II",
+        "format": "text/html",
+        "sha256": "22739cc8bd9a79e7143e7c10a3fa7aa665adb300d2bcbc40750b250560574316",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"Tank gun\">Tank guns</a> of <a title=\"United States\">American</a> origin after World War II</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"105 mm calibre\">105 mm</a></th><td class=\"navbox-list\"> <ul><li><a title=\"M68 (tank gun)\">M68</a></li> <li><a title=\"M35 (tank gun)\">M35</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"120×570mm NATO\">120 mm</a></th><td class=\"navbox-list\"> <ul><li><a title=\"M256 (tank gun)\">M256</a></li> <li><a>XM291</a></li> <li><a>XM360</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li> <a title=\"Category:Tank guns of the United States\">American tank guns</a></li></ul> <p>Background: <a>Tank gun</a>, <a>List of tank guns</a> </p> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "靶机",
+    "keyword": "靶机",
+    "qid": "Q198952"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "靶機",
+    "article_title": "靶機",
+    "page_id": 315292,
+    "revision_id": 85840687,
+    "revision_time": "2025-01-27T10:38:46Z",
+    "revision_sha1": "4b9a3a1a7b05364deb314d21afbd09ab4566eb63",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=85840687&variant=zh-cn",
+    "collected_at": "2026-08-20T09:21:08+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">靶机</span></span>",
+    "html": "<figure><figcaption><a>中山科学研究院</a>火鹤二型靶机</figcaption></figure> <p><b>靶机</b>（target drone）在广义上，是作为<a>射击</a><a>训练</a>目标的一种<a>军用航空器</a>（军机），为利用<a>遥控器</a>或者是预先设定好的飞行路径与模式，于<a>军事演习</a>或者<a>武器</a>射击测试时模拟敌军之飞行器或来袭<a>导弹</a>，为各类型火炮或导弹系统提供假想的目标与射击的机会，属于<a>无人飞机</a>的一种。 </p> <h2>分类</h2> <p>靶机的来源有三种类型：简单改装的<a>遥控飞机</a>、特殊设计的专门飞行器以及大幅改装的退役军用航空器。 </p> <h3>遥控飞机改装</h3> <p>这是最简单的一种靶机型态。利用市面上很容易取得的遥控飞机，经过改装之后作为训练用靶机。这一类靶机的取得成本低，适合大量使用的需求，但是性能以及能够模拟的目标种类非常有限。 </p> <h3>特殊设计</h3> <p>特殊设计的靶机可以说是一种军用版的遥控模型飞机的体型放大版。这一类靶机性能比较接近军用飞行器，包括飞机与导弹，能够模拟多种目标与飞行状态，提供较为接近真实的训练目标。然而特殊设计的靶机取得成本也较高，操作上也较为复杂，因此这一类靶机多具备回收能力，以便重复使用。 </p><p>除了模拟战机之外，这种靶机也能够模拟不同种类的<a>导弹</a>，像是<a>反舰导弹</a>等。 </p> <h3>退役军机改装</h3> <p>退役或者是封存的军用飞机到了一定的年限，还是要报废、成为垃圾。除了捐献机上可用的系统之外，另外一个适用的场合就是作为靶机。在成为靶机前，这些军用机必须先经过改装，将遥控指挥设备安装到飞机上，许多机种仍维持飞行员控制的部分，以便进行系统测试和验证。 退役军机改装后的靶机是最接近一般军用机的型态，提供与真实环境非常接近的模拟环境，而且这些靶机因为内部空间较大，足以负担较多复杂的电子设备，也可以进行较为复杂的模拟，譬如多机编队。可是这种靶机的取得必须依靠退役的军机，来源比较不稳定，取得与使用成本高，同时只能模拟特定的军用机，无法模拟各类导弹。但是这种靶机是训练价值极高的一种选择。 </p><p><a>美国空军</a>与<a>中国人民解放军空军</a>分别将退役的<a>F-4</a>、<a title=\"F-16战隼战斗机\">F-16</a>与<a>歼-6</a>改装为靶机，并且投入演习。 </p> <h2>参考文献</h2> <h2>参见</h2> <ul><li><a>军用航空器</a></li> <li><a>无人机</a></li> <li><a>试验机</a></li> <li><a>教练机</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "现代军用航空器的任务和类型",
+        "format": "text/html",
+        "sha256": "95c283f3b2488ca6018e767d985a3e2559b05b1926e9548290f89ff080a3102a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">现代<a>军用航空器</a>的任务和类型</th></tr><tr><th scope=\"row\" class=\"navbox-group\">按任务</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">作战</th><td class=\"navbox-list\"> <ul><li><a>战斗机</a> <ul><li><a title=\"空优战斗机（页面不存在）\">空优战斗机</a></li> <li><a>护航战斗机</a></li> <li><a>截击机</a></li> <li><a>夜间战斗机</a></li> <li><a title=\"应急战斗机（页面不存在）\">应急战斗机</a></li></ul></li> <li><a>攻击机</a> <ul><li><a title=\"反叛乱飞机（页面不存在）\">反叛乱飞机</a></li> <li><a title=\"炮舰机\">炮舰</a></li></ul></li> <li><a title=\"多用途作战飞机\">多用途战机</a> <ul><li><a>攻击战斗机</a></li></ul></li> <li><a>轰炸机</a> <ul><li><a>轻型轰炸机</a></li> <li><a>中型轰炸机</a></li> <li><a>重型轰炸机</a></li> <li><a>战略轰炸机</a></li> <li><a>战斗轰炸机</a></li></ul></li> <li><a>舰载机</a></li> <li><a>电子作战飞机</a></li> <li><a title=\"反潜机\">海上巡逻机</a></li> <li><a>攻击战斗机</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">非作战</th><td class=\"navbox-list\"> <ul><li><a>空中预警机</a></li> <li><a>试验机</a></li> <li><a>靶机</a></li> <li><a>联络机</a></li> <li><a>侦察机</a></li> <li><a>空中加油机</a></li> <li><a title=\"试验飞机（页面不存在）\">试验飞机</a></li> <li><a>教练机</a></li> <li><a>运输机</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">按类型</th><td class=\"navbox-list\"> <ul><li><a title=\"军用飞艇（页面不存在）\">军用飞艇</a></li> <li><a title=\"军用气球（页面不存在）\">军用气球</a></li> <li><a title=\"军用航空器\">军用飞机</a></li> <li><a title=\"军用滑翔机（页面不存在）\">军用滑翔机</a></li> <li><a>军用直升机</a> <ul><li><a>攻击直升机</a></li> <li><a>运输直升机</a></li> <li><a>侦察直升机</a></li> <li><a>反潜直升机</a></li> <li><a title=\"多用途直升机\">通用直升机</a></li></ul></li> <li><a title=\"无人航空载具\">无人飞机</a></li> <li><a>隐形战机</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

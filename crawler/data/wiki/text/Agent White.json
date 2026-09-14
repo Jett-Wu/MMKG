@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "白剂",
+    "keyword": "白剂",
+    "qid": "Q392776"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Agent White",
+    "article_title": "Agent White",
+    "page_id": 2497460,
+    "revision_id": 1354038301,
+    "revision_time": "2026-05-13T23:13:42Z",
+    "revision_sha1": "4208a82eb465fd43bbe45718252d237365a34afc",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1354038301",
+    "collected_at": "2026-08-20T23:12:27+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Agent White</span></span>",
+    "html": "<figure><figcaption>Defoliation agent spraying in <a>Vietnam</a></figcaption></figure> <p><b>Agent White</b> is the code name for a <a title=\"Herbicide\">herbicide</a> used by the <a>U.S. military</a> in its <a title=\"Herbicidal warfare\">herbicidal warfare</a> program during the <a>Vietnam War</a>. The name comes from the regulatory requirements of identifying each container of the various herbicides through the addition of colored stripes. The colors used were orange, purple, pink, blue, and white by the manufacturers to ensure that the contents were easily identifiable during shipment and usage, as the colors were selected by the U.S. government. Largely inspired by the British use of <a title=\"Herbicides\">herbicides</a> and <a title=\"Defoliants\">defoliants</a> during the <a>Malayan Emergency</a>, it was one of the so-called \"<a title=\"Rainbow herbicides\">rainbow herbicides</a>\". </p><p>Agent White is a 4:1 mixture of <a>2,4-D</a> and <a title=\"Picloram\">picloram</a>. Agent White did not contain <a title=\"Polychlorinated dibenzodioxins\">dioxin</a>, which was a contaminant in some herbicide mixtures. Agent White was a proprietary product of the <a>Dow Chemical</a> Company. </p><p>Agent White was often used when Agent Orange was not available, including for several months after the use of Agent Orange was halted in April 1970. About 5,400,000 U.S. gal (20,000,000 L; 4,500,000 imp gal) of Agent White were used in Vietnam between 1966 and 1971. In addition, the US military tested Agent White, Tordon 101, and picloram in varying concentrations at test sites in the United States and Puerto Rico in the 1960s. Agent White was also tested at <a>CFB Cold Lake</a> in Alberta. </p><p>Under the brand name Tordon 101, <a>Dow AgroSciences</a> has commercialized a similar product containing a mixture of 2,4-D and picloram. </p> <h2>References</h2> <ul><li><cite>Durkin, Patrick R. (June 2003). \"Picloram Revised Human Health and Ecological Risk Assessment\". USDA, Forest Service.</cite></li> <li><cite><a href=\"https://web.archive.org/web/20110715185029/http://www.ringnebula.com/project-censored/1976-1992/1982/1982-story4.htm\">\"Agent White\"</a>. Project Censored. 1982. Archived from <a href=\"http://www.ringnebula.com/project-censored/1976-1992/1982/1982-story4.htm\">the original</a> on 2011-07-15. Retrieved 2011-03-10.</cite></li></ul>",
+    "navboxes": [
+      {
+        "title": "Rainbow Herbicides",
+        "format": "text/html",
+        "sha256": "23d5d0ece0c46147b5bb1a051693fb1e22cbb643eb2881a1e88f3fa2bf793cbb",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>Rainbow Herbicides</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>Agent Orange</a></li> <li><a>Agent Purple</a></li> <li><a>Agent Pink</a></li> <li><a>Agent Green</a></li> <li><a>Agent Blue</a></li> <li><a>Agent White</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

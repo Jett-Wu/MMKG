@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "美国陆军牙医司令部",
+    "keyword": "美国陆军牙医司令部",
+    "qid": "Q7889476"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "美國陸軍牙醫司令部",
+    "article_title": "美國陸軍牙醫司令部",
+    "page_id": 8430815,
+    "revision_id": 85145847,
+    "revision_time": "2024-11-30T09:23:34Z",
+    "revision_sha1": "42e86277e63065aaff4780657a65fc62353e42fe",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=85145847&variant=zh-cn",
+    "collected_at": "2026-08-20T16:10:47+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国陆军牙医司令部</span></span>",
+    "html": "<p><b>美国陆军牙医司令部</b>（英语：United States Army Dental Command）是美国陆军医疗司令部的一个主要下属司令部。 </p> <h2>概述</h2> <p>总部位于<a>美国</a><a>德克萨斯州</a><a title=\"萨姆休斯顿堡（页面不存在）\">萨姆休斯顿堡</a>，萨姆休斯顿堡也是<a>美国陆军</a>医疗司令部的所在地。美国陆军牙医<a title=\"司令部委员\">司令部</a>分为地区<a>牙科</a>司令部和<a>陆军</a>牙科实验室，负责监督军事治疗设施的日常运作，对所属地区的医疗设施行使指挥和控制权。一般来说，这些地区牙科司令部在地理上与其相应的区域医疗司令部重叠。美国陆军牙医司令部有五个地区司令部：<a title=\"欧洲\">欧洲地区</a>牙科司令部、北部地区牙科司令部、<a>太平洋地区</a>牙科司令部、南部地区牙科司令部和西部地区牙科司令部。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

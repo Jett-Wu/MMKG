@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "CL-20",
+    "keyword": "CL-20",
+    "qid": "Q413926"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "六硝基六氮杂异伍兹烷",
+    "article_title": "六硝基六氮杂异伍兹烷",
+    "page_id": 797158,
+    "revision_id": 90747048,
+    "revision_time": "2025-12-19T00:45:39Z",
+    "revision_sha1": "12b68a8651e7fc227ac85205dc24bc7b14b2ced4",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90747048&variant=zh-cn",
+    "collected_at": "2026-08-20T22:51:16+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">六硝基六氮杂异伍兹烷</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"2\">六硝基六氮杂异伍兹烷 </th></tr> <tr> <td colspan=\"2\"> <table> <tbody><tr> <td><figure><figcaption></figcaption></figure> </td> <td> </td></tr></tbody></table> </td></tr> <tr> <td colspan=\"2\"> <table> <tbody><tr> <td><figure><figcaption></figcaption></figure> </td> <td> </td></tr></tbody></table> </td></tr> <tr> <td colspan=\"2\"><a>IUPAC命名法</a><br>2,4,6,8,10,12-hexanitro-2,4,6,8,10,12-hexaazatetracyclo[5.5.0.0<sup>5,9</sup>.0<sup>3,11</sup>]dodecane<br>2,4,6,8,10,12-六硝基-2,4,6,8,10,12-六氮杂四环[5.5.0.0<sup>5,9</sup>.0<sup>3,11</sup>]十二烷 </td></tr> <tr> <td>英文名 </td> <td>Hexanitrohexaazaisowurtzitane </td></tr> <tr> <td>别名 </td> <td>CL-20、HNIW </td></tr> <tr> <th colspan=\"2\">识别 </th></tr> <tr> <td><a>CAS号</a> </td> <td><a href=\"https://commonchemistry.cas.org/detail?cas_rn=135285-90-4\">135285-90-4</a> <sup> Y</sup> </td></tr> <tr> <td><a>PubChem</a> </td> <td><a href=\"https://pubchem.ncbi.nlm.nih.gov/compound/9889323\">9889323</a> </td></tr> <tr> <td><a>ChemSpider</a> </td> <td><a href=\"http://www.chemspider.com/8064994\">8064994</a> </td></tr> <tr> <td><a>SMILES</a> </td> <td> <ul><li>C12N(C4C(N1[N+](=O)[O-])N(C3C(N(C2N3[N+](=O)[O-])[N+](=O)[O-])N4[N+](=O)[O-])[N+](=O)[O-])[N+](=O)[O-]</li></ul> </td></tr> <tr> <td><a title=\"国际化合物标识\">InChI</a> </td> <td> <ul><li>1S/C6H6N12O12/c19-13(20)7-1-2-8(14(21)22)5(7)6-9(15(23)24)3(11(1)17(27)28)4(10(6)16(25)26)12(2)18(29)30/h1-6H</li></ul> </td></tr> <tr> <td><a title=\"国际化合物标识\">InChIKey</a> </td> <td><small>NDYLCHGXSQOGMS-UHFFFAOYSA-N</small> </td></tr> <tr> <td><a>ChEBI</a> </td> <td><a href=\"http://www.ebi.ac.uk/chebi/searchId.do?chebiId=CHEBI:77327\">77327</a> </td></tr> <tr> <th colspan=\"2\">性质 </th></tr> <tr> <td><a>化学式</a> </td> <td>C<sub>6</sub>N<sub>12</sub>H<sub>6</sub>O<sub>12</sub> </td></tr> <tr> <td><a>摩尔质量</a> </td> <td>438.1850 g·mol⁻¹ </td></tr> <tr> <td><a>密度</a> </td> <td>2.044 g·cm<sup>-3</sup> </td></tr> <tr> <td colspan=\"2\">若非注明，所有数据均出自<a title=\"标准状态\">标准状态（25 ℃，100 kPa）</a>下。 </td></tr></tbody></table> <p><b>2,4,6,8,10,12-六硝基-2,4,6,8,10,12-六氮杂异伍兹烷</b>，简称<b>六硝基六氮杂异伍兹烷</b>、<b>HNIW</b>，俗称<b>CL-20</b>，是具有笼型多环<a>硝胺</a>结构的一个<a title=\"高能量密度化合物（页面不存在）\">高能量密度化合物</a>，<a>分子式</a>为C<sub>6</sub>H<sub>6</sub>N<sub>12</sub>O<sub>12</sub>，为白色结晶。是目前已知能够实际应用的能量最高、威力最强大的非核单质炸药。它由美国的尼尔森（Nielson）博士于1987年首先制得，主要用作<a>推进剂</a>的组分。1998年，中国的化学家完成了该物质的合成。 </p><p>1987年，美国海军研究人员发明了一种威力强大的新型炸药，以开发该炸药的南<a>加利福尼亚州</a><a>中国湖海军航空武器站</a>命名为“中国湖20号化合物”(CL-20)。 </p><p>CL-20 的穿透力和推进剂射程比二战 (WWII) 期间首次生产的美军主要炸药高出 40%。HNIW的<a>氧平衡</a>为-10.95%，最大<a>爆速</a>、<a title=\"爆压（页面不存在）\">爆压</a>、<a>密度</a>等几个材料参数都优于<a>黑索金</a>与<a>奥克托今</a>，能量输出比HMX高10-15%，自首次合成便引起了广泛关注。它在常温常压下有四种晶型：α-、β-、γ-及ε-晶型，其中以ε-晶型的结晶密度最大，最为实用。 </p><p>HNIW有两个缺点限制了其应用： </p> <ol><li>生产成本昂贵，为工业化造成了阻碍。可通过改进或创造出新的合成路线来解决。</li> <li>感度较高，安全性不佳。可通过改善<a>结晶</a>方式、结构及包覆钝感改善。</li></ol> <p>对HNIW的性能测试、合成路线及生产的研究。现在合成方法大多沿用尼尔森首次合成的线路：用<a>苄胺</a>与<a>乙二醛</a>缩合生成<a title=\"六苄基六氮杂异伍兹烷（页面不存在）\">六苄基六氮杂异伍兹烷</a>（HBIW），脱<a title=\"苄基\">苄</a>生成<a>乙酰基</a>或其他前体<a>官能团</a>取代物，接着<a title=\"硝化\">硝解</a>得到α-及γ-晶型，最后转晶为ε-CL-20。 </p><p><br> </p> <dl><dd></dd></dl> <p><br> </p><p>也有很多新路线，如用2-氨甲基<a>噻吩</a>、2-氨甲基<a>呋喃</a>等其他伯<a>胺</a>代替苄胺，用<a>乙二酸</a><a>酯</a>或乙二<a>酰胺</a>衍生物代替乙二醛，以及省去脱苄一步，等等。 </p> <h2>参见</h2> <ul><li><a>八硝基立方烷</a></li> <li><a title=\"四硝基立方烷（页面不存在）\">四硝基立方烷</a></li> <li><a>2,4,6-三(三硝基甲基)-1,3,5-三嗪</a></li></ul> <h2>参考资料</h2> <h2>外部链接</h2> <ul><li><a href=\"http://www.hgjz.com.cn/qikan/manage/wenzhang/20070602.pdf\">高能量密度化合物CL-20的合成和制备工艺进展</a> （<a href=\"//web.archive.org/web/20180930042439/http://www.hgjz.com.cn/qikan/manage/wenzhang/20070602.pdf\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": []
+  }
+}

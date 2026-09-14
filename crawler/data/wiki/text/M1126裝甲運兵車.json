@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M1126",
+    "keyword": "M1126",
+    "qid": "Q16688513"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M1126裝甲運兵車",
+    "article_title": "M1126裝甲運兵車",
+    "page_id": 5206048,
+    "revision_id": 91920732,
+    "revision_time": "2026-03-17T06:12:04Z",
+    "revision_sha1": "2991294a7cd46806e4f1f4d09ebb1aeb242d7e0e",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91920732&variant=zh-cn",
+    "collected_at": "2026-08-21T00:43:44+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M1126装甲运兵车</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> M1126装甲运兵车 <br><small>M1126 Infantry Carrier Vehicle<small> </small></small></th></tr><tr><td colspan=\"2\">史崔克ICV</td></tr><tr><th scope=\"row\">类型</th><td><a>装甲运兵车</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>2002年至今</td></tr><tr><th scope=\"row\">使用方</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td>通用陆地系统</td></tr><tr><th scope=\"row\">生产商</th><td>通用陆地系统</td></tr><tr><th scope=\"row\">单位成本</th><td>约4900万美元（2012年数据）</td></tr><tr><th scope=\"row\">生产日期</th><td>1999年</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>16.47吨</td></tr><tr><th scope=\"row\">长度</th><td>6.95米</td></tr><tr><th scope=\"row\">宽度</th><td>2.72米</td></tr><tr><th scope=\"row\">高度</th><td>2.64米</td></tr><tr><th scope=\"row\">操作人数</th><td>2人+9人部队</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">装甲</th><td>可抵挡14.5毫米口径武器的射击</td></tr><tr><th scope=\"row\">主武器</th><td>1×<a>防御者M151遥控武器站</a><br>1×<a title=\"勃朗宁M2重机枪\">12.7毫米口径M2HB重机枪</a>或<br>1×<a title=\"40毫米榴弹\">40毫米口径</a><a>Mk 19自动榴弹发射器</a>或<br>1×<a title=\"7.62×51mm NATO\">7.62×51毫米NATO</a> <a title=\"M240通用机枪\">M240机枪</a><br>4×M6烟雾弹发射器</td></tr><tr><th scope=\"row\">副武器</th><td>1×<a title=\"勃朗宁M2重机枪\">12.7毫米口径M2HB重机枪</a><br>1×<a title=\"7.62×51mm NATO\">7.62×51毫米NATO</a> <a title=\"M240通用机枪\">M240机枪</a></td></tr><tr><th scope=\"row\">发动机</th><td>柴油引擎<br>350匹<a>马力</a></td></tr><tr><th scope=\"row\">功率/重量</th><td>19.3匹马力/吨</td></tr><tr><th scope=\"row\">悬挂</th><td>8×8路轮（装有液压式叶片弹簧）</td></tr><tr><th scope=\"row\">作战范围</th><td>500公里</td></tr><tr><th scope=\"row\">速度</th><td>100公里/小时</td></tr></tbody></table> <p><b>M1126装甲运兵车</b>（<a>英语</a>：<b>M1126 Infantry Carrier Vehicle</b>, <b>ICV</b>）是<a>美国</a><a>史崔克装甲车</a>系列的<a>装甲运兵车</a>版本（衍生自<a>加拿大</a>的<a>LAV-3装甲车</a>以及<a>瑞士</a>的<a>食人鱼装甲车</a>）。 </p> <h2>概述</h2> <p><a>装甲运兵车</a>的主要功能为将步兵运送至战场，并于<a>步兵班</a>下车后提供其火力支援。M1126是一款通常情况下为四轮驱动，但可依路况调整为八轮驱动的的<a>装甲战斗车辆</a>；当满载步兵及其武器装备时，M1126的总重量约为17公吨。当于有铺设道路的路段上行驶时，M1126可于不开启速度调节器的情况下达到每小时100公里的最高时速；行驶于越野路段时，M1126则需速度调节器的辅助方能达到时速每小时37公里。 </p><p>M1126是<a>史崔克装甲车</a>最基础的版本，并可载运一组9人小队以及2名乘员（驾驶及车长）。 </p> <h2>数位通讯系统</h2> <p>M1126的车长可以使用一套FBCB2（<a>英语</a>：Force XXI Battle Command Brigade and Below）数位通讯系统以文字信息或是地图网络指令的方式来与僚车通讯，或是与战斗旅指挥部联系。系统上的地图会显示出战场上所有车辆的位置；任一辆M1126的车长可以于地图上标示敌军车辆的所在位置，而其他M1126的车长亦能透过此系统看见该敌车。 </p> <h2>武装</h2> <p>M1126 ICV装有一具<a>防御者M151遥控武器站</a>，其上可安装下列三种武器之任一种：一挺<a title=\"勃朗宁M2重机枪\">12.7毫米口径M2HB重机枪</a>、一门<a title=\"40毫米榴弹\">40毫米口径</a><a>Mk 19自动榴弹发射器</a>或是一挺<a title=\"7.62×51mm NATO\">7.62×51毫米NATO</a> <a title=\"M240通用机枪\">M240机枪</a>。M1126也装有四具M6烟雾弹发射器。 </p><p><a>美国陆军</a>计划要升级M1126 ICV的武装为一门装载于康斯堡先进科技系统中型口径武器遥控站（<a>英语</a>：Kongsberg Protech Systems' Medium Caliber Remote Weapons Station, MCRWS）上的30毫米机炮；升级后的武器系统将不会占用乘员空间，并可以由车内装填。根据2014年2月19日对升级后的M1126 ICV所进行的射击测试结果表明新的30毫米机炮比起原先的<a>M2重机枪</a>更致命，命中率更高。另一方面，12.7毫米机枪的通常交战距离约为600至1550米，但30毫米机炮却能从2000米的距离外歼灭目标。 </p><p>在对MCRWS系统进行一连串的测试后，<a>美国陆军</a>于2015年4月22日核准了将81辆M1126 ICV升级至30毫米机炮版本的计划；稍后30毫米机炮亦将进行升级，以便对付轻型装甲目标。而美国陆军亦计划在未来的两年内将所有M1126 ICV的武装升级为<a>Mk 44巨蝮二式链炮</a>。 </p> <h2>参见</h2> <ul><li><a title=\"M2布雷德利\">M2布雷德利步兵战车</a></li></ul> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "史崔克装甲车系列",
+        "format": "text/html",
+        "sha256": "6d4f3bce3929a1de0a110d3de7594f275d7bbbff9504568793959b8bd852dbfe",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a title=\"史崔克装甲车族\">史崔克装甲车</a>系列</th></tr><tr><td colspan=\"2\" class=\"navbox-list\"><a>M1126装甲运兵车</a> · <a>M1127侦察车</a> · <a>M1128机动炮车</a> · <a>M1129迫击炮车</a> · <a>M1130指挥车</a> · <a>M1131炮兵观测车</a> · <a>M1132工兵车</a> · <a>M1133野战急救车</a> · <a>M1134反战车导弹车</a> · <a>M1135核生化侦测车</a> · <a>M1296龙骑兵步兵运输车</a></td><td rowspan=\"1\"></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

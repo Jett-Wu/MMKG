@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "火攻",
+    "keyword": "火攻",
+    "qid": "Q126917022"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "火攻",
+    "article_title": "火攻",
+    "page_id": 587674,
+    "revision_id": 73028362,
+    "revision_time": "2022-08-02T06:40:14Z",
+    "revision_sha1": "6d2944e990ccbb7a2a67f2bc7db28bc2ac65dd56",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=73028362&variant=zh-cn",
+    "collected_at": "2026-08-20T06:11:38+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">火攻</span></span>",
+    "html": "<p><b>火攻</b>是冷兵器军事时代一种战术，即人为造成对方营地火灾或将对方军队引入可能被点火的陷阱。《<a>三国演义</a>》中有大量关于作战时使用火攻的例子，比如<a>赤壁之战</a>。《<a>孙子兵法</a>》第12篇便是专介绍火攻。 </p><p>今日的火攻则可以归类成游击战的燃烧瓶或是靠火箭飞机投掷的燃烧弹,前者在缺乏正规武器的情况之下可以发挥制造骚乱或是影响敌方车辆运行的效果,后者则适于用来清扫战场上的建筑物可能存在的伏兵或是在开阔的野战大规模对敌方陆上单位造成杀伤 </p> <h2>批评</h2> <p>自古以来人们对火攻和<a>水攻</a>持很大批评意见，认为类似行为亦毁坏人民居住地与自然环境。 </p> <h2>著名使用火攻的战役</h2> <ul><li><a>赤壁之战</a></li> <li><a>彝陵之战</a></li> <li><a>德浪河谷战役</a></li></ul> <h2>延伸阅读</h2> <p><a href=\"https://www.wikidata.org/wiki/Q126917022\">编</a> </p> <dl><dd> 《<a href=\"https://zh.wikisource.org/wiki/%E5%AD%AB%E5%AD%90%E5%85%B5%E6%B3%95\">孙子兵法</a>》</dd></dl>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "734th Combat Sustainment Support Battalion",
+    "keyword": "734th Combat Sustainment Support Battalion",
+    "qid": "Q135556955"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "734th Regional Support Group",
+    "article_title": "734th Regional Support Group",
+    "page_id": 80467408,
+    "revision_id": 1364036719,
+    "revision_time": "2026-07-14T03:01:28Z",
+    "revision_sha1": "a5245d13d8b157f3f97549d8aa37bfa757a2fc31",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1364036719",
+    "collected_at": "2026-08-21T02:36:31+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">734th Regional Support Group</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">734th Regional Support Group</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Active</th><td>1942-present</td></tr><tr><th scope=\"row\">Country</th><td> <a>United States</a></td></tr><tr><th scope=\"row\">Branch</th><td> <a>United States Army National Guard</a></td></tr><tr><th scope=\"row\">Role</th><td>Support</td></tr><tr><th scope=\"row\">Size</th><td>Group (Brigade)</td></tr><tr><th scope=\"row\">Part of</th><td> <a>Iowa Army National Guard</a></td></tr><tr><th scope=\"row\">Garrison/HQ</th><td>Camp Dodge Johnston, Iowa</td></tr><tr><th scope=\"row\">Motto</th><td>Virtue Honor Reward</td></tr><tr><th colspan=\"2\">Commanders</th></tr><tr><th scope=\"row\">Current<br>commander</th><td>COL Tony Smithhart</td></tr><tr><th scope=\"row\">Command Sergeant Major</th><td>CSM Michael Mally</td></tr><tr><th colspan=\"2\">Insignia</th></tr><tr><th scope=\"row\">734th Regional Support Group DUI</th><td></td></tr><tr><th scope=\"row\">734th Regional Support Group Flag</th><td></td></tr></tbody></table> <p>The <b>734th Regional Support Group</b> is a unit of the <a>Iowa Army National Guard</a> that has a long lineage. The unit was originally raised in 1921 in <a title=\"Des Moines, Iowa\">Des Moines</a> as HHC and Company C 1st Battalion, <a title=\"168th Infantry Regiment (United States)\">168th Infantry Regiment</a> of the <a title=\"34th Infantry Division (United States)\">34th Infantry Division</a>. The unit was federalized in 1941 and earned six campaign streamers in World War II: Tunisia, Naples-Foggia, Anzio, Rome-Arno, North Apennines and Po Valley plus a <a title=\"Presidential Unit Citation (United States)\">Presidential Unit Citation</a> and the <a>French Croix de Guerre with Palm</a> (Belvedere). The unit returned to Iowa after the war. </p><p>The 734th RSG's mission is to provide logistics support to Iowa National Guard units including rail transport, food service and medical services. This includes deployments to the Joint Readiness Training Center in Louisiana and the Middle East. </p> <h2>Subordinate Units</h2> <p><b>Des Moines</b> </p> <ul><li>734th Headquarters Company</li> <li>186th Military Police Company (Johnston, IA)</li> <li>HHC 185th Combat Sustainment Support Battalion (Johnston, IA)</li> <li>HHC 1034th Combat Sustainment Support Battalion (Cedar Rapids, IA)</li> <li>3655th Classification and Inspection Company (Johnston, IA)</li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

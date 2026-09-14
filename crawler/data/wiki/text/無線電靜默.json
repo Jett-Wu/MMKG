@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "无线电静默",
+    "keyword": "无线电静默",
+    "qid": "Q374165"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "無線電靜默",
+    "article_title": "無線電靜默",
+    "page_id": 4415972,
+    "revision_id": 85203882,
+    "revision_time": "2024-12-05T05:13:30Z",
+    "revision_sha1": "9202609a6beb53290109b9f8a32d7bdf77cefc22",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=85203882&variant=zh-cn",
+    "collected_at": "2026-08-20T06:17:32+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">无线电静默</span></span>",
+    "html": "<p><b>无线电静默</b>（Radio Silence）是指因为安全、保密或其他理由，某一区域固定式或移动式的<a>无线电</a>发射设备不发送信号。 </p><p>无线电静默可能是在战争中的战术考量，一至数艘船或一至数架飞机都可以进行无线电静默。也可能为了<a>射电天文学</a>的考量，在固定区域进行无线电静默（如美国国家射电天文台附近的<a>美国国立无线电寂静地带</a>）。或是发出求救作出回应的救援机构可能将特定的频道无线电静默，宣布该频只供求救的船只，对答的救援机构或协助救援的船只使用，其他一般通信暂停使用。 </p> <h2>军事的无线电静默命令</h2> <p>若无线电<a>传输</a>可能会暴露部队位置时（敌方可能是用<a>无线电测向</a>或是用耳朵确认说话的声音来掌握位置），军队会下达无线电静默命令。在接战前的防御时，可能会下达最严格的电子静默（Emissions Control或 EMCON）指令。 </p><p>在<a>英国陆军</a>中，无线电静默的发起及解除都是由称为<a title=\"BATCO（页面不存在）\">BATCO</a>的短码来控制，只有用此方式才能全面（或选择性的）发起或是解除无线电静默。无线电静默的解除只能由最早发起无线电静默的司令官发布。在无线电静默期间，任一站若有合理的原因，可以发送消息，这称为无线电静默暂停，此时允许必要的回复，之后继续进入无线电静默状态。暂停无线电静默的站台也是用<a title=\"BATCO（页面不存在）\">BATCO</a>来暂停无线电静默。 </p><p>无线电静默的指令如下： </p> <blockquote><p>Hello all stations, this is 0. Impose radio silence. Over.</p></blockquote> <h2>非军事的无线电静默命令</h2> <p>无线电静默也可能因为非军事目的而提出，例如为了避免干扰<a>射电天文学</a>中的高灵敏度设备，或是在海事或是海空的通信中，避免影响遇险的求救信号（见<a>Mayday</a>），在后者的情形下，救援机构的发送<a title=\"通信过程字（页面不存在）\">通信过程字</a>\"Seelonce Seelonce Seelonce\"（silence的法文发音，\"See-LAWNCE.\"），让其他的电台暂停发送信号，若已可以结束无线电静默，会再发送\"Seelonce FINI.\"结束无线电静默。 </p><p>在空中通信中，类似Seelonce，开始无线电静默的词是\"Stop Transmitting - Distress (or Mayday)\"，结束无线电静默的词是\"Distress traffic ended\"，违反无线电静默相当严重，在许多国家都是严重的犯罪行为。 </p><p>在<a>美国</a>，<a>电磁发射管制</a>、<a>紧急广播系统</a>及<a>紧急报警系统</a>也是在遇到攻击时，发出无线电静默（特别是<a>广播</a>）的方式。 </p> <h2>无线电静默命令</h2> <ul><li>在<a>第二次世界大战</a>时，在<a>珍珠港事件</a>时日军就下令进行无线电静默。攻击者用<a>檀香山</a>的AM广播<a title=\"KGU (AM广播)（页面不存在）\">KGU</a>作为定位信号。</li> <li>1942年6月2日有一次九分钟的<a>空袭</a>警报，中间在晚上9:22有一个从<a>加拿大</a>到<a>墨西哥</a>所有<a>广播电台</a>的无线电静默命令。</li></ul> <h2>相关</h2> <ul><li><a>军事战术列表</a></li> <li><a title=\"防护频带（页面不存在）\">防护频带</a></li> <li><a title=\"马皮米无线电寂静地带（页面不存在）\">马皮米无线电寂静地带</a></li> <li><a>美国国立无线电寂静地带</a></li></ul> <h2>注释</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "71式100毫米迫击炮",
+    "keyword": "71式100毫米迫击炮",
+    "qid": "Q16078214"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "80式100毫米迫击炮",
+    "article_title": "80式100毫米迫击炮",
+    "page_id": 3690845,
+    "revision_id": 89737146,
+    "revision_time": "2025-10-30T05:49:24Z",
+    "revision_sha1": "a7f1f12ea4d982701cecf0af7b25efc79f8bb5fe",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89737146&variant=zh-cn",
+    "collected_at": "2026-08-20T15:35:55+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">80式100毫米迫击炮</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> 80式100毫米迫击炮 </th></tr><tr><th scope=\"row\">类型</th><td><a>迫击炮</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>中华人民共和国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">使用方</th><td><a>中国人民解放军</a></td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>52公斤（总重）<br> 炮管20.5公斤<br>底座16公斤<br>双脚架15.5公斤</td></tr></tbody></table> <p><b>80式100毫米迫击炮</b>是<a>中国人民解放军</a>使用的<a title=\"71式100毫米迫击炮（页面不存在）\">71式100毫米迫击炮</a>之改良型，1980年定型，主要由<a>空降部队</a>使用。但由于更先进的<a title=\"PP89式100毫米迫击炮（页面不存在）\">PP89式100毫米迫击炮</a>，因此较少出现。 </p> <h2>简介</h2> <p>在解放军编制武器中，100毫米迫击炮是作为<a>步兵</a><a title=\"团 (军队)\">团级</a><a>火力支援</a>主力武器，由于当时步兵部队机械化比例较低，解放军步兵仍仰赖徒手运输配赋武器。71式迫击炮虽然成功的减重到炮组成员可以人力搬运，但解放军仍然期望有更轻盈的武器适合团一级携带，80式则是兵工单位对这个目标的期望。 </p><p>以71式的设计基础下，兵工单位以更轻且强度相等的材质替换原先使用材料，炮管采用710高强度无缝合金钢、双脚架采用7A04(LC4)超硬铝合金与LY12硬铝合金制造、迫击炮底座则是采用TA7钛合金。借由导入更先进的轻合金，80式的全重压缩到52公斤，单一零件在21公斤以下。但由于使用材料的价格偏高，因此解放军陆军仅少量购置此装备，而是更注重重量需求的<a>中国人民解放军空降兵军</a>运用。 </p> <h2>相关条目</h2> <ul><li><a title=\"PP89式100毫米迫击炮（页面不存在）\">PP89式100毫米迫击炮</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "鳞甲",
+    "keyword": "鳞甲",
+    "qid": "Q574602"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "鳞甲",
+    "article_title": "鳞甲",
+    "page_id": 3702499,
+    "revision_id": 82005137,
+    "revision_time": "2024-03-23T17:25:10Z",
+    "revision_sha1": "69ba9bd58059962f80487147aea9f0598ad34e3b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=82005137&variant=zh-cn",
+    "collected_at": "2026-08-21T00:00:32+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">鳞甲</span></span>",
+    "html": "<figure><figcaption><a>图拉真柱</a>浮雕上的<a>达西亚</a>鳞甲。</figcaption></figure> <p><b>鳞甲</b>是一种早期的<a>盔甲</a>类型，由各种材质和样式的单个小片状护甲彼此穿接，并按彼此重叠的排列固定于布质或皮质的背衬上制成。鳞甲的使用范围相当广泛，许多不同文明的战士都曾经使用鳞甲，有时甚至会为他们的战马装备鳞甲。鳞甲的材质十分多样，包括<a>青铜</a>、<a>铁</a>、生皮、皮革、煮沸皮、种子、兽角，甚至在中国古代曾经<a title=\"纸甲\">用纸制作</a>。材质的种类主要是由材料的可利用性决定的。 在中国由于长期要对抗北方游牧民族骑射，鳞甲比<a>锁子甲</a>对弓箭防御力更好，因此鳞甲一直是中国各朝代甲胄主流，当然因成本考量无法全军装备，仍会使用其他较便宜的甲胄。 </p> <h2>鳞甲的种类</h2> <ul> <li> 身着青铜鳞甲的斯基泰战士。 </li> <li> 镀金鳞甲，装饰有<a>穿山甲</a>鳞片。（<a>印度</a><a>拉贾斯坦</a>，19世纪早期） </li> <li> 早期制甲工艺示例。上面两幅图为制造鳞甲的工艺。 </li> <li> 铆接的鳞甲。鳞片上部与背衬相接，中部则松散地与背衬系在一起。（东欧，<a>基辅罗斯</a>和<a>拜占庭帝国</a>） </li> <li> 日本的鱼鳞小札。 </li> <li> 李氏朝鲜的锡鳞甲，陈列于唐项浦旅游区（<a>唐项浦海战</a>发生地）。 </li> <li> 历史爱好者扮演的<a>萨珊王朝</a>时期的<a>铁甲骑兵</a>。 </li> </ul> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "盔甲类型",
+        "format": "text/html",
+        "sha256": "a8e25e14b54cd6f8715dab9435f35ce46608acf6f9e58524820a77b952bdb6b5",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>盔甲</a>类型</th></tr><tr><th scope=\"row\" class=\"navbox-group\">历史盔甲</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">按种类划分</th><td class=\"navbox-list\"> <ul><li><a>肌肉胸甲</a></li> <li><a>札甲</a></li> <li><a>层甲</a> <ul><li><a title=\"薄片甲（页面不存在）\">薄片甲</a></li></ul></li> <li><a>鳞甲</a></li> <li><a>锁子甲</a></li> <li><a>板链甲</a></li> <li><a>板甲</a></li> <li><a title=\"皮甲（页面不存在）\">皮甲</a></li> <li><a>环甲</a></li> <li><a>条板甲</a></li> <li><a>护心镜</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">中国盔甲</th><td class=\"navbox-list\"> <ul><li><a>商周甲胄</a></li> <li><a>髹漆甲</a></li> <li><a>玄甲</a></li> <li><a>筒袖铠</a></li> <li><a>两当甲</a></li> <li><a>明光铠</a></li> <li><a title=\"中国锁子甲\">环锁铠</a></li> <li><a>绢甲</a></li> <li><a title=\"山文甲（页面不存在）\">山文甲</a></li> <li><a>步人甲</a></li> <li><a>罩甲</a></li> <li><a>布面甲</a></li> <li><a>纸甲</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">日本盔甲</th><td class=\"navbox-list\"> <ul><li><a>短甲</a></li> <li><a>挂甲</a></li> <li><a>大铠</a></li> <li><a>胴丸</a></li> <li><a>腹卷</a></li> <li><a>母衣</a></li> <li><a title=\"卡鲁塔（页面不存在）\">卡鲁塔</a></li> <li><a title=\"龟甲 (盔甲)（页面不存在）\">龟甲</a></li> <li><a title=\"锁帷子（页面不存在）\">锁帷子</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">现代盔甲</th><td class=\"navbox-list\"> <ul><li><a title=\"Ceramic plate（页面不存在）\">Ceramic plate</a></li> <li><a title=\"Doron Plate（页面不存在）\">Doron Plate</a></li> <li><a>克维拉</a></li> <li><a title=\"Kevlar KM2（页面不存在）\">Kevlar KM2</a></li> <li><a title=\"Gold Flex（页面不存在）\">Gold Flex</a></li> <li><a title=\"Ballistic nylon（页面不存在）\">Ballistic nylon</a></li> <li><a>防弹背心</a></li> <li><a>防弹胸甲</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">虚构盔甲</th><td class=\"navbox-list\"> <ul><li><a>带链甲</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

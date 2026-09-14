@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Camp Barkeley",
+    "keyword": "Camp Barkeley",
+    "qid": "Q5026989"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Camp Barkeley",
+    "article_title": "Camp Barkeley",
+    "page_id": 24170584,
+    "revision_id": 1323244789,
+    "revision_time": "2025-11-20T16:09:28Z",
+    "revision_sha1": "9a472cef5385aee1500f65798cabe6643ddb4e62",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1323244789",
+    "collected_at": "2026-08-21T02:42:24+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Camp Barkeley</span></span>",
+    "html": "<figure><figcaption>Photo taken at Camp Barkeley, Texas, on April 23, 1941</figcaption></figure> <p><b>Camp Barkeley</b> was a large <a>United States Army</a> training installation during <a>World War II</a>. The base was located eleven miles (18 km) southwest of <a>Abilene, Texas</a>, near what is now <a>Dyess Air Force Base</a>. The base was named after <a>David B. Barkley</a>, a <a>Medal of Honor</a> recipient during <a>World War I</a>; a clerical error is believed to have caused the spelling discrepancy, which stuck. The camp was 70,229 acres (284.21 km<sup>2</sup>) in size and had a population of 50,000 at its peak of operation. </p><p>Construction of the camp began in December 1940 and was completed in July 1941. Before it was finished, the 19,000 man <a title=\"45th Infantry Division (United States)\">45th Infantry Division</a>, which had been at <a>Fort Sill</a>, <a>Oklahoma</a>, on a temporary basis, began to occupy the camp. Other units that trained at the camp include the <a title=\"11th Armored Division (United States)\">11th Armored Division</a> and the <a title=\"12th Armored Division (United States)\">12th Armored Division</a>. The Medical Administrative Corps <a>Officer Candidate School</a> was established at Barkeley in May 1942. In 1942, the Abilene Army Air Field opened nearby to train pilots. The field was renamed Dyess Air Force Base in 1956. </p><p>On February 1, 1944, the 1846th Unit POW Camp was activated at Camp Barkeley. At its peak, in March 1945, the POW camp housed 840 <a title=\"Germans\">German</a> prisoners. According to Krammer, \"the few escape attempts invariably found the German prisoners sleeping in the bandstand in Abilene's central park.\" </p><p>Camp Barkeley was officially closed in September 1945 and dismantled. The land, which was leased, reverted to the original landowners. </p> <h2>See also</h2> <ul><li><a>List of World War II prisoner-of-war camps in the United States</a></li></ul> <h2>References</h2> <p><a href=\"https://geohack.toolforge.org/geohack.php?pagename=Camp_Barkeley&amp;params=32.357_N_99.867_W_type:landmark_region:US-TX_dim:3000\">32°21′25″N 99°52′01″W / 32.357°N 99.867°W / 32.357; -99.867</a> </p>",
+    "navboxes": []
+  }
+}

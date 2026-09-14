@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "无人战斗航空载具",
+    "keyword": "无人战斗航空载具",
+    "qid": "Q1195578"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "無人戰鬥航空載具",
+    "article_title": "無人戰鬥航空載具",
+    "page_id": 511733,
+    "revision_id": 93843557,
+    "revision_time": "2026-08-11T01:37:18Z",
+    "revision_sha1": "ec4e7700d374e9c2f9f19db61545fb8dcb78fbe6",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93843557&variant=zh-cn",
+    "collected_at": "2026-08-20T09:20:48+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">无人战斗航空载具</span></span>",
+    "html": "<figure><figcaption>英国BAE Mantis武装机</figcaption></figure> <figure><figcaption><a>诺斯洛普·格鲁门</a><a>X-47</a></figcaption></figure> <figure><figcaption>J-UCAS<a>波音</a>X-45A无人战斗航空载具<a>技术</a>验证机</figcaption></figure> <p><b>无人战斗航空载具</b>（英语：<b>unmanned combat air vehicle</b>，缩写：<b>UCAV</b>）也常被称为<b>无人作战飞机</b>，俗称<b>战斗无人机</b>（combat drone或fighter drone）或<b>攻击无人机</b>（attack drone），是一种装配了<a title=\"攻击战\">进攻性</a><a>武器</a>的<a>无人航空载具</a>。现今服役的大多数无人作战飞机为<a>固定翼飞机</a>，主要充当<a>攻击机</a>发射<a>空对地导弹</a>对地面目标实施<a>空袭</a>，但在近年来也出现了在民用<a>四旋翼</a>无人机基础上改造用来垂直投下<a>重力炸弹</a>的“<a>轰炸机</a>”式无人机，以及诸如<a>FPV自杀无人机</a>之类的充当<a>游荡弹药</a>进行<a>自杀攻击</a>的<a>消耗品</a>无人机。无人作战飞机实际上仍主要由人类引导员实时<a>遥控操作</a>，引导员在无人作战飞机执行任务时所扮演的角色因无人作战飞机自主程度及数据传输需求而不同。 </p> <h2>战争法</h2> <p>大部分的国家都受到<a>战争法</a>的约束，这些法规约束了战争中国家战斗员的行动。在战争法的规章下，无人战斗航空载具的研发引起了广泛的问题，因无人战斗航空载具一旦投入战争，没有任何现有法律可向其所进行的攻击追讨责任，它们只按照程式行动，不是由人类直接操纵，在此问题上各国一直没有共识。 </p> <h2>目前的概念</h2> <p>到目前为止，美国已经进行了一系列的无人战斗航空载具研发计划，其中最为人注目的便是<a title=\"联合无人驾驶空中系统（页面不存在）\">联合无人驾驶空中系统</a>。 </p> <ul><li> <a>波音公司</a>的<a>波音X-45</a> UCAV（TD）</li> <li> <a>诺斯洛普·格鲁门公司</a>的<a>X-47B试验机</a></li> <li> <a>通用原子</a>的<a title=\"复仇者无人驾驶战斗机\">MQ-20复仇者无人驾驶战斗机</a></li> <li> “SpektreWorks”公司的<a>低成本无人作战攻击系统</a></li></ul> <p>以下是美国之外各国的航空公司开发的无人战斗航空载具的飞行载具名称。 </p> <ul><li> 意大利：<a>阿莱尼亚</a>的天空X型(Sky-X)无人机</li> <li> <a>伊朗</a>：<a>伊朗飞机制造工业公司</a>的<a title=\"伊朗无人机\">Ababil-2</a></li> <li> <a>伊朗</a>：<a>沙赫德航空工业公司</a>的<a>沙赫德131</a></li> <li> <a>伊朗</a>：<a>沙赫德航空工业公司</a>的<a>沙赫德136</a></li> <li> <a>伊朗</a>：<a>沙赫德航空工业公司</a>的<a title=\"沙赫德139（页面不存在）\">沙赫德139</a></li> <li> <a>伊朗</a>：<a>沙赫德航空工业公司</a>的<a>沙赫德149</a></li> <li> <a>澳大利亚</a>：SYPAQ系统公司的乌鸦精准酬载投放系统（Precision Payload Delivery System，PPDS）</li> <li> 英国：<a>英国航空系统</a>的<a>雷神无人机</a> stealth UCAV</li> <li> 法国：<a>达索航空</a>的<a title=\"神经元无人作战飞机\">神经元无人机</a></li> <li> 南非：<a title=\"Denel 航空太空系统（页面不存在）\">Denel 航空太空系统</a>的UCAV-TD（TD）</li> <li> 印度：<a>国防研究及发展组织</a>的<a>奥拉无人作战飞机</a> UCAV</li> <li> 德国：<a>欧洲航空防务太空公司</a>的<a title=\"EADS Barracuda（页面不存在）\">EADS Barracuda</a> stealth UAV/UCAV（TD）</li> <li> 以色列：<a>埃尔比特系统公司</a>的<a title=\"Elbit Hermes 450（页面不存在）\">Hermes 450</a></li> <li> 以色列：<a title=\"以色列航空工业公司（页面不存在）\">以色列航空工业公司</a>的<a title=\"Eitan (UCAV)（页面不存在）\">Eitan</a></li> <li> 中华民国：<a>国家中山科学研究院</a>的<a>腾云无人机</a></li> <li> 俄罗斯：<a>俄罗斯米格航空器集团</a>的<a>鳐鱼无人机</a></li> <li> 俄罗斯：<a>苏霍伊航空集团</a>的S-70“猎人-B”（S-70 Okhotnik B）匿踪无人战机</li> <li> 中华人民共和国：<a>江西洪都航空工业集团</a>的<a>攻击-11</a></li> <li> 中华人民共和国：<a>沈阳飞机工业集团</a>研发中的<a>暗剑无人机</a></li> <li> 土耳其：<a>拜卡公司</a>的<a>拜拉克塔尔TB2</a>、拜卡TB2S以及研发中的<a title=\"拜拉克塔尔TB3（页面不存在）\">拜拉克塔尔TB3</a>和<a>拜拉克塔尔红苹果无人机</a>等</li> <li> 土耳其：<a>土耳其航空航空工业</a>的<a>土耳其安卡无人机</a></li> <li> <a>乌克兰</a>：空中侦察的<a>R18无人机</a></li> <li> <a>乌克兰</a>：“惩罚者”无人机</li> <li> <a>乌克兰</a>：<a>火点 (乌克兰军火商)</a>的<a>FP-1无人机</a></li> <li> <a>乌克兰</a>：<a>火点 (乌克兰军火商)</a>的<a title=\"FP-2无人机（页面不存在）\">FP-2无人机</a></li> <li> <a>朝鲜民主主义人民共和国</a>：晨星-9多用途攻击无人机</li></ul> <h2>协同作战飞机（CCA）</h2> <p><a title=\"有人-无人编队（页面不存在）\">有人-无人编队</a>（MUM-T）是指有人和无人系统的协同操作，使得有人航空器的操作员能够控制、协调或监督自主或半自主平台，以提高<a>态势感知</a>能力、降低风险并优化复杂环境中的性能，提高任务效率。美军称为协同作战飞机（Collaborative combat aircraft/CCA）。 </p> <ul><li> <a>波音公司</a>的<a>波音 MQ-28 幽灵蝙蝠</a></li> <li> <a>通用原子</a>的<a title=\"YFQ-42（页面不存在）\">YFQ-42</a>，<a title=\"Gambit（页面不存在）\">Gambit</a>和<a>XQ-67A无人机</a></li> <li> <a>诺斯洛普·格鲁门公司</a>的<a title=\"Model437（页面不存在）\">Model437</a></li> <li> <a>安杜里尔工业公司</a>的<a title=\"YFQ-44（页面不存在）\">YFQ-44</a></li> <li> <a>安杜里尔工业公司</a>的“雷霆”（Thunder）Group 5自主攻击旋翼无人机</li> <li> <a title=\"克瑞拓斯安全防卫公司（页面不存在）\">克瑞拓斯安全防卫公司</a> 的<a>克拉托斯XQ-58女武神</a></li> <li> <a title=\"Shield Ai（页面不存在）\">Shield Ai</a> 的<a title=\"X-BAT（页面不存在）\">X-BAT</a></li> <li> <a>诺斯洛普·格鲁门公司</a>的<a title=\"Vectis（页面不存在）\">Vectis</a></li> <li> MGI Engineering的T-022 Vortex</li></ul> <h2>来源</h2> <h2>相关条目</h2> <ul><li><a title=\"联合无人驾驶空中系统（页面不存在）\">联合无人驾驶空中系统</a></li></ul> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20140517211149/http://lmc-us.com/\">目前的无人驾驶系统</a></li> <li><a href=\"https://web.archive.org/web/20080117023300/http://www.darpa.mil/j-ucas/index.htm\">联合无人驾驶空中系统</a></li> <li><a href=\"https://web.archive.org/web/20070311024942/http://www.dassault-aviation.com/gb/actualite/actualite/article.cfm?id=2108\">达索公司的 UAV/UCAV 计划</a></li> <li><a href=\"https://web.archive.org/web/20051211073829/http://www.defense-update.com/features/du-2-04/feature-mav.htm\">无人驾驶空中系统，迷你UAV</a></li> <li><a href=\"https://web.archive.org/web/20071128133103/http://www.sinodefence.com/airforce/uav/ucav.asp\">中华人民共和国的无人驾驶版本</a><a>J-5</a>、<a>J-6</a> 和 <a>J-7</a></li></ul>",
+    "navboxes": []
+  }
+}

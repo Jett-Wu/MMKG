@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "扫射",
+    "keyword": "扫射",
+    "qid": "Q1430863"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "掃射",
+    "article_title": "掃射",
+    "page_id": 7972216,
+    "revision_id": 71562266,
+    "revision_time": "2022-05-10T04:45:34Z",
+    "revision_sha1": "56aaa5e8c497455afc244e7ed2dcbff03d2568d5",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=71562266&variant=zh-cn",
+    "collected_at": "2026-08-20T16:04:06+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">扫射</span></span>",
+    "html": "<p><b>扫射</b>是指陆地上的军车、军人、海上的海军舰艇（如快艇）使用小口径武器瞄准静止或缓慢移动的目标后进行的大范围高速射击的行为。低空飞行的飞机使用机载<a title=\"自动火器\">自动武器</a>攻击地面目标时也可以视为扫射。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

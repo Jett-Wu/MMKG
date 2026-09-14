@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "制空权",
+    "keyword": "制空权",
+    "qid": "Q898788"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "制空權",
+    "article_title": "制空權",
+    "page_id": 1265237,
+    "revision_id": 89754841,
+    "revision_time": "2025-10-31T14:44:36Z",
+    "revision_sha1": "0325bdf967cbf227a9f1e84cea207488a16d4544",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89754841&variant=zh-cn",
+    "collected_at": "2026-08-20T06:18:36+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">制空权</span></span>",
+    "html": "<figure><figcaption></figcaption></figure> <p><b>制空权</b>（英语：Aerial supremacy），又称<b>空中优势</b>（air superiority），<b>空优</b>，是<a>空战</a><a>军事理论</a>，指空中战力将敌方的空中战力进行压制乃至完全摧毁，于特定的空域取得主导权，从而使空军可以无顾虑地攻击地面上的敌方有生力量，并同时配合陆、海武装军力形成战略优势。由<a>制海权</a>概念展而来。 </p><p>自两次世界大战起，两方军队势力冲突时，最有效也最有利的就是取得制空权，以利我方陆军／海军执行任务，并防止对方空军干扰，也能对我方部队进行支援。<a>北大西洋公约组织</a>以及<a>五角大厦</a>则将制空权分为完全将敌方之空中武力彻底排除、摧毁的“空中霸权(Air supremacy)”；以及暂时排除敌方的空中武力，使己方空中战力取得作战优势的“空中优势(Air superiority)”两种类别。 </p><p>制空权最早由意大利<a>军事家</a><a>朱利奥·杜黑</a>提出。在杜黑的<a title=\"著作\">专著</a>《制空权（意大利语：Il Dominio dell'Aria）》中，现代战争依靠全体国家<a>工业</a>基础的支援，一旦摧毁<a>基础建设</a>就足以使敌军失去发动战争的能力。他认为只要敌军缺乏<a>枪械</a>、<a>子弹</a>、战车或飞机等等的军事装备，便会因无法继续作战而造成社会动乱进一步迫使敌人<a>投降</a>。如要彻底摧毁敌军的生产力，就必须对其发动战争的军用设备进行大规模的<a>战略轰炸</a>。 </p> <h2>程度</h2> <table class=\"wikitable\"> <tbody><tr> <th>优势方 </th> <th>定义 </th> <th>劣势方 </th></tr> <tr> <td>空中霸权（Air supremacy） </td> <td>劣势方空军完全无法对优势方空军的行动进行有效干涉 </td> <td>空中无能（Air incapability） </td></tr> <tr> <td>空中优势（Air superiority） </td> <td>优势方空军能在任何时间和地点行动，而不受劣势方空军的过多干涉 </td> <td>空中拒止（Air denial） </td></tr> <tr> <td>空中均势（Air parity） </td> <td>双方空军没有明显优势，仅能控制己方一侧的天空 </td> <td>空中均势（Air parity） </td></tr></tbody></table> <h2>参见</h2> <ul><li><a>杜黑</a></li> <li><a>空中战争</a></li> <li><a>制海权</a></li></ul> <h2>参考文献</h2> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20190811143324/https://suxin.taoshumi.com/book/politics/airsupremacy/\">《制空权》在线阅读</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "军事战术",
+        "format": "text/html",
+        "sha256": "24ad57d14ab71518c75aa0bd1840679b6e1e66ed0bf8041e537da0e9235763ca",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">军事战术</th></tr><tr><th scope=\"row\" class=\"navbox-group\">基本战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力运用（页面不存在）\">火力</a></li> <li><a title=\"侦察与监视（页面不存在）\">侦察</a></li> <li><a title=\"协同作战（页面不存在）\">协同</a></li> <li><a title=\"步兵战术（页面不存在）\">步兵战术</a></li> <li><a title=\"装甲战术（页面不存在）\">装甲战术</a></li> <li><a title=\"炮兵支援（页面不存在）\">炮兵支援</a></li> <li><a title=\"空中支援（页面不存在）\">空中支援</a></li> <li><a title=\"密接空中支援\">近距离空中支援</a></li> <li><a>制空权</a></li> <li><a>战术轰炸</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特殊地形战术</th><td class=\"navbox-list\"> <ul><li><a title=\"城镇战\">城市战</a></li> <li><a>山地战</a></li> <li><a>丛林战</a></li> <li><a title=\"沙漠战（页面不存在）\">沙漠战</a></li> <li><a title=\"寒带战（页面不存在）\">寒带战</a></li> <li><a title=\"水面战术（页面不存在）\">海上作战</a></li> <li><a>反潜作战</a></li> <li><a title=\"两栖突击（页面不存在）\">两栖作战</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">机动与攻防战术</th><td class=\"navbox-list\"> <ul><li><a title=\"包围\">包围战</a></li> <li><a>侧翼机动</a></li> <li><a title=\"突穿（页面不存在）\">突穿</a></li> <li><a title=\"迂回（页面不存在）\">迂回</a></li> <li><a title=\"防御阵地（页面不存在）\">防御</a></li> <li><a>主动式防御</a></li> <li><a>反击</a></li> <li><a title=\"袭击\">突袭</a></li> <li><a title=\"埋伏\">伏击</a></li> <li><a>闪电战</a></li> <li><a>游击战</a></li> <li><a title=\"反游击战（页面不存在）\">反游击战</a></li> <li><a>机动战</a></li> <li><a>密集攻击</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">支援与辅助战术</th><td class=\"navbox-list\"> <ul><li><a title=\"电子作战\">电子战</a></li> <li><a>无人机作战</a></li> <li><a title=\"情报支援（页面不存在）\">情报</a></li> <li><a title=\"心理战\">心理作战</a></li> <li><a title=\"错误资讯\">假讯息</a></li> <li><a title=\"欺敌（页面不存在）\">欺敌</a></li> <li><a title=\"军事伪装\">伪装</a></li> <li><a>低可侦测性技术</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">战略与高阶手段</th><td class=\"navbox-list\"> <ul><li><a>战略轰炸</a></li> <li><a>以战养战</a></li> <li><a>斩首行动</a></li> <li><a>非对称作战</a></li> <li><a>封锁</a></li> <li><a>反介入/区域拒止</a></li> <li><a>力量投射</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他常见战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力压制（页面不存在）\">火力压制</a></li> <li><a>纵深防御</a></li> <li><a>消耗战</a></li> <li><a title=\"夜间作战\">夜战</a></li> <li><a title=\"反装甲战术（页面不存在）\">反装甲战术</a></li> <li><a>特种作战</a></li> <li><a title=\"反恐战术（页面不存在）\">反恐战术</a></li> <li><a title=\"空降作战（页面不存在）\">空降作战</a></li> <li><a title=\"撤退\">撤离/撤退</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li> <b><a title=\"Category:军事战术\">分类:军事战术</a></b></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

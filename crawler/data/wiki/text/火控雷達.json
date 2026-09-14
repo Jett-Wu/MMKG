@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "火控雷达",
+    "keyword": "火控雷达",
+    "qid": "Q1028695"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "火控雷達",
+    "article_title": "火控雷達",
+    "page_id": 3341428,
+    "revision_id": 90601183,
+    "revision_time": "2025-12-09T05:58:25Z",
+    "revision_sha1": "f0aca0035de93b37e236d010d696f8d686a672b4",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90601183&variant=zh-cn",
+    "collected_at": "2026-08-20T15:54:21+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "火控雷达",
+    "html": "<figure><figcaption>美国海军火控雷达人员徽章</figcaption></figure> <p><b>火控雷达</b>（英语：<b>fire-control radar</b>，简称：<b>FCR</b>）是<a>雷达</a>的一种，用于提供资讯给<a>火控系统</a>，以计算武器发射的距离及角度。 </p> <h2>地面装置</h2> <p>第一代火控雷达<a title=\"SCR-584 radar（页面不存在）\">SCR-584</a>于<a>第二次世界大战</a>已被<a>盟军</a>广泛使用，二战之后美国亦将系统加以改良并用于<a>MIM-23鹰式导弹</a>、<a>胜利女神导弹</a>、<a>爱国者导弹</a>等武器之上。 </p> <h2>舰载雷达</h2> <p><a>美国海军</a>现行使用的火控雷达： </p> <ul><li>Mk 95 — 连续波照明雷达 （NATO <a title=\"RIM-162导弹\">RIM-162海麻雀导弹</a>）</li> <li>Mk 92 — 照明暨搜索复合雷达天线系统 （Mk 75 舰炮，之前火控：<a title=\"RIM-66导弹\">标准一型中程导弹</a>）</li> <li>AN/SPG-62 — 连续波照明雷达 （<a>神盾战斗系统</a>）</li> <li>AN/SPQ-9B — 脉冲多普勒搜索暨火控雷达 （<a>Mk 45舰炮</a>）</li></ul> <h2>战机搭载</h2> <p><a>F-35闪电II攻击战斗机</a>上的AN/APG-81<a>电子扫描阵列雷达</a>是美国最新的火控雷达系统。 </p> <h2>事件</h2> <p>2013年2月，日本报道中国海军舰艇以火控雷达瞄准日本舰艇和直升机，立场获得美国背后支持，中国回应称是日方捏造事实，日本执政的自民党前干事长、日中友好协会会长<a>加藤纮一</a>亦质疑日本官方的指控。日本<a>共同通讯社</a>则声称中国军方多名高级将领于3月时接受采访时承确有此事。中国国防部已再度否认有关中国军舰曾用火控雷达瞄准日舰的说法，并称日方别有用心。 </p><p>2018年12月20日，日本海上自卫队一架<a>P-1海上巡逻机</a>在<a>能登半岛</a>外海进行海上巡逻警戒时，被<a>韩国海军</a>一艘<a>广开土大王级驱逐舰</a>（광개토대왕급 구축함）以火控雷达发射电波锁定。隔天，日本防卫省公开此事件，并透过外交管道向韩国提出抗议。韩国表示当时在搜救一艘朝鲜船只，而启动火控雷达以确认位置。同月28日，日本防卫省公开当时影片，影片中显示朝鲜船只已在韩国海军船舰旁边，应无必要使用火控雷达，韩国则认为光是影片中的对话并不构成证据。 </p> <h2>参考</h2> <ul><li>US Navy, FIRE CONTROLMAN, VOLUME 02—FIRE CONTROL RADAR FUNDAMENTALS (Revised)</li></ul> <h2>外部链接</h2> <ul><li><a href=\"http://www.globalsecurity.org/military/systems/aircraft/systems/an-apg.htm\">AN/APG Fire Control Systems at GlobalSecurity.org</a> （<a href=\"//web.archive.org/web/20130129230135/http://www.globalsecurity.org/military/systems/aircraft/systems/an-apg.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": []
+  }
+}

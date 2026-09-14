@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "沪造克式山炮",
+    "keyword": "沪造克式山炮",
+    "qid": "Q106834122"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "滬造克式山炮",
+    "article_title": "滬造克式山炮",
+    "page_id": 6034840,
+    "revision_id": 86614299,
+    "revision_time": "2025-03-29T10:31:00Z",
+    "revision_sha1": "e295cc8467960c36cea9af4ffae2c295fe6ed2db",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86614299&variant=zh-cn",
+    "collected_at": "2026-08-21T03:24:27+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">沪造克式山炮</span></span>",
+    "html": "<figure><figcaption>正在使用沪造克式山炮训练的国民革命军陆军炮兵</figcaption></figure> <figure><figcaption><a>国民革命军北伐</a>期间正在使用沪造克式山炮作战的陆军炮兵</figcaption></figure> <figure><figcaption>正在使用沪造克式山炮训练的国民革命军陆军<a title=\"东北军\">东北边防军</a>炮兵</figcaption></figure> <figure><figcaption>正在运输沪造克式山炮的国民革命军陆军<a title=\"东北军\">东北边防军</a>炮兵</figcaption></figure> <figure><figcaption>沪造克式山炮原型GebirgsKanone 06山炮，可发现两款山炮的差异不大。</figcaption></figure> <p><b>沪造克式山炮</b>是<a>中国</a>近代第一门后膛装填后座式火炮，该炮是<a>江南制造局</a>于<a>清</a><a>光绪</a>31年（1905年）引入德国<a title=\"克鲁伯\">克鲁伯厂</a>于1900年发展的75mm 14倍径山炮而成。该炮虽有现代火炮设计理念，如后膛装填，制退复进机制，但至<a>一次大战</a>时已经落伍。在中国则使用至1930年代，少数在抗战时期继续服役使用。克鲁伯亦出售给瑞士称为<a title=\"7,5-cm-Gebirgskanone Ord 1906（页面不存在）\">7,5-cm-Gebirgskanone Ord 1906</a>。 </p> <h2>基本资料</h2> <ul><li>口径:75毫米</li> <li>炮管长:1.050米</li> <li>倍径:14倍</li> <li>炮闩型式:横楔式</li> <li>炮架样式:双木轮单脚</li> <li>制退复进形式:液体弹簧式</li> <li>行列全长:4600毫米，放列全长3230毫米</li> <li>行列全重:405公斤，放列全重386公斤</li> <li>方向射界:左右各4度</li> <li>高低射界:-8度至+15度（另垫钢块可到+23度）</li> <li>榴弹重:5.3公斤</li> <li>炮弹初速:280米/秒（榴弹）</li> <li>最大射程:4.3公里（+23度）（1912年，德国葛尔兹光学机械厂制成巴诺拉马瞄准镜，使得间瞄射击更加精确，最大射程便成为理论上的有效射程。）</li> <li>有效射程:4000米</li> <li>运输方式:可以一马挽曳或大部分解为四部件由4马驮负。</li></ul> <h2>参考书目</h2> <ul><li>抗战时期陆军武器装备-野战炮兵篇(26~28页)，滕昕云，老战友工作室出版，ISBN957-30497-9-1</li></ul> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "中国抗日战争时期火炮",
+        "format": "text/html",
+        "sha256": "a7aeca4c1c6ec2b1f497fd09fd8f0e3c2c2b6be96785004a6da47cf903327d83",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">中国<a title=\"中国抗日战争\">抗日战争</a>时期火炮</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"反坦克炮\">战防炮</a></th><td class=\"navbox-list\"> <ul><li><a title=\"PaK 36反坦克炮\">PaK 36</a></li> <li><a title=\"1930年型(1-K)37毫米战防炮\">M1930</a></li> <li><a title=\"1932年型45毫米(19-K)反战车炮\">M1932</a></li> <li><a title=\"M3反坦克炮\">M3</a></li> <li><a>百禄47毫米反坦克炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>迫击炮</a></th><td class=\"navbox-list\"> <ul><li><a>二十式82毫米迫击炮</a></li> <li><a>三一式60毫米迫击炮</a></li> <li><a title=\"布朗德M1930 81毫米迫击炮（页面不存在）\">布朗德M1930 81毫米迫击炮</a></li> <li><a title=\"M1迫击炮（页面不存在）\">M1迫击炮</a></li> <li><a>M2迫击炮</a></li> <li><a>M2型4.2英寸迫击炮</a></li> <li><a>十年式掷弹筒</a></li> <li><a>二七式掷弹筒</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>步兵炮</a></th><td class=\"navbox-list\"> <ul><li><a>7.5厘米Le.IG 18轻型步兵炮</a></li> <li><a>九二式步兵炮</a></li> <li><a title=\"十一年式步兵炮\">辽十四式步兵炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>山炮</a></th><td class=\"navbox-list\"> <ul><li><a title=\"波佛斯M1930山炮\">M1930</a></li> <li><a title=\"M116榴弹炮\">M1A1七五山炮</a></li> <li><a>四一式山炮</a></li> <li><a>沪造克式山炮</a></li> <li><a>施耐德1919年式75毫米山炮</a></li> <li><a>施耐德75毫米极轻便山炮</a></li> <li><a>俄造M1909式762山炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>野战炮</a></th><td class=\"navbox-list\"> <ul><li><a>M1897式75mm野战炮</a></li> <li><a title=\"M116榴弹炮\">M1七五野炮</a></li> <li><a>LeFH 18榴弹炮</a></li> <li><a title=\"M101榴弹炮\">M2A1榴弹炮</a></li> <li><a>克鲁伯 75mm 野炮</a></li> <li><a>三八式野炮</a></li> <li><a>俄造M1902式762野炮</a></li> <li><a>辽造十四式77野炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"榴弹炮\">重炮</a></th><td class=\"navbox-list\"> <ul><li><a>三八式15公分榴弹炮</a></li> <li><a title=\"四年式15公分榴弹炮\">四年式十五糎榴弾炮</a></li> <li><a title=\"SFH 18榴弹炮\">SFH 18</a></li> <li><a title=\"M1918榴弹炮（页面不存在）\">M1918榴弹炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">中口径<a>高射炮</a></th><td class=\"navbox-list\"> <ul><li><a title=\"波佛斯75毫米口径M1929高射炮\">M1929</a></li> <li><a>维克斯1931年式高射炮</a></li> <li><a title=\"1931年型(3-K)76毫米高射炮\">俄M1931 76mm高炮</a></li> <li><a title=\"俄M1938 76mm高炮（页面不存在）\">俄M1938 76mm高炮</a></li> <li><a title=\"SK C/30 88毫米高射炮（页面不存在）\">SK C/30 88毫米高射炮</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"机炮\">小口径高射（机）炮</a></th><td class=\"navbox-list\"> <ul><li><a>布雷达M35机炮</a></li> <li><a>苏罗通ST-5机炮</a></li> <li><a>厄利孔20毫米机炮</a></li> <li><a>麦德森20毫米机关炮</a></li> <li><a title=\"哈奇开斯25毫米高射机炮（页面不存在）\">哈奇开斯25毫米高射机炮</a></li> <li><a title=\"3.7厘米18/36/37/43年式高射炮\">Flak 18</a></li> <li><a title=\"1939式61-K型37毫米高射炮\">俄M1939 37mm高炮</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li>参见模板：<a>Template:北伐至抗战时期中华民国步兵武器装备</a></li> <li><a>Template:中华民国大陆时期坦克与装甲车</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

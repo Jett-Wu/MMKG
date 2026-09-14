@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "菱形编队",
+    "keyword": "菱形编队",
+    "qid": "Q3077427"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Diamond formation",
+    "article_title": "Diamond formation",
+    "page_id": 2845298,
+    "revision_id": 1343654502,
+    "revision_time": "2026-03-15T17:00:15Z",
+    "revision_sha1": "dfce424e6bae7ea79acea3aca0673f033312b6ff",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1343654502",
+    "collected_at": "2026-08-20T08:18:11+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Diamond formation</span></span>",
+    "html": "<figure><figcaption>The <a>Red Arrows</a> in diamond <a title=\"Formation (military)\">formation</a> at Radom AirShow, 2005</figcaption></figure> <p>A <b>diamond formation</b> is a formation of four or more <a title=\"Aircraft\">aircraft</a>, <a title=\"Cavalry\">soldiers on horseback</a>, players in a <a title=\"Team sport\">team sport</a>, etc., wherein the elements of the group adopt a <a title=\"Rhombus\">diamond</a>, or <a title=\"Kite\">kite</a>, shape. </p> <h2>Aircraft</h2> <figure><figcaption>The <a>Black Arrows</a> in diamond formation at the Farnborough Air Show.</figcaption></figure> <p>As few as four aircraft can establish the formation and conventionally the largest number is sixteen, in \"tight formation\": 1, 2, 3, 4, 3, 2, 1. Rarely attempted on <a title=\"Jet aircraft\">jet aircraft</a>, this feat was first achieved by the <a>Pakistan Air Force</a> flying U.S.-made <a title=\"F-86 Sabre\">F-86 Sabres</a> in February 1958. It is considered a difficult formation as the aircraft have to fly very close to one another to create the desired effect. The larger the number of aircraft involved, the higher the <a title=\"Risk\">risk</a>, as compared to other formations. </p> <h2>Military</h2> <p>Diamond formations have been used in warfare, particularly by <a title=\"Cavalry\">cavalry</a>, throughout known history. Thessalian cavalry was especially famous for the formation since it could change direction quickly. </p> <h2>Sport</h2> <h3>Football</h3> <p>A formation in <a title=\"Association football\">association football</a> where the four midfield players are positioned in the shape of a diamond. </p> <h3>Ice Hockey</h3> <p>A defensive formation used during a <a title=\"Penalty kill\">penalty kill</a>. </p> <h2>See also</h2> <ul><li><a>Military organization</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

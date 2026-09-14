@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "麦肯纳军事作战城市地形场",
+    "keyword": "麦肯纳军事作战城市地形场",
+    "qid": "Q56290591"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "McKenna Military Operations in Urban Terrain Site",
+    "article_title": "McKenna Military Operations in Urban Terrain Site",
+    "page_id": 58304368,
+    "revision_id": 1290616112,
+    "revision_time": "2025-05-15T22:28:29Z",
+    "revision_sha1": "8844ff32c488ca46db30d2c4fa8bebe39da0b779",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1290616112",
+    "collected_at": "2026-08-20T23:23:07+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">McKenna Military Operations in Urban Terrain Site</span></span>",
+    "html": "<p>The <b>McKenna Military Operations in Urban Terrain (MOUT) site</b> was an urban village built by Army engineers for urban training of soldiers on a <a>US Army</a> base in <a>Fort Benning</a>, Georgia. The site belongs to the Soldier Battlelab and was primarily used for live, virtual and constructive experimentation on soldier systems, weapons, and equipment. The McKenna MOUT site was approximately 200 meters square, and included 15 buildings resembling a European village. There was a church, small houses, domestic residences and office-style buildings. </p> <h2>Virtual MOUT</h2> <p>A replica of the existing military base in <a>Fort Benning</a>, Georgia was designed by the <a>Army Research Laboratory</a> (ARL), called virtual McKenna MOUT. The software representation was modeled on the real training site at Fort Benning, Georgia. The software was developed in the early 2000s, for use as a training aid and simulation tool to collect soldier data through sensors. Data collected included individual or team performance and decision-making capabilities. ARL began the program in June 2002 and the software was released publicly in April 2005. </p> <h3>History</h3> <p>In 1998, the MOUT Advanced Concept Technology Demonstration (ACTD) commissioned ARL to develop a realistic method to assess infantry <a title=\"Situational awareness\">situational awareness</a>. The software created a virtual world intended to simulate variables effecting cognitive performance of individuals and teams of soldiers, including situational awareness, mission planning, navigation, advanced sensors, and team interaction. </p><p>MOUT was a custom environment complete with precise depictions of buildings, terrain, vegetation, enemy units and real training scenarios. MOUT was also developed for savings associated with collection of virtual performance data in lieu of costly field experiments, which were estimated to be up to $50,000 per day at the Fort Benning site. </p><p>The first virtual representation of the McKenna MOUT site was based on the shooter PC game, Tom Clancy's Rainbow Six 3: Raven Shield1, which focused on small unit warfare in urban environments. </p> <h3>Design</h3> <p>The layout of the replica was based on a satellite photo of Fort Benning, along with photographs of interior building plans. The locations of buildings and roads within the virtual McKenna MOUT site were collected using survey data taken at the site. </p> <h3>Operation</h3> <p>ARL utilized a free-play approach using freeze frames and knowledge assessment questionnaires to assess infantry situational awareness. Two sets of questionnaires were tailored based on the scenario being used, with embedded events included to elicit specific situational awareness responses in the users. Day and night scenarios included the soldiers using their current equipment and then scenarios using new technology. The same scenario was then rerun with different opposing forces and obstacles. The percentage of correct questions for each freeze frame was computed for the two conditions. </p> <h2>References</h2> <p><a href=\"https://geohack.toolforge.org/geohack.php?pagename=McKenna_Military_Operations_in_Urban_Terrain_Site&amp;params=32.3703_N_84.80491_W_\">32°22′13″N 84°48′18″W / 32.37030°N 84.80491°W / 32.37030; -84.80491</a> </p>",
+    "navboxes": []
+  }
+}

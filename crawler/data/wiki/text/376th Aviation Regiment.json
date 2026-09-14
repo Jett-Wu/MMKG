@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "376th Aviation Regiment",
+    "keyword": "376th Aviation Regiment",
+    "qid": "Q60746014"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "376th Aviation Regiment",
+    "article_title": "376th Aviation Regiment",
+    "page_id": 58603021,
+    "revision_id": 1358184190,
+    "revision_time": "2026-06-07T03:19:08Z",
+    "revision_sha1": "c01cc56ab3cb6d2c11b4e5549dee2d3e4ec29813",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1358184190",
+    "collected_at": "2026-08-20T15:58:49+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">376th Aviation Regiment</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">376th Aviation Regiment</th></tr><tr><th scope=\"row\">Country</th><td>United States</td></tr><tr><th scope=\"row\">Branch</th><td><a>United States Army Aviation Branch</a></td></tr><tr><th scope=\"row\">Type</th><td>Aviation</td></tr><tr><th colspan=\"2\">Aircraft flown</th></tr><tr><th scope=\"row\"><a>Utility helicopter</a></th><td><a title=\"Eurocopter UH-72 Lakota\">UH-72A Lakota</a></td></tr></tbody></table> <p>The <b>376th Aviation Regiment</b> is an aviation regiment of the <a>United States Army</a>. </p> <h2>Structure</h2> <ul><li>1st Battalion (Security &amp; Support) <ul><li>Headquarters and Headquarters Company (<a title=\"Nebraska Army National Guard\">NE ARNG</a>)</li> <li>Company A (-) (UH-72A) (<a title=\"Nebraska Army National Guard\">NE ARNG</a>) <ul><li>Detachment 1 at Waterloo (<a title=\"Iowa Army National Guard\">IA ARNG</a>)</li> <li>Detachment 2 at Davenport (IA ARNG)</li> <li>Detachment ? at Army Aviation Support Facility #1 at <a title=\"Lincoln Airport (Nebraska)\">Lincoln Airport</a> (<a title=\"Nebraska Army National Guard\">NE ARNG</a>).</li></ul></li> <li>Company B at Jefferson City (<a title=\"Missouri Army National Guard\">MO ARNG</a>) <ul><li>Detachment 1 at Decatur (<a title=\"Illinois Army National Guard\">IL ARNG</a>)</li> <li>Detachment 2 at Barriguda (<a title=\"Guam Army National Guard\">GU ARNG</a>)</li></ul></li> <li>Company C (-)(<a title=\"Kentucky Army National Guard\">KY ARNG</a>) <ul><li>Detachment 1 (<a title=\"Indiana Army National Guard\">IN ARNG</a>)</li></ul></li> <li>Company D (Air Ambulance)(-)(<a title=\"Nebraska Army National Guard\">NE ARNG</a>)</li></ul></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

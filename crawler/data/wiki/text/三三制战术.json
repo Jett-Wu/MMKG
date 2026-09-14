@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "掩护战术",
+    "keyword": "掩护战术",
+    "qid": "Q16321690"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "三三制战术",
+    "article_title": "三三制战术",
+    "page_id": 3825968,
+    "revision_id": 91954159,
+    "revision_time": "2026-03-19T17:37:09Z",
+    "revision_sha1": "e73818a9e637c19eab71f9cb78da5fa864f15598",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91954159&variant=zh-cn",
+    "collected_at": "2026-08-20T08:23:58+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">三三制战术</span></span>",
+    "html": "<figure><figcaption>抗美援朝期间<a>中国人民志愿军</a><a title=\"战斗小组（页面不存在）\">战斗小组</a>攻击美军M46巴顿坦克</figcaption></figure> <p><b>三三制战术</b>最早起源于<a>抗日战争</a>期间，成熟于<a>第二次国共内战</a>期间，是<a>中国人民解放军步兵</a>训练大纲中的一种步兵<a title=\"班 (军事)\">班</a>“突击”<a>战术</a>。 </p> <h2>战术原则</h2> <p>解放军<a>排</a>以<a title=\"班 (军事)\">班</a>为单位分成三个梯队，一个班又分成了三个<a title=\"伍\">火力组</a>，每个战斗小组三人，以便相互接应。 </p><p>三人战斗小组呈箭镞式进攻队形，每名士兵任务分工明确，进攻-掩护-支援。一个步兵班分三个小组，班长，副班长，还有一个小组长，各带一小组人行动。 </p><p>行动时三名士兵组成一个战斗小组，两名士兵在前，组长在后， 呈三角阵型，三个战斗组组成一个战斗班，三个战斗班组成一个战斗群，进攻时呈“散兵线”队形展开。 </p><p>战斗班展开时士兵根据组长或班长指令随时变换战斗队形，战斗群展开后用：<a>口语</a>、<a>手语</a>、<a>军号</a>、或<a>无线电</a>来传达战术<a>指令</a>，一个战斗群的正面宽度最高能展开到八百米左右。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

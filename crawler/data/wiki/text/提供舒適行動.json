@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Operation Provide Comfort",
+    "keyword": "Operation Provide Comfort",
+    "qid": "Q2281470"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "提供舒適行動",
+    "article_title": "提供舒適行動",
+    "page_id": 7507381,
+    "revision_id": 91008887,
+    "revision_time": "2026-01-06T10:28:11Z",
+    "revision_sha1": "7a3e6223f32f903b71217af492f691221497e7f7",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91008887&variant=zh-cn",
+    "collected_at": "2026-08-21T02:39:11+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">提供舒适行动</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">提供舒适行动</th></tr><tr><td colspan=\"2\"><a>伊拉克禁飞区冲突</a>的一部分</td></tr><tr><td colspan=\"2\"><br>发给参战美军的纪念章</td></tr><tr><td colspan=\"2\"><table><tbody><tr><th>地点</th><td><a>伊拉克</a>北部</td></tr><tr><th>结果</th><td> 库尔德族在伊拉克北部建立自治区</td></tr></tbody></table></td></tr><tr><th colspan=\"2\">参战方</th></tr><tr><td> <a>美国</a><br> <a>英国</a><br> <a>德国</a><br> <a>法国</a><br> <a>澳大利亚</a><br> <a>荷兰</a><br> <a>土耳其</a><br> <a>意大利</a><br> <a>西班牙</a></td><td> <a>伊拉克</a><br><b>支援：</b><br> <a>白俄罗斯</a></td></tr><tr><th colspan=\"2\">伤亡与损失</th></tr><tr><td> 英军3人受伤<br>荷军2人受伤<br>美军5人死亡，25人受伤<br>2架<a>UH-60黑鹰直升机</a>被友军击落，26人死亡<br>总计31人死亡，30人受伤</td><td> 总计90人死亡，85人受伤<br>1架<a>米格-23战斗机</a>被击落<br>1架<a>Su-17攻击机</a>被击落<br>许多防空系统被摧毁</td></tr></tbody></table> <p><b>提供舒适行动</b>（英语：Operation Provide Comfort）是由<a>美军</a>及多国联军于1991年4月开始为波斯湾战争后后逃离伊拉克北部的<a>库尔德族</a>难民提供保护，并向他们提供人道主义援助。为帮助实现这一目标而设立的<a>禁航区</a>制度成为允许<a title=\"伊拉克库尔德斯坦\">库德自治区</a>发展的主要因素之一。 </p><p><b>提供舒适行动第二阶段</b>（Operation Provide Comfort II）在1991年7月24日进行，这军事任务是防止伊拉克对库尔德人的侵略。同年10月伊拉克军队于从库尔德族地区撤出。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "伊拉克禁飞区冲突",
+        "format": "text/html",
+        "sha256": "661d971a49f406a7700cec6b9f3c3080c25a1922e18b2eb720196250e67b7afb",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>伊拉克禁飞区冲突</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>提供舒适行动</a></li> <li><a>南方守望行动</a></li> <li><a title=\"1993年对伊空袭（页面不存在）\">1993年对伊空袭</a></li> <li><a title=\"1993年对伊巡航导弹袭击（页面不存在）\">1993年美国对伊拉克导弹袭击</a></li> <li><a title=\"伊拉克库尔徳内战（页面不存在）\">伊拉克库尔徳内战</a></li> <li><a title=\"警惕战士行动（页面不存在）\">警惕战士行动</a></li> <li><a>沙漠袭击行动</a></li> <li><a title=\"北方守望行动（页面不存在）\">北方守望行动</a></li> <li><a>沙漠狐狸行动</a></li> <li><a title=\"2001年对伊空袭（页面不存在）\">2001年对伊空袭</a></li> <li><a title=\"伊拉克库尔徳斯坦伊斯兰冲突（页面不存在）\">伊拉克库尔徳斯坦伊斯兰冲突</a></li> <li><a title=\"南方焦点行动（页面不存在）\">南方焦点行动</a></li></ul> </td></tr></tbody></table>"
+      },
+      {
+        "title": "海湾战争",
+        "format": "text/html",
+        "sha256": "2744b1ebd8bacd9423e91ff905b469082d481af4cf3114486b92335108b16433",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>海湾战争</a></th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li><a title=\"海湾战争时间轴（页面不存在）\">战争时间轴</a></li> <li><a title=\"1990年–2003年伊拉克裁军时间轴（页面不存在）\">伊拉克裁军时间轴</a></li> <li><a title=\"伊拉克对以色列的火箭攻击（页面不存在）\">伊拉克对以色列的火箭攻击</a></li> <li><a title=\"伊拉克对沙特阿拉伯的火箭攻击（页面不存在）\">伊拉克对沙特阿拉伯的火箭攻击</a></li> <li><a title=\"海湾战争期间的女性（页面不存在）\">女性</a></li> <li><a title=\"关于伊拉克的联合国安全理事会决议列表（页面不存在）\">联合国安全理事会决议</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">背景</th><td class=\"navbox-list\"> <ul><li><a>两伊战争</a></li> <li><a title=\"西蒙风行动（页面不存在）\">西蒙风行动</a></li> <li><a>伊拉克复兴党政权</a></li> <li><a title=\"伊拉克石油工业（页面不存在）\">伊拉克石油工业</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"伊拉克入侵科威特\">入侵科威特</a></th><td class=\"navbox-list\"> <ul><li><a>达斯曼宫战役</a></li> <li><a title=\"科威特桥战役（页面不存在）\">科威特桥战役</a></li> <li><a>菲拉卡岛战役</a></li> <li><a title=\"1990年阿拉伯国家联盟紧急峰会（页面不存在）\">1990年阿拉伯国家联盟紧急峰会</a></li> <li><a title=\"萨达姆·侯赛因1990年8月12日倡议（页面不存在）\">萨达姆·侯赛因1990年8月12日倡议</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">联军介入</th><td class=\"navbox-list\"> <ul><li><a title=\"联军 (海湾战争)（页面不存在）\">联军</a> <ul><li><a title=\"海湾战争期间的澳洲贡献（页面不存在）\">澳洲</a></li></ul></li> <li><a title=\"1991年对伊拉克授权使用武力（页面不存在）\">1991年授权使用武力</a></li> <li><a>伊拉克—美国关系</a></li> <li><a>卡特主义</a></li> <li><a title=\"海湾战争期间的军事装备（页面不存在）\">军事装备</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">战斗</th><td class=\"navbox-list\"> <ul><li><a title=\"海湾战争空战（页面不存在）\">空战</a> <ul><li><a title=\"海湾战争空中战斗（页面不存在）\">空中战斗</a></li> <li><a title=\"Q包裹空袭（页面不存在）\">Q包裹空袭</a></li></ul></li> <li><a title=\"海夫吉战役（页面不存在）\">海夫吉战役</a></li> <li><a title=\"巴廷干谷战役（页面不存在）\">巴廷干谷战役</a></li> <li><a title=\"萨穆拉空战（页面不存在）\">萨穆拉空战</a></li> <li><a title=\"布沙亚战役（页面不存在）\">布沙亚战役</a></li> <li><a title=\"东73之战\">东距73战役</a></li> <li><a title=\"子弹统制线战役（页面不存在）\">子弹统制线战役</a></li> <li><a title=\"麦地那岭战役（页面不存在）\">麦地那岭战役</a></li> <li><a>科威特解放战役</a></li> <li><a title=\"死亡公路\">死亡高速公路</a></li> <li><a title=\"贾利班机场战役（页面不存在）\">贾利班机场战役</a></li> <li><a>诺福克战役</a></li> <li><a title=\"科威特国际机场战役（页面不存在）\">科威特国际机场战役</a></li> <li><a title=\"鲁迈拉战役（页面不存在）\">鲁迈拉战役</a></li> <li><a title=\"萨夫万机场对峙（页面不存在）\">萨夫万机场对峙</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">余波</th><td class=\"navbox-list\"> <ul><li><a title=\"联合国伊拉克－科威特观察团（页面不存在）\">联合国伊拉克－科威特观察团</a></li> <li><a>南方守望行动</a></li> <li><a title=\"对伊拉克的制裁（页面不存在）\">对伊拉克的制裁</a></li> <li><a>科威特油田大火</a></li> <li><a>1991年伊拉克起义</a></li> <li><a>抽干美索不达米亚沼泽</a></li> <li><a title=\"海湾战争期间的油外泄（页面不存在）\">海湾战争期间的油外泄</a></li> <li><a>贫铀</a></li> <li><a title=\"海湾战争症候群（页面不存在）\">海湾战争症候群</a></li> <li><a title=\"海湾战争勋奖列表（页面不存在）\">奖章</a></li> <li><a>提供舒适行动</a></li> <li><a title=\"伊拉克—科威特分隔围墙（页面不存在）\">伊拉克—科威特分隔围墙</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">纪念物</th><td class=\"navbox-list\"> <ul><li><a title=\"伊拉克与阿富汗纪念碑（页面不存在）\">伦敦</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">军事科技</th><td class=\"navbox-list\"> <ul><li><a title=\"M1艾布兰坦克历史（页面不存在）\">M1艾布兰坦克历史</a></li> <li><a>巴比伦之狮坦克</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "战术数字信息链路",
+    "keyword": "战术数字信息链路",
+    "qid": "Q1475038"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "Link 22",
+    "article_title": "Link 22",
+    "page_id": 8698840,
+    "revision_id": 93577862,
+    "revision_time": "2026-07-21T05:12:58Z",
+    "revision_sha1": "7d0c9e5922678156f4915556514ed6794c15b96d",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93577862&variant=zh-cn",
+    "collected_at": "2026-08-20T23:00:10+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">Link 22</span></span>",
+    "html": "<p><b>Link 22</b>是一种<a>高频</a>和<a>超高频</a>频段的安全数字无线电链路，主要作为军队的<a title=\"战术数字信息链路\">战术资料链路</a>。 </p><p>Link 22提供视距外通信。它与空中、地面、地下和地面战术数据系统互连，用于参与国军事单位之间交换战术信息。Link 22在和平时期、危机和战争期间部署，以支持<a>北约</a>和盟军的战争任务。 </p><p>Link 22计划最初是由七个<a>国家</a>就谅解备忘录合作开展的。最初的七个<a>国家</a>为<a>加拿大</a>、<a>法国</a>、<a>德国</a>、<a>意大利</a>、<a>荷兰</a>、<a>英国</a>和<a>美国</a>，其中<a>美国</a>担任主办国。之后，<a>西班牙</a>取代<a>荷兰</a>成为其中一个<a>国家</a>。 </p><p>Link 22的开发是为了取代<a>Link 11</a>并克服其已知的缺陷。Link 22也被设计成与<a>Link 16</a>轻松互补和互通。它采用自动化和简单的管理设计，以确保它比<a>Link 11</a>和<a>Link 16</a>更易于管理。该计划全称为“北约改良型11号链路”，英文缩写为“NILE”。NILE系统提供的<a title=\"战术数字信息链路\">战术资料链路</a>已正式被指定为Link 22。 </p> <h2>历史</h2> <p>20世纪80年代末，<a title=\"北大西洋公约组织\">北约</a>同意需要提高<a>Link 11</a>的性能，并发布了一份任务需求声明，该声明尔后成为建立“北约改良型11号链路”计划的基础。该计划在<a>北约</a><a>标准化协议</a>5522（STANAG 5522）中指定为新的战术消息标准，以增强数据交换并提供新的分层通信架构。<a>北约</a>将这条新的数据链命名为Link 22。 </p><p>NILE计划由七个<a>国家</a>就谅解备忘录获取资助及开展合作。指导委员会负责控制整个NILE项目。该项目由<a title=\"项目管理办公室（页面不存在）\">项目管理办公室</a>管理，<a title=\"项目管理办公室（页面不存在）\">项目管理办公室</a>位于<a title=\"加利福尼亚州\">加州</a><a title=\"圣地亚哥 (加利福尼亚州)\">圣地亚哥</a>的<a title=\"海军信息战系统司令部（页面不存在）\">海军信息战系统司令部</a>的计划管理作战150（PMW 150）办公室内。<a title=\"项目管理办公室（页面不存在）\">项目管理办公室</a>由每个参与国的一名代表和一名来自美国的项目经理组成。 </p><p>Link 22的目标 </p> <ul><li>取代<a>Link 11</a>，从而消除<a>Link 11</a>的固有限制</li> <li>提高盟军的<a title=\"互操作性\">协同工作能力</a></li> <li>与<a>Link 16</a>互补</li> <li>提高指挥员的作战能力</li></ul> <p>从2007年到2009年，<a>德国</a>与德国工业界签订了合同，以增强Link 22固定<a>高频</a>频率操作的性能和战术能力。实现了三个目标： </p> <ul><li>提高标准化数据速率的稳健性（由 MSN 1-6 定义）</li> <li>无间断通信范围扩展至1000<a>海里</a></li> <li>透过额外的高速波形提高吞吐量</li></ul> <p>2012年，德国向北约和NILE计划提交了新的HF-FF技术，分别供批准和采用。2015年，NILE计划批准采用新的HF-FF技术，预计2016年将提供全面支持。 </p><p>Link 22系统以系统网络控制器为核心组件和系统中心。该软件作为单一实现存在，由NILE<a title=\"项目管理办公室（页面不存在）\">项目管理办公室</a>制作并归NILE国家所有。为了确保能实现Link 22的<a>向下兼容</a>，所有参与者都必须使用此系统网络控制器软件。每个参与国都会获得该软件，并在该国适合的硬件环境中实作。因此，此系统网络控制器不作为商业产品提供，而是由NILE<a title=\"项目管理办公室（页面不存在）\">项目管理办公室</a>向NILE同意销售的第三方国家提供，并收取年度维护费。 </p><p>NILE<a title=\"项目管理办公室（页面不存在）\">项目管理办公室</a>于2009年7月出版的“Link 22 指南”提供了对Link 22的概述和介绍。该指南以提供信息的方式为Link 22操作员、规划人员、经理、执行人员、开发人员和测试人员编写。 </p> <h2>参考资料</h2> <ul><li><a href=\"http://www.link22.org\">The Link 22 portal for NILE Nations</a> （<a href=\"//web.archive.org/web/20240330082834/http://www.link22.org/\">页面存档备份</a>，存于<a>互联网档案馆</a>） @ NATO Improved Link Eleven (NILE)</li> <li><a href=\"http://www.link22.org/link22ciwg.html\">The Link 22 portal for Foreign Nations</a> （<a href=\"//web.archive.org/web/20211023043750/http://www.link22.org/link22ciwg.html\">页面存档备份</a>，存于<a>互联网档案馆</a>） @ NATO Improved Link Eleven (NILE)</li> <li><a href=\"https://web.archive.org/web/20060311165225/http://www.drs.com/products/index.cfm?gID=18&amp;productID=72\">Link 22 modem (SPC)</a> @ DRS Technologies</li> <li><a href=\"http://www.rockwellcollins.com/sitecore/content/Data/Products/Communications_and_Networks/Modems/MDM-2X02N_L11-L22_Modem_Family.aspx\">Link 22 modem (SPC)</a> （<a href=\"//web.archive.org/web/20160304130015/http://www.rockwellcollins.com/sitecore/content/Data/Products/Communications_and_Networks/Modems/MDM-2X02N_L11-L22_Modem_Family.aspx\">页面存档备份</a>，存于<a>互联网档案馆</a>） @ Rockwell Collins (This product has been discontinued in 2015.)</li> <li><a href=\"https://elbitsystems-de.com/produkte-und-loesungen/kommunikation/taktische-datenlinks/\">Link 22 modem (SPC)</a> （<a href=\"//web.archive.org/web/20240227182454/https://elbitsystems-de.com/produkte-und-loesungen/kommunikation/taktische-datenlinks/\">页面存档备份</a>，存于<a>互联网档案馆</a>） @ Elbit Systems Deutschland</li> <li><a href=\"https://web.archive.org/web/20211220194433/http://tacticalnetworks-ngc.com/\">Link 22 International Government-Off-The-Shelf products presentation</a> @ Northrop Grumman</li></ul> <h2>外部链接</h2> <ul><li><a href=\"http://www.link22.solutions\">Link 22 solutions</a></li> <li><a href=\"http://grupooesia.com/en/comunicaciones-tacticas/\">TechnoBit LINPro Tactical Data Link Processor for Link-22 and more</a> （<a href=\"//web.archive.org/web/20220625225038/http://grupooesia.com/en/comunicaciones-tacticas/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": []
+  }
+}

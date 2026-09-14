@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "南大西洋师",
+    "keyword": "南大西洋师",
+    "qid": "Q7566062"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "South Atlantic Division",
+    "article_title": "South Atlantic Division",
+    "page_id": 36501083,
+    "revision_id": 1333976746,
+    "revision_time": "2026-01-20T21:05:04Z",
+    "revision_sha1": "5486b2f626827820319bc02a25309be3138e2f5f",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1333976746",
+    "collected_at": "2026-08-20T16:21:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">South Atlantic Division</span></span>",
+    "html": "<figure><figcaption>Division emblem</figcaption></figure> <figure><figcaption>USACE South Atlantic Division, shown in orange</figcaption></figure> <p>The <a>United States Army Corps of Engineers</a> <b>South Atlantic Division</b> (<b>SAD</b>) is one of the eight permanent divisions of the <a title=\"United States Army\">Army</a> organization, providing civil works and military water resource services/infrastructure. It also supports economically viable and environmentally sustainable watershed management and water resources development in its territory. </p><p>The Division, headquartered in <a>Atlanta</a>, stretches from <a>North Carolina</a> to <a>Alabama</a> as well as the <a>Caribbean</a>, and <a title=\"Central America\">Central</a> and South America. It covers all or parts of six states. One-third of the stateside Army and one-fifth of the stateside Air Force are located within the division boundaries. The largest single environmental restoration project in the world — the <a title=\"Restoration of the Everglades\">Everglades Restoration</a> — is managed by SAD. </p><p>The Division Commander is directly responsible to the <a>Chief of Engineers</a>. The SAD Commander directs and supervises the individual District Commanders. </p><p>SAD duties include: </p> <ul><li>Preparing engineering studies and design.</li> <li>Constructing, operating, and maintaining flood control and river and harbor facilities and installations.</li> <li>Administering the laws on civil works activities.</li> <li>Acquiring, managing, and disposing of real estate.</li> <li>Mobilization support of military, natural disaster, and national emergency operations.</li></ul> <h2>Districts</h2> <p>The Division's five districts are headquartered in: </p><p><a href=\"https://www.sad.usace.army.mil/\">South Atlantic Division</a> </p><p><a href=\"https://www.saj.usace.army.mil/\">Jacksonville District</a> </p><p><a href=\"https://web.archive.org/web/19981205015508/http://www.sac.usace.army.mil/\">Charleston District</a> </p><p><a href=\"https://www.sam.usace.army.mil/\">Mobile District</a> </p><p><a href=\"https://www.sas.usace.army.mil/\">Savannah District</a> </p><p><a href=\"https://www.saw.usace.army.mil/\">Wilmington District</a> </p> <ul><li><a>Wilmington, North Carolina</a></li> <li><a>Charleston, South Carolina</a></li> <li><a>Savannah, Georgia</a></li> <li><a>Jacksonville, Florida</a></li> <li><a>Mobile, Alabama</a></li> <li><a href=\"https://www.sad.usace.army.mil/\">Atlanta, Georgia</a></li></ul> <h2>External links</h2> <ul><li><a href=\"https://www.sad.usace.army.mil/\">USACE South Atlantic Division website</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "Divisions of the United States Army Corps of Engineers",
+        "format": "text/html",
+        "sha256": "26fcc48e9ad8d36fe4fd96b38fd265b6c0e337ff1a8a48451bff21d65d17bcff",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> Divisions of the <a>United States Army Corps of Engineers</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"Great Lakes and Ohio River Division\">Great Lakes and Ohio River</a></li> <li><a title=\"Mississippi Valley Division\">Mississippi Valley</a></li> <li><a title=\"North Atlantic Division\">North Atlantic</a></li> <li><a title=\"Northwestern Division\">Northwestern</a></li> <li><a title=\"Pacific Ocean Division\">Pacific Ocean</a></li> <li><a>South Atlantic</a></li> <li><a title=\"South Pacific Division\">South Pacific</a></li> <li><a title=\"Southwestern Division\">Southwestern</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

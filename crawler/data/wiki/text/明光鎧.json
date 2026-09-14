@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "明光铠",
+    "keyword": "明光铠",
+    "qid": "Q16165488"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "明光鎧",
+    "article_title": "明光鎧",
+    "page_id": 5894391,
+    "revision_id": 90030352,
+    "revision_time": "2025-11-16T14:03:45Z",
+    "revision_sha1": "45c83ce7042d58c0073f9b76cd83a0333e0072a6",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90030352&variant=zh-cn",
+    "collected_at": "2026-08-21T00:00:35+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">明光铠</span></span>",
+    "html": "<p><b>明光铠</b>（<a>越南语</a>：<b>Minh Quang giáp</b>）是<a>中国古代</a><a title=\"东汉\">后汉</a>末期出现，直至<a>南北朝</a>和<a>唐朝</a>仍然广泛运用的一种<a>铠甲</a>。 </p> <h2>铠甲形制</h2> <p>这种铠甲的主要特征是在铠甲胸部上有一或两块经过打磨，称作<a>护心镜</a>的椭圆形防护金属片。背部或用皮革或也用金属片。护心镜在阳光的反射下护心镜可以发出夺目明亮的光芒，故名明光铠。根据出土文物，明光铠有贵重简陋制式。贵重的设计与另一种<a>筒袖铠</a>相似，全身以鳞甲片覆盖，肩袖与胴铠一体的步兵<a>铠甲</a>。简陋的与<a>两当甲</a>相似。加拿大<a>皇家安大略博物馆</a>藏河北景县封氏幕出土北魏彩绘陶武士俑身上的就是后一种。 </p><p>在<a>曹植</a>的<a title=\"上先帝赐铠表（页面不存在）\">上先帝赐铠表</a>中如是描述：“先帝赐臣铠：黑光、明光各一领、<a title=\"两当甲\">两当铠</a>一领。今代以昇平，兵革无事，乞悉以付铠曹自理。 ” </p><p>当中，黑光铠是以特别方法处理，使<a>护心镜</a>哑光的明光铠；而明光则是明光铠。从此文亦可得知明光铠之珍贵，为将领、军官所用。 </p> <h2>图集</h2> <ul> <li> 出土于隋唐墓穴中身着明光铠的雕塑陪葬品 </li> </ul> <h2>参考文献</h2> <ul><li><cite>刘永华. <a href=\"http://www.books.com.tw/products/CN10981100\">中國古代軍戎服飾</a>. 清华大学出版社. [2018-03-19]. （原始内容<a href=\"https://web.archive.org/web/20180319215044/http://www.books.com.tw/products/CN10981100\">存档</a>于2018-03-19）.</cite> </li> <li><cite>贾潍. <a href=\"http://www.doc88.com/p-606824803722.html\">中國古代鎧甲的歷史變革分析</a>. 天津师范大学. [2010-06-03]. （原始内容<a href=\"https://web.archive.org/web/20170916184109/http://www.doc88.com/p-606824803722.html\">存档</a>于2017-09-16）.</cite> </li> <li><cite>篠田耕一. 武器と防具・中国編. 新纪元社. <a title=\"Special:BookSources/9784883172115\">ISBN 9784883172115</a>.</cite> </li> <li><cite>历史群像シリーズ编集部. 『図説・中国武器集成』決定版 歴史群像シリーズ. 学习研究社. <a title=\"Special:BookSources/9784056044317\">ISBN 9784056044317</a>.</cite> </li></ul>",
+    "navboxes": [
+      {
+        "title": "盔甲类型",
+        "format": "text/html",
+        "sha256": "a8e25e14b54cd6f8715dab9435f35ce46608acf6f9e58524820a77b952bdb6b5",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>盔甲</a>类型</th></tr><tr><th scope=\"row\" class=\"navbox-group\">历史盔甲</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">按种类划分</th><td class=\"navbox-list\"> <ul><li><a>肌肉胸甲</a></li> <li><a>札甲</a></li> <li><a>层甲</a> <ul><li><a title=\"薄片甲（页面不存在）\">薄片甲</a></li></ul></li> <li><a>鳞甲</a></li> <li><a>锁子甲</a></li> <li><a>板链甲</a></li> <li><a>板甲</a></li> <li><a title=\"皮甲（页面不存在）\">皮甲</a></li> <li><a>环甲</a></li> <li><a>条板甲</a></li> <li><a>护心镜</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">中国盔甲</th><td class=\"navbox-list\"> <ul><li><a>商周甲胄</a></li> <li><a>髹漆甲</a></li> <li><a>玄甲</a></li> <li><a>筒袖铠</a></li> <li><a>两当甲</a></li> <li><a>明光铠</a></li> <li><a title=\"中国锁子甲\">环锁铠</a></li> <li><a>绢甲</a></li> <li><a title=\"山文甲（页面不存在）\">山文甲</a></li> <li><a>步人甲</a></li> <li><a>罩甲</a></li> <li><a>布面甲</a></li> <li><a>纸甲</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">日本盔甲</th><td class=\"navbox-list\"> <ul><li><a>短甲</a></li> <li><a>挂甲</a></li> <li><a>大铠</a></li> <li><a>胴丸</a></li> <li><a>腹卷</a></li> <li><a>母衣</a></li> <li><a title=\"卡鲁塔（页面不存在）\">卡鲁塔</a></li> <li><a title=\"龟甲 (盔甲)（页面不存在）\">龟甲</a></li> <li><a title=\"锁帷子（页面不存在）\">锁帷子</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">现代盔甲</th><td class=\"navbox-list\"> <ul><li><a title=\"Ceramic plate（页面不存在）\">Ceramic plate</a></li> <li><a title=\"Doron Plate（页面不存在）\">Doron Plate</a></li> <li><a>克维拉</a></li> <li><a title=\"Kevlar KM2（页面不存在）\">Kevlar KM2</a></li> <li><a title=\"Gold Flex（页面不存在）\">Gold Flex</a></li> <li><a title=\"Ballistic nylon（页面不存在）\">Ballistic nylon</a></li> <li><a>防弹背心</a></li> <li><a>防弹胸甲</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">虚构盔甲</th><td class=\"navbox-list\"> <ul><li><a>带链甲</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

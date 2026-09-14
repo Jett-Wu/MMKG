@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "西南师",
+    "keyword": "西南师",
+    "qid": "Q7571411"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Southwestern Division",
+    "article_title": "Southwestern Division",
+    "page_id": 32360653,
+    "revision_id": 1365500132,
+    "revision_time": "2026-07-22T21:11:00Z",
+    "revision_sha1": "b06c19956d7adc6f79517b925846919aa5384417",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1365500132",
+    "collected_at": "2026-08-20T16:22:00+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Southwestern Division</span></span>",
+    "html": "<figure><figcaption>Division emblem</figcaption></figure> <figure><figcaption>USACE Southwestern Division, shown in yellow</figcaption></figure> <p>The <a>United States Army Corps of Engineers</a> <b>Southwestern Division</b> (<b>SWD</b>) is one of the eight permanent divisions of the <a title=\"United States Army\">Army</a> organization, providing civil works and military water resource services and infrastructure. It also supports economically viable and environmentally sustainable watershed management and water resources development in <a>Texas</a>, <a>Arkansas</a>, <a>Oklahoma</a>, <a>Louisiana</a> and <a>New Mexico</a>. </p><p>The Southwestern Division (SWD) is headquartered in <a>Dallas</a>, Texas, and has been providing service to the region since 1937. The Division was originally located in <a>Little Rock, Arkansas</a>, but in 1941 moved to its current location in Dallas. Its territory stretches from <a>Mexico</a> to <a>Kansas</a>, and covers all or part of seven states. The Southwestern Division civil works encompass 2.3 million acres (9,300 km<sup>2</sup>) of public land and water. The military works include 10 Army installations and 11 Air Force installations within the SWD boundaries. And SWD's recreation areas are the most visited in the Corps, with more than 11,400 miles (18,300 km) of shoreline and 1,172 recreation sites. </p><p>The Division Commander is directly responsible to the <a>Chief of Engineers</a>. The SWD Commander directs and supervises the individual District Commanders. The current SWD commander is Col. George H. Walter. </p><p>SWD duties include: </p> <ul><li>Preparing engineering studies and design.</li> <li>Constructing, operating, and maintaining flood control and river and harbor facilities and installations.</li> <li>Administering the laws on civil works activities.</li> <li>Acquiring, managing, and disposing of real estate.</li> <li>Mobilization support of military, natural disaster, and national emergency operations.</li></ul> <h2>Districts</h2> <p>The Division's four districts are headquartered in: </p> <ul><li><a>Little Rock, Arkansas</a></li> <li><a title=\"U.S. Army Corps Engineers, Tulsa District\">Tulsa, Oklahoma</a></li> <li><a>Galveston, Texas</a></li> <li><a>Fort Worth, Texas</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://www.swd.usace.army.mil/\">Southwestern Division</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "Divisions of the United States Army Corps of Engineers",
+        "format": "text/html",
+        "sha256": "d840e9978e3ef8555a72a20627d90ca69690b1b9889945a01172de4f3feeedbe",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> Divisions of the <a>United States Army Corps of Engineers</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"Great Lakes and Ohio River Division\">Great Lakes and Ohio River</a></li> <li><a title=\"Mississippi Valley Division\">Mississippi Valley</a></li> <li><a title=\"North Atlantic Division\">North Atlantic</a></li> <li><a title=\"Northwestern Division\">Northwestern</a></li> <li><a title=\"Pacific Ocean Division\">Pacific Ocean</a></li> <li><a title=\"South Atlantic Division\">South Atlantic</a></li> <li><a title=\"South Pacific Division\">South Pacific</a></li> <li><a>Southwestern</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

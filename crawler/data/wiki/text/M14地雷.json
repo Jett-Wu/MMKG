@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M14地雷",
+    "keyword": "M14地雷",
+    "qid": "Q1187584"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M14地雷",
+    "article_title": "M14地雷",
+    "page_id": 539988,
+    "revision_id": 72815319,
+    "revision_time": "2022-07-21T11:58:22Z",
+    "revision_sha1": "56dff4876f7b7177390723be02fdbc0dd4d81afe",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=72815319&variant=zh-cn",
+    "collected_at": "2026-08-20T08:24:34+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M14地雷</span></span>",
+    "html": "<figure><figcaption>M14地雷剖面图</figcaption></figure> <p><b>M14地雷</b>（<b>M14 Mine</b>）是<a>美国</a>在1950年代制造小型反人员<a>地雷</a>，为<a title=\"盘形弹簧（页面不存在）\">盘形弹簧</a>结构，在引信向下受压后弹出破片来杀伤敌人。由于是塑料制造，M14地雷在布置后难以发现，后期被改为钢制底盘以便于排除。 </p><p>1974年开始，美军已停止使用M14地雷，但仍然在<a>韩国</a>保留约一百五十万作储备物资，M14地雷亦被大量国家广泛使用。M14地雷被大量国家仿制，如<a>印度</a>。 </p> <h2>规格</h2> <ul><li>重量：100 克</li> <li>爆炸物：29 克<a>四硝基炸药</a></li> <li>直径：56 毫米</li> <li>高度：40 毫米</li> <li>引爆压力：9 至16 千克</li></ul> <h2>使用国</h2> <ul><li> <a>安哥拉</a></li> <li> <a>柬埔寨</a></li> <li> <a>乍得</a></li> <li> <a>智利</a></li> <li> <a>萨尔瓦多</a></li> <li> <a>厄立特里亚</a></li> <li> <a>埃塞俄比亚</a></li> <li> <a>印度</a>：当地生产。</li> <li> <a>伊朗</a></li> <li> <a>伊拉克</a></li> <li> <a>约旦</a></li> <li> <a>老挝</a></li> <li> <a>黎巴嫩</a></li> <li> <a>马拉维</a></li> <li> <a>莫桑比克</a></li> <li> <a>缅甸</a>：当地生产。</li> <li> <a>中华民国</a></li> <li> <a>索马里</a></li> <li> <a title=\"大韩民国\">韩国</a></li> <li> <a title=\"越南共和国\">南越</a></li> <li> <a>美国</a></li> <li> <a>越南</a>：当地生产。</li> <li> <a>赞比亚</a></li></ul> <h2>参见</h2> <ul><li><a title=\"MD-82地雷（页面不存在）\">MD-82地雷</a>—M14地雷的<a>越南</a>仿制版</li> <li><a>M15反坦克地雷</a></li> <li><a>M18A1阔刀地雷</a></li></ul> <h2>外部链接</h2> <ul><li>（英文）-<a href=\"http://www.globalsecurity.org/military/library/policy/army/fm/20-32/appa.html\">globalsecurity-M14地雷</a> （<a href=\"//web.archive.org/web/20160805074011/http://www.globalsecurity.org/military/library/policy/army/fm/20-32/appa.html\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li>（中文）-<a href=\"https://web.archive.org/web/20070929104925/http://www.singtaonet.com:82/military/global/t20060406_184177.html\">星岛环球网-传美韩联军停战线埋310万颗地雷</a></li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "陆盾2000自行高射炮",
+    "keyword": "陆盾2000自行高射炮",
+    "qid": "Q846669"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "H/PJ-12型7管30毫米舰炮",
+    "article_title": "H/PJ-12型7管30毫米舰炮",
+    "page_id": 306720,
+    "revision_id": 89180252,
+    "revision_time": "2025-09-17T18:09:26Z",
+    "revision_sha1": "62ffb230e96628062ccc1420a86c6f9c4b694c70",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89180252&variant=zh-cn",
+    "collected_at": "2026-08-20T23:10:12+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">H/PJ-12型7管30毫米舰炮</span></span>",
+    "html": "<figure><figcaption>巴基斯坦海军<a title=\"053H3型导弹护卫舰\">F22P级护卫舰</a>塞伊夫 Saif (253)号上的730近防系统</figcaption></figure> <p><b>H/PJ-12型7管30毫米舰炮</b>简称“<b>730舰炮</b>”或“<b>730近防炮</b>”，是<a>中国人民解放军海军</a>研发的7管30mm口径<a title=\"加特林机枪\">加特林式</a><a>近防系统</a>（CIWS），装设在舰艇自动型炮塔基座上，同时配有雷达、光学、红外线追踪系统。H/PJ-12型7管30毫米舰炮及相关系统的主要作用是防范、对抗反舰导弹及其他精确型导引武器，此外也能对抗定翼、旋翼飞行器、船舰及其他小艇、近岸目标及浮型水雷。H/PJ-12型7管30毫米舰炮与荷兰的<a title=\"守门员近迫武器系统\">守门员近防系统</a>（Goalkeeper CIWS）形貌相似。 </p><p>装备于<a>051C型驱逐舰</a>、<a>052B型驱逐舰</a>、<a>052C型驱逐舰</a>、早期<a>052D型驱逐舰</a>、早期<a>054A型护卫舰</a>。 </p><p><a title=\"F-22P型护卫舰（页面不存在）\">F-22P型护卫舰</a>、<a>阿德哈弗级护卫舰</a>、改装后的<a>053H3型护卫舰</a>上有其减配版本，其探测装置采用集中布置方式。 </p><p>另在H/PJ-12型7管30毫米舰炮的基础上研制出陆基近防系统<b>陆盾2000</b>（<b>LD-2000</b>）。 </p> <figure><figcaption>红旗6A型（HQ-6A）弹炮防空武器系统高炮车</figcaption></figure> <h2>相关条目</h2> <ul><li><a>H/PJ-11型11管30毫米舰炮</a></li> <li><a>H/PJ-13型6管30毫米舰炮</a></li> <li><a>AK-630近迫武器系统</a></li> <li><a>CADS-N-1</a></li> <li><a title=\"方阵近迫武器系统\">方阵快炮</a></li> <li><a>守门员近迫武器系统</a></li></ul> <h2>外部链接</h2> <ul><li>（英文）－<a href=\"https://web.archive.org/web/20070403044922/http://www.sinodefence.com/army/antiaircraft/ld2000.asp\">sinodefence-LD-2000</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "现代加特林机枪及机炮",
+        "format": "text/html",
+        "sha256": "054951088088410c2f93ddb4a172bc58ed3cde94114cd14e6f46f3314e7588d4",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">现代<a>加特林机枪</a>及<a title=\"转管机炮\">机炮</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a title=\"德意志帝国\">德国</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>7.92×57mm毛瑟</a></th><td class=\"navbox-list\"><a title=\"福克-莱姆伯格机枪（页面不存在）\">福克-莱姆伯格机枪(Fokker-Leimberger)</a></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a>中华人民共和国</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>7.62×54mmR</a></th><td class=\"navbox-list\"><a title=\"CS/LM12型转管速射机枪\">CS/LM12</a> · <a title=\"华庆迷你炮机枪（页面不存在）\">华庆迷你炮机枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"12.7×108mm\">12.7毫米</a></th><td class=\"navbox-list\"><a>CS/LM5型转管机枪</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"30毫米口径（页面不存在）\">30毫米</a></th><td class=\"navbox-list\"><a title=\"H/PJ-11型11管30毫米舰炮\">1130型近程防御武器系统</a> · <a>730型近程防御武器系统</a> · <a title=\"H/PJ-13型6管30毫米舰炮\">630型近程防御武器系统</a></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a>波兰</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"12.7×99mm NATO\">12.7×99 NATO</a></th><td class=\"navbox-list\"><a>WLKM加特林重机枪</a></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a>美国</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"5.56×45mm NATO\">5.56×45 NATO</a></th><td class=\"navbox-list\"><a title=\"XM214微型炮机枪\">XM214</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"7.62×51mm NATO\">7.62×51 NATO</a></th><td class=\"navbox-list\"><a title=\"M134迷你炮机枪\">M134</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"12.7×99mm NATO\">12.7×99 NATO</a></th><td class=\"navbox-list\"><a title=\"GAU-19加特林重机枪\">GAU-19</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"20毫米口径（页面不存在）\">20×102毫米</a></th><td class=\"navbox-list\"><a title=\"M61火神式机炮\">M61</a> · <a title=\"M195（页面不存在）\">M195</a> · <a title=\"M197加特林机炮\">M197</a> · <a title=\"XM301加特林机炮\">XM301</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"25毫米口径（页面不存在）\">25×137毫米</a></th><td class=\"navbox-list\"><a title=\"GAU-12平衡者机炮\">GAU-12</a> · <a title=\"GAU-12平衡者机炮\">GAU-22/A</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"30毫米口径（页面不存在）\">30×113毫米</a></th><td class=\"navbox-list\"><a title=\"XM188（页面不存在）\">XM188</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"30×173毫米（页面不存在）\">30×173毫米</a></th><td class=\"navbox-list\"><a title=\"GAU-8复仇者机炮\">GAU-8/A</a> · <a title=\"GAU-13加特林机炮\">GAU-13/A</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"37×219毫米（页面不存在）\">37×219毫米</a>／<a title=\"35毫米口径（页面不存在）\">35×228毫米</a></th><td class=\"navbox-list\"><a title=\"T249义警式自行防空炮\">T250</a></td></tr></tbody></table></td></tr></tbody></table></td></tr><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a>苏联</a> · <a>俄罗斯</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"5.45×39mm\">5.45×39毫米</a></th><td class=\"navbox-list\"><a title=\"GShG-5.45加特林机枪（页面不存在）\">GShG-5.45</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"7.62×54mmR\">7.62×54毫米</a></th><td class=\"navbox-list\"><a title=\"GShG-7.62加特林机枪\">GShG-7.62</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"12.7×108mm\">12.7×108毫米</a></th><td class=\"navbox-list\"><a title=\"Yak-B 12.7毫米加特林重机枪\">Yak-B 12.7</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"23×115毫米（页面不存在）\">23×115毫米</a></th><td class=\"navbox-list\"><a title=\"GSh-6-23加特林机炮\">GSh-6-23</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"30×165毫米（页面不存在）\">30×165毫米</a></th><td class=\"navbox-list\"><a title=\"GSh-6-30加特林机炮\">GSh-6-30</a></td></tr></tbody></table></td></tr></tbody></table></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

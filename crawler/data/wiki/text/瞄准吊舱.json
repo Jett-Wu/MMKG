@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "侦察吊舱",
+    "keyword": "侦察吊舱",
+    "qid": "Q836383"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "瞄准吊舱",
+    "article_title": "瞄准吊舱",
+    "page_id": 9262677,
+    "revision_id": 91501404,
+    "revision_time": "2026-02-12T13:52:06Z",
+    "revision_sha1": "af5567eabc9f38756c050ef3f9dfbffdf730837b",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91501404&variant=zh-cn",
+    "collected_at": "2026-08-20T23:48:00+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">瞄准吊舱</span></span>",
+    "html": "<figure><figcaption>一具法国泰勒斯公司开发的<a>达摩克利斯瞄准夹舱</a></figcaption></figure> <p><b>瞄准吊舱</b>（英语：<b>Targeting pod</b>），亦称为标定荚舱、标定吊舱，是一种集成多种传感器、挂载于军用飞机下方的航空电子吊舱。其核心功能是完成从目标探测、识别到精确武器引导的整个打击杀伤链，使战斗机具备全天候、<a title=\"防区外武器\">防区外</a>精确打击的能力。 </p> <h2>发展历史</h2> <p>瞄准吊舱最早诞生于<a>越南战争</a>后期，用于解决普通炸弹精度低的问题。早期的型号如<a title=\"铺路刀（页面不存在）\">铺路刀</a>等体积庞大且功能单一。随着光电技术、图像处理技术和激光技术的进步，瞄准吊舱在1990年代得到迅速发展，体积不断缩小，性能大幅提升，功能也从单一的激光指示发展为集成了高性能热成像、电视摄像、激光测距与指示等多种传感器的综合系统。<a>海湾战争</a>后，<a>精确制导武器</a>成为空中打击使用的主要装备，瞄准吊舱也因此成为现代战斗机的标准配置。 </p> <h2>功能</h2> <p>通常来说，直升机和<a title=\"无人航空载具\">无人机</a>多采用球形稳定转塔结构的吊舱，战斗机挂载的吊舱多为柱筒状结构。前者是侦察吊舱，具备基本的广域侦察监视和目标搜索能力，而后者挂载于战斗机上，增加了定位瞄准、引导精确制导武器的功能。现代瞄准吊舱一般能都具备夜间和恶劣天候下作战的能力。 </p><p>瞄准吊舱一般都具备前视<a title=\"热成像仪\">红外热像仪</a>或高清电视摄像机，让飞行员能远距离扫描战场，这也是瞄准吊舱最基础的设备。确认目标后，飞行员令吊舱自动跟踪器持续锁定目标。随后吊舱向目标发射<a>激光</a><a title=\"激光测距仪\">测距脉冲</a>，结合惯性测量单元和GPS数据，解算出目标的精确坐标。如果确认要打击目标，吊舱会向目标发射编码激光束，引导<a>精确制导武器</a>飞向目标，有些武器能实现“发射后不管”，就是得益于瞄准吊舱将目标数据提前传收集。 </p> <h2>常见瞄准吊舱</h2> <table class=\"wikitable\"> <tbody><tr> <th>吊舱名称</th> <th>国家</th> <th>制造商</th> <th>服役年份</th> <th>主要搭载平台 </th></tr> <tr> <td><a title=\"AN/AAQ-28瞄准吊舱（页面不存在）\">AN/AAQ-28</a></td> <td> <a>以色列</a>、 <a>美国</a></td> <td><a title=\"拉斐尔先进防御系统公司\">拉斐尔公司</a>、<a title=\"诺斯洛普·格鲁曼\">诺格公司</a></td> <td>1995年</td> <td><a title=\"F-16战隼战斗机\">F-16</a>、<a title=\"A-10雷霆二式攻击机\">A-10</a>、<a title=\"F/A-18大黄蜂战斗攻击机\">F/A-18</a>、<a title=\"B-52同温层堡垒战略轰炸机\">B-52</a> </td></tr> <tr> <td><a title=\"狙击手先进瞄准吊舱\">AN/AAQ-33</a></td> <td> <a>美国</a></td> <td><a title=\"洛克希德·马丁\">洛克希德·马丁公司</a></td> <td>2005年</td> <td><a title=\"F-15E攻击鹰式战斗轰炸机\">F-15E</a>、F-16、A-10C、<a title=\"B-1枪骑兵战略轰炸机\">B-1B</a>、B-52 </td></tr> <tr> <td><a title=\"FILAT瞄准吊舱（页面不存在）\">FILAT</a></td> <td> <a>中国</a></td> <td><a title=\"中国航空工业集团有限公司\">中国航空工业集团</a></td> <td>1998年<br>2006年（三代）</td> <td><a title=\"歼-10\">歼-10B/C</a>、<a>歼轰-7</a>、<a title=\"枭龙战机\">JF-17</a> </td></tr> <tr> <td>鹰隼-III</td> <td> <a>中国</a></td> <td>中国航空工业集团</td> <td>2016年</td> <td><a>歼-16</a>、<a title=\"教练-10\">L-15AW</a> </td></tr> <tr> <td>WMD-7</td> <td> <a>中国</a></td> <td>中国航空工业集团</td> <td>2017年</td> <td>JF-17、<a>歼轰-7</a> </td></tr> <tr> <td>ASELPOD</td> <td> <a>土耳其</a></td> <td><a>阿瑟尔桑国防工业</a></td> <td>2016年</td> <td>F-16、JF‑17 </td></tr> <tr> <td><a title=\"达摩克利斯瞄准夹舱\">达摩克利斯</a></td> <td> <a>法国</a></td> <td><a>泰雷兹集团</a></td> <td>2009年</td> <td><a>阵风战斗机</a>、<a title=\"幻象2000N/2000D\">幻影2000D</a>、<a title=\"苏-30战斗机\">苏-30MKM</a> </td></tr> <tr> <td>Talios</td> <td> <a>法国</a></td> <td>泰雷兹集团</td> <td>2020年</td> <td>阵风F3-R </td></tr></tbody></table> <h2>五代机</h2> <p>即使瞄准吊舱没有向外发射任何电磁信号，挂载吊舱本身就会严重破坏五代机的<a title=\"低可侦测性技术\">雷达隐身特性</a>。因此目前服役的五代机通常不会挂载瞄准吊舱，而使用<a title=\"光电瞄准系统\">EOTS</a>或<a title=\"光电分布式孔径系统（页面不存在）\">EODAS</a>作为替代。但美国的<a title=\"F-22猛禽战斗机\">F-22</a>因服役较早没有采用这两种技术；俄罗斯的<a>苏-57</a>由于技术限制，采用的是传统的<a title=\"红外线搜寻追踪系统\">IRST</a>。 </p> <table class=\"wikitable\"> <tbody><tr> <th>机型</th> <th>EOTS</th> <th>EODAS</th> <th>备注 </th></tr> <tr> <td><a title=\"F-22猛禽战斗机\">F-22</a></td> <td>未配备</td> <td>未配备</td> <td>首飞较早，且内部空间有限，不会加装类似F-35的EOTS系统，有未来有可能加装分布式TacIRST系统 </td></tr> <tr> <td><a title=\"F-35闪电II战斗机\">F-35</a></td> <td>配备</td> <td>配备</td> <td>具备高度集成的光电传感能力 </td></tr> <tr> <td><a>歼-20</a></td> <td>配备</td> <td>配备</td> <td>支持360°被动态势感知 </td></tr> <tr> <td><a>歼-35</a></td> <td>配备</td> <td>未配备</td> <td>已确认装备EOTS，未确认装备EODAS </td></tr> <tr> <td><a>苏-57</a></td> <td>未配备</td> <td>未配备</td> <td>技术限制，装备传统<a title=\"红外线搜寻追踪系统\">IRST</a> </td></tr></tbody></table> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

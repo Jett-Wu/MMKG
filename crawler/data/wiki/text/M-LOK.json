@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M-LOK",
+    "keyword": "M-LOK",
+    "qid": "Q24884544"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M-LOK",
+    "article_title": "M-LOK",
+    "page_id": 6611049,
+    "revision_id": 90361522,
+    "revision_time": "2025-11-29T12:34:36Z",
+    "revision_sha1": "d71af410ef816e6d781f5f865834fb61e3315195",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90361522&variant=zh-cn",
+    "collected_at": "2026-08-21T00:34:41+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M-LOK</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> M-LOK </th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">类型</th><td><a title=\"导轨整合系统\">附件安装界面系统</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td><a>马盖普工业公司</a></td></tr><tr><th scope=\"row\">研发日期</th><td>2007年–2014年</td></tr><tr><th scope=\"row\">生产日期</th><td>2014年至今</td></tr></tbody></table> <figure><figcaption><a>AR-15半自动步枪</a>上的马盖普MOE（M-LOK前身）<a>护木</a></figcaption></figure> <p><b>M-LOK</b>（英语：Modular-Lock，<small>直译：</small>“模块化锁定”）是美国<a>马盖普工业公司</a>研发并注册专利的一款免费许可的“负空间”（凹洞式）<a title=\"导轨整合系统\">枪械导轨界面系统</a>，用来部分取代现今被广泛使用的<a>皮卡汀尼导轨</a>，是马盖普推出用来与复仇者武器公司（英语：VLTOR Weapon Systems）研发的<a title=\"KeyMod（页面不存在）\">KeyMod</a>系统进行市场竞争的产品。 </p> <h2>研发历史</h2> <figure><figcaption>装有<a title=\"Geissele Automatics\">Geissele</a> M-LOK护木的<a title=\"HK G28狙击步枪\">M110A1</a><a title=\"特等射手步枪\">精确射手步枪</a></figcaption></figure> <p>马盖普在2007年底在<a title=\"雷明顿ACR突击步枪\">马沙达概念步枪</a>上就公开了MOE凹孔的原型设计，并于2009年正式推出了MOE护木和皮轨转换条、战术灯安装件、握把、两脚架安装件等匹配产品。 </p><p>但是，MOE的设计有着必须能够进入护木内侧才能安装的缺点，使其无法在浮置式护木上使用，而MOE凹孔的间隔太宽，且不够统一，限制了附件安装位置的选择面。 </p><p>在这种情况下，马盖普开启了备用方案，重新设计了M-LOK系统，并于2014年全面取代了MOE设计。 </p><p>M-LOK比KeyMod晚两年推出，因此在初期具有劣势。2016年，<a>加拿大柯尔特</a>研发并推出了使用配有M-LOK系统的一体化机匣的“模块化导轨步枪”（英语：Modular Rail Rifle，简称MRR）。 </p><p>2017年开始，许多之前生产KeyMod的厂家开始改去生产M-LOK产品，使得M-LOK在销售量方面后来者居上，在一些厂商中甚至超过KeyMod三倍之多。 </p> <h2>设计</h2> <p>M-LOK系统可以被看做是借鉴了之前失败的“马盖普原创器材”（英语：Magpul Original Equipment，简称MOE）的改进设计，但是两者不完全兼容。 </p><p>M-LOK可以依赖转换部件在老式的MOE护木上使用，但是MOE附件完全没有M-LOK转换部件。 </p><p>与皮卡汀尼导轨相比，配有M-LOK和KeyMod的<a>护木</a>和<a title=\"枪托\">前托</a>都更轻、更紧凑，枪管通风性也更好，而且不像皮卡汀尼导轨那样有凸出的尖锐棱角。 </p> <h4>技术指标</h4> <ul> <li> M-LOK护木和安装配件 </li> <li> M-LOK凹孔的大致尺寸 </li> </ul> <p>M-LOK导轨完全用<a>公制</a>取代了<a>英制</a>指标，使用只能旋转90度的T形螺母进行固定，使其能够方便的安装在浮置式护木上，而且可以在金属或聚合物材料的护木上使用。 </p><p>M-LOK凹孔的尺寸指标可以在马盖普官网上找到，参数为<a>公制</a>。每个凹孔为圆角长方形，长约32毫米（1.26寸）、宽7 mm（0.276寸），圆角的半径约2.38毫米（0.094寸），相邻的凹孔间隔约8毫米（0.31寸）。附件安装部位使用间隔为20毫米（0.79寸）的T形<a>螺母</a>，用涂有<a title=\"缺氧胶\">固定胶</a>的UNC #8-32或#10-24螺纹的<a>螺栓</a>上紧。T形螺母的宽度与凹孔的宽度相似，面对螺栓的部位部有一个叶状的凸出部，形状大致是将一个正方形四个角中的两个对角削圆，在螺母插入凹孔后会限制螺母只旋转90度。附件的T形螺母在安装时可以完全插入同一凹孔，也可以跨着插入不同凹孔，因而可以安装在前后不同位置。 </p><p>M-LOK附件的螺母上紧<a>力矩</a>参数如下： </p> <ul><li>金属附件安装在金属护木上：35 lb·in（4.0 N·m）</li> <li><a>聚合物</a>或金属附件安装在聚合物护木上：15 lb·in（1.7 N·m）</li> <li>聚合物附件安装在金属护木上：15 lb·in（1.7 N·m）</li></ul> <p>虽然M-LOK的螺丝和凹孔的尺寸信息在网上都能找到，T型螺母的参数目前正在接受<a>美国国务院</a>审批是否应该受到<a>国际武器贸易条例</a>（ITAR）的监察，因此目前其细节图纸只对美国公民开放。 </p> <table class=\"wikitable\"> <tbody><tr> <th> </th> <th colspan=\"5\">Hex key spanner (wrench) size </th></tr> <tr> <th> <br>Thread type </th> <th> <br>Socket head <br> cap screw </th> <th> <br> · Button head cap <br>screw <br> · Flat head counter- <br>sunk cap screw </th></tr> <tr> <td>M4 </td> <td>3 mm </td> <td>2.5 mm </td></tr> <tr> <td>M5 </td> <td>4 mm </td> <td>3 mm </td></tr> <tr> <td>#8-32 TPI </td> <td>9/64\" (<i>3.57 mm</i>) </td> <td>3/32\" (<i>2.38 mm</i>) </td></tr> <tr> <td>#10-24 TPI </td> <td>5/32\" (<i>3.97 mm</i>) </td> <td>1/8\" (<i>3.18 mm</i>) </td></tr> </tbody></table> <h3>许可证</h3> <p>M-LOK不是<a>开源</a>设计，如果有生产商想要制造M-LOK标准的产品，必须预先向马盖普申请免费的生产许可证。对此，马盖普宣称是为了保证所有M-LOK产品的规格能统一，保证相互兼容性，许可申请对任何有兴趣的厂家都开放。 </p> <h2>测试</h2> <p>在2015年底，<a>加拿大陆军</a>宣布采用M-LOK系统作为步兵标准导轨平台，原因是加拿大柯尔特的态度起了决定性因素。 </p><p>2017年4月初，海军地面武器研制中心克兰分部（英语：Naval Surface Warfare Center - Crane Division）对M-LOK和KeyMod等导轨系统的性能进行了测试。在NSWC Crane的测试中，Aero Precision、Midwest Industries和Seekins三家附件公司分别提供了三种KeyMod和三种M-LOK产品。 </p><p>所有的导轨系统都通过了耐久性和极限条件试验，但是在其它试验中M-LOK总体优于其它系统，例如： </p> <ul><li>在重复拆装性能对比试验中，M-LOK在同一位置重复拆装同一附件后目标点的平均偏差仅为1.3<a>角分</a>，只有其它导轨平均偏移量的四分之一；</li> <li>在一致性测试中，KeyMod的瞄准点偏移范围在0.2～14.6角分之间，而M-LOK仅为0.0～6.6角分之间；</li> <li>在跌落测试中，所有M-LOK配件都保持没有脱落，其中三分之一保持原位，其余三分之二向后滑动但仍稳固。而KeyMod只有三分之一的配件未脱落，而且护木都遭到了严重损坏，唯一的优势是未脱落的附件都显示出一定程度的自动矫正复位；</li> <li>在破坏载荷测试中，M-LOK的平均载荷是KeyMod的三倍多；</li> <li>在冲击测试中，两种系统都出现了裂痕，但是KeyMod的表现要差很多，甚至一部分钥匙孔开口出现断裂导致准直度丧失。</li></ul> <p>在参考了测试结果以后，<a>美国特种作战司令部</a>（USSOCOM）决定M-LOK导轨系统优于其他安装系统，将M-LOK作为下一代特种部队的武器模块化导轨系统。 </p> <h2>参见</h2> <ul><li><a>导轨整合系统</a></li> <li><a title=\"国际射联导轨（页面不存在）\">国际射联导轨</a>（UIT rail，也称安舒茨导轨）：一种用来为竞赛枪械安装背带的老式导轨系统</li> <li><a title=\"韦弗式导轨（页面不存在）\">韦弗式导轨</a>（Weaver rail）：由韦弗光学公司在50年代推出的导轨系统，是皮卡汀尼导轨的前身</li> <li><a>皮卡汀尼导轨</a>（Picatinny rail）：也称<a title=\"美国军用标准\">MIL-STD-1913</a>导轨或<a title=\"标准化协议\">STANAG</a> 2324导轨，目前主流的导轨系统</li> <li><a>北约附件导轨</a>（NATO Accessory Rail，简称NAR）：也称STANAG 4694导轨，在皮卡汀尼导轨基础上研发的公制化改进系统</li> <li><a title=\"KeyMod（页面不存在）\">KeyMod</a>：由复仇者公司（VLTOR）开发的<a>开源</a>“负空间”导轨系统，M-LOK的主要竞争对手</li></ul> <h2>参考文献</h2> <ul><li><a href=\"http://www.thefirearmblog.com/blog/wp-content/uploads/2017/05/Crane-M-LOK-vs-KeyMod.pdf\">KeyMod vs. M-LOK Modular Rail System Comparison, Presented by Caleb McGee, Naval Special Warfare Center Crane Division, 4 May 2017</a> （<a href=\"//web.archive.org/web/20201201055242/http://www.thefirearmblog.com/blog/wp-content/uploads/2017/05/Crane-M-LOK-vs-KeyMod.pdf\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "雷神长枪导弹",
+    "keyword": "雷神长枪导弹",
+    "qid": "Q22905877"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "雷神長槍導彈",
+    "article_title": "雷神長槍導彈",
+    "page_id": 9335411,
+    "revision_id": 92778106,
+    "revision_time": "2026-05-24T12:14:11Z",
+    "revision_sha1": "fc050140bba74ba9fb74b3e9fefa82d5901907c1",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92778106&variant=zh-cn",
+    "collected_at": "2026-08-21T04:03:50+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">雷神长枪导弹</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> 长枪导弹 </th></tr><tr><th scope=\"row\">类型</th><td><a>导弹</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a><br> <a>挪威</a><br> <a>芬兰</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>2019–至今</td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td><a>雷神公司</a><br>Nammo</td></tr><tr><th scope=\"row\">生产商</th><td><a>雷神公司</a><br>Nammo</td></tr></tbody></table> <p><b>长枪导弹</b>（英语：Pike）是<a>美国</a><a>雷神公司</a>和<a>挪威</a>和<a>芬兰</a>的Nammo公司研制和生产的微型<a>导弹</a>，但同时可作榴弹使用。 </p> <h2>历史</h2> <p>在2015年，雷神公司宣布顺利测试发射了两枚长枪导弹。 </p> <h2>设计</h2> <p>长枪导弹使用主动导引头，因此需要以两人小组形式作战，确认目标；它没有专用发射器，可以有如<a>40毫米榴弹</a>，从<a title=\"M320榴弹发射器\">M320</a>和<a title=\"FN EGLM榴弹发射器\">FN EGLM</a>等发射器使用，但射程更远，可达两公里，价钱和成本比普通导弹更便宜。 </p> <h2>使用国</h2> <ul><li> <a>加拿大</a></li></ul> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

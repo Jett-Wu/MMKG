@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 16 16'><circle cx='8' cy='8' r='7' fill='%232563EB'/></svg>">
+<title>MMKG 战场态势领域知识图谱</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">MMKG<span>战场态势领域知识图谱</span></div>
+    <div class="search-box">
+      <input id="search-input" type="text" placeholder="搜索实体（名称/别名）…" autocomplete="off">
+      <div id="search-results" class="search-results hidden"></div>
+    </div>
+    <div class="stats-row" id="stats-row"></div>
+  </header>
+  <main class="layout">
+    <aside class="sidebar">
+      <div class="panel">
+        <h3>视图</h3>
+        <div class="mode-list">
+          <label class="mode-option">
+            <input type="radio" name="viewmode" id="mode-all" checked>
+            <span class="mode-name">全量图谱</span><span class="mode-desc"></span>
+          </label>
+          <label class="mode-option">
+            <input type="radio" name="viewmode" id="mode-core">
+            <span class="mode-name">核心子图</span><span class="mode-desc" id="mode-core-desc">度数前8000</span>
+          </label>
+          <label class="mode-option">
+            <input type="radio" name="viewmode" id="mode-neighbors" disabled>
+            <span class="mode-name">邻居视图</span><span class="mode-desc">需先选中实体</span>
+          </label>
+        </div>
+        <label class="toggle-row">
+          <span class="mode-name">节点标签</span>
+          <span class="switch"><input type="checkbox" id="show-labels" checked>
+            <span class="slider"></span></span>
+        </label>
+        <label class="toggle-row" title="隐藏没有简介也没有图片的实体（全量图里约四成）">
+          <span class="mode-name">只看有资料</span>
+          <span class="switch"><input type="checkbox" id="only-content" checked>
+            <span class="slider"></span></span>
+        </label>
+      </div>
+      <div class="panel panel-scroll">
+        <h3>筛选</h3>
+        <div class="group-head" data-group="families">
+          <span class="group-name">领域</span>
+          <button class="group-toggle" data-group="families" type="button">清空</button>
+        </div>
+        <div id="family-filters" class="chip-group"></div>
+        <div class="group-head" data-group="relations">
+          <span class="group-name">关系类型</span>
+          <button class="group-toggle" data-group="relations" type="button">清空</button>
+        </div>
+        <div id="relation-filters" class="chip-group"></div>
+        <div class="group-head" data-group="countries">
+          <span class="group-name">国别</span>
+          <button class="group-toggle" data-group="countries" type="button">清空</button>
+        </div>
+        <div id="country-filters" class="chip-group"></div>
+        <div class="group-head" data-group="statuses">
+          <span class="group-name">状态</span>
+          <button class="group-toggle" data-group="statuses" type="button">清空</button>
+        </div>
+        <div id="status-filters" class="chip-group"></div>
+        <button id="reset-filters">重置全部筛选</button>
+      </div>
+    </aside>
+    <section class="graph-wrap">
+      <div id="graph"></div>
+      <canvas id="label-overlay"></canvas>
+      <div id="status" class="hidden"></div>
+      <div id="tooltip" class="tooltip hidden"></div>
+      <div class="legend hidden" id="legend"></div>
+      <div class="zoom-bar" id="zoom-bar">
+        <button id="zoom-out" title="缩小">−</button>
+        <input id="zoom-slider" type="range" min="-90" max="60" value="0">
+        <button id="zoom-in" title="放大">＋</button>
+        <span id="zoom-pct">100%</span>
+        <button id="zoom-fit" title="适应视图">适应</button>
+      </div>
+    </section>
+    <aside class="drawer hidden" id="drawer"></aside>
+  </main>
+  <button id="qa-fab" class="hidden" title="图谱问答（需在线服务）">问</button>
+  <aside id="qa-panel" class="hidden">
+    <header class="qa-head">
+      <div class="qa-title">
+        <span class="qa-name">图谱问答</span>
+        <span class="qa-model" id="qa-model">DeepSeek V4.1 Flash</span>
+      </div>
+      <div class="qa-head-actions">
+        <button id="qa-new" type="button" title="清空当前对话，开始新的提问">
+          <span class="qa-new-icon">✎</span>新建会话
+        </button>
+        <button id="qa-close" type="button" title="收起">×</button>
+      </div>
+    </header>
+    <div id="qa-messages"></div>
+    <div id="qa-status"></div>
+    <footer class="qa-foot">
+      <div class="qa-input-wrap">
+        <textarea id="qa-input" rows="2"
+          placeholder="输入问题…（Enter 发送，Shift+Enter 换行）"></textarea>
+        <div class="qa-input-row">
+          <span class="qa-hint">回答只依据知识图谱，不足会直说</span>
+          <div class="qa-tools">
+            <span id="qa-context" class="qa-context" title="上下文已用 0%"></span>
+            <button id="qa-send" class="qa-send" type="button" aria-label="发送"></button>
+          </div>
+        </div>
+      </div>
+    </footer>
+  </aside>
+<script src="vendor/g6.min.js"></script>
+<script src="litegraph.js"></script>
+<script src="app.js"></script>
+</body>
+</html>

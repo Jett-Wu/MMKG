@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "西北师",
+    "keyword": "西北师",
+    "qid": "Q7060302"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Northwestern Division",
+    "article_title": "Northwestern Division",
+    "page_id": 36496648,
+    "revision_id": 1333976546,
+    "revision_time": "2026-01-20T21:04:03Z",
+    "revision_sha1": "dd93367f01315e022ff681b2df90cbc6bd01fcbe",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1333976546",
+    "collected_at": "2026-08-20T16:21:42+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Northwestern Division</span></span>",
+    "html": "<figure><figcaption>Division emblem</figcaption></figure> <figure><figcaption>USACE Northwestern Division, shown in red</figcaption></figure> <p>The <a>United States Army Corps of Engineers</a> <b>Northwestern Division</b> (<b>NWD</b>) is one of the eight permanent divisions of the <a title=\"United States Army\">Army</a> organization, providing civil works and military water resource services/infrastructure. It also supports economically viable and environmentally sustainable watershed management and water resources development in its territory. </p><p>The Northwestern Division (NWD), located in <a>Portland, Oregon</a>, stretches from Canada to California, and from the Pacific Ocean across the northern Great Plains to <a>Missouri</a>. It covers nearly 1,000,000 square miles (2,600,000 km<sup>2</sup>) in all or parts of 12 states: Washington, Oregon, Idaho, Montana, Wyoming, Colorado, North Dakota, South Dakota, Nebraska, Kansas, Iowa and Missouri. NWD has 35% of the total Corps water storage capacity, and produces 75% of the total Corps hydroelectric capacity. </p><p>The Division Commander is directly responsible to the <a>Chief of Engineers</a>. The NWD Commander directs and supervises the individual District Commanders. </p><p>NWD duties include: </p> <ul><li>Preparing engineering studies and design.</li> <li>Constructing, operating, and maintaining flood control and river and harbor facilities and installations.</li> <li>Administering the laws on civil works activities.</li> <li>Acquiring, managing, and disposing of real estate.</li> <li>Mobilization support of military, natural disaster, and national emergency operations.</li></ul> <h2>Districts</h2> <p>The Division's five districts are headquartered in: </p> <ul><li><a>Omaha, Nebraska</a></li> <li><a title=\"Portland District, U.S. Army Corps of Engineers\">Portland, Oregon</a></li> <li><a>Seattle, Washington</a></li> <li><a>Kansas City, Missouri</a></li> <li><a>Walla Walla, Washington</a></li></ul> <h2>External links</h2> <ul><li><a href=\"https://www.nwd.usace.army.mil/\">Northwestern Division</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "Divisions of the United States Army Corps of Engineers",
+        "format": "text/html",
+        "sha256": "9ecf3a1fd03325f5ffcf3c7c4f5822d993dc6e101bfa7c7bfb27f8eb17b2b47a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> Divisions of the <a>United States Army Corps of Engineers</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"Great Lakes and Ohio River Division\">Great Lakes and Ohio River</a></li> <li><a title=\"Mississippi Valley Division\">Mississippi Valley</a></li> <li><a title=\"North Atlantic Division\">North Atlantic</a></li> <li><a>Northwestern</a></li> <li><a title=\"Pacific Ocean Division\">Pacific Ocean</a></li> <li><a title=\"South Atlantic Division\">South Atlantic</a></li> <li><a title=\"South Pacific Division\">South Pacific</a></li> <li><a title=\"Southwestern Division\">Southwestern</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

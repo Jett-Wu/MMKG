@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "亨利营",
+    "keyword": "亨利营",
+    "qid": "Q16467966"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Pabradė Training Area",
+    "article_title": "Pabradė Training Area",
+    "page_id": 70593361,
+    "revision_id": 1341161340,
+    "revision_time": "2026-03-01T20:15:51Z",
+    "revision_sha1": "a94bf22f8729d220e47f0c9d73fc43e24a76ccec",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1341161340",
+    "collected_at": "2026-08-21T03:23:12+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Pabradė Training Area</span></span>",
+    "html": "<p><b>Pabradė Training Area</b> (<a title=\"Lithuanian language\">Lithuanian</a>: <i>Pabradės poligonas</i>) is a major <a title=\"Military facility\">military facility</a> of the <a>Lithuanian Armed Forces</a> located near <a>Pabradė</a>, <a>Lithuania</a>. It was established in 1904. It has an area of 17,514 ha (43,280 acres) and can be used for training at a <a title=\"Battalion\">battalion</a> level. Since 2014, the official name of the facility is <b>General <a>Silvestras Žukauskas</a> Training Area</b>, but colloquially it remains known as Pabradė Training Area. </p><p>Within the Pabradė Training Area is the US <a title=\"Military camp\">military camp</a> <b>Camp Herkus</b> where US forces were deployed on 30 August 2021, its main purpose is to house US Army Soldiers in <a>Lithuania</a>. As of now, Camp Herkus is a temporary base for US soldiers to reside in while military officials consider a more permanent base close to <a>Belarus</a> and <a>Kaliningrad</a>. Camp Herkus contains ~500 members of the <a title=\"1st Infantry Division (United States)\">1st Infantry Division</a> along with several dozen <a title=\"M1 Abrams\">M1 Abrams tanks</a>, <a>Bradley Fighting Vehicles</a>, and other support equipment. Camp Herkus exists to train US troops in <a>Lithuania</a> following Belarusian <a title=\"Military exercise\">military exercises</a> near the <a title=\"Belarus–Lithuania border\">border with Lithuania</a>. </p><p>In March 2025, four United States soldiers and one <a title=\"M88 recovery vehicle\">M88A2 Hercules</a> were reported missing during an exercise. After several days of complex search and recovery operation, the armoured vehicle weighing over 60 <a title=\"Tonne\">tonnes</a> and four deceased soldiers were pulled out of a deep <a title=\"Swamp\">swamp</a> on 1 April 2025. </p> <h2>Gallery</h2> <ul> <li> </li> <li> </li> <li> </li> <li> </li> <li> </li> </ul> <h2>See also</h2> <ul><li><a>Rūdninkai Training Area</a></li> <li><a>Gaižiūnai</a></li> <li><a>Rukla</a></li></ul> <h2>References</h2> <p><a href=\"https://geohack.toolforge.org/geohack.php?pagename=Pabrad%C4%97_Training_Area&amp;params=55.02206_N_25.78961_E_\">55°01′19″N 25°47′23″E / 55.02206°N 25.78961°E / 55.02206; 25.78961</a> </p>",
+    "navboxes": []
+  }
+}

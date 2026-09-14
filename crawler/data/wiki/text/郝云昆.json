@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "扬州军分区",
+    "keyword": "扬州军分区",
+    "qid": "Q120696481"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "郝云昆",
+    "article_title": "郝云昆",
+    "page_id": 8361803,
+    "revision_id": 85269208,
+    "revision_time": "2024-12-11T02:16:57Z",
+    "revision_sha1": "0e6bd2044f385cbdd1daa96ddc77c1148277a1bc",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=85269208&variant=zh-cn",
+    "collected_at": "2026-08-21T00:14:43+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">郝云昆</span></span>",
+    "html": "<p><b>郝云昆</b>（1971年4月—），<a>彝族</a>，<a>中国人民解放军</a>海军大校，现任<a title=\"扬州军分区（页面不存在）\">扬州军分区</a>大校司令员。 </p><p>2021年10月，任扬州军分区大校司令员。他还是扬州市第九届人大常委会委员、<a title=\"江苏省人民代表大会\">江苏省第十四届人大</a>代表。 </p> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

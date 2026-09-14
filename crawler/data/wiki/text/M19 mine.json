@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M19反坦克地雷",
+    "keyword": "M19反坦克地雷",
+    "qid": "Q729186"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "M19 mine",
+    "article_title": "M19 mine",
+    "page_id": 6067722,
+    "revision_id": 1297204410,
+    "revision_time": "2025-06-24T19:14:24Z",
+    "revision_sha1": "4aed60615fc95b61ed44e8cb078271b4cc2ecbf8",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1297204410",
+    "collected_at": "2026-08-20T23:01:04+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">M19 mine</span></span>",
+    "html": "<figure><figcaption>An inert M19 anti-tank mine. The arming switch is set to \"S\" (i.e. safe) so the <a title=\"Fuze\">fuze</a> is not armed. A secondary fuze well (with the cap removed) is visible on the side of the mine</figcaption></figure> <figure><figcaption>An Israeli soldier with an M19 anti-tank mine near the Jordanian border in 1982.</figcaption></figure> <p>The <b>M19</b> is a large square plastic cased United States <a title=\"Anti-tank mine\">anti-tank blast mine</a>. Intended to replace the <a>M15 mine</a>, the design dates from the mid-1960s and contains only two metal components: the <a title=\"Copper\">copper</a> <a title=\"Detonator\">detonator</a> capsule and a stainless steel <a title=\"Firing pin\">firing pin</a> which weighs 2.86 grams. It is a <a title=\"Minimum metal mine\">minimum metal mine</a>, which makes it very difficult to detect after it has been emplaced. This mine is produced under licence in Chile, South Korea and Turkey. A copy is produced in <a>Iran</a>. It is found in <a>Afghanistan</a>, <a>Angola</a>, <a>Chad</a>, Chile, <a>Cyprus</a>, <a>Iran</a>, <a>Iraq</a>, <a>Jordan</a>, South Korea, <a>Lebanon</a>, the <a>Western Sahara</a>, and <a>Zambia</a>. </p><p>U.S. stocks of the mine were approximately 74,000 before the 1990 <a>Gulf War</a> and had fallen to 63,000 by 2002. </p><p>An inert version of the mine intended for training purposes (called the M80) is also produced. </p> <h2>Description</h2> <p>The plastic casing of the mine is usually dark olive green, and has a large central fuze well. Normally it has a carrying handle on one side. The mine is normally fitted with the M606 <a title=\"Fuze\">fuze</a> which has an arming switch with two settings, S(afe) and A(rmed). These markings are either painted in yellow or embossed into the plastic. When the switch is set to \"A\" and the safety clip is removed, the mine will <a title=\"Detonate\">detonate</a> if a vehicle drives over it. The firing mechanism is triggered by a <a title=\"Belleville spring\">belleville spring</a> which flips the <a title=\"Firing pin\">firing pin</a> downwards into the stab <a title=\"Detonator\">detonator</a>, setting off the adjacent <a title=\"Explosive booster\">booster charge</a> and main explosive filling. </p><p>The mine is also fitted with two secondary fuze wells which allow <a title=\"Anti-handling device\">anti-handling devices</a> to be fitted e.g. the M1 pull fuze or M5 \"mouse-trap\" anti-lift fuze. Either or both of the secondary fuze wells on an M19 mine may be fitted with an antihandling device. </p><p>A minefield containing M19s is usually protected by various <a title=\"Anti-personnel mine\">anti-personnel mines</a> such as the <a title=\"M14 mine\">M14</a> and <a title=\"M16 mine\">M16 bounding mine</a>. </p> <h2>Specifications</h2> <ul><li>Weight: 12.56 kg</li> <li>Explosive content: 9.53 kg of <a>Composition B</a></li> <li>Length: 332 mm</li> <li>Width: 332 mm</li> <li>Height: 94 mm</li> <li>Operating pressure: 118 to 226 kg (although possibly as low as 90 kg)</li></ul> <h2>References</h2> <ul><li><i>Jane's Mines and Mine Clearance 2005-2006</i></li></ul>",
+    "navboxes": []
+  }
+}

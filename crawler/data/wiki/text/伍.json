@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "伍",
+    "keyword": "伍",
+    "qid": "Q7259508"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "伍",
+    "article_title": "伍",
+    "page_id": 281946,
+    "revision_id": 71940280,
+    "revision_time": "2022-05-31T12:57:53Z",
+    "revision_sha1": "d252985724039dda07dd58964f4553dfe401f3ed",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=71940280&variant=zh-cn",
+    "collected_at": "2026-08-21T02:43:34+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">伍</span></span>",
+    "html": "<p><b>伍</b>可指： </p> <ul><li><a>5</a>，中文大写为伍，小写为五。</li> <li><a>伍 (军队编制)</a>，军队的编制单位，在班以下，一般约三到五人为一伍。</li> <li><a>伍姓</a>，中文常见姓氏。</li></ul> <h2>参见</h2> <ul><li><a title=\"Special:PrefixIndex/伍\">标题以“伍”开头的所有条目</a></li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

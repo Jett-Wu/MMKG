@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "红旗-3中程防空导弹",
+    "keyword": "红旗-3中程防空导弹",
+    "qid": "Q17041102"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "红旗-3中程防空导弹",
+    "article_title": "红旗-3中程防空导弹",
+    "page_id": 164742,
+    "revision_id": 93527619,
+    "revision_time": "2026-07-18T02:05:39Z",
+    "revision_sha1": "e3155d16602a7cb6f7c173a245634d1c44cc83f0",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93527619&variant=zh-cn",
+    "collected_at": "2026-08-20T23:18:33+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">红旗-3中程防空导弹</span></span>",
+    "html": "<p><b>红旗三号</b>是<a>中国</a>国防科委与解放军空军于1960年代在<a>红旗一号</a><a>地对空导弹</a>系统的基础上提出的一种性能提升改良版。设计需求上着重提高机动性和高空高速性能，射高增加到30千米，主要假想目标是<a>美国空军</a>使用的<a>SR-71</a><a>侦察机</a>。1970年7-9月定型，后继续改进，修正一些问题，1974年6月开始在北京值班。上海机电二局共生产两套红旗-3号制导站，导弹6批158发，其中150发交付部队试用。装备后，因假想的高速目标一直未出现，在80年代年精简机构中下马，同时下马的还有设计性能更高，尚未完成的红旗四号。 </p> <h2>相关条目</h2> <ul><li><a>地对空导弹</a></li> <li><a>红旗一号导弹</a></li> <li><a>侦察机</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "中国人民解放军防空导弹",
+        "format": "text/html",
+        "sha256": "36f0c867a2acc93693bdb34ea7f1a9adb8dcb88ae21f5cfe49ae94951c6c48e6",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a>中国人民解放军</a><a>防空导弹</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"便携式防空导弹\">肩射防空导弹</a></th><td class=\"navbox-list\"><a title=\"9K32便携式防空导弹\">9K32</a> · <a title=\"前卫系列便携式防空导弹\">前卫-1</a> · <a title=\"前卫系列便携式防空导弹\">前卫-2</a> · <a title=\"红缨-5便携式防空导弹\">红缨-5</a>（<a title=\"红缨-5便携式防空导弹\">A</a>/<a title=\"红缨-5便携式防空导弹\">B</a>/<a title=\"红缨-5便携式防空导弹\">C</a>） · <a title=\"飞弩-6便携式防空导弹\">红缨-6</a> · <a title=\"红缨-7便携式防空导弹（页面不存在）\">红缨-7</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">近程防空导弹</th><td class=\"navbox-list\"><a title=\"红旗-6近程防空导弹（页面不存在）\">红旗-6</a>（<a title=\"红旗-61近程防空导弹\">61</a>/<a title=\"红旗-6近程防空导弹（页面不存在）\">63</a>/<a title=\"红旗-6近程防空导弹（页面不存在）\">64</a>/<a title=\"红旗-61近程防空导弹\">65</a>） · <a title=\"红旗-7近程防空导弹\">红旗-7</a>（<a title=\"红旗-7近程防空导弹\">A</a>/<a title=\"红旗-7近程防空导弹\">B</a>） · <a title=\"红旗-10近程防空导弹\">红旗-10</a>（<a title=\"红旗-10近程防空导弹\">A</a>） · <a title=\"红旗-11近程防空导弹\">红旗-11</a> · <a title=\"红旗-17地对空导弹系统（页面不存在）\">红旗-17</a> · <a title=\"红旗-18近程防空导弹（页面不存在）\">红旗-18</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">中近程/中程防空导弹</th><td class=\"navbox-list\"><a title=\"S-75导弹\">S-75</a> · <a title=\"红旗-1中近程防空导弹\">红旗-1</a> · <a title=\"红旗-2中近程防空导弹\">红旗-2</a>（<a title=\"红旗-2中近程防空导弹\">甲</a>/<a title=\"红旗-2中近程防空导弹\">乙</a>） · <a>红旗-3</a> · <a title=\"红旗-12中程防空导弹\">红旗-12</a> · <a title=\"红旗-16中程防空导弹\">红旗-16</a>（<a title=\"红旗-16中程防空导弹\">A</a>/<a title=\"红旗-16中程防空导弹\">B</a>/<a title=\"红旗-16中程防空导弹\">C</a>） · <a title=\"红旗-20防空导弹\">红旗-20</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">中远程/远程防空导弹</th><td class=\"navbox-list\"><a title=\"S-300导弹\">S-300</a>（<a title=\"S-300导弹\">FM</a>/<a title=\"S-300导弹\">PMU1</a>/<a title=\"S-300导弹\">PMU2</a>） · <a title=\"红旗-4中远程防空导弹\">红旗-4</a> · <a title=\"红旗-5中远程防空导弹（页面不存在）\">红旗-5</a> · <a title=\"红旗-8远程防空导弹（页面不存在）\">红旗-8</a> · <a title=\"红旗-9中远程防空导弹\">红旗-9</a>（<a title=\"红旗-9中远程防空导弹\">A</a>/<a title=\"红旗-9中远程防空导弹\">B</a>/<a title=\"红旗-9中远程防空导弹\">C</a>） · <a title=\"红旗-22中远程防空导弹\">红旗-22</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">大气低层/内外反导导弹</th><td class=\"navbox-list\"><a title=\"红旗-19地空导弹武器系统\">红旗-19</a> · <a title=\"红旗-26防空导弹\">红旗-26</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">大气外反导/<a title=\"反卫星导弹\">反卫导弹</a></th><td class=\"navbox-list\"><a title=\"640工程\">反击-1</a> · <a title=\"640工程\">反击-2</a> · <a title=\"640工程\">反击-3</a> · <a title=\"红旗-409反卫星导弹（页面不存在）\">红旗-409</a> · <a>红旗-29</a></td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\">灰色字体：已退役或下马型号</td></tr></tbody></table>"
+      }
+    ]
+  }
+}

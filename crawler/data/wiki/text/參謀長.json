@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "总参谋长",
+    "keyword": "总参谋长",
+    "qid": "Q707492"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "參謀長",
+    "article_title": "參謀長",
+    "page_id": 263684,
+    "revision_id": 93816756,
+    "revision_time": "2026-08-08T17:26:43Z",
+    "revision_sha1": "05f4c7282ec140d0bf8eef58d9535779c3964ba9",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93816756&variant=zh-cn",
+    "collected_at": "2026-08-21T02:37:05+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">参谋长</span></span>",
+    "html": "<figure><figcaption>著名参谋长<a>路易-亚历山大·贝尔蒂埃</a></figcaption></figure> <p><b>参谋长</b>指一个军队的<a>参谋部</a>的首长。 </p><p><br> </p> <h2>全军作战的参谋长</h2> <ul><li><a title=\"国防部参谋本部\">中华民国国防部参谋本部总参谋长</a></li> <li><a>中国共产党</a>和<a>中华人民共和国</a>的<a title=\"中央军事委员会联合参谋部\">中央军事委员会联合参谋部参谋长</a></li> <li><a>美国参谋长联席会议主席</a></li> <li><a title=\"俄罗斯军队总参谋长\">俄罗斯武装部队总参谋长</a></li> <li><a>英国国防参谋长</a></li> <li><a title=\"法国武装部队\">法国国防参谋长</a></li> <li><a>印度国防参谋长</a></li> <li><a title=\"统合幕僚监部\">日本统合幕僚长</a></li> <li><a title=\"联合参谋本部\">韩国联合参谋本部议长</a></li> <li><a>朝鲜人民军总参谋长</a></li> <li><a title=\"德国军事指挥委员会\">德国联邦国防军总监</a></li> <li><a title=\"巴基斯坦参谋长联席委员会主席（页面不存在）\">巴基斯坦参谋长联席委员会主席</a></li> <li><a title=\"武装部队总长\">新加坡武装部队总长</a></li> <li><a title=\"加拿大国防总部\">加拿大国防参谋长</a></li></ul> <h2>陆军参谋长</h2> <ul><li><a>美国陆军参谋长</a></li> <li><a title=\"英国陆军参谋长（页面不存在）\">英国陆军参谋长</a></li> <li><a title=\"陆上幕僚长\">日本陆上幕僚长</a></li> <li><a title=\"法国陆军参谋长（页面不存在）\">法国陆军参谋长</a></li> <li><a>印度陆军参谋长</a></li> <li><a title=\"巴基斯坦陆军参谋长（页面不存在）\">巴基斯坦陆军参谋长</a></li> <li><a title=\"韩国陆军参谋总长\">韩国陆军总参谋长</a></li></ul> <h2>海军参谋长</h2> <ul><li><a title=\"第一海务大臣\">英国第一海务大臣兼海军参谋长</a></li> <li><a>美国海军作战部长</a></li> <li><a title=\"海上幕僚长\">日本海上幕僚长</a></li> <li><a title=\"印度海军参谋长（页面不存在）\">印度海军参谋长</a></li> <li><a title=\"巴基斯坦海军参谋长（页面不存在）\">巴基斯坦海军参谋长</a></li> <li><a title=\"孟加拉海军参谋长（页面不存在）\">孟加拉海军参谋长</a></li> <li><a>韩国海军总参谋长</a></li></ul> <h2>空军参谋长</h2> <ul><li><a>美国空军参谋长</a></li> <li><a title=\"英国空军参谋长（页面不存在）\">英国空军参谋长</a></li> <li><a title=\"航空幕僚长\">日本航空幕僚长</a></li> <li><a title=\"印度空军参谋长（页面不存在）\">印度空军参谋长</a></li> <li><a title=\"巴基斯坦空军参谋长（页面不存在）\">巴基斯坦空军参谋长</a></li> <li><a>韩国空军总参谋长</a></li></ul> <h2>参见</h2> <ul><li><a title=\"跨军种作战（页面不存在）\">跨军种作战</a></li> <li><a>三军</a></li> <li><a>军种对立</a></li></ul> <p><br></p>",
+    "navboxes": []
+  }
+}

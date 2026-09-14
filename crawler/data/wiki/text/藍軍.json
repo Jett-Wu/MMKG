@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "蓝军",
+    "keyword": "蓝军",
+    "qid": "Q4928839"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "藍軍",
+    "article_title": "藍軍",
+    "page_id": 417500,
+    "revision_id": 79578481,
+    "revision_time": "2023-10-31T08:33:56Z",
+    "revision_sha1": "c79366c11968e093a955fbc361fb4734a72e3fe9",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=79578481&variant=zh-cn",
+    "collected_at": "2026-08-20T15:37:33+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">蓝军</span></span>",
+    "html": "<p><b>蓝军</b>可以指： </p> <h2>军事</h2> <ul><li><a>蓝军 (波兰)</a>，波兰军事单位</li> <li><a>假想敌</a>，社会主义国家通常将己方部队称为“红军”，假想敌部队称为“蓝军”。</li> <li><a title=\"法蒂玛圣母的蓝军（页面不存在）\">法蒂玛圣母的蓝军</a>，简称“蓝军”，一个天主教教友组织。</li> <li><a title=\"蓝军 (坦波夫起义)（页面不存在）\">蓝军 (坦波夫起义)</a>，在俄罗斯<a>坦波夫叛乱</a>期间，农民军被称为“Antonovtsi”，即“蓝军”，和白军、红军、绿军、黑军等区别。</li></ul> <h2>人物</h2> <ul><li><a>蓝军 (1953年)</a>（1953年－），曾任职松原市委副书记、市长、市委书记，吉林省食品安全委员会办公室主任</li> <li><a title=\"蓝军 (1965年)（页面不存在）\">蓝军 (1965年)</a>（1965年－），中国民族贸易促进会会长，中华海外联谊会常务理事</li></ul> <h2>其他</h2> <ul><li><a title=\"蓝军 (空中铁匠)（页面不存在）\">蓝军 (空中铁匠)</a>，美国摇滚乐团空中铁匠的歌迷组织</li> <li><a>泛蓝</a>，台湾政治倾向偏中国国民党者，或称“蓝军”。</li> <li><a>切尔西足球俱乐部</a></li></ul> <h2>参见</h2> <ul><li><a>红军</a></li></ul> <dl><dt>相似消歧义</dt></dl> <ul><li><a title=\"Blue (消歧义)（页面不存在）\">Blue (消歧义)</a></li> <li><a title=\"Blues (消歧义)（页面不存在）\">Blues (消歧义)</a></li></ul>",
+    "navboxes": []
+  }
+}

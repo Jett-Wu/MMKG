@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "T30重型坦克",
+    "keyword": "T30重型坦克",
+    "qid": "Q2296607"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "T30重型坦克",
+    "article_title": "T30重型坦克",
+    "page_id": 3600243,
+    "revision_id": 88247235,
+    "revision_time": "2025-07-13T13:36:56Z",
+    "revision_sha1": "dc3417fc3d96de23469030807c4350306f1230b3",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88247235&variant=zh-cn",
+    "collected_at": "2026-08-20T16:47:57+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">T30重型坦克</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> T30 重型坦克<br>T30 Heavy Tank </th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">类型</th><td><a>重型坦克</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">服役记录</th></tr><tr><th scope=\"row\">服役期间</th><td>仅用做实验</td></tr><tr><th scope=\"row\">使用方</th><td> <a>美国</a></td></tr><tr><th scope=\"row\">参与战争／冲突</th><td>未曾参战</td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td>未知</td></tr><tr><th scope=\"row\">研发日期</th><td>实验模型于1945年4月开始建造</td></tr><tr><th scope=\"row\">生产商</th><td>未知</td></tr><tr><th scope=\"row\">单位成本</th><td>未知</td></tr><tr><th scope=\"row\">生产日期</th><td>1947</td></tr><tr><th scope=\"row\">制造数量</th><td>8</td></tr><tr><th scope=\"row\">衍生型</th><td>T30E1, T30E2, T58</td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>142,600磅（64.7公吨）</td></tr><tr><th scope=\"row\">长度</th><td>429英寸（10.9米） 火炮 forward</td></tr><tr><th scope=\"row\">宽度</th><td>3.80米（12英尺5英寸） (T30) <br> 3.3米（10英尺5英寸） (T58)</td></tr><tr><th scope=\"row\">高度</th><td>3.20 米（10 英尺 5 英寸）</td></tr><tr><th scope=\"row\">操作人数</th><td>6 (<a>车长</a>, 炮手, 驾驶员, 通信兵, 2 x装填兵)</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">装甲</th><td>车体最大 4 英寸<br>炮塔最大 11 英寸</td></tr><tr><th scope=\"row\">主武器</th><td><a title=\"155mm T7（页面不存在）\">155mm L/40 T7</a> <a title=\"Rifled（页面不存在）\">rifled</a>火炮 <br> (T30) <br> (34 发) <br> 155 mm L/40 T7E1 火炮 <br> (T30E1) <br> 155 mm L/40 T180 火炮 <br> (T58) <br> (32 发)</td></tr><tr><th scope=\"row\">副武器</th><td>2x M2 HB .50 cal (coaxial and cupola) and M1919A4 .30 cal (bow)</td></tr><tr><th scope=\"row\">发动机</th><td><a title=\"Continental AV1790（页面不存在）\">Continental AV1790</a>-3 <a title=\"Air-cooled（页面不存在）\">air-cooled</a><br>704匹马力（525千瓦特）净转速为 2,800 rpm</td></tr><tr><th scope=\"row\">功率/重量</th><td>10 马力/吨</td></tr><tr><th scope=\"row\">悬挂</th><td><a title=\"扭杆（页面不存在）\">扭杆</a></td></tr><tr><th scope=\"row\">作战范围</th><td>约 100英里（160公里）</td></tr><tr><th scope=\"row\">速度</th><td>22英里每小时（35千米每小时）（在路上）</td></tr></tbody></table> <p><b>T30重型坦克</b>（英语：<i>T30 Heavy Tank</i>）是<a>美国</a>于<a>第二次世界大战</a>期间的一项坦克计划，开发目的系为对抗<a title=\"虎I坦克\">虎式战车</a>、<a title=\"虎II坦克\">虎王战车</a>与<a>猎虎式驱逐战车</a>等德军新式坦克以及以<a title=\"Is重型坦克\">IS重型坦克</a>为首的苏军坦克；其与<a>T29重型坦克</a>属共生项目。 </p> <h2>发展史</h2> <p>四个实验性重型坦克计划于1944年被提出——两辆装备有105毫米火炮的<a>T29重型坦克</a>和两辆装备有155毫米火炮的T30重型坦克。而T30重型坦克的实验性模型于1945年4月开始建造，并于1947年交付。除去为了适应不同引擎而做的调整之外，T30的车体与T29重型坦克完全相同。T30所配备的155毫米主炮采用装药与炮弹分离的装填模式，同时也是美军战车所装备的最大口径火炮之一。为了能够容纳主炮巨大的炮座与装填手，炮塔设计得十分高大。同时，装填手有半自动装弹机的帮助，尽管这样会使该炮仅能在固定的炮管角度下装填。T30重型坦克可以携带34发穿甲弹（AP）或者榴弹（HE） </p> <h2>变种</h2> <pre><b>T30E1</b>，拥有自动装弹机实验模型。炮的后膛进入指定位置，装填炮弹与装药，之后会让火炮返回最初的位置。 一个附加的舱门被安装在炮塔后部用于自动丢弃空弹壳。 </pre> <p>T30炮弹的重量是43千克（95磅） 装药为18千克（40磅）, 一整套总共是 61千克（134磅），这让手动装填保持一分钟两发的开火速度变得困难。 另一种变种是<b>T30E2</b>。 </p> <h3>T34重型坦克</h3> <p>T30重型坦克的最终变种构想是安装由120mm防空火炮改装的<a title=\"120mm T53（页面不存在）\">120mm T53</a>火炮的T34重型坦克, 仅有两辆原型车，一辆改装自T29重型坦克实验模型，一辆改装自T30重型坦克实验模型 。不过，虽然战争的结束使得这些坦克停止更远的发展，但是从T34重型坦克上面获得的经验被应用在后来的<a>M103重型坦克</a>上。 </p> <h2>现存的坦克</h2> <p>现存的两辆坦克在<a>肯塔基州</a><a title=\"诺克斯堡\">诺克斯堡地区</a>。一辆在<a>密歇根州</a><a title=\"沃伦 (密歇根州)\">沃伦</a>的底特律兵工厂（Detroit Arsenal）。另一辆在<a>南卡罗来纳州</a><a>杰克逊堡</a>。 </p> <h2>注释</h2> <h2>参考资料</h2> <ul><li>Hunnicutt, <i>Firepower: A History of the American Heavy Tank</i></li></ul>",
+    "navboxes": [
+      {
+        "title": "美国二战装甲战斗车辆",
+        "format": "text/html",
+        "sha256": "73f521bb0db95cc3be0bf93065918ca2194e58a4f8086716687475da2173639f",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>美国</a>二战装甲战斗车辆</th></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"><a>美国陆军</a> · <a>美国海军陆战队</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>轻型坦克</a></th><td class=\"navbox-list\"><a>M2轻型战车</a> · <a title=\"M3/M5斯图亚特坦克\">M3/M5斯图亚特</a> · <a title=\"M22蝗虫式轻型坦克\">M22 “蝗虫”</a> · <a title=\"M24霞飞坦克\">M24霞飞</a> · <a title=\"玛蒙-赫林顿CTLS轻型坦克\">玛蒙-赫林顿CTLS</a></td><td rowspan=\"8\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>中型坦克</a>及<a>重型坦克</a></th><td class=\"navbox-list\"><a>M2中型坦克</a> · <a>M3李战车</a> · <a title=\"M4雪曼战车\">M4雪曼</a> · <a title=\"M26潘兴坦克\">M26潘兴</a> · <a title=\"T20中型战车\">M27蚱蜢</a> · <a title=\"M7中战车\">M28螳螂</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>自走炮</a></th><td class=\"navbox-list\"><a title=\"M2半履带车\">M4自走迫击炮车</a> · <a title=\"M21式自行迫击炮\">M21自走迫击炮车</a> · <a>T30自走榴弹炮</a> · <a title=\"M7牧师式自走炮\">M7牧师自行火炮</a> · <a>M8自走炮</a> · <a>M12自走炮</a> · <a title=\"M37自走炮（页面不存在）\">M37自走炮</a> · <a>M40自走炮</a> · <a>M41自行榴弹炮</a> · <a title=\"M43自行火炮（页面不存在）\">M43自行火炮</a> · <a title=\"M44自行火炮（页面不存在）\">M44自行火炮</a> · <a title=\"M3半履带车\">M3自走炮</a> · <a title=\"M3半履带车\">M16自行火炮</a> · <a>T34风琴多管火箭炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"驱逐战车\">自行反坦克炮</a></th><td class=\"navbox-list\"><a title=\"M10驱逐战车\">M10自行反坦克炮</a> · <a title=\"M18驱逐战车\">M18自行反坦克炮</a> · <a title=\"M36驱逐战车\">M36自行反坦克炮</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>装甲车</a></th><td class=\"navbox-list\"><a title=\"M8装甲车\">M8灰狗</a> · <a>M3侦察车</a> · <a title=\"M8装甲车\">M20通用装甲车</a> · <a>T17猎鹿犬</a> · <a>T18猎猪犬</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>半履带车</a></th><td class=\"navbox-list\"><a>M2半履带车</a> · <a title=\"M3半履带车\">M3人员运输半履带车</a> · <a title=\"M2半履带车\">M4迫击炮运输半履带车</a> · <a title=\"M3半履带车\">M5人员运输半履带车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>两栖车辆</a></th><td class=\"navbox-list\"><a>履带登陆车</a> · <a>DUKW</a> · <a>福特GPA两栖吉普车</a> · <a>M29装甲车</a> · <a>DD战车</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">实验性车辆</th><td class=\"navbox-list\"><a title=\"T1轻战车（页面不存在）\">T1轻战车</a> · <a title=\"M38猎狼犬\">M38猎狼犬装甲车</a> · <a title=\"T18自走炮\">T18HMC</a> · <a title=\"M6重型坦克\">T1/M6重型坦克</a> · <a title=\"T28超重型坦克\">T28/T95 GMC坦克</a> · <a>T14突击坦克</a> · <a>T29重型坦克</a> · <a>T30重型坦克</a> · <a>T32重型坦克</a> · <a title=\"T57自走炮\">T56/57GMC</a> · <a title=\"T20中型战车\">T20中型坦克</a> · <a title=\"通用载具\">T16装甲运兵车</a> · <a title=\"M3半履带车\">T54自走炮</a> · <a title=\"T40/M9驱逐战车\">T40/M9自行反坦克炮</a> · <a title=\"T82自走炮（页面不存在）\">T82自走炮</a> · <a title=\"T92自走炮\">T84HMC</a> · <a title=\"T92自走炮\">T92/93HMC</a> · <a title=\"M7中战车\">M7中型坦克</a> · <a title=\"M8自走炮\">T88自走炮</a> · <a>T27装甲车</a> · <a>T55E1自走炮</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "布面甲",
+    "keyword": "布面甲",
+    "qid": "Q1569863"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "布面甲",
+    "article_title": "布面甲",
+    "page_id": 1046256,
+    "revision_id": 91101163,
+    "revision_time": "2026-01-13T20:25:14Z",
+    "revision_sha1": "3402f2b66e146b13b4efcc35a0774bfe66164654",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91101163&variant=zh-cn",
+    "collected_at": "2026-08-21T00:00:40+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">布面甲</span></span>",
+    "html": "<p><b>布面甲</b>，是古代的一种铠甲，构造特征为将小片金属防御板固定在服装的内面。因其制造成本相对低且容易修理，穿戴时不妨碍活动，在整个欧亚大陆都被广泛使用。 </p><p>布面甲在中国自元朝开始使用一直至清末。内层有铁甲片的布面甲也称<b>暗甲</b>、<b>青布铁甲</b>、<b>布面铁甲</b>或<b>钉甲、棉袄甲</b>。 </p><p>于欧洲，类似构造的铠甲被称为“Brigandine”，自中世纪晚期至近代早期被广泛使用。即使在金属<a>板甲</a>出现后，由于其廉价及容易活动的特性，仍被多数中下阶层的骑士与步兵使用。 </p> <h2>形制</h2> <p>布面甲，顾名思义是最外层为布料的盔甲，有些内里会钉上铁片，有些则无铁片。<a>元代</a>以后因<a>火器</a>盛行后开始流行。 无铁甲片的布面甲称<b>棉甲</b>，在中国于明代之后广泛使用。以7至8公斤的<a>棉花</a>，浸湿后踏实，重复几次晒干后制成防具，因此又称棉甲，不会生锈且纤维强韧，能减低早期火器的伤害。清代中期之后因火器盛行战场上常常只穿戎服与绵甲而不穿铠甲。 </p><p><a>元日战争</a>时或有留下布面甲实物于日本博多<a>元寇史料馆</a>，与清代布面甲几乎相同。明代青布铁甲、每副、用铁四十斤八两，相对<a>罩甲</a>二十四斤至二十五斤，算是重铠。清代时，又因铁片在布料内层而称作暗甲；若铁片在布料之外则称作明甲。 </p> <h2>使用</h2> <p>布面甲是中国甲胄史上最后一代铠甲，从元代一直使用自清末。清末中国开始兴建<a title=\"新军\">新建陆军</a>，不再给军人配发用于防护的铠甲。 </p><p>在欧洲，中世纪的布面甲本质上是早期板甲大衣(Coat of plates)的改良版，板甲大衣发展于12世纪末。它们通常结构更简单，金属板较大。这款新式铠甲于13世纪末在<a>东欧</a>，尤其是<a>匈牙利</a>非常流行，并在几十年后被西欧采用。 </p><p>早期的欧洲布面甲(Brigandine)出现在14世纪末，但在<a>锁子甲</a>和<a>板甲</a>之间的过渡期之后依然存在，并在15世纪得到了更广泛的应用，并一直延续到16 世纪。 15世纪的布面甲通常是前开式服装，铆钉以三个三角形排列，而16世纪的布面甲通常具有较小的防御板，铆钉排列成排。 欧洲布面甲有时会与锁子甲混淆，而其名称也经常与双桅帆船<a>布里根廷船</a>（Brigantine，一种快速小型海船）混淆。 </p> <h2>亚洲的布面甲图集</h2> <ul> <li> 蒙古侵日时用的布面甲。(有争议，有论者认为此乃清朝铠甲) </li> <li> 1592年明代天津海防简述中的布面甲 </li> <li> 清代布面甲 </li> <li> 广西提督苏元春身着布面甲，摄于1896年 </li> <li> 朝鲜李氏王朝的布面甲及其内部结构。从衣服的外面打入铆钉，将金属小板固定在内面。 </li> </ul> <h2>欧洲的布面甲图集</h2> <ul> <li> 描绘15世纪布面甲的绘画。 </li> <li> 意大利布面甲的内部构造（约1470年）。 </li> <li> 欧洲布面甲的手绘图(正面) </li> <li> 欧洲布面甲的手绘图(背面) </li> </ul> <h2>参考</h2>",
+    "navboxes": [
+      {
+        "title": "盔甲类型",
+        "format": "text/html",
+        "sha256": "a8e25e14b54cd6f8715dab9435f35ce46608acf6f9e58524820a77b952bdb6b5",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>盔甲</a>类型</th></tr><tr><th scope=\"row\" class=\"navbox-group\">历史盔甲</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">按种类划分</th><td class=\"navbox-list\"> <ul><li><a>肌肉胸甲</a></li> <li><a>札甲</a></li> <li><a>层甲</a> <ul><li><a title=\"薄片甲（页面不存在）\">薄片甲</a></li></ul></li> <li><a>鳞甲</a></li> <li><a>锁子甲</a></li> <li><a>板链甲</a></li> <li><a>板甲</a></li> <li><a title=\"皮甲（页面不存在）\">皮甲</a></li> <li><a>环甲</a></li> <li><a>条板甲</a></li> <li><a>护心镜</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">中国盔甲</th><td class=\"navbox-list\"> <ul><li><a>商周甲胄</a></li> <li><a>髹漆甲</a></li> <li><a>玄甲</a></li> <li><a>筒袖铠</a></li> <li><a>两当甲</a></li> <li><a>明光铠</a></li> <li><a title=\"中国锁子甲\">环锁铠</a></li> <li><a>绢甲</a></li> <li><a title=\"山文甲（页面不存在）\">山文甲</a></li> <li><a>步人甲</a></li> <li><a>罩甲</a></li> <li><a>布面甲</a></li> <li><a>纸甲</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">日本盔甲</th><td class=\"navbox-list\"> <ul><li><a>短甲</a></li> <li><a>挂甲</a></li> <li><a>大铠</a></li> <li><a>胴丸</a></li> <li><a>腹卷</a></li> <li><a>母衣</a></li> <li><a title=\"卡鲁塔（页面不存在）\">卡鲁塔</a></li> <li><a title=\"龟甲 (盔甲)（页面不存在）\">龟甲</a></li> <li><a title=\"锁帷子（页面不存在）\">锁帷子</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">现代盔甲</th><td class=\"navbox-list\"> <ul><li><a title=\"Ceramic plate（页面不存在）\">Ceramic plate</a></li> <li><a title=\"Doron Plate（页面不存在）\">Doron Plate</a></li> <li><a>克维拉</a></li> <li><a title=\"Kevlar KM2（页面不存在）\">Kevlar KM2</a></li> <li><a title=\"Gold Flex（页面不存在）\">Gold Flex</a></li> <li><a title=\"Ballistic nylon（页面不存在）\">Ballistic nylon</a></li> <li><a>防弹背心</a></li> <li><a>防弹胸甲</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">虚构盔甲</th><td class=\"navbox-list\"> <ul><li><a>带链甲</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

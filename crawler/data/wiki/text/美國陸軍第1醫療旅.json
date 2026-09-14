@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "第1医疗旅",
+    "keyword": "第1医疗旅",
+    "qid": "Q23638542"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "美國陸軍第1醫療旅",
+    "article_title": "美國陸軍第1醫療旅",
+    "page_id": 7563381,
+    "revision_id": 93853097,
+    "revision_time": "2026-08-11T15:11:39Z",
+    "revision_sha1": "42da68915b60d0f67251727f8d4bdd0a3b975d5f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93853097&variant=zh-cn",
+    "collected_at": "2026-08-21T02:34:06+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国陆军第1医疗旅</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">第1医疗旅</th></tr><tr><td colspan=\"2\">第1医疗旅臂章</td></tr><tr><th scope=\"row\">存在时期</th><td>1917年-1945年<br>1950年-1962年<br>1968年至今</td></tr><tr><th scope=\"row\">国家／地区</th><td> <a>美国</a></td></tr><tr><th scope=\"row\">效忠于</th><td><a>美国联邦政府</a></td></tr><tr><th scope=\"row\">部门</th><td> <a>美国陆军</a></td></tr><tr><th scope=\"row\">种类</th><td><a title=\"美国陆军正规军（页面不存在）\">正规军</a></td></tr><tr><th scope=\"row\">规模</th><td><a title=\"旅\">旅级</a></td></tr><tr><th scope=\"row\">驻军／总部</th><td><a>胡德堡</a></td></tr><tr><th scope=\"row\">别称</th><td>\"Silver Knights\"</td></tr><tr><th scope=\"row\">格言</th><td><i>Fortitude and Compassion</i></td></tr><tr><th scope=\"row\">进行曲</th><td>《1st Medical Regiment March》</td></tr><tr><th scope=\"row\">纪念日</th><td>5月28日</td></tr><tr><th scope=\"row\">参与战役</th><td><a>第一次世界大战</a><br><a>第二次世界大战</a><br><a>沙漠风暴行动</a><br><a>持久自由行动</a><br><a>伊拉克自由行动</a></td></tr><tr><th colspan=\"2\">指挥官</th></tr><tr><th scope=\"row\">现任指挥官</th><td>Robert Howe 上校</td></tr><tr><th colspan=\"2\">标识</th></tr><tr><th scope=\"row\"><a>特色单位徽章</a>（DUI）</th><td></td></tr></tbody></table> <p><b>第1医疗旅</b>（英语：1st Medical Brigade）是美国陆军的医疗部队，驻扎在<a>胡德堡</a>，为基地社区提供医疗保健服务，并在战争时支援作战。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

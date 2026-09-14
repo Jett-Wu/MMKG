@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "燃烧弹",
+    "keyword": "燃烧弹",
+    "qid": "Q897842"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "燃烧弹",
+    "article_title": "燃烧弹",
+    "page_id": 335045,
+    "revision_id": 90881247,
+    "revision_time": "2025-12-28T13:00:06Z",
+    "revision_sha1": "a996f2662b73e53a5229fceba4ca2572261ecbc4",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90881247&variant=zh-cn",
+    "collected_at": "2026-08-20T08:15:04+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">燃烧弹</span></span>",
+    "html": "<p><b>燃烧弹</b>，又称<b>烧夷弹</b>，有时也称纵火弹，是指装填<a>燃烧</a>剂，以<a>纵火</a>为目的的<a>炸弹</a>、<a>炮弹</a>、<a>子弹</a>的总称。近现代燃烧弹通常以<a>白磷</a>、<a>铝热剂</a>、<a title=\"凝固汽油（页面不存在）\">凝固汽油</a>或其他易燃物作为燃烧剂。 </p><p>燃烧弹概念类似<a>火攻</a>，在古代即有应用。如在<a>五代</a>时，就有将<a>火油</a>装入铁罐用以焚毁敌方<a>战船</a>的记载。两次<a>世界大战</a>使得燃烧弹在技术上有了较大发展，纵火效率得到显著提高，使最终被广泛地用于当时针对敌方城市的战略轰炸。 </p> <h2>相关条目</h2> <ul><li><a>燃烧弹 (子弹)</a></li> <li><a>燃烧瓶</a></li> <li><a>凝固汽油弹</a></li> <li><a>燃料空气炸弹</a></li> <li><a>希腊火</a></li></ul>",
+    "navboxes": []
+  }
+}

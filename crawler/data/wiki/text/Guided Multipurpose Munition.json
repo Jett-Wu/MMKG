@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "制导型多用途弹药",
+    "keyword": "制导型多用途弹药",
+    "qid": "Q113758078"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Guided Multipurpose Munition",
+    "article_title": "Guided Multipurpose Munition",
+    "page_id": 71578967,
+    "revision_id": 1322815316,
+    "revision_time": "2025-11-18T01:39:46Z",
+    "revision_sha1": "96302e183c4335fda28a5a61331e6156079e7f52",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1322815316",
+    "collected_at": "2026-08-20T09:26:49+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guided Multipurpose Munition</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> Guided Multipurpose Munition </th></tr><tr><th scope=\"row\">Type</th><td>Infantry <a title=\"Guided missile\">guided missile</a></td></tr><tr><th scope=\"row\">Place of origin</th><td><a>United States</a><br><a>Sweden</a></td></tr><tr><th colspan=\"2\">Production history</th></tr><tr><th scope=\"row\">Designer</th><td><a>Saab Group</a><br><a>Raytheon</a></td></tr><tr><th colspan=\"2\">Specifications</th></tr><tr><th scope=\"row\">Mass</th><td>6.8 kg (15 lb)</td></tr><tr><th scope=\"row\">Diameter</th><td>84 mm</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">Warhead</th><td>Multipurpose</td></tr><tr><td colspan=\"2\"><hr></td></tr><tr><th scope=\"row\">Propellant</th><td><a>Solid fuel rocket</a></td></tr><tr><th scope=\"row\">Operational<br>range</th><td>2,500 meters</td></tr><tr><th scope=\"row\">Guidance<br>system</th><td><a>Semi-active laser</a></td></tr><tr><th scope=\"row\">Launch<br>platform</th><td><a>Carl Gustaf 8.4 cm recoilless rifle</a><br><a>AT4</a></td></tr></tbody></table> <p>The <b>Guided Multipurpose Munition</b> (<b>GMM</b>) is an infantry <a title=\"Precision guided munition\">precision guided munition</a> being developed by <a>Saab Group</a> and <a>Raytheon</a>. </p> <h2>Development</h2> <p>After the unveiling of the lightweight M4 Carl Gustaf in October 2014, Saab began developing a concept dubbed the Ultra Light Missile, a guided round that could be fired from the recoilless rifle out to extended ranges. </p><p>In November 2017, Saab and Raytheon teamed up to further cooperate on the project, and in September 2018 they were awarded a contract to answer a <a>U.S. Special Operations Command</a> (SOCOM) requirement for a precision guided Gustaf round. It was unveiled publicly as the Guided Carl Gustaf Munition (GCGM) in October 2018. </p><p>Test firings of the GCGM were conducted in September 2019 in Sweden. Two inert rounds were fired at stationary targets from 1,400 m away, and a third inert round hit a moving target at 1,800 m. In addition to tests in the U.S., the GCGM had 11 successful firings in 2019. </p><p>In November 2020, the weapon was demonstrated at <a>Yuma Proving Ground</a>. As it had been adapted to be launched from the AT4, the name was changed to the Guided Multipurpose Munition since it was no longer strictly related to the Carl Gustaf. Seven rounds were fired with live warheads, four from the Carl Gustaf and three from AT4s, against different types of targets such as a triple brick wall, a double-reinforced concrete wall and an up-armored vehicle at distances from 1,550 to 2,500 m. </p> <h2>Design</h2> <p>The GMM is guided by <a title=\"Semi-active laser\">semi-active laser</a> (SAL) homing which can be directed by a <a title=\"Laser designator\">laser designator</a> either mounted on the launcher or used by an assistant, capable of firing in lock on before launch (LOBL) and <a title=\"Lock-on after launch\">lock-on after launch</a> (LOAL) modes to track and engage moving targets out to 2,500 m; other seeker options including <a title=\"Imaging infrared\">imaging infrared</a> (IIR) are also under consideration. </p><p>The GMM has a dual charge multipurpose warhead capable of defeating bunkers, concrete, and light armored vehicles fitted with <a title=\"Explosive reactive armor\">explosive reactive armor</a> (ERA). It can be fired from enclosed spaces using a two-stage <a title=\"Soft launch (missile)\">soft launch</a> propulsion system with a small booster motor to eject it out of the launcher before the main motor ignites. </p><p>The GMM missile weighs 6.8 kg (15 lb) and can be fired from the <a title=\"Carl Gustaf 8.4 cm recoilless rifle\">Carl Gustaf recoilless rifle</a> or an adaptation of the <a>AT4</a> disposable launcher; the missile case has the 84 mm diameter of the tubes, but the diameter of the missile itself is slightly less to avoid interference between the folding control and lift wings that steer it and the launcher's interior. </p><p>In the future the GMM could also be employed from <a title=\"Remote weapon station\">remote weapon stations</a> (RWS), manned and unmanned aerial, ground, and naval systems, and possibly indirect fires such as mortar systems. </p> <h2>See also</h2> <ul><li><a>NLAW</a></li> <li><a>QN-202</a></li> <li><a title=\"Spike (missile)\">Spike-SR</a></li> <li><a>FGM-172 SRAW</a></li> <li><a title=\"NAVAIR Spike\">Spike F2M2</a></li> <li><a>MBDA Enforcer</a></li> <li><a>Raytheon Pike</a></li> <li><a>List of gun-launched missiles</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

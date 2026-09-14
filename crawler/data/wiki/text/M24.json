@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M24 sniper weapon system",
+    "keyword": "M24 sniper weapon system",
+    "qid": "Q226510"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M24",
+    "article_title": "M24",
+    "page_id": 91295,
+    "revision_id": 92882996,
+    "revision_time": "2026-06-01T05:12:23Z",
+    "revision_sha1": "82239b6f2ffcdd3e2aa32faec0053d6b5f3bd4e8",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92882996&variant=zh-cn",
+    "collected_at": "2026-08-21T04:11:15+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M24</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"3\">导航 </th></tr> <tr> <td> </td> <td><a title=\"L24（页面不存在）\">L24</a> </td> <td> </td></tr> <tr> <td><a>M23</a> </td> <td><b>M24</b> </td> <td><a>M25</a> </td></tr> <tr> <td> </td> <td><a>N24</a> </td> <td> </td></tr> <tr> <td><b>M24</b> </td> <td>- </td> <td><a title=\"24M（页面不存在）\">24M</a><b></b> </td></tr></tbody></table> <p><b>M24</b>可能指： </p> <ul><li><a>人马座恒星云</a>，一个<a>梅西耶天体</a></li> <li><a>M24霞飞坦克</a>，美国生产的轻型坦克</li> <li><a>M24狙击手武器系统</a>，美国陆军的狙击手武器系统，M24 Sniper's Weapon System（简称<b>M24 SWS</b>）</li> <li><a title=\"M24地雷（页面不存在）\">M24地雷</a>，美国地雷</li> <li><a>毛瑟M24步枪</a>，南斯拉夫军队使用</li> <li><a title=\"M24拖车（页面不存在）\">M24拖车</a>、WW2，美国陆军弹药拖车</li> <li><a title=\"柄式手榴弹\">24型柄式手榴弹</a></li> <li><a title=\"M2.4公路（页面不存在）\">M2.4公路</a>，位于黑山</li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

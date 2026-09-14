@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "散兵",
+    "keyword": "散兵",
+    "qid": "Q1481555"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "散兵",
+    "article_title": "散兵",
+    "page_id": 680134,
+    "revision_id": 88069394,
+    "revision_time": "2025-07-04T01:37:25Z",
+    "revision_sha1": "1bd1e255ea738957436f06564f367ba47cb0026a",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88069394&variant=zh-cn",
+    "collected_at": "2026-08-20T06:12:27+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">散兵</span></span>",
+    "html": "<figure><figcaption>1800年左右的奥地利<a>猎兵</a>，其穿着色泽较为单调的制服，以帮助掩护行踪</figcaption></figure> <p><b>散兵</b>（英语：Skirmishers）是指采取松散队形布阵的<a title=\"轻步兵\">轻装步兵</a>。 </p><p>在过去步兵普遍采取密集队形的时代，常会在整体队形的前方和侧面一段距离间安排散兵部队。其功用在于敌我双方主力交锋前，先以远程攻击对敌军造成损害，而使其队列受损分散；同时也可以从采取同样战术的敌军攻势中掩护我方主力部队。 </p><p>散兵为了保持其机动性而常使用较轻量化的配备。中世纪及以前的散兵一般配有<a title=\"机弦\">投石绳</a>、<a>标枪</a>、<a>弓</a>、<a>弩</a>等<a title=\"远程武器（页面不存在）\">远程武器</a>，并以轻型<a>盾牌</a>作为防御装备。除了攻击敌人外，散兵也常常负起斥候和包围敌人的工作。 </p><p>而在<a>火器</a>发明后，散兵编制中也迅速导入了这类武器。著名的<a>西班牙大方阵</a>就是以<a title=\"长柄枪\">长枪</a>兵组成的<a title=\"方阵 (军事)\">方阵</a>为中心，其周围则以配备<a>火绳枪</a>的散兵部队掩护之。随着火器的进步，散兵的主要武器也由更先进的<a>燧发枪</a>所取代。 </p><p>而到了十九世纪，由于<a>火炮</a>的强化，步兵开始放弃容易遭受巨大炮击伤害的密集阵型，于是也没有了重装步兵和散兵的区别。换言之，所有的步兵都可被称为散兵了。 </p> <h2>相关条目</h2> <ul><li><a>步兵</a> <ul><li>散兵</li> <li><a>重装步兵</a>-<a>轻装步兵</a> - <a>线列步兵</a> - <a>摩托化步兵</a> - <a>机械化步兵</a></li> <li><a>空中突击</a> - <a>空降部队</a></li></ul></li></ul>",
+    "navboxes": []
+  }
+}

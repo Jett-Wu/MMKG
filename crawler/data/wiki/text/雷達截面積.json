@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "雷达截面积",
+    "keyword": "雷达截面积",
+    "qid": "Q560430"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "雷達截面積",
+    "article_title": "雷達截面積",
+    "page_id": 4262683,
+    "revision_id": 91952357,
+    "revision_time": "2026-03-19T14:53:40Z",
+    "revision_sha1": "1865e4e7e7d9ee9d409a283e567b60de5ddda05f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91952357&variant=zh-cn",
+    "collected_at": "2026-08-20T09:24:46+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">雷达截面积</span></span>",
+    "html": "<p><b>雷达截面积</b>、<b>雷达截面</b>（英语：Radar cross-section，RCS）是指<a>雷达</a>的反射截面积，雷达探测的原理是发射<a>电磁波</a>照射到物体表面再<a title=\"反射 (物理学)\">反射</a>回接收<a>天线</a>，而雷达波照射到物体表面物体表面依原路径返回的电磁波越少，雷达截面积越小，雷达对目标的信号特征就越小，探测距离也越短。 </p> <figure><figcaption>典型的RCS反射图</figcaption></figure> <h2>影响雷达截面积RCS的因素</h2> <p>降低雷达截面积RCS的方法主要有三种，改变物体的<a>反射</a><a>电磁波</a>的方向性、降低反射性和增加吸收率、和减少物体的几何截面积大小。 </p> <h3>物体的外型与方向性</h3> <p>由于电磁波的反射遵循“<a>入射角</a>等于反射角”的原理，因此物体的表面外型尽量不要和雷达发射源成水平的平面能够把雷达波反射到其他方向上，减少雷达接收天线接收的回波，这项因素影响RCS是最大的。 </p> <h3>物体的反射性</h3> <p>并不是所有照射到物体表面的电磁波都会被反射，其中有一部分会被物体所吸收，而雷达吸波涂料（Radar-Absorbing Material，RAM）就是以此为原理吸收一部分降低降低RCS。而<a>等离子态</a>的物体也能吸收电磁波，因此也有人提出再制造一层稀薄的等离子态物质来吸收雷达波的<a title=\"低可侦测性技术\">隐身技术</a>。 </p> <h3>物体的几何截面大小</h3> <p>物体的几何截面积大小也是影响反射回波的因素之一，以没有隐身设计的物体来说，通常物体表面的不规则形状是随机的，因而“反射方向性”是随机的；而同样形状的物体越大，几何截面也就越大，反射截面积也越大，例如一颗形状相似的大石头和小石头，大石头的表面是不规则的随机几何形状，会把雷达波均匀的反射到不同方向上，就比一颗型状相似的小石头的几何截面更大，因此雷达截面积也越大。 </p> <h2>雷达探测距离</h2> <p>影响雷达探测距离其基本的公式 </p> <dl><dd> P r = P t G t 4 π r 2 σ 1 4 π r 2 A e f f {\\displaystyle P_{r}={{P_{t}G_{t}} \\over {4\\pi r^{2}}}\\sigma {{1} \\over {4\\pi r^{2}}}A_{eff}} </dd></dl> <p>其中 </p> <ul><li> P t {\\displaystyle P_{t}} = 雷达的发射功率（单位：<a>瓦特</a>W）</li> <li> G t {\\displaystyle G_{t}} = 雷达天线增益（单位：<a>分贝</a>db）</li> <li> r {\\displaystyle r} = 雷达到探测目标的距离（单位：米M）</li> <li> σ {\\displaystyle \\sigma } = 目标的雷达截面积（单位：RCS平方米）</li> <li> A e f f {\\displaystyle A_{eff}} = 接收天线的有效面积（单位：平方米）</li> <li> P r {\\displaystyle P_{r}} = 接收到的雷达功率（单位：瓦特W）</li></ul> <p>其中 P t G t 4 π r 2 {\\displaystyle {{P_{t}G_{t}} \\over {4\\pi r^{2}}}} 为<a title=\"雷达波（页面不存在）\">雷达波</a>的功率密度（每瓦特米的平方）由雷达发射机产生。因电磁波的功率密度和距离平方成反比递减，而这个发射出去的雷达波<a>功率密度</a>在照射到目标表面后的雷达反射截面RCS为符号 σ {\\displaystyle \\sigma } （米的平方）表示，被其目标表面雷达截面积反射其中一部分，因此这两项相乘的乘积就是到达目标后开始反射的雷达功率 P t G t 4 π r 2 σ {\\displaystyle {{P_{t}G_{t}} \\over {4\\pi r^{2}}}\\sigma } 而雷达波在次按照原路径从目标反射回来功率密度又一次和距离成平方反比递减 1 4 π r 2 {\\displaystyle {{1} \\over {4\\pi r^{2}}}} ，因此最后返回雷达接收天线的功率密度只剩下 P t G t 4 π r 2 σ 1 4 π r 2 {\\displaystyle {{P_{t}G_{t}} \\over {4\\pi r^{2}}}\\sigma {{1} \\over {4\\pi r^{2}}}} ，而这个值最后还要再乘上雷达天线的有效接收面积 A e f f {\\displaystyle A_{eff}} 。最后才是雷达接受到的功率。因此雷达的探测距离和目标的“雷达反射截面RCS、雷达<a>功率</a>、天线<a>增益</a>、天线接收面积”这四项参数的大小的乘积的四次方根成正比。而雷达的RCS取决于目标物体的几何横截面积大小、反射率、和方向性。 </p> <h2>不同物体的RCS大小</h2> <p>对现实世界中不同物体的RCS测量大小（参考值） </p> <table class=\"wikitable\"> <tbody><tr> <th># </th> <th>目标 </th> <th>RCS雷达截面积（м²） </th></tr> <tr> <td>1 </td> <td><b>飞机</b> </td> <td> </td></tr> <tr> <td>1.1 </td> <td><a>战斗机</a> </td> <td>3-12 </td></tr> <tr> <td>1.2 </td> <td>经隐身处理的战斗机 </td> <td>0.3-0.4 </td></tr> <tr> <td>1.3 </td> <td>战术<a>轰炸机</a> </td> <td>7-10 </td></tr> <tr> <td>1.4 </td> <td>重型轰炸机 </td> <td>13-20 </td></tr> <tr> <td>1.4.1 </td> <td>战略轰炸机 <a title=\"B-52同温层堡垒轰炸机\">В-52</a> </td> <td>100 </td></tr> <tr> <td>1.4 </td> <td><a>运输机</a> </td> <td>40-70 </td></tr> <tr> <td>2 </td> <td><b>舰艇</b> </td> <td> </td></tr> <tr> <td>2.1 </td> <td>水下航行的<a>潜艇</a> </td> <td>0 </td></tr> <tr> <td>2.2 </td> <td><a>独木舟</a> </td> <td>50 </td></tr> <tr> <td>2.3 </td> <td>导弹快艇 </td> <td>500 </td></tr> <tr> <td>2.4 </td> <td><a>驱逐舰</a> </td> <td>10000 </td></tr> <tr> <td>2.5 </td> <td><a>航空母舰</a> </td> <td>50000 </td></tr> <tr> <td>3 </td> <td><b>地面目标</b> </td> <td> </td></tr> <tr> <td>3.1 </td> <td>汽车 </td> <td>3-10(波长1公分) </td></tr> <tr> <td>3.2 </td> <td><a>T-90主战坦克</a>（波长 3-8mm） </td> <td>29 </td></tr></tbody></table> <h3>相关条目</h3> <ul><li><a>雷达</a></li> <li><a>低可侦测性技术</a></li> <li><a>隐身战机</a></li></ul> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "上屋抽梯",
+    "keyword": "上屋抽梯",
+    "qid": "Q4922677"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "上屋抽梯",
+    "article_title": "上屋抽梯",
+    "page_id": 457093,
+    "revision_id": 92052796,
+    "revision_time": "2026-03-26T15:39:10Z",
+    "revision_sha1": "b9f454615cb3119ba4d3099bbb0d31769b33204c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92052796&variant=zh-cn",
+    "collected_at": "2026-08-20T23:11:56+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">上屋抽梯</span></span>",
+    "html": "<p><b>上屋抽梯</b>或过河拆桥是<a>兵法</a><a>三十六计</a>的第二十八计，也称上楼去梯，是一种逼诱计。 </p><p>原文是：“假之以便，唆之使前，断其援应，陷之死地。遇毒，位不当也。”（故意显示出有利可图之点，引诱敌人进入绝境，截断它的增援或接应部队，使它全部陷入被包围的死地。遭遇覆灭的大祸，那是由于贪得无厌。） </p> <h2>按语</h2> <p>唆使，就是用利益去引诱它。如果只有利益引诱而不开方便之门，那敌人仍会犹豫不前。因此，凡采用“上屋抽梯”之计，必须先设置好梯子，或者显示出有方便上屋的梯子。诱人爬高梯，然后搬走梯子，使其进退无路，只得就范。 </p><p><a>诸葛亮</a>与<a>刘琦</a>同登高楼时，刘琦暗使人把<a>梯子</a>抽去，使诸葛亮上不着天，下不着地，只得将“<a>申生</a>在内而亡，<a>重耳</a>在外而安”的事例指点于刘琦。刘琦恍然大悟，便请求父亲<a>刘表</a>将他派往<a title=\"江夏郡\">江夏</a>，避开<a title=\"蔡夫人\">后母</a>，保住了性命。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

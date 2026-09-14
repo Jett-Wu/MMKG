@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "釜底抽薪",
+    "keyword": "釜底抽薪",
+    "qid": "Q4922218"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "釜底抽薪",
+    "article_title": "釜底抽薪",
+    "page_id": 539343,
+    "revision_id": 92096657,
+    "revision_time": "2026-03-30T08:02:32Z",
+    "revision_sha1": "70db6e70f6b753b5905f2f11110f9a8f7c090c27",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92096657&variant=zh-cn",
+    "collected_at": "2026-08-20T08:25:08+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">釜底抽薪</span></span>",
+    "html": "<p><b>釜底抽薪</b>是<a>兵法</a><a>三十六计</a>的第十九计。 </p><p>釜底抽薪，指从锅底抽掉柴火。同义语，断根枯叶。 </p><p>原文为：“不敌其力，而消其势，兑下干上之象。”（不能够迎击敌人强大的正面力量时，就要消灭敌人强大力量借以存在或产生的根源，消灭事物借以存在发展的对面，事物本身的正面也就难以存在与发展了。） </p> <h2>按语</h2> <p>釜底抽薪是预防事件爆发或爆发后寻求彻底解决问题的一种手段，是指不直接与其正面的锋芒对抗，而是从其侧面或幕后下功夫，从根本上减弱他的战斗力，用以柔克刚的办法解决问题。 </p> <h2>典故</h2> <p><a>北宋</a><a title=\"薜长儒（页面不存在）\">薜长儒</a>做汉州通判，守卫的士兵叛变，打开营门，杀人放火，妄图杀害知州和兵马监押。有人前来禀报，知州、兵马监押吓得不敢出来。当时薜长儒挺身走出营来，忠告叛兵说：“你们都有父母妻子，为什么如此铤而走险？凡是没有参加谋反的，站到一边去！”于是随从反叛的都站到一边去了。只有首恶的八个人冲出营门逃跑，分散躲到村外的村庄里，不久都被捕获归案。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

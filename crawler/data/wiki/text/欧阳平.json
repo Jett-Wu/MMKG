@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "赣州军分区",
+    "keyword": "赣州军分区",
+    "qid": "Q8327050"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "欧阳平",
+    "article_title": "欧阳平",
+    "page_id": 2858713,
+    "revision_id": 90829897,
+    "revision_time": "2025-12-25T09:05:08Z",
+    "revision_sha1": "2692987129a072f42d13576709b574e5fc5d4259",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90829897&variant=zh-cn",
+    "collected_at": "2026-08-21T03:30:56+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">欧阳平</span></span>",
+    "html": "<p><b>欧阳平</b>（1916年—2014年3月24日），<a>江西</a><a title=\"兴国县\">兴国</a>人，<a>中国人民解放军</a>将领、<a>中国人民解放军开国少将</a>。 </p><p>早年参加<a>中国工农红军</a>，参与<a>长征</a>。后担任鲁中军区第一军分区政治部主任。<a>第二次国共内战</a>期间，担任第三野战军三十三军政治部主任。中华人民共和国成立后，担任<a>南京军区</a>炮兵政治委员，公安部队副政治委员兼政治部主任，<a>成都军区</a>副政治委员，<a>济南军区</a>副政治委员。1955年，授予<a>中国人民解放军少将</a>。2014年3月24日去世。 </p> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

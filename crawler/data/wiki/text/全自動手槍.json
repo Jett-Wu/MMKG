@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "全自动手枪",
+    "keyword": "全自动手枪",
+    "qid": "Q2140161"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "全自動手槍",
+    "article_title": "全自動手槍",
+    "page_id": 500647,
+    "revision_id": 89115122,
+    "revision_time": "2025-09-12T15:57:30Z",
+    "revision_sha1": "288aecee005adfd081367b85ca11e9a7a7270d81",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89115122&variant=zh-cn",
+    "collected_at": "2026-08-20T23:16:34+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">全自动手枪</span></span>",
+    "html": "<figure><figcaption><a>苏联</a>的<a title=\"斯捷奇金自动手枪\">斯捷奇金APS</a>。</figcaption></figure> <p><b>全自动手枪</b>（英语：fully automatic pistol），也称为<b>自动手枪</b>（英语：automatic pistol）、<b>冲锋手枪</b>（英语：submachine pistol）、<b>突击手枪</b>（英语：assault pistol）或<b>机关手枪</b>（英语：machine pistol，简称MP，源自德语对<a>冲锋枪</a>的称呼德语：maschinenpistole），泛指任何<a>手枪</a>外形、可以进行快速持续射击的<a>自动火器</a>，也可以专指<a>弹匣</a>插入握柄的冲锋枪。 </p> <h2>设计</h2> <p>冲锋手枪以<a>弹匣</a>（少部分亦可以使用<a>弹鼓</a>或<a>弹夹</a>）供弹，可<a title=\"自动火器\">连发</a>或<a title=\"点放模式\">三发点放</a>，但尺寸和较大型的普通手枪相似，亦可单手作单发射击，但在连发时多是双手握持并配上<a>枪托</a>。 </p><p>冲锋手枪首见于<a>第一次世界大战</a><a>奥匈帝国</a>的<a title=\"施泰尔M1912半自动手枪\">施泰尔M1912</a>改造枪，该枪添加了全自动射击功能、配备了枪托和改良了弹仓，称为M1912/P12。同时，瑞士和德国亦曾尝试将<a>鲁格手枪</a>改装成冲锋手枪，不过并没有获得任何军队采用。鲁格冲锋手枪版本的出现后来启发了德国研制出<a>MP18冲锋枪</a>。 </p><p>但大量生产的不需要改装的冲锋手枪，一般认为在1932年推出的著名的<a>毛瑟C96手枪</a>M712连发型，可算是第一种冲锋手枪被广泛使用的代表。 </p><p>勃朗宁发明的双排弹匣普及化，也方便了把普通大型<a>半自动手枪</a>改造成<b>小型冲锋手枪</b>的基础，另一方面是因为<a>冲锋枪</a>使用<a>包络式枪机</a>缩短了全长，进一步小型化也发展成另一类<b>大型冲锋手枪</b>。 </p><p>由于冲锋手枪重量轻、只有<a>手枪式握把</a>，以全自动模式发射大量手枪弹时难以控制命中点。部分生产商的冲锋手枪设计改以<a title=\"点放模式\">三发点放</a>取代全自动模式，<a title=\"HK VP70手枪\">HK VP70</a>、<a title=\"贝雷塔93R手枪\">贝雷塔93R</a>是比较著名的三发点放冲锋手枪。 </p><p>小型冲锋手枪与一般手枪外型及尺寸非常相似，但可通过<a>机匣</a>上的击发调变钮识别，大型冲锋手枪和冲锋枪形状相似，但尺寸上仍然稍小一些，可以透过和使用的人员和其他物品的相对大小识别。 </p> <h2>知名型号</h2> <ul><li><a title=\"鲁格手枪\">鲁格</a>（实验型）</li> <li><a title=\"毛瑟C96手枪\">毛瑟C96 M1932速射型</a></li> <li><a title=\"施泰尔M1912半自动手枪\">施泰尔M1912/P16</a></li> <li><a title=\"斯捷奇金自动手枪\">斯捷奇金</a></li> <li><a title=\"HK VP70手枪\">HK VP70</a></li> <li><a title=\"贝雷塔93R手枪\">贝雷塔93R</a></li> <li><a title=\"CZ 75手枪\">CZ 75自动型</a></li> <li><a title=\"80式冲锋手枪\">80式</a></li> <li><a title=\"格洛克18手枪\">格洛克18</a></li> <li><a title=\"OTs-33全自动手枪\">OTs-33</a></li> <li><a title=\"MAC-10冲锋枪\">MAC-10</a></li> <li><a title=\"MAC-11冲锋枪\">MAC-11</a></li> <li><a title=\"英特拉泰克TEC-9半自动手枪\">KG-9</a></li> <li><a title=\"马盖普FMG-9冲锋枪\">马盖普FMG-9</a></li> <li><a title=\"乌兹冲锋枪\">微型乌兹</a></li> <li><a title=\"乌兹冲锋枪\">迷你乌兹</a></li> <li><a title=\"乌兹冲锋枪\">乌兹手枪</a></li> <li><a title=\"Vz.61蝎式冲锋枪\">vz. 61蝎式</a></li> <li><a title=\"施泰尔TMP冲锋枪\">施泰尔TMP</a></li> <li><a title=\"HK MP7冲锋枪\">HK MP7</a></li> <li><a title=\"B&amp;T MP9战术冲锋枪\">B&amp;T MP9</a></li> <li><a title=\"T77冲锋枪\">T77</a></li></ul> <h2>参见</h2> <ul><li><a>冲锋枪</a></li> <li><a>个人防卫武器</a></li> <li><a>半自动手枪</a></li></ul> <h2>参考文献</h2> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20070218082047/http://www.personaldefenceweapons.com/similar_weapons/machine_pistols/machine_pistols.htm\">个人防卫武器：冲锋手枪</a></li> <li><a href=\"http://remtek.com/arms/glock/model/9/18/\">全自动手枪：格洛克18</a>（<a href=\"//web.archive.org/web/20070228004340/http://remtek.com/arms/glock/model/9/18/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"https://web.archive.org/web/20100408050755/http://world.guns.ru/handguns/hg136-e.htm\">KG-99的介绍</a></li></ul>",
+    "navboxes": []
+  }
+}

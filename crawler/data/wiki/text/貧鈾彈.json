@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "贫铀装甲",
+    "keyword": "贫铀装甲",
+    "qid": "Q3804534"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "貧鈾彈",
+    "article_title": "貧鈾彈",
+    "page_id": 518793,
+    "revision_id": 91423568,
+    "revision_time": "2026-02-06T19:39:45Z",
+    "revision_sha1": "6bc6bc5f7049a28cde483faebd16e0d5e38f02e8",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91423568&variant=zh-cn",
+    "collected_at": "2026-08-20T15:37:40+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">贫铀弹</span></span>",
+    "html": "<figure><figcaption>圆形贫铀<a>穿甲弹</a>弹芯</figcaption></figure> <p><b>贫铀弹</b>（英语：Depleted uranium ammunition）又称<b>贫化铀弹</b>或<b>耗乏铀弹</b>，是指弹体使用在铀浓缩过程中提取<a>铀-235</a>后所剩、铀-235含量低于天然铀的残余材料（<a>贫铀</a>）为主要原料的<a>合金</a>所制成的<a title=\"子弹\">弹头</a>。贫铀弹因撞击和燃烧所产生的贫铀氧化物气溶胶和粉末可能会扩散到自然环境中，而贫铀具有化学毒性及放射性，进而污染撞击地点周围的大片区域，所以使用贫铀弹的正当性也备受争议。由于各国对其军事效益、环境与健康风险的评估与取舍不同，是否研制、装备与使用并不一致。曾有多起冲突被报导或记载涉及贫铀弹的使用；近年英、美两国亦分别宣布向乌克兰提供贫铀穿甲弹药。现在包括<a>法国</a>、<a>日本</a>等多个国家亦曾研制或研究相关材料与用途。 </p> <h2>特性</h2> <p>贫铀的<a>密度</a>约19g/cm<sup>3</sup>，是<a>铁</a>（约8g/cm<sup>3</sup>）的2.5倍、<a>铅</a>（约11g/cm<sup>3</sup>）的1.7倍，所以使用贫铀<a>合金</a>在<a>炮弹</a>等兵器上，可使炮弹得到较大的<a>动能</a>。贫铀主要用来制作攻击<a>坦克</a>等装甲战车的<a>穿甲弹</a>。<a>钨</a>合金也可以作为是攻击战车用炮弹的原料，虽然其密度与贫铀接近，但在命中装甲板时，弹头尖端会变形成蘑菇状趋钝。而贫铀弹头命中装甲板时，会因为<a title=\"自锐现象（页面不存在）\">自锐现象</a>(self-sharpening)而更趋锐利。因此贫铀弹头较相同<a>质量</a>的钨弹具有更强穿透力。 </p><p>另外，由于铀<a>单质</a>的<a>熔点</a>1132℃较低，所以贫铀弹头命中时，容易因为摩擦热而熔解、飞散，而飞散产生的金属<a>气溶胶</a>被空气中的氧气<a>氧化</a>过程又会引发燃烧（就如<a>镁</a>等金属燃烧效果）。因此，使用贫铀还能够造成弹头命中后高温烧灼加强效果。因此贫铀不只能够提供对战车炮弹的高贯穿力，也可能伴随燃烧与气溶胶扩散等效应，亦是相关争议的来源之一。 </p> <h3>六氟化铀</h3> <p>大多数贫铀以<a>六氟化铀</a>的形式储存，而后者是一种有毒的晶化固体。 </p> <table class=\"wikitable\"> <caption>贫化铀库存（截至1999年末；近似值；单位：吨U） </caption> <tbody><tr> <th>持有方（机构） </th> <th>国家 </th> <th>六氟化铀 <p>(UF<sub>6</sub>) </p> </th> <th>八氧化三铀 <p>(U<sub>3</sub>O<sub>8</sub>) </p> </th> <th>金属 </th> <th>合计 </th></tr> <tr> <td>美国能源部（DOE）；美国浓缩公司（USEC） </td> <td>美国 </td> <td>470,000 </td> <td>— </td> <td>10,000 </td> <td>480,000 </td></tr> <tr> <td>— </td> <td>俄罗斯 </td> <td>450,000 </td> <td>— </td> <td>10,000 </td> <td>460,000 </td></tr> <tr> <td>法国核燃料总公司（COGEMA）；欧洲气体扩散公司（EURODIF） </td> <td>法国 </td> <td>50,000 </td> <td>140,000 </td> <td>— </td> <td>190,000 </td></tr> <tr> <td>英国核燃料有限公司（BNFL） </td> <td>英国 </td> <td>30,000 </td> <td>— </td> <td>— </td> <td>30,000 </td></tr> <tr> <td>欧洲铀浓缩公司（URENCO） </td> <td>德国、荷兰、英国 </td> <td>16,000 </td> <td>— </td> <td>— </td> <td>16,000 </td></tr> <tr> <td>日本核燃料开发机构（JNC）；日本核燃料有限公司（JNFL） </td> <td>日本 </td> <td>10,000 </td> <td>— </td> <td>— </td> <td>10,000 </td></tr> <tr> <td>中国核工业集团（CNNC） </td> <td>中国 </td> <td>2,000 </td> <td>— </td> <td>— </td> <td>2,000 </td></tr> <tr> <td>韩国原子能研究院（KAERI） </td> <td>韩国 </td> <td>200 </td> <td>— </td> <td>— </td> <td>200 </td></tr> <tr> <td>— </td> <td>南非 </td> <td>4 </td> <td>69 </td> <td>— </td> <td>73 </td></tr> <tr> <th colspan=\"2\">合计 </th> <th>1,028,204 </th> <th>160,069 </th> <th>20,000 </th> <th>1,188,273 </th></tr></tbody></table> <p><small>注：t为公制吨（metric tonne）；WISE页面注明来源为OECD NEA（2001）。</small> </p><p><br> </p> <h2>各类型之贫铀弹</h2> <figure><figcaption>MK15 Block 0方阵近迫武器系统的M61A1火神式机炮适用的MK149 20mm贫铀弹</figcaption></figure> <dl><dt>PGU-14/B</dt> <dd>美国空军的30mm贫铀弹，约300g，99.25%为贫化铀，<a>A-10雷霆二式攻击机</a>及<a>守门员近迫武器系统</a>的<a>GAU-8复仇者机炮</a>适用。</dd> <dt>M735A1</dt> <dd>美国陆军的105mm贫铀弹，约2.2kg，<a>M60巴顿战车</a>及<a>M1艾布兰主力战车</a>的<a title=\"L7线膛炮\">M68A1战车炮</a>适用。</dd> <dt>M774</dt> <dd>美国陆军的105mm贫铀弹，约3.4kg的贫化铀弹，实战中较M735A1准确。</dd> <dt>M829/E1/E2</dt> <dd>美国陆军的120mm贫铀弹，约4.9kg，<a title=\"M1艾布兰主力战车\">M1A1艾布兰主力战车</a>及<a title=\"M1艾布兰主力战车\">M1A2艾布兰主力战车</a>的<a title=\"Rh-120滑膛炮\">M256A1战车炮</a>与<a>狮鹫轻型坦克</a>及<a>M10布克战车</a>的<a title=\"XM360战车炮（页面不存在）\">XM360战车炮</a>适用。</dd> <dt>M833</dt> <dd>美国陆军的105mm贫铀弹，约3.7kg，<a>狮鹫轻型坦克</a>及<a>M10布克战车</a>的<a title=\"M35战车炮（页面不存在）\">M35战车炮</a>适用。</dd> <dt>XM900E1</dt> <dd>美国陆军的105mm贫铀弹，约10kg。</dd> <dt>XM919</dt> <dd>美国陆军的25mm贫铀弹，约85g，<a>M2布雷德利</a>及<a title=\"MK38遥控机炮系统（页面不存在）\">MK38遥控机炮系统</a>的<a>M242巨蝮式链炮</a>适用。</dd> <dt>MK149</dt> <dd>美国海军的20mm贫铀弹，约100g，<a title=\"方阵近迫武器系统\">MK15 Block 0方阵近迫武器系统</a>的<a>M61火神式机炮</a>适用。</dd></dl> <h2>实战上的使用</h2> <p>1991年的<a>波斯湾战争</a>中，美军实际用来对付<a>伊拉克</a>的战车部队（官方声明用了约300吨）。 </p><p>之后，<a>北约</a>多国籍军队介入<a>波斯尼亚战争</a>与<a>科索沃战争</a>时，也在波斯尼亚用了约1万发、在科索沃用了约3万发的贫铀弹。 </p><p>而一般认为2003年3月以后的<a>伊拉克战争</a>中，美国亦大量使用了贫铀弹。 </p><p>因应<a>俄罗斯入侵乌克兰</a>，英、美两国于2023年3月及9月，先后向乌克兰提供贫铀弹，以对付俄罗斯地面部队。 </p> <h2>健康危害</h2> <p><a>波斯湾战争</a>后，美军的回国士兵就不少人发生“<a title=\"波斯湾战争战争综合症（页面不存在）\">波斯湾战争战争综合症</a>”的疾病，有人主张贫铀是造成这种疾病的原因之一，但官方否认。另外过去使用到贫铀弹的<a>伊拉克</a>、<a>波斯尼亚</a>与<a>科索沃</a>等地区，有报导或研究指出<a>白血病</a>的罹患率与畸形儿的出生率有所增加，但因研究方法、暴露途径与其他战争因素等问题，相关因果关系仍具争议。 </p> <h2>参见</h2> <ul><li><a>放射性武器</a></li> <li><a>核武器</a></li> <li><a title=\"核恐怖主义\">核子恐怖主义</a></li> <li><a title=\"脏弹\">肮脏炸弹</a></li></ul> <h2>参考资料</h2> <h2>外部链接</h2> <ul><li><a href=\"https://lt.cjdby.net/thread-1708957-1-1.html\">99A主炮2公里穿深1050mm-陆军版-超级大本营军事论坛</a> （<a href=\"//web.archive.org/web/20180202012251/https://lt.cjdby.net/thread-1708957-1-1.html\">页面存档备份</a>，存于<a>互联网档案馆</a>）（简体中文）</li> <li><a href=\"https://web.archive.org/web/20120815092349/http://www.who.int/mediacentre/factsheets/fs257/en/\">Depleted uranium</a></li> <li><a href=\"https://web.archive.org/web/20110504234726/http://www.gulflink.osd.mil/faq/faq_du.jsp\">Depleted uranium</a></li> <li><a href=\"https://web.archive.org/web/20101204124406/http://www.iacenter.org/depleted/du.htm\">DEPLETED URANIUM EDUCATION PROJECT</a></li></ul>",
+    "navboxes": []
+  }
+}

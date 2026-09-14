@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M17破片枪榴弹",
+    "keyword": "M17破片枪榴弹",
+    "qid": "Q423727"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M17",
+    "article_title": "M17",
+    "page_id": 8378496,
+    "revision_id": 77211065,
+    "revision_time": "2023-05-12T16:11:22Z",
+    "revision_sha1": "a69c9dba555f380d2f97b2db90d9830ccb1595b3",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=77211065&variant=zh-cn",
+    "collected_at": "2026-08-21T03:26:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M17</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"3\">导航 </th></tr> <tr> <td> </td> <td><a title=\"L17（页面不存在）\">L17</a> </td> <td> </td></tr> <tr> <td><a>M16</a> </td> <td><b>M17</b> </td> <td><a>M18</a> </td></tr> <tr> <td> </td> <td><a>N17</a> </td> <td> </td></tr> <tr> <td><b>M17</b> </td> <td>- </td> <td><a>17M</a><b></b> </td></tr></tbody></table> <p><b>M17</b>可以指下列事物： </p> <ul><li><a>欧米加星云</a>，梅西耶17</li> <li><a>M17手枪</a>，SIG Sauer M17</li> <li><a>M17破片枪榴弹</a>，M17 Fragmentation Rifle Grenade</li> <li><a>Machi E-Sports</a>，台湾英雄联盟电竞队伍</li></ul> <p><br> </p>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "AN/MPQ-49前方地区预警雷达",
+    "keyword": "AN/MPQ-49前方地区预警雷达",
+    "qid": "Q4652857"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "AN/MPQ-49 Forward Area Alerting Radar",
+    "article_title": "AN/MPQ-49 Forward Area Alerting Radar",
+    "page_id": 19665720,
+    "revision_id": 1296292935,
+    "revision_time": "2025-06-19T03:16:26Z",
+    "revision_sha1": "1443179d92733c1496aa676be9bd0c80c9680622",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1296292935",
+    "collected_at": "2026-08-21T01:49:35+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/MPQ-49 Forward Area Alerting Radar</span></span>",
+    "html": "<p>The <b>AN/MPQ-49 Forward Area Alerting Radar</b> (<b>FAAR</b>) is a lightweight <a title=\"Early warning radar\">early warning radar</a> system consisting of the AN/TPQ-43 radar, AN/TPX-50 Mark XII <a title=\"Identification friend or foe\">IFF</a> receiver, a 5 kW generator set, and a <a>Gama Goat</a> providing mobility. </p><p>In accordance with the <a>Joint Electronics Type Designation System</a> (JETDS), the \"<i>AN/MPQ-49</i>\" designation represents the 49th design of an Army-Navy electronic device for ground mobile radar combination equipment. The JETDS system also now is used to name all <a>Department of Defense</a> electronic systems. </p> <h2>Development</h2> <p>FAAR was developed by the <a>US Army</a> in the 1960s to support their field <a title=\"Anti-aircraft\">anti-aircraft</a> weapons, the <a>M48 Chaparral</a> and <a>M163 Vulcan Air Defense System</a>, deployed through the 1970s and 80's, and retired from active service in 1991. FAAR units have been used for <a title=\"Drug trafficking\">drug trafficking</a> surveillance in <a title=\"Palm Beach, Florida\">Palm Beach</a>, and since September 1991, offered for sale to foreign users. </p><p>The AN/TPQ-43 radar was mounted on a boom that extended upward from the rear of the Gama Goat's trailer. It is a <a title=\"Pulse doppler radar\">pulse doppler radar</a> that operates in the <a title=\"D band (NATO)\">D band</a> and has a range of about 20 km. Data from the radar was generally not used at the radar site itself, but broadcast over <a title=\"FM broadcasting\">FM</a> radio to the \"Target Alerting Data Display Set\" (TADDS), a small battery-powered receiver and display unit. Field units, including the Chaparral, Vulcan and <a>FIM-43 Redeye</a> units, used the TADDS as an early-warning display, aiming their optically-guided weapons in the general direction it provided. </p><p>FAAR is transported by a <a>Gama Goat</a> and set up behind the <a title=\"Front line\">front lines</a>. The generator is towed behind the Gama Goat's own trailer, and then detached and operated at a distance from the trailer. The entire system is easily air-transportable. </p> <h2>See also</h2> <ul><li><a>AN/MPQ-64 Sentinel</a></li> <li><a>List of radars</a></li> <li><a>List of military electronics of the United States</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"http://www.globalsecurity.org/military/systems/ground/an-mpq-49.htm\">GlobalSecurity.org - AN/MPQ-49 Forward Area Alerting Radar (FAAR)</a></li></ul>",
+    "navboxes": []
+  }
+}

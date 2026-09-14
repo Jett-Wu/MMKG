@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Tank trap",
+    "keyword": "Tank trap",
+    "qid": "Q2801289"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Anti-tank obstacles",
+    "article_title": "Anti-tank obstacles",
+    "page_id": 19818346,
+    "revision_id": 1357767855,
+    "revision_time": "2026-06-04T15:34:22Z",
+    "revision_sha1": "dd4a7f86160537ad55a08ab005369088086d841a",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1357767855",
+    "collected_at": "2026-08-20T15:39:05+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Anti-tank obstacles</span></span>",
+    "html": "<figure><figcaption>Anti-tank obstacle (<a title=\"Dutch language\">Dutch</a>: <i>Aspergeversperring</i>, litt. <a title=\"Rommel&#x27;s asparagus\">Asparagus obstacle</a>) on the former <a>IJsselmeer</a> dike just east of <a>Muiden</a>, the Netherlands.</figcaption></figure> <figure><figcaption>Anti-tank obstacles at <a>Elvis Presley</a> <a>Memorial</a> in Germany</figcaption></figure> <p><b>Anti-tank obstacles</b> include, but are not limited to: </p> <ul><li>The <a>Czech hedgehog</a>, <a title=\"Dragon&#x27;s teeth (fortification)\">dragon's teeth</a> and <a title=\"Cointet-element\">cointet-element</a>, all sometimes called \"tank traps\", are the most famous types of <a>World War II</a> anti-tank obstacles.</li> <li><a title=\"Anti-tank trench\">Anti-tank trenches</a> were used on the western front during <a>World War I</a>, and in the Pacific, Europe, and Russia in World War II.</li> <li><a title=\"Anti-tank mine\">Anti-tank mines</a> are the most common anti-tank obstacles.</li></ul> <p>For implementation of various anti-tank obstacles: </p> <ul><li>For British anti-tank obstacles, see: <a title=\"British anti-invasion preparations of World War II\">British anti-invasion preparations of World War II#Lines and islands</a>.</li> <li>The <a>Korean Demilitarized Zone</a> is known to have very large <a title=\"Minefields\">minefields</a>.</li> <li>The <a>Berlin Wall</a> used many different obstacles, including several types of anti-tank obstacles.</li> <li>The <a>Atlantic Wall</a> used many different obstacles, including several types of anti-tank obstacles.</li> <li>The <a>Czechoslovak border fortifications</a> used many different obstacles, including several types of anti-tank obstacles.</li> <li>The <a>Mannerheim Line</a> used many different obstacles, including several types of anti-tank obstacles.</li> <li>The <a>Maginot Line</a> used many different obstacles, including several types of anti-tank obstacles.</li></ul> <h2>History</h2> <p>The first anti-tank obstacles were used in World War 1 following the introduction of the first tanks. These initially took the form of anti-tank ditches. Later, camouflaged pits designed for tanks to fall into were also used. </p> <h2>See also</h2> <ul><li><a>Anti-tank warfare</a></li> <li><a>Category:Anti-tank obstacles</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li> Media related to <a href=\"https://commons.wikimedia.org/wiki/Category:Anti-tank_obstacles\">Anti-tank obstacles</a> at Wikimedia Commons</li></ul>",
+    "navboxes": []
+  }
+}

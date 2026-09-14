@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "中国精密机械进出口总公司",
+    "keyword": "中国精密机械进出口总公司",
+    "qid": "Q16979629"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "China Precision Machinery Import-Export Corporation",
+    "article_title": "China Precision Machinery Import-Export Corporation",
+    "page_id": 40811823,
+    "revision_id": 1359401678,
+    "revision_time": "2026-06-15T02:27:47Z",
+    "revision_sha1": "e06013270c0716f8cc738321e0fa9ee4772cef10",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1359401678",
+    "collected_at": "2026-08-20T23:44:04+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">China Precision Machinery Import-Export Corporation</span></span>",
+    "html": "<table class=\"infobox\"><caption>China Precision Machinery Import-Export Corporation</caption><tbody><tr><th scope=\"row\">Native name</th><td>中国精密机械进出口总公司</td></tr><tr><th scope=\"row\">Type</th><td><a title=\"State-owned enterprise\">State-owned</a></td></tr><tr><th scope=\"row\">Industry</th><td>Defense</td></tr><tr><th scope=\"row\">Founded</th><td>1980</td></tr><tr><th scope=\"row\">Headquarters</th><td> <a>Beijing</a>, <a>China</a></td></tr><tr><th scope=\"row\">Products</th><td>Air defense systems</td></tr></tbody></table> <p><b>China Precision Machinery Import-Export Corporation</b> (<b>CPMIEC</b>, <a title=\"Chinese language\">Chinese</a>: 中国精密机械进出口总公司) is a <a title=\"People&#x27;s Republic of China\">Chinese</a> defense company that acts as one of a number of authorized defense trading companies. It represents the domestic defense manufacturing industry in the export of arms and technology in missile and air defense systems. </p> <h2>Turkish air defense system</h2> <p>In a notable announcement in September 2013, Turkey, a member of the <a>NATO</a> alliance, declared its intention to acquire the <a>HQ-9</a> missile defense system from the company, in a deal valued at 3.44 billion <a>US dollar</a>. CPMIEC was selected against three other competitors. The <a title=\"Aster (missile family)\">Aster 30</a> missile with SAMP/T launcher from the Italo-French consortium <a>Eurosam</a> came second with a price tag of US$4.4 billion, the <a title=\"MIM-104 Patriot\">Patriot missile defense system</a> offered by <a>Lockheed Martin</a> and <a>Raytheon</a> came third at a cost of US$5 billion and the <a title=\"S-300 (missile)\">S-300 system</a> from the Russian <a>Rosoboronexport</a> fourth in the competition. </p><p>Following high level pressure by other NATO members, Turkey relented and announced giving up on the deal in November 2015. Earlier on February 20, 2015, the Turkish defense minister <a>Ismet Yilmaz</a> had confirmed the purchase. </p> <h2>Venezuelan radar</h2> <p>In China's first major arms sale in Latin America, Venezuela in 2005 purchased JYL-1 radars from the company in a deal worth US$150 million. After this successful deal, the Venezuelan military explored buying other radars from CPMIEC and would go on to purchase aircraft from <a>CATIC</a>, another Chinese defense firm. </p> <h2>Syrian missile development</h2> <p>The company has worked with <a>Syrian Scientific Studies and Research Center</a> and shipped missile components to the research institute, according to a US media report in 1996 citing the CIA. </p><p><b>US Treasury Sanctions</b> </p> <p>China National Precision Machinery Import/Export Corporation was included by the US Treasury Department's Office of Foreign Asset Control (OFAC) in its Sanction SDN List, which denotes a list of \"Specially Designated Nationals and Blocked Persons\" with \"Strong\" Category and are subject to Secondary Sanction. The list included entities associated or linked to the company such as CPMIEC, CHINA NATIONAL PRECISION MACHINERY I/E CORP., ZHONGGUO JINGMI JIXIE JINCHUKOU ZONGGONGSI, and CHINA PRECISION MACHINERY IMPORT/EXPORT CORPORATION. The listing includes not only their location in China but worldwide. </p> <h2>References</h2> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "Defense Products Trade Companies Authorized by China",
+        "format": "text/html",
+        "sha256": "85033388cc6e613cdfbc2b330cdc07f787660fb05ee3095b7e63822eda8dd48b",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">Defense Products Trade Companies Authorized by <a>China</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a title=\"China Electronics Technology Cooperation International (page does not exist)\">China Electronics Technology Cooperation International</a></li> <li><a title=\"China Jing An Import and Export Corporation (page does not exist)\">China Jing An Import and Export Corporation</a></li> <li><a>China National Aero-Technology Import &amp; Export Corporation</a></li> <li><a>China National Electronics Import &amp; Export Corporation</a></li> <li><a title=\"Norinco\">China North Industries Corporation</a></li> <li><a>China Precision Machinery Import-Export Corporation</a></li> <li><a>China Shipbuilding Industry Corporation</a></li> <li><a title=\"China Xinshidai Company (page does not exist)\">China Xinshidai Company</a></li> <li><a title=\"China Xinxing Import and Export Corporation (page does not exist)\">China Xinxing Import and Export Corporation</a></li> <li><a>Poly Technologies</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

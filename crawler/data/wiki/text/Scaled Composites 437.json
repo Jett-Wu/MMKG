@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Model437",
+    "keyword": "Model437",
+    "qid": "Q130724280"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Scaled Composites 437",
+    "article_title": "Scaled Composites 437",
+    "page_id": 77811064,
+    "revision_id": 1364840971,
+    "revision_time": "2026-07-18T20:55:13Z",
+    "revision_sha1": "2ece12f49bf06bea50241bbb0523d4f69bb2e0ad",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1364840971",
+    "collected_at": "2026-08-20T23:18:12+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Scaled Composites 437</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Scaled Composites 437</th></tr><tr><th colspan=\"2\">General information</th></tr><tr><th scope=\"row\">Type</th><td><a>Experimental aircraft</a></td></tr><tr><th scope=\"row\">National origin</th><td><a>United States</a></td></tr><tr><th scope=\"row\"><a title=\"Aerospace manufacturer\">Manufacturer</a></th><td><a>Scaled Composites</a></td></tr><tr><th colspan=\"2\">History</th></tr><tr><th scope=\"row\">First flight</th><td>29 August 2024</td></tr><tr><th scope=\"row\">Developed from</th><td><a>Scaled Composites 401</a></td></tr></tbody></table> <p>The <b>Scaled Composites Model 437 Vanguard</b> is a stealth demonstration aircraft built by <a>Scaled Composites</a> and <a>Northrop Grumman</a>. Based on the <a>Scaled Composites 401</a> the model 437 includes manual piloting capabilities and an engine change from the <a>Pratt &amp; Whitney Canada JT15D-5D</a> to the more powerful <a title=\"Pratt &amp; Whitney Canada PW500\">Pratt &amp; Whitney PW535</a>. It intends to explore the role of a low cost jet aircraft, and demonstrate rapid design techniques as part of Northrop's \"Digital Pathfinder\" program. </p><p>It completed its first flight on August 29, 2024, at <a>Mojave Air and Space Port</a>. </p> <h2>Development</h2> <p>The Model 437 first began as a <a title=\"Loyal wingman\">loyal wingman</a> drone in 2021, based on Scaled Composites earlier Model 401. A key aspect of the program was the exploration of an \"attritable aircraft\", in which aircraft cost is minimized to effectively provide a semi-expendable package, which can be easily replaced. Crucially, an attritable aircraft does not need to perform all functions of a conventional combat aircraft, but rather acts as a <a title=\"Force multiplication\">force multiplier</a> for another parent aircraft. In line with this, Northrop proposed that the aircraft cost per unit could be as low as $5-6 million USD if the aircraft was put into serial production. </p><p>Development on the Model 437 pioneered the Digital Pathfinder project, in which legacy design technologies were replaced with emerging technologies, overhauling the design process to reduce overall cost and time of development whilst necessitating less reworking. As a result, engineering rework was cut down from 15 to 20% to less than 1%, with the time between commencement of design and first flight only 21 months. </p><p>As part of the Digital Pathfinder project, Northrop Grumman used plasma arc <a title=\"3D printing processes\">directed energy disposition</a> in the construction of the wing's titanium structural brackets, the first application on a defense aircraft to fly, whilst reducing the need for hard tooling and improving quality. The use of this process reduced cost by 30 percent compared to traditional methods. </p> <h2>Specifications</h2> <p><i>Data from</i> </p><p><b>General characteristics</b> </p><ul><li><b>Crew:</b> 1</li> <li><b>Length:</b> 41 ft (12 m)</li> <li><b>Wingspan:</b> 41 ft (12 m)</li> <li><b>Gross weight:</b> 10,000 lb (4,536 kg)</li> <li><b>Powerplant:</b> × <a title=\"Pratt &amp; Whitney Canada PW500\">Pratt &amp; Whitney PW535</a> <a title=\"Turbofan\">turbofan</a>, 3,400 lbf (15 kN) thrust</li></ul> <p><b>Performance</b> </p> <ul><li><b>Maximum speed:</b> Mach 0.85 (planned)</li> <li><b>Range:</b> 3,000 mi (4,800 km, 2,600 nmi) after envelope expansion</li> <li><b>Service ceiling:</b> 25,000 ft (7,600 m)</li> <li><b><a title=\"Thrust-to-weight ratio\">Thrust/weight</a>:</b> 0.34</li></ul> <p><b>Armament</b><br> </p> <ul><li>Payload of up to 2000lbs, including 2x <a title=\"AIM-120 AMRAAM\">AIM-120 AMRAAMs</a> in an internal weapons bay (planned)</li></ul> <h2>See also</h2> <p> <b>Related development</b> </p> <ul><li><a>Scaled Composites 401</a></li></ul> <p><b>Aircraft of comparable role, configuration, and era</b> </p> <ul><li><a>Kratos XQ-58 Valkyrie</a></li> <li><a>General Atomics XQ-67A</a></li> <li><a>Boeing MQ-28 Ghost Bat</a></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

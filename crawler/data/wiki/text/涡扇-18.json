@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "涡扇-18",
+    "keyword": "涡扇-18",
+    "qid": "Q65053072"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "涡扇-18",
+    "article_title": "涡扇-18",
+    "page_id": 6550291,
+    "revision_id": 92578695,
+    "revision_time": "2026-05-08T08:40:15Z",
+    "revision_sha1": "6f7b89726fce6ff7b5eb8647c940191df19a2cd2",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92578695&variant=zh-cn",
+    "collected_at": "2026-08-21T00:00:04+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">涡扇-18</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">涡扇-18</th></tr><tr><th colspan=\"2\">概况</th></tr><tr><th scope=\"row\">类型</th><td><a title=\"涵道比\">大涵道比</a><a>涡轮风扇发动机</a></td></tr><tr><th scope=\"row\">原产国</th><td> <a title=\"中华人民共和国\">中国</a></td></tr><tr><th scope=\"row\">设计者</th><td><a title=\"中国航发成都发动机有限公司（页面不存在）\">中国航发成都发动机有限公司</a></td></tr><tr><th scope=\"row\">使用机种</th><td><a title=\"轰-6\">轰-6K</a>、<a>运-20</a></td></tr><tr><th colspan=\"2\">历史</th></tr><tr><th scope=\"row\">发展自</th><td><a>D-30KP-2</a></td></tr></tbody></table> <p><b>涡扇-18</b>是由<a title=\"中国航发成都发动机有限公司（页面不存在）\">中国航发成都发动机有限公司</a>仿俄制<a title=\"D-30发动机\">D-30KP-2发动机</a>研发制造的<a title=\"涵道比\">大涵道比</a><a>涡轮风扇发动机</a>。其推力约为130千牛（29,000 lbf），计划装备在<a title=\"轰-6\">轰-6K</a>和<a title=\"运-20\">运-20A</a>等机型上。 </p> <h2>概述</h2> <p>涡扇-18发动机是仿制俄罗斯D-30KP-2型航空发动机的国产中涵道比的涡扇发动机。2014年12月6日安装在伊尔-76飞机上首飞，后续经过一系列测试和验证后于2019年底完成设计定型并开始批量生产。涡扇-18发动机是在涡扇-20没有完成设计定型前为轰-6K系列和运-20系列飞机提供动力/发动机的主要来源。 </p> <h3>自行生产</h3> <p>2015年1月，中国航发成都发动机有限公司网站报道称于2014年12月6日开始，对新研制的涡扇-18发动机进行了为期80天的综合测试，但试验结果未达预期。后经改良达到设计要求。早期涡扇-18技术尚不成熟仿制结果相较于原型机稍差但基本持平。经后期改进对比原型机D-30PK-2，涡扇18轻300公斤；推力提高了0.7吨，推重比提高5.5%，油耗也下降了近20%。 </p> <h2>性能规格</h2> <ul><li><b>重量:</b> 2吨</li> <li><b>最大推力:</b> 13.2吨</li> <li><b>推重比:</b> 5.01</li> <li><b>油耗:</b> 65公斤/千牛/小时</li> <li><b>大修期/翻修寿命:</b> 3000小时</li></ul> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "中国人民解放军航空发动机序列",
+        "format": "text/html",
+        "sha256": "4603c628f30eb7381d1c0cfa310172fd17b8316e47f0ae4d386db4d43a14ba70",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>中国人民解放军</a><a>航空发动机</a>序列</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"往复式发动机\">活塞</a></th><td class=\"navbox-list\"> <ul><li><a title=\"活塞五发动机\">HS-5</a></li> <li><a title=\"AI-14\">HS-6</a></li> <li><a title=\"活塞七发动机\">HS-7</a></li> <li><a title=\"活塞八发动机\">HS-8</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"涡轮喷气发动机\">涡喷</a></th><td class=\"navbox-list\"> <ul><li><a title=\"PF-1（页面不存在）\">PF-1</a></li> <li><a title=\"涡喷-5发动机\">WP-5</a></li> <li><a title=\"WP-6（页面不存在）\">WP-6</a></li> <li><a title=\"涡喷-7发动机\">WP-7</a></li> <li><a title=\"WP-8（页面不存在）\">WP-8</a></li> <li><a title=\"WP-11（页面不存在）\">WP-11</a></li> <li><a title=\"WP-13（页面不存在）\">WP-13</a></li> <li><a title=\"WP-14（页面不存在）\">WP-14</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"涡轮螺旋桨发动机\">涡桨</a></th><td class=\"navbox-list\"> <ul><li><a title=\"WJ-5（页面不存在）\">WJ-5</a></li> <li><a title=\"WJ-6（页面不存在）\">WJ-6</a></li> <li><a title=\"WJ-9（页面不存在）\">WJ-9</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"涡轮风扇发动机\">涡扇</a></th><td class=\"navbox-list\"> <ul><li><a title=\"WS-5（页面不存在）\">WS-5</a></li> <li><a title=\"涡扇-6\">WS-6</a></li> <li><a title=\"WS-8（页面不存在）\">WS-8</a></li> <li><a title=\"涡扇-9\">WS-9</a></li> <li><a title=\"涡扇-10\">WS-10</a></li> <li><a title=\"涡扇-11（页面不存在）\">WS-11</a></li> <li><a title=\"涡扇-13\">WS-13</a></li> <li><a title=\"涡扇-15\">WS-15</a></li> <li><a title=\"涡扇-17（页面不存在）\">WS-17</a></li> <li><a>WS-18</a></li> <li><a title=\"涡扇-19\">WS-19</a></li> <li><a title=\"涡扇-20\">WS-20</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"涡轮轴发动机\">涡轴</a></th><td class=\"navbox-list\"> <ul><li><a title=\"涡轴-5（页面不存在）\">WZ-5</a></li> <li><a title=\"涡轴-6（页面不存在）\">WZ-6</a> <ul><li><a title=\"涡轴-6（页面不存在）\">C</a></li></ul></li> <li><a title=\"涡轴-7（页面不存在）\">WZ-7</a></li> <li><a title=\"涡轴-8\">WZ-8</a></li> <li><a title=\"涡轴-9\">WZ-9</a></li> <li><a title=\"涡轴-10\">WZ-10</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\">型号类别HS/WJ/WP/WS/WZ为<a title=\"往复式发动机\">活塞</a>/<a title=\"涡轮螺旋桨发动机\">涡桨</a>/<a title=\"涡轮喷气发动机\">涡喷</a>/<a title=\"涡轮风扇发动机\">涡扇</a>/<a title=\"涡轮轴发动机\">涡轴</a>的<a>汉语拼音</a>首字母缩写</td></tr></tbody></table>"
+      },
+      {
+        "title": "军用涡轮风扇发动机列表",
+        "format": "text/html",
+        "sha256": "bac0a884bff3c33664beaf8aeadb539ef2458f6cd77f2364ace7b651beeb715f",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">军用<a title=\"涡轮扇发动机\">涡轮风扇发动机</a>列表</th></tr><tr><th scope=\"row\" class=\"navbox-group\">小推力<br>发动机</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">美国研制</th><td class=\"navbox-list\"><a title=\"TFE731发动机（页面不存在）\">TFE731</a> · <a title=\"F124发动机\">F124/F125</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">乌克兰研制</th><td class=\"navbox-list\"><a>AI-22</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">乌克兰、<br>俄罗斯研制</th><td class=\"navbox-list\"><a>AI-222</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">乌克兰、<br>斯洛伐克研制</th><td class=\"navbox-list\"><a>DV-2</a></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">中推力<br>发动机</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">美国研制</th><td class=\"navbox-list\"><a title=\"通用电气F404\">F404</a> · <a title=\"F414涡轮扇发动机\">F414</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">俄罗斯研制</th><td class=\"navbox-list\"><a title=\"RD-33涡轮扇发动机\">RD-33/RD-93</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">中国研制</th><td class=\"navbox-list\"><a title=\"涡扇-9\">涡扇-9/“秦岭”</a> · <a title=\"涡扇-13\">涡扇-13/“泰山”</a> · <a title=\"涡扇-19\">涡扇-19/“黄山”</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">法国研制</th><td class=\"navbox-list\"><a title=\"M53涡轮扇发动机\">M53</a> · <a title=\"M88发动机（页面不存在）\">M88</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">欧洲联合研制</th><td class=\"navbox-list\"><a title=\"RB199发动机（页面不存在）\">RB199</a> · <a title=\"EJ200发动机（页面不存在）\">EJ200</a></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">大推力<br>发动机</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">美国研制</th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\"><a>普惠公司</a></th><td class=\"navbox-list\"><a title=\"普惠JT3D\">TF33</a> · <a title=\"F100涡轮扇发动机\">F100</a> · <a title=\"普惠 F119\">F119</a> · <a title=\"F135涡轮扇发动机\">F135</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"通用电气航空\">通用电气</a></th><td class=\"navbox-list\"><a title=\"F101发动机（页面不存在）\">F101</a> · <a title=\"F110涡轮扇发动机\">F110</a> · <a title=\"通用电气F118\">F118</a><sup>x</sup> · <a title=\"F136发动机（页面不存在）\">F136</a><sup>x</sup></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">俄罗斯研制</th><td class=\"navbox-list\"><a title=\"D-30发动机\">D-30</a> · <a title=\"AL-31发动机\">AL-31F</a> · <a title=\"AL-41发动机\">AL-41F</a> · <a title=\"NK-25发动机（页面不存在）\">NK-25</a> · <a title=\"NK-32发动机（页面不存在）\">NK-32</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">乌克兰研制</th><td class=\"navbox-list\"><a title=\"D-18T\">D-18T(An-124、An-225)</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">中国研制</th><td class=\"navbox-list\"><a title=\"涡扇-10\">涡扇-10/“太行”</a> · <a title=\"涡扇-15\">涡扇-15/“峨嵋”</a> · <a>涡扇-18</a> · <a>涡扇-20</a></td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他</th><td class=\"navbox-list\"><a title=\"罗尔斯•罗伊斯飞马发动机（页面不存在）\">罗尔斯•罗伊斯飞马（鹞式）</a></td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\">此列表目前仅列出现役主战机型的发动机，以及主要研发的发动机。 <dl><dd><sup>x</sup>表示已停产或停止开发</dd></dl></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

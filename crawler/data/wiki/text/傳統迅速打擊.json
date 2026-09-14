@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "常规快速打击",
+    "keyword": "常规快速打击",
+    "qid": "Q866034"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "傳統迅速打擊",
+    "article_title": "傳統迅速打擊",
+    "page_id": 7332624,
+    "revision_id": 90525424,
+    "revision_time": "2025-12-06T07:48:18Z",
+    "revision_sha1": "6434a51321187dc526f3731a4a3d41c7d5b12516",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90525424&variant=zh-cn",
+    "collected_at": "2026-08-21T03:54:37+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">传统迅速打击</span></span>",
+    "html": "<figure><figcaption>美国空军展示轨道试飞器与X-34。一个可靠的、可重复使用的、无人驾驶的空间测试平台可能的应用为侦察，太空轰炸机，甚至是军事卫星运送系统。</figcaption></figure> <p><b>常规快速打击</b>（英语：Conventional Prompt Strike, CPS，台湾作<b>传统迅速打击</b>），原名<b>即时全球打击</b>（英语：Prompt Global Strike, PGS）是<a>美军</a>开发的一种系统，可以于一小时内在世界任何地方进行<a>精确制导武器</a>的<a>常规武器</a><a>空袭</a>。与常规部队相比，这种武器将使美国对迅速出现的威胁作出更迅速的反应。PGS系统在核冲突期间也可能有用，有可能取代针对多达30％的目标使用核武器。PGS计划涵盖了许多已建立和新兴的技术，包括常规的地面发射<a>导弹</a>以及空中和潜艇发射的<a>超音速</a>导弹，尽管截至2018年尚未确定具体的PGS系统。 </p> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

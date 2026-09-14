@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "第704军事情报旅",
+    "keyword": "第704军事情报旅",
+    "qid": "Q4642984"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "704th Military Intelligence Brigade",
+    "article_title": "704th Military Intelligence Brigade",
+    "page_id": 18916288,
+    "revision_id": 1362310282,
+    "revision_time": "2026-07-03T03:18:08Z",
+    "revision_sha1": "6d7cb434d69dd1e7bac5febbb01e0675966835bf",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1362310282",
+    "collected_at": "2026-08-20T23:36:25+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">704th Military Intelligence Brigade</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">704th Military Intelligence Brigade</th></tr><tr><td colspan=\"2\">704th Military Intelligence Brigade shoulder sleeve insignia</td></tr><tr><th scope=\"row\">Active</th><td>1 January 1988–present</td></tr><tr><th scope=\"row\">Country</th><td> <a>United States</a></td></tr><tr><th scope=\"row\">Allegiance</th><td> <a>United States Army Intelligence and Security Command</a></td></tr><tr><th scope=\"row\">Branch</th><td> <a>United States Army</a></td></tr><tr><th scope=\"row\">Part of</th><td> <a>National Security Agency</a></td></tr><tr><th scope=\"row\">Mottos</th><td><i>Here and Everywhere</i> (official)</td></tr><tr><th colspan=\"2\">Commanders</th></tr><tr><th scope=\"row\">Current<br>commander</th><td><a title=\"Colonel\">COL</a> Tissa L. Strouse</td></tr><tr><th scope=\"row\">Command Sergeant Major</th><td><a title=\"Command Sergeant Major\">CSM</a> Lourdes Barragan</td></tr><tr><th colspan=\"2\">Insignia</th></tr><tr><th scope=\"row\">704th Military Intelligence Brigade distinctive unit insignia</th><td></td></tr><tr><th scope=\"row\">704th Military Intelligence Brigade Flag</th><td></td></tr></tbody></table> <p>The <b>704th Military Intelligence Brigade</b>, a subordinate unit of the <a>U.S. Army Intelligence and Security Command</a>, conducts synchronized full-spectrum <a title=\"Signals intelligence\">signals intelligence</a>, <a title=\"Computer network\">computer network</a>, and <a title=\"Information assurance\">information assurance</a> operations directly and through the <a>National Security Agency</a> to satisfy national, joint, combined and Army information requirements. </p> <h2>Subordinate units</h2> <ul><li><a>Headquarters and Headquarters Company</a></li> <li> 741st Military Intelligence Battalion</li> <li> 742nd Military Intelligence Battalion</li> <li> 743rd Military Intelligence Battalion</li> <li>United States Army Technical Support Squadron (USATSS)</li></ul> <h3>741st MI Battalion</h3> <p>This Battalion is stationed at <a>Fort George G. Meade</a>, Maryland. </p><p>The 741st MI Battalion provides soldiers to conduct information superiority operations within the National Security Agency and Central Security Service; linguist support to the National Security Agency, the intelligence community and other U.S. government agencies; and operates the Joint Training Center on behalf of the <a title=\"United States Army Intelligence and Security Command\">INSCOM</a>, <a title=\"Twenty-Fifth Air Force\">Air Intelligence Agency</a> and <a>Naval Network Warfare Command</a>. </p> <h3>742nd MI Battalion</h3> <p>Also at Fort George G. Meade, the 742nd conducts contributory analysis and reporting through the Army Technical Control and Analysis Element, carries out information operations and supports satellite communications systems. </p> <h3>743rd MI Battalion</h3> <p>Located at <a>Buckley Space Force Base</a>, Colorado, the 743rd provides technically qualified “space smart” soldiers for exercises and in support of tactical commanders. </p> <h2>References</h2> <h2>External links and Sources</h2> <ul><li><a href=\"https://web.archive.org/web/20081005095732/http://www.meade-704mi.army.mil/\">Brigade Website</a></li> <li><a href=\"https://web.archive.org/web/20081204112908/http://www.nasaa-home.org/history/lineage/704.htm\">Brigade Lineage</a></li> <li><a href=\"https://www.usainscom.army.mil/\">US Army Intelligence and Security Command</a></li></ul>",
+    "navboxes": []
+  }
+}

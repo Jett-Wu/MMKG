@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "吉安军分区",
+    "keyword": "吉安军分区",
+    "qid": "Q20063861"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "王煊",
+    "article_title": "王煊",
+    "page_id": 4769580,
+    "revision_id": 93662754,
+    "revision_time": "2026-07-27T03:22:15Z",
+    "revision_sha1": "cc8a9bf97ff30392431d4fd0c246cc3ac22d527a",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93662754&variant=zh-cn",
+    "collected_at": "2026-08-21T03:30:55+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">王煊</span></span>",
+    "html": "<p><b>王煊</b>（1913年6月—2013年5月19日），<a>湖北省</a><a>麻城市</a>人，中国人民解放军将领。 </p><p>早年参加中国工农红军，参加长征、<a>百团大战</a>、辽沈战役等，荣获三级<a title=\"八一勋章 (1955年)\">八一勋章</a>、二级<a>独立自由勋章</a>、二级<a>解放勋章</a>。后担任江西省井冈山军分区副政治委员、<a title=\"吉安军分区（页面不存在）\">吉安军分区</a>政治委员等职。2013年5月19日在南昌逝世，享年100岁。 </p> <h2>参考</h2> <p><br> </p>",
+    "navboxes": []
+  }
+}

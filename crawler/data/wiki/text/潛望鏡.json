@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "潜望镜",
+    "keyword": "潜望镜",
+    "qid": "Q183122"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "潛望鏡",
+    "article_title": "潛望鏡",
+    "page_id": 669803,
+    "revision_id": 81334929,
+    "revision_time": "2024-02-20T01:20:59Z",
+    "revision_sha1": "260e43f274f77c24acf2cecc8abdb1b823bd2b43",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=81334929&variant=zh-cn",
+    "collected_at": "2026-08-20T16:18:19+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">潜望镜</span></span>",
+    "html": "<p><b>潜望镜</b>（Periscope），是一种利用光线<a title=\"反射 (物理学)\">反射</a>原理所制作的<a>光学仪器</a>，最常被用在<a>潜水艇</a>用以在水下观察水面上的动静。曾在<a>堑壕战</a>中被用来从<a>壕沟</a>观察敌军<a title=\"动态（页面不存在）\">动态</a>。潜望镜并非只有军事用途，过往<a>双层巴士</a>亦有装置潜望镜，让坐在下层的司机可观察上层的情况，双层巴士的潜望镜至2000年代才逐渐由闭路电视取代。 </p> <figure><figcaption>Military handheld periscope optical design. <br><b>1</b> - Eyepiece <br> <b>2</b> - Diagonal prism <br> <b>3</b> - Handle<br> <b>4 - 6</b> - Erecting lenses<br> <b>5</b> - Periscope tube<br> <b>7</b> - Field lens<br> <b>8</b> - Lens<br> <b>9</b> - Head diagonal prism<br> <b>10</b> - Window</figcaption></figure> <figure><figcaption>潜望镜示意图<br> <b>Principle of the periscope.</b><br> <b>A</b> - Periscope using two plane mirrors.<br> <b> B</b> - Periscope using two right–angled prisms.<br> <b>1 - 2</b> - Plane mirrors.<br> <b>3 - 4</b> - Right–angled prisms.<br> <b>5 - 6</b> - Observer eye.<br> <b>7 - 8</b> - Periscope tube.<br> <b>H</b> - Periscope optical height.</figcaption></figure> <figure><figcaption><b>Principle of the lens periscope.</b> <b>A</b> - Periscope using a single lens (<b>L2</b>) to correct image.<b>B</b> - Periscope which uses two lenses (<b>L2-L3</b>) to correct image.<b>1-3</b> - Periscope window.<b>2-4</b> - Field stop or reticle.<b>P</b> - Right–angled prisms (or plane mirrors).<b>L1</b> - Objective lens.<b>L2</b> - for <b>A</b> - <b>L2 - L3</b> - for <b>B</b> - Image erecting lens.<b>L3</b> - <b>L4</b> -for <b>A</b> - <b>L4-L5</b>- for <b>B</b> - Eyepiece.<b>L0</b> - Field lens.<b>y</b> - Distant object.<b>H</b> - Periscope optical height.</figcaption></figure> <ul> <li> Submarine monocular attack periscope. </li> <li> Zeiss submarine periscope optical design. </li> </ul> <p><br> </p> <h2>图片</h2> 海军使用潜望镜<ul> <li> Officer at periscope in control room of a U.S. Navy submarine in World War II. The officer pictured is Captain Raymond W. Alexander, Sr. and the photo was taken in 1942. </li> <li> Submarine monocular attack periscope </li> <li> Torpedoed Japanese destroyer <a title=\"Japanese destroyer Yamakaze (1936)（页面不存在）\">Yamakaze</a> photographed through periscope of USS Nautilus( USS Nautilus (SS-168)), 25 June 1942. </li> </ul> <h2>另见</h2> <ul><li><a>望远镜</a></li> <li><a>内视镜</a></li> <li><a>光电桅杆</a></li></ul> <h2>参考资料</h2> <h2>外部连接</h2> <ul><li><a href=\"https://web.archive.org/web/20071015135054/http://maritime.org/fleetsub/pscope/index.htm\"><i>The Fleet Type Submarine Online: Submarine Periscope Manual</i></a> United States Navy <b>Navpers 16165</b>, June 1979</li> <li><a href=\"http://www.phy.ntnu.edu.tw/ntnujava/index.php?topic=1348.0\"><i>Simulation of a Periscope</i></a> （<a href=\"//web.archive.org/web/20110929074256/http://www.phy.ntnu.edu.tw/ntnujava/index.php?topic=1348.0\">页面存档备份</a>，存于<a>互联网档案馆</a>） at <a href=\"http://www.phy.ntnu.edu.tw/ntnujava/index.php\">NTNUJAVA Virtual Physics Laboratory</a> （<a href=\"//web.archive.org/web/20091202024124/http://www.phy.ntnu.edu.tw/ntnujava/index.php\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": []
+  }
+}

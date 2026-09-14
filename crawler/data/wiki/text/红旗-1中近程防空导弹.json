@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "红旗-1中近程防空导弹",
+    "keyword": "红旗-1中近程防空导弹",
+    "qid": "Q15921978"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "红旗-1中近程防空导弹",
+    "article_title": "红旗-1中近程防空导弹",
+    "page_id": 138656,
+    "revision_id": 84313318,
+    "revision_time": "2024-09-22T10:20:36Z",
+    "revision_sha1": "e83addfa2524a90ce78c2529d82981d894715280",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=84313318&variant=zh-cn",
+    "collected_at": "2026-08-20T23:18:26+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">红旗-1中近程防空导弹</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> 红旗一号导弹 </th></tr><tr><td colspan=\"2\">红旗一号导弹</td></tr><tr><th scope=\"row\">类型</th><td><a>地对空导弹</a></td></tr><tr><th scope=\"row\">服役期间</th><td>1966年-至今</td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">生产商</th><td> <a>中华人民共和国</a></td></tr><tr><th colspan=\"2\">基本规格</th></tr><tr><th scope=\"row\">重量</th><td>2,360–2,396 kg</td></tr><tr><th scope=\"row\">长度</th><td>10,778 mm</td></tr><tr><th scope=\"row\">直径</th><td>700 mm</td></tr></tbody></table> <p><b>红旗一号</b>，系中华人民共和国自苏联的<a title=\"SA-2\">“S-75”</a>型（<a>北约命名</a>为SA-2）仿制而来的中近程<a>地对空导弹</a>。武器系统它由导弹、制导站、发射架和地面支援设备等组成。导弹动力装置由固体火箭发动机和液体火箭发动机两级组成，拦截目标高度为公里，斜距为12-29公里。是50年代中期世界上较先进的防空导弹武器系统，主要用于攻击高空、高速飞机和飞航式导弹。 </p> <h2>仿制过程</h2> <ul><li><ul><li>1960年，以<a>一机部</a>为主，<a>国防部五院</a>协同，开展“红旗”1号的仿制工作。在五院成立总设计师室。</li> <li>1960年8月，苏联撤走专家。<a>聂荣臻</a>指示要依靠自己的技术力量把导弹仿制出来。</li> <li>1961年2月，五院科技人员搞清了导弹的总体设计参数选择、气动布局、强度计算以及各分系统设计等方面的问题，写出了技术报告和总结。</li> <li>1962年9月，国防工办和国防科委调整、加强了总设计师组织，由三机部调少数人员到五院总设计师室联合办公。总设计师室作为生产厂和设计单位间联系的纽带，协调解决仿制生产中的各种问题。</li> <li>1963年4月完成了模型弹的仿制。</li> <li>1963年6月，在<a title=\"地空导弹试验靶场（页面不存在）\">地空导弹试验靶场</a>进行了两发模型弹的飞行试验，均获成功。随后，又相继完成了运输、振动、静力、防水等试验，证明仿制的导弹各系统工作情况正常，质量符合技术要求。</li> <li>1964年5月，仿制的制导站完成了校飞试验，并首次与试制的闭合回路战斗弹对雷达伞靶进行实弹射击试验，击落伞靶，试验成功。</li> <li>1964年9月26日，改进引信后的导弹重新进行发射试验，成功地击落了米格-15型靶机。</li> <li>1964年10月6日，导弹成功地击中了中高空模拟目标。</li> <li>1964年12月10日，国务院特种武器定型委员会批准仿制的战斗弹初步<a>定型</a>，命名为“红旗”1号导弹。</li> <li>1966年6月改进了天线系统，“S-75”型防空导弹武器系统的仿制工作全部结束。</li></ul></li></ul> <h2>战斗使用</h2> <p>1959年10月至1965年1月，<a>中国人民解放军空军</a>防空导弹部队用苏制“S-75”与国产“红旗”1号防空导弹多次击落入侵的<a title=\"U-2侦察机\">U-2</a>型高空侦察机及<a>无人驾驶飞机</a>。 </p> <h2>型号发展</h2> <ul><li><a>红旗二号</a></li> <li><a>红旗三号</a></li> <li><a>红旗四号</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "中国人民解放军防空导弹",
+        "format": "text/html",
+        "sha256": "bb1fa95ff6bf517f1eb8e8a94d66e2cd46288bb93a5290061f74c4386f14faf1",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> <a>中国人民解放军</a><a>防空导弹</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"便携式防空导弹\">肩射防空导弹</a></th><td class=\"navbox-list\"><a title=\"9K32便携式防空导弹\">9K32</a> · <a title=\"前卫系列便携式防空导弹\">前卫-1</a> · <a title=\"前卫系列便携式防空导弹\">前卫-2</a> · <a title=\"红缨-5便携式防空导弹\">红缨-5</a>（<a title=\"红缨-5便携式防空导弹\">A</a>/<a title=\"红缨-5便携式防空导弹\">B</a>/<a title=\"红缨-5便携式防空导弹\">C</a>） · <a title=\"飞弩-6便携式防空导弹\">红缨-6</a> · <a title=\"红缨-7便携式防空导弹（页面不存在）\">红缨-7</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">近程防空导弹</th><td class=\"navbox-list\"><a title=\"红旗-6近程防空导弹（页面不存在）\">红旗-6</a>（<a title=\"红旗-61近程防空导弹\">61</a>/<a title=\"红旗-6近程防空导弹（页面不存在）\">63</a>/<a title=\"红旗-6近程防空导弹（页面不存在）\">64</a>/<a title=\"红旗-61近程防空导弹\">65</a>） · <a title=\"红旗-7近程防空导弹\">红旗-7</a>（<a title=\"红旗-7近程防空导弹\">A</a>/<a title=\"红旗-7近程防空导弹\">B</a>） · <a title=\"红旗-10近程防空导弹\">红旗-10</a>（<a title=\"红旗-10近程防空导弹\">A</a>） · <a title=\"红旗-11近程防空导弹\">红旗-11</a> · <a title=\"红旗-17地对空导弹系统（页面不存在）\">红旗-17</a> · <a title=\"红旗-18近程防空导弹（页面不存在）\">红旗-18</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">中近程/中程防空导弹</th><td class=\"navbox-list\"><a title=\"S-75导弹\">S-75</a> · <a>红旗-1</a> · <a title=\"红旗-2中近程防空导弹\">红旗-2</a>（<a title=\"红旗-2中近程防空导弹\">甲</a>/<a title=\"红旗-2中近程防空导弹\">乙</a>） · <a title=\"红旗-3中程防空导弹\">红旗-3</a> · <a title=\"红旗-12中程防空导弹\">红旗-12</a> · <a title=\"红旗-16中程防空导弹\">红旗-16</a>（<a title=\"红旗-16中程防空导弹\">A</a>/<a title=\"红旗-16中程防空导弹\">B</a>/<a title=\"红旗-16中程防空导弹\">C</a>） · <a title=\"红旗-20防空导弹\">红旗-20</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">中远程/远程防空导弹</th><td class=\"navbox-list\"><a title=\"S-300导弹\">S-300</a>（<a title=\"S-300导弹\">FM</a>/<a title=\"S-300导弹\">PMU1</a>/<a title=\"S-300导弹\">PMU2</a>） · <a title=\"红旗-4中远程防空导弹\">红旗-4</a> · <a title=\"红旗-5中远程防空导弹（页面不存在）\">红旗-5</a> · <a title=\"红旗-8远程防空导弹（页面不存在）\">红旗-8</a> · <a title=\"红旗-9中远程防空导弹\">红旗-9</a>（<a title=\"红旗-9中远程防空导弹\">A</a>/<a title=\"红旗-9中远程防空导弹\">B</a>/<a title=\"红旗-9中远程防空导弹\">C</a>） · <a title=\"红旗-22中远程防空导弹\">红旗-22</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">大气低层/内外反导导弹</th><td class=\"navbox-list\"><a title=\"红旗-19地空导弹武器系统\">红旗-19</a> · <a title=\"红旗-26防空导弹\">红旗-26</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">大气外反导/<a title=\"反卫星导弹\">反卫导弹</a></th><td class=\"navbox-list\"><a title=\"640工程\">反击-1</a> · <a title=\"640工程\">反击-2</a> · <a title=\"640工程\">反击-3</a> · <a title=\"红旗-409反卫星导弹（页面不存在）\">红旗-409</a> · <a>红旗-29</a></td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\">灰色字体：已退役或下马型号</td></tr></tbody></table>"
+      }
+    ]
+  }
+}

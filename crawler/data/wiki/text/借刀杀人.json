@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "借刀杀人",
+    "keyword": "借刀杀人",
+    "qid": "Q985823"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "借刀杀人",
+    "article_title": "借刀杀人",
+    "page_id": 480911,
+    "revision_id": 86878717,
+    "revision_time": "2025-04-18T02:18:09Z",
+    "revision_sha1": "84e24295935c753cc695a121924256492a9895bb",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=86878717&variant=zh-cn",
+    "collected_at": "2026-08-20T08:24:51+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">借刀杀人</span></span>",
+    "html": "<p><b>借刀杀人</b>是<a>兵法</a><a>三十六计</a>的第三计，比喻不是透过自己，而是假借别人的手去害人。 </p><p>原文为：“敌已明，友未定。引友杀敌，不自出力，以《损》推演。”此计的含义是借用一方的力量来消灭另一方的力量。这个计谋经常被使用与演义，历史上有很多与这个成语相关的故事和典故。即使在今天，很多非常吸引人的，高潮迭起的电影也是贯穿着这样的情节。 </p> <h2>注释</h2> <ul><li>友未定：盟友对主战的双方，尚持徘徊、观望的态度，其主意不明不定的情况。</li> <li>以《损》推演：指“损”与“益”的转化关系，借用盟友的力量去打击敌人，使盟友受到损失，但盟友的损失正可以换得自己的利益。</li></ul> <h2>按语</h2> <p>故象已露，而另一势力更张，将有所为，便应借此力以毁敌人。如：<a>郑桓公</a>将欲袭<a title=\"郐国\">郐</a>，先向郐之豪杰、良臣、辨智、果敢之士，尽书姓名，择郐之良田赂之，为官爵之名而书之，因为设坛场郭门之处而埋之，衅之以鸡缎，若盟状。郐君以为内难也，而尽杀其良臣。桓公袭郐，遂取之。<a>诸葛亮</a>之和吴拒魏，及<a>关羽</a>围樊、襄，<a title=\"曹操\">曹</a>欲徙都，<a title=\"司马懿\">懿</a>及<a>蒋济</a>说曹曰：“<a>刘备</a>、<a>孙权</a>外亲内疏，<a>关羽</a>得志，权心不愿也。可遣人蹑其后，许割江南以封权，则樊围自释。”曹从之，羽遂见擒。 </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

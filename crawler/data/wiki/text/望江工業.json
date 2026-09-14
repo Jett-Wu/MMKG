@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "重庆望江工业有限公司",
+    "keyword": "重庆望江工业有限公司",
+    "qid": "Q11092441"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "望江工業",
+    "article_title": "望江工業",
+    "page_id": 1667245,
+    "revision_id": 91656763,
+    "revision_time": "2026-02-24T16:01:44Z",
+    "revision_sha1": "fb7a8359256b84f93a0b2b571739c628bafc434d",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91656763&variant=zh-cn",
+    "collected_at": "2026-08-21T03:41:24+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">望江工业</span></span>",
+    "html": "<p><b>重庆望江工业有限公司</b>，<a>中国兵器装备集团</a>旗下公司，位于<a>中国</a><a>重庆市</a>，是在1933年当时是<a>广东省</a><a>清远市</a>成立，前身为国民政府第五十兵工厂、国营望江机器制造厂、望江机器制造总厂。 </p><p>主要业务生产风电齿轮箱、摩托车及发动机、专用汽车、汽车车身冲压件、汽车转向节、汽车车架和车桥、球墨铸造、大型非标设备制造、石油机械、矿山液压支架等产品。 </p><p>现任董事长<a title=\"陈永博（页面不存在）\">陈永博</a>，总经理为<a title=\"李光福（页面不存在）\">李光福</a>。 </p><p><br> </p> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20180916153503/http://www.cqwjgy.com/\">重庆望江工业有限公司</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "中国兵器装备集团",
+        "format": "text/html",
+        "sha256": "51a23879531353f939cd28f3c36960279b43a4aed3f0677157a14ba553e65fb6",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>中国兵器装备集团</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"中华人民共和国兵器工业部\">兵器工业部</a><br>重要骨干企业</th><td class=\"navbox-list\"><a title=\"长安汽车\">重庆长安汽车股份有限公司</a> · <a title=\"长安汽车集团股份有限公司（页面不存在）\">长安汽车集团股份有限公司</a> · <a>北京北机机电工业有限责任公司</a> · <a>大江工业（集团）有限责任公司</a> · <a>中原特钢股份有限公司</a> · <a>成都光明光电股份有限公司</a> · <a>中国嘉陵集团</a> · <a title=\"长江电工（集团）有限公司（页面不存在）\">长江电工（集团）有限公司</a> · <a title=\"浙江先锋机械有限公司（页面不存在）\">浙江先锋机械有限公司</a> · <a>天威集团</a> · <a>湖北华中光电科技有限公司</a> · <a>武汉长江光电有限公司</a> · <a title=\"黑龙江北方特种装备有限公司（页面不存在）\">黑龙江北方特种装备有限公司</a> · <a title=\"成都陵川特种工业有限责任公司（页面不存在）\">成都陵川特种工业有限责任公司</a> · <a>云南西仪工业有限公司</a> · <a>昆仑工业（集团）有限责任公司</a> · <a>重庆望江工业有限公司</a> · <a title=\"湖北制药\">湖北制药有限公司</a> · <a>重庆建设摩托车股份有限公司</a> · <a>南方工业资产管理有限责任公司</a><i><small>（<a>华夏基金管理有限公司</a>）</small></i></td></tr><tr><th scope=\"row\" class=\"navbox-group\">研究所</th><td class=\"navbox-list\">兵器工业部202所 · 58所 · 53所</td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\">参见：<a>中央企业</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

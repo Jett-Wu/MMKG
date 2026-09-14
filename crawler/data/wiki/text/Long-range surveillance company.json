@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Long Range Surveillance Company",
+    "keyword": "Long Range Surveillance Company",
+    "qid": "Q6673156"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Long-range surveillance company",
+    "article_title": "Long-range surveillance company",
+    "page_id": 8750065,
+    "revision_id": 1189345559,
+    "revision_time": "2023-12-11T07:26:44Z",
+    "revision_sha1": "615fdd286d9a5a55af7ed10ef3409fddaffff0fb",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1189345559",
+    "collected_at": "2026-08-20T23:51:36+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Long-range surveillance company</span></span>",
+    "html": "<p>In the <a>United States Army</a>, a <b>long-range surveillance company</b> (LRS-C) is a <a title=\"Company (military unit)\">company</a> with a <a title=\"Special reconnaissance\">special reconnaissance</a> role in an <a title=\"Military intelligence\">intelligence</a> brigade. </p> <h2>Organization</h2> <p>Consisting of a headquarters platoon, communications platoon, and three LRS platoons (each made up of a headquarters section and six surveillance teams.) All <a title=\"Non-commissioned officer\">non-commissioned officers</a> are <a title=\"United States Army Airborne School\">airborne</a> and <a title=\"Ranger School\">Ranger</a> qualified. All other personnel in the company are Pre-Ranger and airborne qualified. All Company Personnel undergo a week-long assessment and selection in addition to <a title=\"Psychological evaluation\">psychological evaluation</a>. There are two types of selection, LRS selection and LRS Support personnel selection. Although all LRS team members can infiltrate via Land, Sea or Air; each platoon specializes in one method of infiltration. Each platoon is broken down into one of three infiltration specialties; Water, <a title=\"HALO jump\">High Altitude Low Opening (HALO)</a> and Desert Mountain. </p><p>A. Headquarters platoon. The headquarters platoon contains two sections for the command and control of the company in the areas of administration, logistics, and operations. </p> <dl><dd>(1) Headquarters section. This section contains the personnel necessary for the command and control of the company and supply support.</dd></dl> <dl><dd>(2) Operations section. The personnel in this section plan and control the employment of the teams, coordinate insertion and extraction of the teams to include external support, receive and report information from committed teams, and maintain the operational status of all teams. Liaison duties and planning for future operations are important functions of the operations section.</dd></dl> <p>B. Communications platoon. The communications platoon operates the <a title=\"Base station\">base radio stations</a>. It helps the operations section plan and maintain communication with deployed teams. It works with the operations section or separately to relay information from deployed teams. It also performs unit maintenance on communication equipment organic to the unit. The platoon has a headquarters section and four base radio stations. </p> <dl><dd>(1) Headquarters section. The personnel in this section establish command and control over assigned communications elements. They coordinate and set up communication procedures, transmission schedules, frequency allocation, and communication sites. They issue and control encryption code devices and materials. They ensure continuous communication between deployed teams and base radio stations. They provide communication support to detached LRS platoons. They augment division <a>Long Range Surveillance Detachment</a>'s (LRS-D's) with communication support when directed. They also provide unit maintenance for company communication equipment.</dd></dl> <dl><dd>(2) Base radio stations. The four base radio stations maintain communication between the operations base and the deployed teams. They operate on a 24-hour basis to make sure all message traffic to and from teams is processed immediately.</dd></dl> <p>C. Long-range surveillance platoons. These three platoons contain a headquarters element and six surveillance teams each. </p> <dl><dd>(1) Headquarters section. This section contains the personnel necessary for command, control, and training of the platoon.</dd></dl> <dl><dd>(2) Surveillance teams. (<a title=\"Long Range Surveillance\">LRS Team</a>) Each team consists of a team leader, an assistant team leader, Senior Scout, scout observer, a RTO (<b>R</b>adio <b>T</b>elephone <b>O</b>perator) and an assistant RTO. The teams obtain and report information about enemy forces within the corps' area of interest. LRS teams also conduct Combat Search And Rescue missions. The teams can operate independently with little or no external support in all environments. Each team member is cross trained in the duties and responsibilities of the others. Every team member is responsible for at least two duties and responsibilities. LRS teams are often seen as the most elite infantryman. They are lightly armed with limited self-defense capabilities. To be easily transportable, they are equipped with lightweight, man-portable equipment. They are limited by the amount of weight that they can carry or cache. Because all team members are airborne qualified, all means of insertion are available to the commander when planning operations.</dd></dl> <h2>External links</h2> <ul><li><a href=\"https://web.archive.org/web/20190126174704/https://armypubs.army.mil/epubs/DR_pubs/DR_a/pdf/web/fm3_55x93.pdf\">Field Manual No. 3-55.93 (FM 7-93) June 2009</a></li></ul>",
+    "navboxes": []
+  }
+}

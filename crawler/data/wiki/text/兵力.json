@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "兵力",
+    "keyword": "兵力",
+    "qid": "Q9424024"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "兵力",
+    "article_title": "兵力",
+    "page_id": 1824447,
+    "revision_id": 76577677,
+    "revision_time": "2023-03-30T01:56:44Z",
+    "revision_sha1": "ef669ccd25c0c744fe200d4256f01aac730cd231",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=76577677&variant=zh-cn",
+    "collected_at": "2026-08-21T00:09:14+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">兵力</span></span>",
+    "html": "<figure><figcaption><a>中华民国</a>北伐时期中央陆军兵</figcaption></figure> <p><b>兵力</b>指一支军队单位或整支<a>军队</a>的士兵总人数，纯指人力。 </p><p>兵力并不代表<a>火力</a>与战力，较少人数的军队若是武器较好也能有相当于大兵力军队的<a>火力</a>与战力，但是兵力在军事上还是有相当参考价值，因为人数优势是最原始也最有效的<a>战略</a>优势之一。 </p> <h2>参见</h2> <ul><li><a>战争</a></li> <li><a>陆军</a> / <a>空军</a> / <a>海军</a></li> <li><a>人海战术</a></li> <li><a title=\"各国兵力一览（页面不存在）\">各国兵力一览</a></li></ul>",
+    "navboxes": []
+  }
+}

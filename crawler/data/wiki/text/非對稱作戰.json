@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "非对称作战",
+    "keyword": "非对称作战",
+    "qid": "Q752673"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "非對稱作戰",
+    "article_title": "非對稱作戰",
+    "page_id": 3596265,
+    "revision_id": 91180190,
+    "revision_time": "2026-01-20T06:17:15Z",
+    "revision_sha1": "0f4f68e7e24d24ee1969758a65ff89e3afea22c1",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91180190&variant=zh-cn",
+    "collected_at": "2026-08-20T06:17:40+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">非对称作战</span></span>",
+    "html": "<figure><figcaption>2014年12月3日，<a>美国海军陆战队</a>和<a title=\"国家宪兵 (法国)\">法国宪兵队</a>所进行的非对称性作战演习</figcaption></figure> <p><b>非对称作战</b>或称<b>不对称作战</b>（英语：Asymmetric warfare）是一种<a>军事术语</a>，指军力弱者对上强者的战争中，如何取胜或达成战斗目标的学问。 </p> <h2>概要</h2> <p>1997年<a>美国国防部</a>《四年防务审查报告》中提到的“美国在常规的武器竞争中的优势，促使对手使用诸如不对称的方式来攻击美国”首次公开在官方文件使用非对称作战概念。 </p><p>通常非对称型态包含以下的一种至数种： </p> <ul><li>作战力量的非对称 - 一方军力数量和素质的强弱明显占优。</li> <li>作战时间的非对称 - 一方有较大快速结束战争的压力。</li> <li>作战空间的非对称 - 一方有较多军队活动空间。</li> <li>技术水平的非对称 - 一方科技武器能力、侦查能力较强。</li> <li>作战手段的非对称 - 一方较需顾及战争手段。</li> <li>战术战法的非对称 - 一方能使用某些战术而对方则无法。</li></ul> <p>在非对称作战情境下，双方都可能在各种项目上有其优劣，时而扮演强者；时而扮演弱者，例如美军对上基地组织的战争，在作战力量、技术水平上美军可能是强方非对称，然而时间、空间、手段上却可能是弱方非对称。双方都想使用自己的强势处去抵消对方的强势处，从而取得胜利。 </p> <h2>参考文献</h2> <h2>参看</h2> <ul><li><a>越战</a></li> <li><a>国共内战</a></li> <li><a>游击战</a> / <a>低强度战争</a></li> <li><a>超限战</a></li> <li><a>毛泽东十大军事原则</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "军事战术",
+        "format": "text/html",
+        "sha256": "24ad57d14ab71518c75aa0bd1840679b6e1e66ed0bf8041e537da0e9235763ca",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">军事战术</th></tr><tr><th scope=\"row\" class=\"navbox-group\">基本战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力运用（页面不存在）\">火力</a></li> <li><a title=\"侦察与监视（页面不存在）\">侦察</a></li> <li><a title=\"协同作战（页面不存在）\">协同</a></li> <li><a title=\"步兵战术（页面不存在）\">步兵战术</a></li> <li><a title=\"装甲战术（页面不存在）\">装甲战术</a></li> <li><a title=\"炮兵支援（页面不存在）\">炮兵支援</a></li> <li><a title=\"空中支援（页面不存在）\">空中支援</a></li> <li><a title=\"密接空中支援\">近距离空中支援</a></li> <li><a>制空权</a></li> <li><a>战术轰炸</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特殊地形战术</th><td class=\"navbox-list\"> <ul><li><a title=\"城镇战\">城市战</a></li> <li><a>山地战</a></li> <li><a>丛林战</a></li> <li><a title=\"沙漠战（页面不存在）\">沙漠战</a></li> <li><a title=\"寒带战（页面不存在）\">寒带战</a></li> <li><a title=\"水面战术（页面不存在）\">海上作战</a></li> <li><a>反潜作战</a></li> <li><a title=\"两栖突击（页面不存在）\">两栖作战</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">机动与攻防战术</th><td class=\"navbox-list\"> <ul><li><a title=\"包围\">包围战</a></li> <li><a>侧翼机动</a></li> <li><a title=\"突穿（页面不存在）\">突穿</a></li> <li><a title=\"迂回（页面不存在）\">迂回</a></li> <li><a title=\"防御阵地（页面不存在）\">防御</a></li> <li><a>主动式防御</a></li> <li><a>反击</a></li> <li><a title=\"袭击\">突袭</a></li> <li><a title=\"埋伏\">伏击</a></li> <li><a>闪电战</a></li> <li><a>游击战</a></li> <li><a title=\"反游击战（页面不存在）\">反游击战</a></li> <li><a>机动战</a></li> <li><a>密集攻击</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">支援与辅助战术</th><td class=\"navbox-list\"> <ul><li><a title=\"电子作战\">电子战</a></li> <li><a>无人机作战</a></li> <li><a title=\"情报支援（页面不存在）\">情报</a></li> <li><a title=\"心理战\">心理作战</a></li> <li><a title=\"错误资讯\">假讯息</a></li> <li><a title=\"欺敌（页面不存在）\">欺敌</a></li> <li><a title=\"军事伪装\">伪装</a></li> <li><a>低可侦测性技术</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">战略与高阶手段</th><td class=\"navbox-list\"> <ul><li><a>战略轰炸</a></li> <li><a>以战养战</a></li> <li><a>斩首行动</a></li> <li><a>非对称作战</a></li> <li><a>封锁</a></li> <li><a>反介入/区域拒止</a></li> <li><a>力量投射</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他常见战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力压制（页面不存在）\">火力压制</a></li> <li><a>纵深防御</a></li> <li><a>消耗战</a></li> <li><a title=\"夜间作战\">夜战</a></li> <li><a title=\"反装甲战术（页面不存在）\">反装甲战术</a></li> <li><a>特种作战</a></li> <li><a title=\"反恐战术（页面不存在）\">反恐战术</a></li> <li><a title=\"空降作战（页面不存在）\">空降作战</a></li> <li><a title=\"撤退\">撤离/撤退</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li> <b><a title=\"Category:军事战术\">分类:军事战术</a></b></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

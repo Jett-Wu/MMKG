@@ -1,0 +1,53 @@
+# ---------- Python ----------
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.venv/
+
+# ---------- 环境与密钥（一律不入库：.env 含真实密钥，只提交 .env.example 模板；
+# config.local.toml 为本地私有配置） ----------
+.env
+**/.env
+config.local.toml
+
+# ---------- 采集数据：本仓库直接提供散文件 crawler/data/wiki/{text,img}；
+# 单包交付件（内部版本）不入库 ----------
+crawler/data/wiki.zip
+
+# ---------- 构建与导出产物（可随时重建） ----------
+kg_visualization/dist/
+
+# ---------- 可视化实体图片副本（用 run.py copy-images 从 crawler/data/wiki/img 生成） ----------
+kg_visualization/data/img/
+
+# ---------- 历史遗留 ----------
+old/
+
+# ---------- 根目录内部管理文档（仅对外保留 README.md；子目录文档不受影响） ----------
+/*.md
+!/README.md
+
+# ---------- 文档目录（本地撰写，不对外交付） ----------
+docs/
+
+# ---------- IDE 与系统杂项 ----------
+.vscode/
+.DS_Store
+Thumbs.db
+*.swp
+
+# ---------- 临时文件 ----------
+*.tmp
+.part
+
+# ---------- 通用兜底（日志/备份/压缩包/SQLite临时文件，无论出现在哪个子目录） ----------
+*.log
+*.bak
+*.orig
+*.zip
+*.rar
+*.7z
+*.sqlite3-shm
+*.sqlite3-wal
+!crawler/data/wiki.zip

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "第50远征通信营",
+    "keyword": "第50远征通信营",
+    "qid": "Q16156664"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "50th Expeditionary Signal Battalion",
+    "article_title": "50th Expeditionary Signal Battalion",
+    "page_id": 42008121,
+    "revision_id": 1285653902,
+    "revision_time": "2025-04-14T23:31:56Z",
+    "revision_sha1": "4245e000ecd22b837cc935c489ef2e64a00c066b",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1285653902",
+    "collected_at": "2026-08-20T23:48:42+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">50th Expeditionary Signal Battalion</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">50th Signal Battalion</th></tr><tr><td colspan=\"2\">Distinctive Unit Insignia</td></tr><tr><th scope=\"row\">Active</th><td>1899-1921; 1940-45; 1951-present. 100 years active</td></tr><tr><th scope=\"row\">Country</th><td>United States of America</td></tr><tr><th scope=\"row\">Branch</th><td><a title=\"Regular Army (United States)\">Regular Army</a></td></tr><tr><th scope=\"row\">Type</th><td><a title=\"Signal Corps (United States Army)\">Signal</a></td></tr><tr><th scope=\"row\">Size</th><td><a>Battalion</a></td></tr><tr><th scope=\"row\">Part of</th><td><a title=\"35th Signal Brigade (United States)\">35th Signal Brigade</a></td></tr><tr><th scope=\"row\">Garrison/HQ</th><td><a>Fort Bragg, NC</a></td></tr><tr><th scope=\"row\">Motto</th><td>\"Key to Command!\"</td></tr><tr><th colspan=\"2\">Commanders</th></tr><tr><th scope=\"row\">Commander</th><td>LTC Andrew Sandstrum</td></tr><tr><th scope=\"row\">Command Sergeant Major</th><td>CSM Christopher Quayle</td></tr></tbody></table> <p>The <b>50th Expeditionary Signal Battalion-Enhanced</b> is a <a>United States Army</a> unit which is part of the <a title=\"35th Signal Brigade (United States)\">35th Signal Brigade</a> located at <a>Fort Bragg</a>, North Carolina. The Brigade's mission is to provide worldwide contingency, force projection, forced-entry signal support to the XVIII Airborne Corps for power-projection operations during war and operations other than war. </p><p>In 2018, 50th <b>Expeditionary Signal Battalion-Enhanced</b> (50th ESB-E), 35th Theater Tactical Signal Brigade is serving as the ESB-E pilot unit. 50th ESB-E supports the <a>XVIII Airborne Corps</a>. Potentially this ESB-E will provide capabilities that are scalable, from small units (forcible-entry alongside paratrooper jumps), to larger, mature operations, as an expeditionary force keeps growing on the ground. </p> <h2>History</h2> <p>The 50th has been supporting the needs of the Army on and off since 1899, making it one of the oldest active-duty signal units. With missions ranging from underwater cabling to disaster relief home and abroad to convoy security, to peacekeeping, the 50th Signal Battalion has had a broad range of missions. </p><p>The unit has served with distinction in the Philippines, Japan, Iceland, France, Germany, Iraq, Afghanistan, Liberia, Somalia, Dominican Republic, Grenada, Panama, Jamaica, and Honduras. The 50th stormed the beaches at Normandy and led from the front in Desert Storm. It was the first and only Airborne Signal Battalion when it joined the XVIII Airborne Corps in the 1950s, though the airborne tab was dropped as a part of force modularity in 2006. </p> <h2>References</h2> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "50th SIG",
+        "format": "text/html",
+        "sha256": "21ae9fcdd14f073a4a2a7dbf9104056513b4eb44af6041ea2a32e593caafa0ae",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">50th SIG</th></tr><tr><th scope=\"row\" class=\"navbox-group\">Parent unit</th><td class=\"navbox-list\"><a title=\"35th Signal Brigade (United States)\">35th Signal Brigade</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\">Components</th><td class=\"navbox-list\">HHC<br>A Co<br>B Co<br>C Co<br>270th Signal Company</td></tr></tbody></table>"
+      }
+    ]
+  }
+}

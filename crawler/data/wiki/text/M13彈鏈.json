@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M13弹链",
+    "keyword": "M13弹链",
+    "qid": "Q5963867"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M13彈鏈",
+    "article_title": "M13彈鏈",
+    "page_id": 503495,
+    "revision_id": 82615902,
+    "revision_time": "2024-05-12T12:34:03Z",
+    "revision_sha1": "a2e6094f326979d4e134a2e7e2b877b4e7375372",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=82615902&variant=zh-cn",
+    "collected_at": "2026-08-21T00:12:14+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M13弹链</span></span>",
+    "html": "<figure><figcaption><a>M60通用机枪</a>上的M13弹链。</figcaption></figure> <p><b>M13弹链</b>（M13 Link）是美国军方在1950年代起为其<a>弹链</a>供弹<a>机枪</a>设计的金属制可散式弹链，主要提供给<a title=\"美国武装部队\">美军</a>及其他<a>北约</a>国家的<a title=\"7.62×51mm NATO\">7.62×51毫米</a>口径的机枪。M13弹链采用了超过50年，包括<a title=\"M60通用机枪\">M60</a>、<a title=\"FN MAG通用机枪\">FN MAG</a>（<a title=\"M240通用机枪\">M240</a>）、<a title=\"FN Minimi 7.62通用机枪\">FN Minimi 7.62</a>（<a title=\"Mk 48轻量化机枪\">Mk 48</a>）、<a title=\"AA-52通用机枪\">AA-52</a>、<a title=\"MG3通用机枪\">MG3</a>及其他相同口径的机枪。 </p><p>M13弹链取代了使用<a title=\"M1弹链（页面不存在）\">M1弹链</a>的<a title=\"勃朗宁M1917重机枪\">勃朗宁M1917</a>及<a title=\"勃朗宁M1919中型机枪\">勃朗宁M1919</a>。当时，部分M1919亦改装成使用M13弹链，连<a>越战</a>中<a>美国海军</a>的U.S. Navy Mark 21 Mod 0机枪也采用M13弹链。然而改装成使用M13弹链的机枪不能改回使用M1弹链，可见美国军方早已把M13弹链定为制式机枪弹链。 </p><p>M13弹链在美国军方定为制式弹链后，在<a>西德</a>出现了改良型的DM-13弹链，有些国家在采用后亦有进行改良，而美军的<a title=\"5.56×45mm NATO\">5.56 NATO</a> <a>M27弹链</a>也是以M13弹链缩小而成。 </p> <h2>资料来源</h2> <figure><figcaption>使用M13弹链的<a>M240通用机枪</a>。</figcaption></figure> <ul><li>（英文） <a href=\"https://www.army-technology.com/contractors/ammunition/eurolinks/\">army-technology.com-弹药</a> （<a href=\"//web.archive.org/web/20210118202129/http://www.army-technology.com/contractors/ammunition/eurolinks/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <h2>参考</h2> <ul><li><a>弹链</a></li> <li><a title=\"M1弹链（页面不存在）\">M1弹链</a></li> <li><a>M27弹链</a></li></ul> <h2>外部链接</h2> <ul><li>（英文） <a href=\"https://www.army-technology.com/contractors/ammunition/eurolinks/\">army-technology.com-弹药</a> （<a href=\"//web.archive.org/web/20210118202129/http://www.army-technology.com/contractors/ammunition/eurolinks/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul>",
+    "navboxes": []
+  }
+}

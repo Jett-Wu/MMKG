@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "密接支援",
+    "keyword": "密接支援",
+    "qid": "Q28418690"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "密接支援",
+    "article_title": "密接支援",
+    "page_id": 1052396,
+    "revision_id": 90327638,
+    "revision_time": "2025-11-28T02:58:14Z",
+    "revision_sha1": "b028ab72c4d93a7e6ec46d51e65d3708dd46818f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90327638&variant=zh-cn",
+    "collected_at": "2026-08-20T06:12:38+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">近距离支援</span></span>",
+    "html": "<figure><figcaption><a>AH-1</a>直升机演练密接支援</figcaption></figure> <p><b>近距离支援</b>（<a>英文</a>：<b>Close Support</b>）是一种<a>军事</a><a>战术</a>上的<a>术语</a>。根据<a>美国国防部</a>2005年出版的军事与相关术语字典对“近距离支援”的定义是：“近距离支援是指赋有支援任务的部队，在足够接近支援对象部队时，针对敌军目标采取细密的整合或协调性的支援活动，以火力、运动或其他战术行动来支援对象部队。”其他的支援战术包括“直接支援”（Direct Support）、“一般支援”（General Support）、“相互支援”（Mutual Support）。 </p> <h2>近距离支援的种类</h2> <h3>陆上近距离支援</h3> <p>陆上近距离支援早在投射兵器发明后即有相当程度的应用，但若是论现代<a>火炮</a>近距离支援的概念则可溯及18世纪时期的<a>加农炮</a>群，在双方<a>线列步兵</a>接近<a>步枪</a>射程前或者互相射击时，炮兵利用火炮压制敌方步兵的战斗力以及士气。 </p> <h3>海上近距离支援</h3> <figure><figcaption>美军战舰<a title=\"内华达号战舰\">内华达号</a>在<a>诺曼地登陆</a>时炮轰沿岸德军阵地</figcaption></figure> <p><a>第二次世界大战</a>太平洋战场，<a>美国海军陆战队</a>每登陆一座日军部队所占领的岛屿时，<a>美国海军</a>都会动员舰队的所有舰只，以舰炮猛烈轰击敌军的反登陆阵地，或者在1944年的<a>奥马哈海滩</a>，美国海军冒险将船只靠近岸边对<a title=\"德意志国防军\">德军</a>猛烈炮轰以支援突击登陆的盟军部队，都是显著的例子。 </p> <h3>空中近距离支援</h3> <p>美国在<a>越战</a>中，若遭遇到敌方强烈抵抗而无法支持下去时，便会发出“断箭”（broken arrow）求助讯息请求<a>AH-1</a>眼镜蛇式或装载有火箭荚舱<a>UH-1</a>休伊式直升机甚至载有<a>烧夷弹</a>的<a title=\"F-4\">幽灵式战斗机</a>支援。 </p> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20081119153721/http://www.cas2008.co.uk/\">Close Air Support 2008</a></li> <li><a href=\"http://www.fac-assoc.org/\">The Forward Air Controller Association</a>（<a href=\"//web.archive.org/web/20111117080634/http://www.fac-assoc.org/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"http://www.romad.com\">The ROMAD Locator</a>（<a href=\"//web.archive.org/web/20160303224251/http://www.romad.com/\">页面存档备份</a>，存于<a>互联网档案馆</a>） The home of the current ground FAC</li> <li><a href=\"https://jfiit.eglin.af.mil\">Joint Fires Integration and Interoperability Team</a> works with CAS and others.</li></ul>",
+    "navboxes": [
+      {
+        "title": "军事战术",
+        "format": "text/html",
+        "sha256": "00733f6e5e0034cd5659564006234ae76d7f3ec3bb85a36ac0db6c88af4ea05a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">军事战术</th></tr><tr><th scope=\"row\" class=\"navbox-group\">基本战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力运用（页面不存在）\">火力</a></li> <li><a title=\"侦察与监视（页面不存在）\">侦察</a></li> <li><a title=\"协同作战（页面不存在）\">协同</a></li> <li><a title=\"步兵战术（页面不存在）\">步兵战术</a></li> <li><a title=\"装甲战术（页面不存在）\">装甲战术</a></li> <li><a title=\"炮兵支援（页面不存在）\">炮兵支援</a></li> <li><a title=\"空中支援（页面不存在）\">空中支援</a></li> <li><a>近距离空中支援</a></li> <li><a>制空权</a></li> <li><a>战术轰炸</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特殊地形战术</th><td class=\"navbox-list\"> <ul><li><a title=\"城镇战\">城市战</a></li> <li><a>山地战</a></li> <li><a>丛林战</a></li> <li><a title=\"沙漠战（页面不存在）\">沙漠战</a></li> <li><a title=\"寒带战（页面不存在）\">寒带战</a></li> <li><a title=\"水面战术（页面不存在）\">海上作战</a></li> <li><a>反潜作战</a></li> <li><a title=\"两栖突击（页面不存在）\">两栖作战</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">机动与攻防战术</th><td class=\"navbox-list\"> <ul><li><a title=\"包围\">包围战</a></li> <li><a>侧翼机动</a></li> <li><a title=\"突穿（页面不存在）\">突穿</a></li> <li><a title=\"迂回（页面不存在）\">迂回</a></li> <li><a title=\"防御阵地（页面不存在）\">防御</a></li> <li><a>主动式防御</a></li> <li><a>反击</a></li> <li><a title=\"袭击\">突袭</a></li> <li><a title=\"埋伏\">伏击</a></li> <li><a>闪电战</a></li> <li><a>游击战</a></li> <li><a title=\"反游击战（页面不存在）\">反游击战</a></li> <li><a>机动战</a></li> <li><a>密集攻击</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">支援与辅助战术</th><td class=\"navbox-list\"> <ul><li><a title=\"电子作战\">电子战</a></li> <li><a>无人机作战</a></li> <li><a title=\"情报支援（页面不存在）\">情报</a></li> <li><a title=\"心理战\">心理作战</a></li> <li><a title=\"错误资讯\">假讯息</a></li> <li><a title=\"欺敌（页面不存在）\">欺敌</a></li> <li><a title=\"军事伪装\">伪装</a></li> <li><a>低可侦测性技术</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">战略与高阶手段</th><td class=\"navbox-list\"> <ul><li><a>战略轰炸</a></li> <li><a>以战养战</a></li> <li><a>斩首行动</a></li> <li><a>非对称作战</a></li> <li><a>封锁</a></li> <li><a>反介入/区域拒止</a></li> <li><a>力量投射</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他常见战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力压制（页面不存在）\">火力压制</a></li> <li><a>纵深防御</a></li> <li><a>消耗战</a></li> <li><a title=\"夜间作战\">夜战</a></li> <li><a title=\"反装甲战术（页面不存在）\">反装甲战术</a></li> <li><a>特种作战</a></li> <li><a title=\"反恐战术（页面不存在）\">反恐战术</a></li> <li><a title=\"空降作战（页面不存在）\">空降作战</a></li> <li><a title=\"撤退\">撤离/撤退</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li> <b><a title=\"Category:军事战术\">分类:军事战术</a></b></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

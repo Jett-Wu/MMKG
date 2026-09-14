@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "晋西工业集团",
+    "keyword": "晋西工业集团",
+    "qid": "Q11089403"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "晋西工业",
+    "article_title": "晋西工业",
+    "page_id": 955393,
+    "revision_id": 89320079,
+    "revision_time": "2025-09-28T10:32:28Z",
+    "revision_sha1": "50973bd0168ebdf92f9c02b156562e6b55e5bbc1",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89320079&variant=zh-cn",
+    "collected_at": "2026-08-21T02:02:45+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">晋西工业</span></span>",
+    "html": "<p><a href=\"//geohack.toolforge.org/geohack.php?language=zh&amp;pagename=%E6%99%8B%E8%A5%BF%E5%B7%A5%E4%B8%9A&amp;params=37.89169_N_112.49552_E_\">37°53′30″N 112°29′44″E / 37.89169°N 112.49552°E / 37.89169; 112.49552</a> <b>晋西工业集团有限责任公司</b>，前身是始建于1948年的<b>晋西机器厂</b>（<b>国营743厂</b>），位于<a>山西省</a><a>太原市</a><a>万柏林区</a>，隶属<a>中国兵器工业集团</a>。（<b>晋西车轴</b>，<a title=\"上海证券交易所\">上交所</a>：<a href=\"http://www.sse.com.cn/assortment/stock/list/info/company/index.shtml?COMPANY_CODE=600495\">600495</a>） </p> <h2>历史</h2> <ul><li>1948年9月1日，在<a>平山县</a>成立兵工厂。</li> <li>1949年7月，迁址<a>太原</a>。</li> <li>1979年1月，首批铁路车轴下线。</li> <li>2000年12月25日，整体改制为股份公司，正式更名为晋西机器工业集团有限责任公司。</li> <li>2000年12月27日，成立晋西车轴股份有限公司。</li> <li>2004年5月26日，晋西车轴在上海证券交易所挂牌上市。</li></ul> <h2>成员单位</h2> <ul><li>晋西车轴股份有限公司</li> <li>山西<a>江阳化工</a>有限责任公司</li> <li>山西<a>利民工业</a>有限责任公司</li> <li>河北第二机械工业有限公司</li> <li>山西春雷铜材有限责任公司</li> <li>太原晋西春雷铜业有限公司</li> <li>包头北方铸钢有限责任公司</li></ul> <h2>参考</h2> <h2>外部链接</h2> <p><a href=\"https://web.archive.org/web/20080313065603/http://jxgc.com/\">晋西机器工业集团官方网站</a> </p>",
+    "navboxes": []
+  }
+}

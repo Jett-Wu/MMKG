@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "52nd Air Defense Artillery Regiment",
+    "keyword": "52nd Air Defense Artillery Regiment",
+    "qid": "Q4640246"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "第52防空砲兵團",
+    "article_title": "第52防空砲兵團",
+    "page_id": 8427641,
+    "revision_id": 81802506,
+    "revision_time": "2024-03-07T04:22:21Z",
+    "revision_sha1": "7ab5e63af3b2cb4e695cc150cbbc4da00d136929",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=81802506&variant=zh-cn",
+    "collected_at": "2026-08-21T03:04:52+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">第52防空炮兵团</span></span>",
+    "html": "<p><b>第52防空炮兵团</b>（英语：52nd Air Defense Artillery Regiment）是<a>美国陆军</a>的防空<a>炮兵</a>团。 </p> <h2>历史</h2> <p>第52防空炮兵团于1917年首次组建为<a>铁路</a>炮兵<a>部队</a>。1943年，第52防空炮兵团被拆分为独立的铁路炮兵营，并在次年进行了重组且被重新指定为野战炮兵营。 </p><p>1962年10月25日，为了应对<a>苏联</a>在<a>古巴</a>布署<a>导弹</a>，第52防空炮兵团第2导弹营从<a>美国</a><a>德克萨斯州</a><a>布利斯堡</a>的第6防空炮兵旅部署到<a>佛罗里达州</a>南部，接受第13防空炮兵集团军的指挥。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

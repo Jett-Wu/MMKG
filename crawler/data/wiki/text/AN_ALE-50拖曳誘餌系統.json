@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "拖曳式诱饵",
+    "keyword": "拖曳式诱饵",
+    "qid": "Q842179"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "AN/ALE-50拖曳誘餌系統",
+    "article_title": "AN/ALE-50拖曳誘餌系統",
+    "page_id": 656973,
+    "revision_id": 93414920,
+    "revision_time": "2026-07-11T09:59:51Z",
+    "revision_sha1": "8a3c63046b2745b0b0df66552aea9879299ffb58",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93414920&variant=zh-cn",
+    "collected_at": "2026-08-20T08:29:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">AN/ALE-50拖曳诱饵系统</span></span>",
+    "html": "<figure><figcaption>装备在<a>F-16战隼战斗机</a>翼下派龙架的ALE-50</figcaption></figure> <p><b>AN/ALE-50拖曳诱饵系统（Towed Decoy System）</b>是一种机载电子反制（electronic countermeasures）系统，广泛部署于<a>美国空军</a>、<a>美国海军</a>和<a>美国海军陆战队</a>各型战机上。全系统由<a>雷神公司</a>太空和空载系统（Space and Airborne Systems）部门（位于<a>加州</a><a title=\"戈利塔 (加利福尼亚州)\">戈利塔</a>）生产。ALE-50系统包括一具发射／控制装置（通常装设于翼下<a title=\"航机派龙（页面不存在）\">派龙架</a>）和一或多具可消耗性诱饵，每个诱饵均安装于密封的金属容器内，保存期限长达10年。 </p><p>传统诱骗导弹的方式是采用金属干扰丝妨碍雷达侦测目标，但督卜勒滤波技术导入导弹寻标器后，传统干扰技术的成功率开始下降；ALE-50拖曳诱饵则是对于主动防御的不同构想，当使用时，诱饵由施放机释放和拖曳于后，诱饵经过特殊设计，可发送较母机更强大的<a>雷达散射截面</a>讯号，借由将<a>雷达导引</a><a>导弹</a>诱导至诱饵而远离施放机，以保护施放机不受攻击。即便导弹配备的是主动雷达导引寻标器，也可能会因为判断错误而攻击失败。 </p><p>测试和实战经验显示，ALE-50可有效欺骗各国现役的<a>防空导弹</a>和<a>空对空导弹</a>，在科索沃战争期间，ALE-50多度成功诱骗<a>SA-6导弹</a>。美国战机飞行员给这套诱饵取了一个绰号：“小老弟（Little Buddy）”。 </p><p>ALE-50系统于1996年首次部署于<a>F-16战隼战斗机</a>，随后整合于<a>F/A-18黄蜂式战斗攻击机</a>和<a>B-1枪骑兵战略轰炸机</a>。本系统也已经被整合于ALQ-184(V)9电子干扰荚舱，使搭载此型荚舱的载台能获得一个整合式威胁保护系统。 </p><p>第Lot 9批生产合约已于2005年4月签订，使累计的总订购数增加至22495具，预计于2007年开始运交部队，每个诱饵的造价约为22000美元。ALE-50的总产量目前已突破25000个，同定位的下一代产品<a title=\"AN/ALE-55拖曳诱饵（页面不存在）\">AN/ALE-55拖曳诱饵</a>系统已经开始量产。 </p> <h2>相关连结</h2> <ul><li><a title=\"Joint Electronics Type Designation System (JETDS)（页面不存在）\">Joint Electronics Type Designation System (JETDS)</a></li></ul> <h2>外部链接</h2> <ul><li><a href=\"https://fas.org/man/dod-101/sys/ac/equip/an-ale-50.htm\">美国科学家协会对ALE-50的简介</a>（<a href=\"//web.archive.org/web/20190115230145/https://fas.org/man/dod-101/sys/ac/equip/an-ale-50.htm\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"https://www.raytheon.com/capabilities/products/ale50\">雷神公司的ALE-50简介</a>（<a href=\"//web.archive.org/web/20190202212436/https://www.raytheon.com/capabilities/products/ale50\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"https://web.archive.org/web/20070926193641/http://www.raytheon.com/products/stellent/groups/sas/documents/asset/ale50.pdf\">Raytheon product brochure</a></li></ul>",
+    "navboxes": []
+  }
+}

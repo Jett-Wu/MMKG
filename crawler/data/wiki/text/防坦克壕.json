@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "反坦克壕",
+    "keyword": "反坦克壕",
+    "qid": "Q2047311"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "防坦克壕",
+    "article_title": "防坦克壕",
+    "page_id": 7620885,
+    "revision_id": 72929666,
+    "revision_time": "2022-07-27T20:16:11Z",
+    "revision_sha1": "284f243401dde98359c13fdfb1ac241f0969ee84",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=72929666&variant=zh-cn",
+    "collected_at": "2026-08-21T00:43:09+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">防坦克壕</span></span>",
+    "html": "<figure><figcaption><a>柏林战役</a>期间，<a>人民冲锋队</a>在柏林郊区挖掘防坦克壕（照片摄于1945年2月）</figcaption></figure> <p><b>防坦克壕</b>又称<b>反坦克壕</b>、<b>反坦克壕沟</b>、<b>反坦克堑壕</b>，是在战争时一方为阻挡对方的坦克推进，在防御工事及其周围挖掘的<a>壕沟</a>。 <a title=\"第一次世界大战\">德国在第一次世界大战中</a>首次使用<a title=\"坦克\">反坦克</a>壕沟，以保护他们的阵地免受英国坦克的攻击。防坦克壕必须足够宽和足够深，这样才有可能阻止坦克穿越。。 </p> <h2>参考文献</h2>",
+    "navboxes": []
+  }
+}

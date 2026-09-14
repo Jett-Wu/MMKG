@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "步兵攻击",
+    "keyword": "步兵攻击",
+    "qid": "Q3132677"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "步兵攻击",
+    "article_title": "步兵攻击",
+    "page_id": 58768,
+    "revision_id": 88076264,
+    "revision_time": "2025-07-04T06:51:17Z",
+    "revision_sha1": "c15a3dd4b1eb14afaa62b9dfcecf125b10d981cf",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=88076264&variant=zh-cn",
+    "collected_at": "2026-08-21T00:00:17+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">步兵攻击</span></span>",
+    "html": "<p><b>《步兵攻击》</b>（德语：Infanterie Greift An、英语：Infantry Attacks）是<a>埃尔温·隆美尔</a>根据自己在<a>一战</a>中的经历写成的一本关于陆军战术的书籍。这本书出版于1937年，<a>希特勒</a>正是因为这本书而给予隆美尔很高的指挥权，虽然他既非出自古老军事世家也非传统上控制德国军官集团的<a>普鲁士</a>贵族。这本书直到现在也仍在不断地重印中。 </p><p>《步兵攻击》一书，在西方被作为步兵战术教科书式的著作而广泛运用。<a>美国</a>的<a>乔治·巴顿</a>将军是此书最著名的爱好者之一。在1970年的影片<a>巴顿将军</a>中，巴顿将军的扮演者<a title=\"乔治·坎贝尔·斯科特\">乔治·史考特</a>曾有这样一句台词：“<i>隆美尔，你这伟大的混蛋，我读了你的书！</i>（<i>Rommel, you magnificent bastard. I read your book.</i>）”.\"其中所指即为《步兵攻击》一书。 </p><p>1943年，美国曾经出版过此书的删节版本，使用了一个更加简洁明快的书名：<b>《攻击！》</b>，作为<a>陆军</a>战术教学之用。 </p><p>隆美尔曾计划写作一本续篇<b>《坦克攻击》</b>，介绍<a>坦克</a>作战战术。他在<a>二战</a>的<a>北非战场</a>为此书收集了大量的素材。但是直到他去世时仍未能完成此书的写作。 </p><p>该书繁体中文译本于2011年6月在台湾出版，书名《步兵攻击：经验与教训》。 </p> <h2>参考</h2> <p><br> </p>",
+    "navboxes": []
+  }
+}

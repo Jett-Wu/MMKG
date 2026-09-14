@@ -1,0 +1,42 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "无人地面载具",
+    "keyword": "无人地面载具",
+    "qid": "Q2031473"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "無人地面載具",
+    "article_title": "無人地面載具",
+    "page_id": 5070972,
+    "revision_id": 92977086,
+    "revision_time": "2026-06-07T06:23:49Z",
+    "revision_sha1": "61bc6540cbac5c3a8d22627ce7444e5be88cc714",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92977086&variant=zh-cn",
+    "collected_at": "2026-08-20T09:20:58+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">无人地面载具</span></span>",
+    "html": "<figure><figcaption>装备履带的战斗用无人机。</figcaption></figure><p><b>无人地面载具</b>（Unmanned ground vehicle、缩写为UGV），或称<b>地面无人机</b>、<b>地上无人机、地面机器人</b>、是一种无须搭载成员并在地面运行的载具。应用于对人员不方便、危险或不能进入的地方，例如对<a>炸弹</a>的探测与处理。一些无人地面载具是从载人载具改装而成的也有娱乐用途的地面无人机。<a>自动驾驶汽车</a>也可视为广义的无人地面载具。</p><figure><figcaption>“大狗”是设计用于穿越复杂地形的四足无人机。</figcaption></figure> <h2>参考</h2>",
+    "navboxes": [
+      {
+        "title": "机器人学",
+        "format": "text/html",
+        "sha256": "e26e8963497cd53c6f1c4d862fffc61b86278c4ce723a5e9a53e73811cd191b5",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>机器人学</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">主要文章</th><td class=\"navbox-list\"> <ul><li><a>机器人</a></li> <li><a title=\"机器人学纲要（页面不存在）\">纲要</a></li> <li><a title=\"机器人学术语表\">术语</a></li> <li><a title=\"机器人学文章索引（页面不存在）\">索引</a></li> <li><a title=\"机器人历史（页面不存在）\">历史</a></li> <li><a title=\"机器人学\">未来</a></li> <li><a title=\"世界机器人学（页面不存在）\">世界机器人学</a></li> <li><a>机器人名人堂</a></li> <li><a>机器人伦理学</a></li> <li><a>机器人法则</a></li> <li><a title=\"机器人学\">人类与机器人的互动</a></li> <li><a title=\"人工智能竞赛和奖项（页面不存在）\">人工智能竞赛和奖项</a></li> <li><a title=\"机器人列表（页面不存在）\">机器人列表</a></li> <li><a title=\"虚构机器人列表（页面不存在）\">虚构机器人列表</a></li></ul> </td><td rowspan=\"5\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"机器人类型（页面不存在）\">类型</a></th><td class=\"navbox-list\"><table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">依外型</th><td class=\"navbox-list\"> <ul><li><a title=\"类人型机器人\">类人型</a></li> <li><a title=\"人形机器人\">人型</a></li> <li><a title=\"女性人形机器人\">女性</a></li> <li><a title=\"赛博格\">改造人</a></li> <li><a title=\"六足机器人（页面不存在）\">六足</a></li> <li><a title=\"多关节机器人（页面不存在）\">关节</a>（<a>机械手臂</a>）</li> <li><a title=\"生物机器人\">仿生</a></li> <li><a title=\"微型机器人学（页面不存在）\">微型</a></li> <li><a title=\"奈米机器人学\">纳米</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依用途</th><td class=\"navbox-list\"> <ul><li><a title=\"家用机器人（页面不存在）\">家用</a></li> <li><a title=\"娱乐机器人（页面不存在）\">娱乐</a></li> <li><a title=\"军用机器人\">军用</a></li> <li><a title=\"医疗用机器人\">医疗</a></li> <li><a title=\"服务机器人（页面不存在）\">服务</a></li> <li><a title=\"残疾机器人（页面不存在）\">残疾</a></li> <li><a title=\"假体\">义肢</a></li> <li><a title=\"农业机械化\">农业</a></li> <li><a title=\"自动化餐馆（页面不存在）\">餐馆</a></li> <li><a title=\"工业机器人\">工业</a></li> <li><a title=\"社交机器人\">社交</a></li> <li><a title=\"性爱机器人\">性爱</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依使用环境</th><td class=\"navbox-list\"> <ul><li>固定</li> <li><a>地面</a></li> <li><a title=\"无人水下载具\">水下</a> <ul><li><a title=\"遥控潜水器\">遥控</a></li></ul></li> <li><a title=\"无人航空载具\">空中</a></li> <li><a title=\"机器人太空船\">太空</a></li> <li><a>行动机器人</a></li> <li><a title=\"极地机器人（页面不存在）\">极地机器人</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依移动方式</th><td class=\"navbox-list\"> <ul><li><a>脚</a></li> <li><a title=\"轮\">轮子</a></li> <li><a>履带</a></li> <li><a>飞</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依运动行为</th><td class=\"navbox-list\"> <ul><li><a>跑步</a></li> <li><a>游泳</a></li> <li><a>旋翼</a></li> <li><a>攀登</a></li> <li><a>跳跃</a></li> <li><a>爬行形类</a></li> <li><a>摆</a></li></ul> </td></tr></tbody></table></td></tr><tr><th scope=\"row\" class=\"navbox-group\">部件</th><td class=\"navbox-list\"> <ul><li><a title=\"机器人学\">动力源</a></li> <li><a title=\"机器人学\">驱动</a></li> <li><a title=\"机器人学\">感应</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"Mobile robot navigation（页面不存在）\">导航</a></th><td class=\"navbox-list\"> <ul><li><a title=\"手动遥控（页面不存在）\">手动遥控</a>、<a>遥控操作</a>或<a title=\"远程机器人\">远控自主</a></li> <li><a title=\"避障遥控（页面不存在）\">避障遥控</a></li> <li><a title=\"线控机器人（页面不存在）\">线控机器人</a></li> <li><a title=\"自主随机机器人（页面不存在）\">自主随机机器人</a></li> <li><a title=\"自动引导机器人（页面不存在）\">自动引导机器人</a></li> <li><a title=\"滑动自主（页面不存在）\">滑动自主</a></li> <li><a>自主机器人</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">研究</th><td class=\"navbox-list\"> <ul><li><a title=\"机器人学\">机器人学家</a></li> <li><a title=\"机器人的领域（页面不存在）\">机器人的领域</a></li> <li><a title=\"机器人演化（页面不存在）\">机器人演化</a></li> <li><a title=\"机器人工具组（页面不存在）\">机器人工具组</a></li> <li><a title=\"机器人模拟器（页面不存在）\">机器人模拟器</a></li> <li><a title=\"Suite（页面不存在）\">Suite</a></li> <li><a title=\"开源机器人学（页面不存在）\">开源</a></li> <li><a title=\"机器人软件（页面不存在）\">软件</a></li> <li><a title=\"适应性机器人学（页面不存在）\">适应性</a></li> <li><a title=\"Developmental robotics（页面不存在）\">开发</a></li> <li><a title=\"机器人范式（页面不存在）\">范式</a></li> <li><a title=\"普适机器人（页面不存在）\">普适</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"3\"> <ul><li> <b><a title=\"Category:机器人学\">分类</a></b></li> <li> <b><a href=\"https://commons.wikimedia.org/wiki/Category:Robotics\">共享资源</a></b></li> <li> <b><a title=\"Portal:机器人学\">主题</a></b></li> <li> <b><a title=\"WikiProject:机器人学\">专题</a></b></li></ul> </td></tr></tbody></table>"
+      },
+      {
+        "title": "机动机器人与无人机",
+        "format": "text/html",
+        "sha256": "44204459cb1539e9b5ac315e666594ad3219bac6dc0db2d1475d56262becfacc",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">机动机器人与<a>无人机</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">地面</th><td class=\"navbox-list\"> <ul><li><a>无人地面载具(UGV)</a></li> <li><a title=\"自动导引车\">自动导引载具(AGV)</a></li> <li><a title=\"自动驾驶汽车\">无人驾驶汽车</a></li> <li><a title=\"自动列车运行装置\">自动列车运行装置(ATO)</a></li></ul> <table class=\"navbox-subgroup\"><tbody><tr><th scope=\"row\" class=\"navbox-group\">步行</th><td class=\"navbox-list\"> <ul><li><a>类人型机器人</a></li> <li><a>人形机器人</a></li> <li><a title=\"六腿机器人（页面不存在）\">六腿机器人</a></li></ul> </td></tr></tbody></table> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">大气飞行</th><td class=\"navbox-list\"> <ul><li><a title=\"无人飞行载具\">无人飞行载具(UAV)</a></li> <li><a title=\"大气飞行机器人（页面不存在）\">大气飞行机器人</a></li> <li><a title=\"直升摄影机（页面不存在）\">直升摄影机</a></li> <li><a title=\"无人战斗航空载具\">无人战斗航空载具(UCAV)</a></li> <li><a>扑翼机</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">水下</th><td class=\"navbox-list\"> <ul><li><a title=\"无人水下载具\">无人水下载具(UUV)</a></li> <li><a title=\"自主水下载具\">自主水下载具(AUV)</a></li> <li><a title=\"遥控潜水器\">遥控潜水器(ROUV)</a></li> <li><a>水下滑翔机</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">水面</th><td class=\"navbox-list\"> <ul><li><a title=\"无人水面载具\">无人水面载具(USV)</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">太空飞行</th><td class=\"navbox-list\"> <ul><li><a>无人太空载具</a></li> <li><a>机器人太空船</a></li> <li><a>机器人望远镜</a></li> <li><a title=\"空间探测器\">太空探测器</a></li> <li><a>货运飞船</a> <ul><li><a title=\"国际太空站无人发射任务列表\">列表</a></li></ul></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

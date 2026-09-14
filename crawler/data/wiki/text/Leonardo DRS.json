@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "DRS技术公司",
+    "keyword": "DRS技术公司",
+    "qid": "Q112038007"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Leonardo DRS",
+    "article_title": "Leonardo DRS",
+    "page_id": 17450792,
+    "revision_id": 1359716696,
+    "revision_time": "2026-06-16T20:15:57Z",
+    "revision_sha1": "c9a9fb6a585daebbdcef76c720aa14a0bbd86b97",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1359716696",
+    "collected_at": "2026-08-20T23:41:21+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Leonardo DRS</span></span>",
+    "html": "<table class=\"infobox\"><caption>Leonardo DRS, Inc.</caption><tbody><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Formerly</th><td>DRS Technologies, Inc.</td></tr><tr><th scope=\"row\">Type</th><td><a>Public</a></td></tr><tr><th scope=\"row\"><a title=\"Ticker symbol\">Traded as</a></th><td><ul><li><a>Nasdaq</a>: <a href=\"https://www.nasdaq.com/market-activity/stocks/drs\">DRS</a></li><li><a>Russell 1000</a> component</li></ul></td></tr><tr><th scope=\"row\">Industry</th><td><a title=\"Arms industry\">Defense</a></td></tr><tr><th scope=\"row\">Founded</th><td>1968 (1968)</td></tr><tr><th scope=\"row\">Founders</th><td>Leonard Newman and David Gross</td></tr><tr><th scope=\"row\">Headquarters</th><td> <a>Arlington, Virginia</a>, U.S.</td></tr><tr><th scope=\"row\">Key people</th><td><a>William J. Lynn</a> (former Chairman &amp; CEO), John Baylouny (president &amp; CEO)</td></tr><tr><th scope=\"row\"><a title=\"Parent company\">Parent</a></th><td><a title=\"Leonardo (company)\">Leonardo S.p.A.</a> (80.5%)</td></tr><tr><th scope=\"row\">Website</th><td><a href=\"http://leonardodrs.com\">leonardodrs.com</a></td></tr></tbody></table> <p><b>Leonardo DRS, Inc.</b> is a United States–based defense contractor. Originally founded as <b>DRS Technologies, Inc.</b> and traded on the <a title=\"New York Stock Exchange\">NYSE</a>, it was acquired by Leonardo's predecessor Finmeccanica in 2008. Leonardo DRS provides advanced defense technologies and systems primarily to the U.S. military. </p> <h2>History</h2> <p>Diagnostic/Retrieval Systems, Inc (DRS) was founded in 1968 by Leonard Newman and David Gross, two engineers working for <a>Loral Corporation</a>. The two were working on signal processing techniques for anti-submarine warfare. When Loral chose to pursue other technology, Newman and Gross founded DRS to continue their research, which ultimately led to development of the <a>AN/SQR-17</a> passive submarine detection system, a product still used today. </p><p>DRS went public in 1981 and acquired its first company in 1984. By 1994, DRS set a goal to become a mid-tier defense contractor, defined by $500 million in sales – notwithstanding that DRS at the time had only $58M in sales. Also in 1994, Mark Newman, son of founder Leonard Newman, became company president and CEO after having joined the company in 1973. He was named chairman when his father retired in 1995. Six years later, at the turn of the century, DRS reached the $391 million sales level, and in 2004 surpassed the $1 billion sales mark. </p><p>DRS was acquired by the Italian conglomerate Finmeccanica S.p.A. (now <a title=\"Leonardo (company)\">Leonardo S.p.A.</a>) in 2008. In 2012, former <a>United States Deputy Secretary of Defense</a>, <a>William J. Lynn III</a> was appointed CEO of Finmeccanica North America DRS, replacing Mark Newman, who held the position since 1994. </p><p>In June 2022 the US subsidiary of the Italian defense conglomerate <a title=\"Leonardo (company)\">Leonardo</a>, Leonardo DRS, agreed to an all share acquisition of the US subsidiary of <a>RADA Electronic Industries</a>. The new Leonardo subsidiary will be listed on the <a>Nasdaq</a> and <a>Tel Aviv</a> stock exchanges under the name DRS with RADA shareholders keeping 19.5% of the combined business and Leonardo holding the remainder. </p> <h2>Products</h2> <h3>Advanced Trainer</h3> <ul><li><a>Leonardo DRS T-100 Integrated Training System</a></li> <li>M1000 Trailer, part of the <a>Heavy Equipment Transport System</a></li></ul> <h3>Drone</h3> <ul><li><a>DRS RQ-15 Neptune</a></li> <li><a>DRS Sentry HP</a></li></ul> <h2>See also</h2> <ul><li><a>Top 100 US Federal Contractors</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://www.leonardodrs.com\">Official website</a></li> <li>Business data for Leonardo DRS, Inc.: <ul><li><a href=\"https://www.google.com/finance/quote/DRS:NASDAQ\">Google</a></li><li><a href=\"https://www.sec.gov/cgi-bin/browse-edgar?action=getcompany&amp;CIK=1833756\">SEC filings</a></li><li><a href=\"https://finance.yahoo.com/quote/DRS\">Yahoo!</a></li></ul></li></ul>",
+    "navboxes": [
+      {
+        "title": "Leonardo",
+        "format": "text/html",
+        "sha256": "377b2147aedc3c1a5a70caac9b97e8cb52f229b5be7c7be53accb052dce0a5fe",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"Leonardo (company)\">Leonardo</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">Subsidiaries</th><td class=\"navbox-list\"> <ul><li><a>AgustaWestland</a></li> <li><a>Alenia Aermacchi</a></li> <li><a>Avio</a></li> <li><a>Leonardo DRS</a></li> <li><a>OTO Melara</a></li> <li><a>Selex ES</a> <ul><li><a>SELEX Sistemi Integrati</a></li></ul></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Joint ventures</th><td class=\"navbox-list\"> <ul><li><a title=\"ATR (aircraft manufacturer)\">ATR</a></li> <li><a>Bell Agusta Aerospace Company</a></li> <li><a>Hensoldt</a></li> <li><a>MBDA</a></li> <li><a>NGL Prime</a></li> <li><a title=\"Quadrics (company)\">Quadrics</a></li> <li><a>Panavia Aircraft</a></li> <li><a>SuperJet International</a></li> <li><a>Telespazio</a> <ul><li><a>Telespazio VEGA UK</a></li> <li><a title=\"Telespazio Germany\">Telespazio VEGA Deutschland</a></li></ul></li> <li><a>Thales Alenia Space</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">People</th><td class=\"navbox-list\"> <ul><li><a title=\"Giovanni De Gennaro (police officer)\">Giovanni De Gennaro</a></li> <li><a>Pier Francesco Guarguaglini</a></li> <li><a>Mauro Moretti</a></li> <li><a>Giuseppe Orsi</a></li> <li><a>Alessandro Profumo</a></li> <li><a>Guido Venturoni</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

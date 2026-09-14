@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M9反坦克枪榴弹",
+    "keyword": "M9反坦克枪榴弹",
+    "qid": "Q231535"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M9",
+    "article_title": "M9",
+    "page_id": 477049,
+    "revision_id": 92530748,
+    "revision_time": "2026-05-04T15:40:49Z",
+    "revision_sha1": "e8839e6b33f4d2aa15ae436efefd459a2e777aa5",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92530748&variant=zh-cn",
+    "collected_at": "2026-08-20T23:51:15+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M9</span></span>",
+    "html": "<table class=\"infobox\"> <tbody><tr> <th colspan=\"3\">导航 </th></tr> <tr> <td> </td> <td><a>L9</a> </td> <td> </td></tr> <tr> <td><a>M8</a> </td> <td><b>M9</b> </td> <td><a>M10</a> </td></tr> <tr> <td> </td> <td><a>N9</a> </td> <td> </td></tr> <tr> <td><b>M9</b> </td> <td>- </td> <td><a title=\"9M（页面不存在）\">9M</a><b></b> </td></tr></tbody></table> <p><b>M9</b>可以指： </p> <ul><li><a title=\"M9 (球状星团)\">M9</a>，一个<a>球状星团</a></li> <li><a>贝瑞塔M9手枪</a>，<a title=\"美国军队\">美军</a>制式手枪，由著名的<a>贝瑞塔92手枪</a>衍生而成</li> <li><a>M9刺刀</a>，美军制式<a>刺刀</a></li> <li><a>M9反坦克枪榴弹</a>，美军二战反坦克枪榴弹</li> <li><a title=\"巴祖卡火箭筒\">M9“巴祖卡”火箭</a>，巴祖卡火箭筒改进型</li> <li><a title=\"M2半履带车\">M9半履带车</a>，M2半履带车衍生型</li> <li><a>T40/M9驱逐战车</a>，一款美军未开发完成的驱逐战车</li> <li><a title=\"M9 Gernsback（页面不存在）\">M9 Gernsback</a>，<a>轻小说</a>《<a>惊爆危机</a>》系列中的虚构兵器机器人</li> <li><a title=\"徕卡 M9（页面不存在）\">徕卡 M9</a>，徕卡公司的一款M接口数码旁轴相机</li> <li><a>魅族 M9</a>，一款<a>Android</a>智能手机</li> <li><a>HTC One M9</a>，一款<a>Android</a>智能手机</li> <li><a>M9公路 (俄罗斯)</a>，代号“波罗的海”</li> <li><a title=\"M9公路 (亚美尼亚)（页面不存在）\">M9公路 (亚美尼亚)</a>（<a>亚美尼亚语</a>：Մ9）</li> <li><a title=\"明斯克环状公路（页面不存在）\">明斯克环状公路</a>，编号M9</li> <li><a title=\"M9高速公路 (巴基斯坦)（页面不存在）\">M9高速公路 (巴基斯坦)</a></li> <li><a>名侦探柯南：水平线上的阴谋</a> ， 名侦探柯南第九部剧场版，简称名侦探柯南 M9(Movie9)，</li> <li>m9：源自日本2ch论坛的用语，用来表示“用食指指人”。</li></ul>",
+    "navboxes": []
+  }
+}

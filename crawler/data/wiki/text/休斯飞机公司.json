@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "休斯飞机公司",
+    "keyword": "休斯飞机公司",
+    "qid": "Q196253"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "休斯飞机公司",
+    "article_title": "休斯飞机公司",
+    "page_id": 274613,
+    "revision_id": 92255481,
+    "revision_time": "2026-04-12T08:44:01Z",
+    "revision_sha1": "94864096cedcbeba25780e1dcf5008bcf9473810",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92255481&variant=zh-cn",
+    "collected_at": "2026-08-20T08:31:53+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">休斯飞机公司</span></span>",
+    "html": "<p><b>休斯飞机公司</b>（Hughes Aircraft）曾是<a>美国</a>一家主要的<a title=\"防务（页面不存在）\">防务</a>和<a>航天</a>公司，包括<a title=\"休斯太空与通讯公司（页面不存在）\">休斯太空与通讯公司</a>和<a title=\"休斯直升机公司（页面不存在）\">休斯直升机公司</a>。由<a>霍华德·休斯</a>在1932年创建。在1980年代以后由于被分拆、并购而不再存在。 </p> <figure><figcaption>休斯飞机公司的商标</figcaption></figure> <p>休斯飞机公司是<a>美国空军</a>的主要<a>导弹</a>供应商之一，著名产品包括<a title=\"AIM-4（页面不存在）\">AIM-4</a>、<a>AIM-120</a>等。休斯飞行器还于1960年制造了世界上第一个实用<a>激光器</a>，并设计大量的光电系统、<a>雷达</a>系统、飞行器<a title=\"电子计算机\">计算机</a>系统、导弹系统和用于太空飞行的<a title=\"离子推进器\">离子推进发动机</a>等。 </p><p>休斯飞机公司1985年被<a>通用汽车</a>以50亿<a>美元</a>收购，和其名下的<a title=\"Delco电气（页面不存在）\">Delco电气</a>及<a title=\"休斯网络系统（页面不存在）\">休斯网络系统</a>整合为<a title=\"休斯电子（页面不存在）\">休斯电子</a>。在随后的约二十年间，通用汽车将原休斯名下的产业逐步出售。 </p> <figure><figcaption>休斯电子的商标</figcaption></figure> <p>休斯电子于1994年推出<a>DirecTV</a>。DirecTV与休斯网络系统于2003年被<a>新闻集团</a>收购。2006年，SkyTerra通讯公司收购了休斯网络系统100%的控股权。尽管历经多次并购，休斯网络系统目前仍然使用休斯此名字。 </p><p>休斯飞机公司原在<a>南加州</a>的工厂，现在为电影制作公司“<a>梦工厂</a>”所使用。 </p> <h2>休斯直升机</h2> <figure><figcaption>休斯TH-55 Osage</figcaption></figure> <p>休斯直升机始于1957年。休斯直升机制造过大量的直升机，其最著名的产品为H-17、O/AH-6、<a title=\"AH-64\">AH-64阿帕奇</a>。 </p><p>1984年休斯直升机被麦克唐纳·道格拉斯以5亿美元收购，成为<a title=\"麦道直升机公司\">麦克唐纳·道格拉斯直升机</a>。1996年随<a>麦克唐纳·道格拉斯</a>并入<a>波音</a>成为<a title=\"波音旋翼机系统\">波音直升机</a>，最终成为<a title=\"波音防务、空间与安全\">波音集成防御系统:</a>的一部分。1999年原麦克唐纳·道格拉斯直升机的民用部门被波音剥离成为MD直升机控股公司。MD直升机控股公司又于2005年被Patriarch Partners投资公司收购成为MD直升机公司。 </p> <h2>休斯太空与通讯公司</h2> <p>休斯太空与通讯公司创建于1963年。 </p> <figure><figcaption>休斯制造的月球着陆器</figcaption></figure> <p>休斯太空与通讯公司的知名产品包括1963年发射的世界上第一颗<a>地球同步卫星</a>，1966年发射的世界上第一颗地球同步<a>气象卫星</a>，1966年发射的探索者一号月球登陆舱，1978年的<a title=\"先驱者计划\">先锋号</a><a>金星</a>探测器，<a>伽利略号</a><a>木星</a>探测器。休斯太空与通讯公司还制造了大量的军用和民用<a>卫星</a>。截至2000年，世界上40%的<a>人造卫星</a>是休斯太空与通讯公司的产品。 </p>",
+    "navboxes": [
+      {
+        "title": "休斯飞机公司 · 休斯直升机",
+        "format": "text/html",
+        "sha256": "ef97b240f6825368cf8556cff2ed5ee9732e014fdd99c6ec0032031cf1c9d25e",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>休斯飞机公司</a> · <a title=\"休斯直升机（页面不存在）\">休斯直升机</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">固定翼飞机</th><td class=\"navbox-list\"> <ul><li><a title=\"休斯H-1型竞速飞机\">H-1</a></li> <li><a title=\"Hughes D-2（页面不存在）\">D-2/XP-73/XA-37</a></li> <li><a title=\"休斯H-4大力神\">H-4 \"Spruce Goose\"</a></li> <li><a title=\"Hughes XF-11（页面不存在）\">XF-11</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">实验直升机</th><td class=\"navbox-list\"> <ul><li><a title=\"休斯 XH-17\">XH-17</a></li> <li><a title=\"休斯 XV-9\">XV-9</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">民用直升机</th><td class=\"navbox-list\"> <ul><li><a title=\"Hughes TH-55 Osage（页面不存在）\">269</a></li> <li><a title=\"Sikorsky S-300（页面不存在）\">300</a></li> <li><a title=\"MD Helicopters MD 500（页面不存在）\">500</a></li> <li><a title=\"MD Helicopters MD 500（页面不存在）\">530F</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">军用直升机</th><td class=\"navbox-list\"> <ul><li><a title=\"TH-55 欧塞奇直升机\">TH-55</a></li> <li><a title=\"OH-6A 卡尤斯直升机\">OH-6</a></li> <li><a title=\"MH-6直升机\">MH-6</a></li> <li><a title=\"MD 500防卫者式直升机\">防卫者式</a></li> <li><a title=\"AH-64阿帕契直升机\">AH-64</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">通信卫星</th><td class=\"navbox-list\"> <ul><li><a title=\"Intelsat I（页面不存在）\">Intelsat I</a></li> <li><a title=\"Syncom（页面不存在）\">Syncom</a></li> <li><a title=\"Tracking and Data Relay Satellite（页面不存在）\">TDRS</a></li> <li><a title=\"静止环境观测卫星\">GOES</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">宇宙飞船</th><td class=\"navbox-list\"> <ul><li><a>测量员1号</a></li> <li><a title=\"先驱者金星计划\">先驱者金星</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">航空电子/火控</th><td class=\"navbox-list\"> <ul><li><a title=\"Hughes MA-1（页面不存在）\">Hughes MA-1</a></li> <li><a title=\"AN/AWG-9（页面不存在）\">AWG-9</a></li> <li><a title=\"AN/APG-63 radar family（页面不存在）\">APG-63</a></li> <li><a title=\"AN/APG-65雷达\">APG-65</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">导弹</th><td class=\"navbox-list\"> <ul><li><a title=\"AIM-54凤凰导弹\">AIM-54</a></li> <li><a title=\"AIM-120先进中程空对空导弹\">AIM-120</a></li> <li><a title=\"BGM-71拖式导弹\">BGM-71</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">鱼雷</th><td class=\"navbox-list\"> <ul><li><a title=\"Mk 48型鱼雷\">Mk 48</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "导弹发射设施",
+    "keyword": "导弹发射设施",
+    "qid": "Q853409"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "导弹发射井",
+    "article_title": "导弹发射井",
+    "page_id": 2745267,
+    "revision_id": 74684529,
+    "revision_time": "2022-11-19T13:36:17Z",
+    "revision_sha1": "caae0b4c4f22094b12ab9926696007b6b838358c",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=74684529&variant=zh-cn",
+    "collected_at": "2026-08-21T00:42:43+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">导弹发射井</span></span>",
+    "html": "<figure><figcaption>导弹发射井基地</figcaption></figure> <p><b>导弹发射井</b>是一种地下设施，<a>导弹</a>被垂直安装在其中供随时发射，多用于搭载<a>核弹头</a>的<a>洲际弹道导弹</a>发射。 </p><p>在<a>冷战</a>时期，<a>苏联</a>与<a>美国</a>为了保证自身的洲际弹道导弹不被对方摧毁，因此将导弹转移至地下，开始建造导弹发射井。这种设施可以为导弹提供一定的防御，战时可以将导弹快速发射。 </p><p>随着导弹精度的不断提高，导弹发射井由于位置固定，容易被侦查并摧毁，因此<a>中国</a>军方修建了<a>地下长城</a>，导弹可以在地下的隧道网络进行机动来转移发射位置。 </p> <ul> <li> <a title=\"LGM-25C泰坦二型洲际弹道导弹（页面不存在）\">LGM-25C泰坦二型洲际弹道导弹</a>从井中发射 </li> <li> <a title=\"LGM-30洲际弹道导弹\">LGM-30B义勇兵二型洲际弹道导弹</a>从井中发射 </li> <li> <a title=\"LIM-49斯巴达人防空导弹（页面不存在）\">LIM-49斯巴达人防空导弹</a>从井中发射 </li> <li> <a title=\"LGM-118A维和者导弹\">LGM-118A维和者洲际弹道导弹</a>从井中发射 </li> <li> 位于乌克兰的前苏联战略导弹部队博物馆内展出的一处<a>RT-23</a>(北约代号SS-24 Scalpel （手术刀）)发射井盖 </li> </ul>",
+    "navboxes": [
+      {
+        "title": "人造或与人有关的地下设施",
+        "format": "text/html",
+        "sha256": "58da233add5732c2122aaf74eae28a78f2395eacc9c46c9596b84e58ac1cd867",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">人造或与人有关的<a title=\"地下设施（页面不存在）\">地下设施</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">自然形成</th><td class=\"navbox-list\"> <ul><li><a>洞穴</a></li> <li><a title=\"石灰阱\">天然井</a></li> <li><a>石洞</a></li> <li><a title=\"地陷\">沉洞</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">民用设施</th><td class=\"navbox-list\"> <ul><li><a>地下室</a></li> <li><a title=\"穹窿形墓穴（页面不存在）\">穹窿形墓穴</a></li> <li><a title=\"钻孔 (地质学)（页面不存在）\">钻孔</a></li> <li><a>地下墓穴</a></li> <li><a>地牢</a></li> <li><a title=\"半地穴式房屋（页面不存在）\">半地穴式房屋</a></li> <li><a title=\"干井（页面不存在）\">干井</a></li> <li><a title=\"地下住所（页面不存在）\">地下住所</a></li> <li><a title=\"Erdstall（页面不存在）\">Erdstall</a></li> <li><a title=\"Fogou（页面不存在）\">Fogou</a></li> <li><a title=\"地下宫殿（页面不存在）\">地下宫殿</a></li> <li><a>窨井</a></li> <li><a>地铁</a></li> <li><a title=\"石窟陵墓（页面不存在）\">石窟陵墓</a></li> <li><a title=\"根菜作物窖（页面不存在）\">根菜作物窖</a></li> <li><a>隧道</a></li> <li><a title=\"公用设施地下室（页面不存在）\">公用设施地下室</a></li> <li><a>地下街</a></li> <li><a>井</a></li> <li><a title=\"酒窖 (设施)（页面不存在）\">酒窖</a></li> <li><a>秘密通道</a></li> <li><a>半地下室</a></li> <li><a>阶梯井</a></li> <li><a>防风窖</a></li> <li><a>走私地道</a></li> <li><a title=\"隧道通风\">隧道通风井</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">军事设施</th><td class=\"navbox-list\"> <ul><li><a>防空洞</a></li> <li><a>地堡</a></li> <li><a title=\"爆炸避难所（页面不存在）\">爆炸避难所</a></li> <li><a title=\"暗炮台（页面不存在）\">暗炮台</a></li> <li><a>放射性落尘避难所</a></li> <li><a>导弹发射井</a></li> <li><a title=\"地下基地（页面不存在）\">地下基地</a></li> <li><a title=\"地下机库（页面不存在）\">地下机库</a></li> <li><a title=\"蛛网形散兵坑（页面不存在）\">蛛网形散兵坑</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"采矿业\">采矿</a>、<a>沙石场</a>、或<a title=\"地下工程（页面不存在）\">地下工程</a></th><td class=\"navbox-list\"> <ul><li><a>岩雕建筑</a></li> <li><a title=\"地下公用设施工程（页面不存在）\">地下公用设施工程</a></li> <li><a title=\"隧道施工（页面不存在）\">隧道施工</a></li> <li><a title=\"矿井通风（页面不存在）\">矿井通风</a></li> <li><a title=\"地下硬岩开采（页面不存在）\">地下硬岩开采</a></li> <li><a title=\"地下软岩开采（页面不存在）\">地下软岩开采</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">相关主题</th><td class=\"navbox-list\"> <ul><li><a>穴居人</a></li> <li><a title=\"马斯特里赫特洞穴（页面不存在）\">马斯特里赫特洞穴</a></li> <li><a>民事防护</a></li> <li><a>库伯佩地</a></li> <li><a title=\"休士顿地下道系统（页面不存在）\">休士顿地下道系统</a></li> <li><a title=\"采石场酒窖系统（页面不存在）\">采石场酒窖系统</a></li> <li><a>地道战</a></li> <li><a title=\"隧道路网（页面不存在）\">隧道路网</a></li> <li><a>堑壕战</a></li> <li><a title=\"地下生活（页面不存在）\">地下生活</a></li> <li><a>北京地下城</a></li> <li><a>蒙特利尔地下城市</a></li> <li><a title=\"矿脉探勘（页面不存在）\">矿脉探勘</a></li> <li><a title=\"巴黎的矿产（页面不存在）\">巴黎的矿产</a></li> <li><a title=\"鼹鼠人（页面不存在）\">鼹鼠人</a></li> <li><a title=\"那不勒斯地下地热带（页面不存在）\">那不勒斯地下地热带</a></li> <li><a>坑道战</a></li> <li><a title=\"伦敦地下设施（页面不存在）\">伦敦地下设施</a></li> <li><a title=\"托雷多地下设施（页面不存在）\">托莱多地下设施</a></li> <li><a title=\"地下作战（页面不存在）\">地下作战</a></li> <li><a>地底人</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

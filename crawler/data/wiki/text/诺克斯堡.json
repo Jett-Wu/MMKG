@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "诺克斯堡",
+    "keyword": "诺克斯堡",
+    "qid": "Q983650"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "诺克斯堡",
+    "article_title": "诺克斯堡",
+    "page_id": 735881,
+    "revision_id": 91015220,
+    "revision_time": "2026-01-07T01:24:25Z",
+    "revision_sha1": "8bccec74c043213d1a094efc70d4f4911c90d0ef",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91015220&variant=zh-cn",
+    "collected_at": "2026-08-20T15:39:51+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">诺克斯堡</span></span>",
+    "html": "<figure><figcaption>诺克斯堡空拍图</figcaption></figure> <figure><figcaption>位置图</figcaption></figure> <p><b>诺克斯堡</b>（英语：Fort Knox）是<a>美国陆军</a>的一处基地，位于<a>肯塔基州</a><a title=\"布利特县 (肯塔基州)\">布利特县</a>、<a title=\"哈丁县 (肯塔基州)\">哈丁县</a>和<a title=\"米德县 (肯塔基州)\">米德县</a>境内，面积约441<a>平方公里</a>。 </p><p>美国陆军征兵司令部、美国陆军预备军官训练团、<a title=\"乔治·巴顿将军纪念馆（页面不存在）\">乔治·巴顿将军纪念馆</a>和储放美国<a>国库</a>黄金的<a title=\"美国金库（页面不存在）\">美国金库</a>等机构均位于该地。亦曾为美国陆军装甲中心、美国陆军装甲学校所在地。 </p> <h2>外部链接</h2> <ul><li><a href=\"https://web.archive.org/web/20030409073930/http://www.knox.army.mil/\">US Army Armor Center, Fort Knox, KY</a></li> <li><a href=\"http://terraserver.microsoft.com/image.aspx?T=1&amp;S=12&amp;Z=16&amp;X=738&amp;Y=5241&amp;W=1&amp;qs=%7cfort+knox%7ckentucky%7c,\">Satellite photo of the Fort Knox Bullion Depository, click to enlarge</a>（<a href=\"//web.archive.org/web/20070701224547/http://terraserver.microsoft.com/image.aspx?T=1&amp;S=12&amp;Z=16&amp;X=738&amp;Y=5241&amp;W=1&amp;qs=%7cfort+knox%7ckentucky%7c,\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li> <li><a href=\"https://web.archive.org/web/20070628163408/http://www.pattonuncovered.com/index.htm\">Patton Museum of Cavalry and Armor (at Fort Knox)</a></li> <li><a href=\"https://web.archive.org/web/20060215202425/http://www.knox.army.mil/IMA/sites/about/history.asp\">Fort Knox history</a></li> <li><a href=\"http://www.militaryinstallations.dod.mil/ismart/MHF-MI/isw/search.do?programID=&amp;branchID=ARMY&amp;installationID=2710&amp;countryID=US&amp;stateID=KY&amp;postalCode=&amp;distance=25&amp;x=57&amp;y=17\">Official Base information from the DOD Military Installations website</a></li> <li><a href=\"http://www.knoxmwr.com/\">Fort Knox Morale, Welfare, and Recreation</a>（<a href=\"//web.archive.org/web/20071221043720/http://www.knoxmwr.com/\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <p><br> </p>",
+    "navboxes": [
+      {
+        "title": "美国陆军训练与准则司令部（TRADOC）",
+        "format": "text/html",
+        "sha256": "5d1f484fde70db65cd305565f2bdc4524cf25dba50f65db1225379020631b2f1",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"><a>美国陆军训练与准则司令部</a>（TRADOC）</th></tr><tr><th scope=\"row\" class=\"navbox-group\">附属司令部</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军参军司令部（页面不存在）\">参军司令部</a></li> <li><a title=\"美国陆军军事训练中心（页面不存在）\">军事训练中心</a></li> <li><a title=\"美国陆军联合兵种司令部\">联合兵种中心</a></li> <li><a title=\"美国陆军联合兵种支援司令部（页面不存在）\">联合兵种支援司令部</a> / <a title=\"支援中心（页面不存在）\">支援中心</a></li> <li><a title=\"美国陆军训练与条令司令部分析中心（页面不存在）\">分析中心</a></li></ul> </td><td rowspan=\"3\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">基地</th><td class=\"navbox-list\"> <ul><li><a>阿伯丁试验场</a></li> <li><a title=\"卡莱尔兵营（页面不存在）\">卡莱尔兵营</a></li> <li><a title=\"贝尔堡 (美国)（页面不存在）\">贝尔堡</a></li> <li><a>班宁堡</a></li> <li><a title=\"尤斯蒂斯堡（页面不存在）\">尤斯蒂斯堡</a></li> <li><a>戈登堡</a></li> <li><a title=\"瓦丘卡堡（页面不存在）\">瓦丘卡堡</a></li> <li><a title=\"杰克逊堡基地\">杰克逊堡</a></li> <li><a>欧文堡国家训练中心</a></li> <li><a>诺克斯堡</a></li> <li><a>莱文沃思堡</a></li> <li><a title=\"李堡（页面不存在）\">李堡</a></li> <li><a>伦纳德伍德堡</a></li> <li><a>鲁克尔堡</a></li> <li><a>锡尔堡</a></li> <li><a title=\"蒙特利堡（页面不存在）\">蒙特利堡</a></li> <li><a>红石兵工厂</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">学校</th><td class=\"navbox-list\"> <ul><li><a title=\"美国陆军空中突击学校（页面不存在）\">空中突击学校</a></li> <li><a title=\"美国陆军防空炮兵学校（页面不存在）\">防空炮兵学校</a></li> <li><a title=\"美国陆军空降兵学校（页面不存在）\">空降兵学校</a></li> <li><a title=\"美国陆军装甲兵学校（页面不存在）\">装甲兵学校</a></li> <li><a title=\"美国陆军航空兵训练中心（页面不存在）\">航空兵学校</a></li> <li><a title=\"美国陆军基础训练\">新兵训练</a></li> <li><a title=\"美国陆军生化兵学校（页面不存在）\">生化兵学校</a></li> <li><a>美国陆军狙击兵学校</a></li> <li>格斗学校</li> <li><a title=\"美国陆军指挥参谋学院\">指挥参谋学院</a></li> <li><a title=\"美国国防语言学院\">国防语言学院</a></li> <li><a title=\"美国陆军工程兵学校（页面不存在）\">工程兵学校</a></li> <li><a title=\"美国陆军炮兵学校（页面不存在）\">炮兵学校</a></li> <li><a title=\"美国陆军步兵学校\">步兵学校</a></li> <li><a title=\"美国陆军情报中心（页面不存在）\">情报中心</a></li> <li><a title=\"美国陆军高级空降兵学校（页面不存在）\">高级空降兵学校</a></li> <li><a title=\"美国陆军后勤大学\">后勤大学</a></li> <li><a title=\"陆军山地作战学校（页面不存在）\">山地作战学校</a></li> <li><a title=\"陆军军官候选学校（页面不存在）\">军官候选学校</a></li> <li><a title=\"美国陆军探路者学校（页面不存在）\">探路者学校</a></li> <li><a title=\"美国陆军电力学校（页面不存在）\">电力学校</a></li> <li><a title=\"美国陆军军需学校（页面不存在）\">军需学校</a></li> <li><a>游骑兵学校</a></li> <li><a title=\"高级军事研修学校（页面不存在）\">高级军事研修学校</a></li> <li><a title=\"美国陆军军士长学院（页面不存在）\">军士长学院</a></li> <li><a title=\"美国陆军特种部队选拔与训练课程（页面不存在）\">特种部队选拔课程</a></li> <li><a title=\"士兵支援学院（页面不存在）\">士兵支援学院</a></li> <li><a title=\"美国陆军战争学院\">战争学院</a></li> <li><a title=\"美国陆军准尉候选学校（页面不存在）\">准尉候选学校</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Fort Lee (military base)",
+    "keyword": "Fort Lee (military base)",
+    "qid": "Q29034113"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "美國陸軍軍械彈藥和電子維修學校",
+    "article_title": "美國陸軍軍械彈藥和電子維修學校",
+    "page_id": 9289246,
+    "revision_id": 89939608,
+    "revision_time": "2025-11-12T05:30:09Z",
+    "revision_sha1": "688f3c0e99a69e737524479df0540f1181548005",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=89939608&variant=zh-cn",
+    "collected_at": "2026-08-21T02:08:03+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">美国陆军军械弹药和电子维修学校</span></span>",
+    "html": "<p>美国陆军军械弹药和电子维修学校（The United States Army Ordnance Munitions and Electronic Maintenance School，简称OMEMS），别称美国陆军兵工学校，1952年初，建立于<a>红石兵工厂</a>，原名“陆军军械导弹学校”（Ordnance Guided Missile School，OGMS），其使命是训练军人和平民安全地解除和拆除爆炸物以及修理和维护电子、导弹和弹药系统。2011年并入<a title=\"美国陆军军械学校（页面不存在）\">美国陆军军械学校</a>，同时搬入<a>弗吉尼亚州</a>的<a title=\"李堡 (军事基地)（页面不存在）\">李堡</a>。 </p> <h2>参考来源</h2>",
+    "navboxes": []
+  }
+}

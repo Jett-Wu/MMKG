@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M56土狼式涡轮发烟车",
+    "keyword": "M56土狼式涡轮发烟车",
+    "qid": "Q10851510"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M56土狼式渦輪發煙車",
+    "article_title": "M56土狼式渦輪發煙車",
+    "page_id": 937012,
+    "revision_id": 91886772,
+    "revision_time": "2026-03-14T15:26:16Z",
+    "revision_sha1": "e5ca3a1e0bdc85cfc5b1f0ccdc81a08e4bbf56cd",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91886772&variant=zh-cn",
+    "collected_at": "2026-08-21T00:09:57+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M56土狼式涡轮发烟车</span></span>",
+    "html": "<figure><figcaption>最前端为<a>中华民国陆军</a>的M56土狼式涡轮发烟车</figcaption></figure> <p><b>M56土狼式涡轮发烟车</b>(M56 Coyote Smoke Generator)，是一套安置在<a title=\"悍马 (军用汽车)\">M1113悍马车</a>上的野战烟幕施放系统。 </p> <h2>历史</h2> <ul><li>1994年，由Robotic Systems Technology研发。</li> <li>1995年，得到美军生产合约。</li> <li>1996年，通过认证测试。</li> <li>1997年，先行拨交8辆M56给美军化学兵学校。</li> <li>1998年，拨交18辆给<a>美军</a>82空降师。</li></ul> <h2>性能</h2> <p>M56以悍马车为底盘，机动力颇高。人员可在车内操作整套机械发烟系统，装置于车辆后段，以一具涡轮发动机运转产生高温（500度）雾化烟雾油与石墨粉的方式，产生烟幕。烟幕能对光电磁波产生吸收，反射，散射的作用，进而妨碍红外线，<a>激光</a>，<a>雷达</a>等导引武器的效果，使敌攻击产生误差。因为高温，车后60米也严格禁止设置可燃物 </p> <ul><li>烟雾油产生白色烟雾，是针对0.40um至0.75um波长的<a>可见光</a>烟雾，一次可发烟100分钟。</li> <li><a>石墨</a>粉产生黑色烟雾，是针对0.75um至14um波长的<a>红外线</a>遮蔽烟雾，一次可发烟30分钟（两者的发烟口是不同的）。</li></ul> <h2>诸元</h2> <ul><li>战斗重量: 全载1455公斤。</li> <li>石墨喷量: 每分钟0.45至4.5公斤。</li> <li>雾油喷量: 每分钟0.25加仑至1加仑。</li> <li><a title=\"燃料箱\">油箱</a>容量: 124加仑（470升）。</li> <li>石墨容量: 163公斤。</li> <li>电流强度: 最大400安培。</li> <li>操作温度: 负32度至49度。</li></ul> <h2>使用国家</h2> <ul><li> <a>美国</a></li> <li> <a>中华民国</a>于2004年采购了一批M56，配置在陆军化学兵群，之后<a>汉光演习</a>的机场防护演习常派出作发烟展示。</li></ul> <h2>参考资料</h2> <ul><li><a href=\"https://web.archive.org/web/20090710034244/http://www.sunshine-project.org/incapacitants/jnlwdpdf/smoke_m56_coyote.pdf\">Smoke Generator (M56 Coyote)</a></li></ul>",
+    "navboxes": []
+  }
+}

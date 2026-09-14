@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "科希丘什科营",
+    "keyword": "科希丘什科营",
+    "qid": "Q113358398"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Camp Kościuszko",
+    "article_title": "Camp Kościuszko",
+    "page_id": 71417297,
+    "revision_id": 1365017122,
+    "revision_time": "2026-07-19T20:25:26Z",
+    "revision_sha1": "d245c2bf50a5d2940205b67a37715b2386cea25a",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1365017122",
+    "collected_at": "2026-08-21T03:23:15+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Camp Kościuszko</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Camp Kosciuszko</th></tr><tr><td colspan=\"2\"><i>Camp Kościuszko</i></td></tr><tr><td colspan=\"2\"><a>Poznań</a> in Poland</td></tr><tr><td colspan=\"2\">Polish Defense Minister <a>Mariusz Błaszczak</a>, U.S. Army Generals Darryl Williams &amp; John Kolasheski, Polish Gen. <a>Jarosław Mika</a> applaud as Camp Kościuszko is named</td></tr><tr><th colspan=\"2\">Site information</th></tr><tr><th scope=\"row\">Type</th><td><a>Military base</a>, HQ</td></tr><tr><th scope=\"row\">Owner</th><td> <a>Poland</a></td></tr><tr><th scope=\"row\">Operator</th><td> <a>United States</a></td></tr><tr><th scope=\"row\">Controlled by</th><td><a title=\"United States Army Installation Management Command\">IMCOM</a>-Europe</td></tr><tr><th colspan=\"2\">Location</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Coordinates</th><td><a href=\"https://geohack.toolforge.org/geohack.php?pagename=Camp_Ko%C5%9Bciuszko&amp;params=52.406415_N_16.895693_E_type:landmark_region:PL\">52°24′23″N 16°53′44″E / 52.406415°N 16.895693°E / 52.406415; 16.895693</a></td></tr><tr><th colspan=\"2\">Garrison information</th></tr><tr><th scope=\"row\">Garrison</th><td> <a title=\"V Corps (United States)\">V Corps</a></td></tr><tr><th scope=\"row\">Designations</th><td>V Corps HQ (Forward)</td></tr><tr><td colspan=\"2\"><b>Patron</b> <a>Tadeusz Kościuszko</a></td></tr></tbody></table> <p><b>Camp Kościuszko</b> is the <a title=\"V Corps (United States)\">US V Corps'</a> Forward Operating Station Poznań (FOS <a>Poznań</a>), <a>Poland</a> also denoted V Corps Headquarters (Forward). Forward Operating Station <a>Poznań</a> is the permanent headquarters for V Corps (Forward), which was announced in June 2022 by US President Joe Biden, as the eastern flank of the <a>NATO</a> alliance. The first permanent change of station (PCS) to Camp Kościuszko took place in February 2023. <a title=\"United States Army Installation Management Command\"> IMCOM-Europe</a> took responsibility for the garrison on 21 March 2023. </p><p>FOS Poznań was renamed Camp Kościuszko on 30 July 2022, for Thaddeus Kosciuszko (<a>Tadeusz Kościuszko</a>), a hero of the <a>American Revolutionary War</a> who is commemorated in <a title=\"Tadeusz Kościuszko\">the US</a> and Poland. </p> <h2>See also</h2> <ul><li><a>Fort Trump</a></li> <li><a>Operation Atlantic Resolve</a></li></ul> <h2>Notes</h2> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://www.flickr.com/photos/ministerstwoobronynarodowej/52250478717/in/album-72177720300938599/\">https://www.flickr.com/photos/ministerstwoobronynarodowej/52250478717/in/album-72177720300938599/</a> - General <a>Darryl A. Williams</a>, Commanding General, U.S. Army Europe and Africa, at opening ceremony</li></ul>",
+    "navboxes": [
+      {
+        "title": "United States Army Europe and Africa",
+        "format": "text/html",
+        "sha256": "9dbe3d5fbe2ca3b99942bcdf0281dd026746aae32d563912176275851e2b8459",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"3\"> <a>United States Army Europe and Africa</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">Corps</th><td class=\"navbox-list\"> <ul><li><a title=\"V Corps (United States)\">V Corps</a></li></ul> </td><td rowspan=\"5\"></td></tr><tr><th scope=\"row\" class=\"navbox-group\">Major bases</th><td class=\"navbox-list\"> <ul><li><a title=\"Grafenwoehr Training Area\">Grafenwöhr</a></li> <li><a title=\"Kaiserslautern Military Community\">Kaiserslautern</a></li> <li><a>Poznań</a></li> <li><a>Ramstein Air Base</a></li> <li><a title=\"Sembach Kaserne\">Sembach</a></li> <li><a title=\"Caserma Ederle\">Vicenza</a></li> <li><a title=\"Lucius D. Clay Kaserne\">Wiesbaden</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Supporting bases</th><td class=\"navbox-list\"> <ul><li><a>Ansbach</a></li> <li><a title=\"Panzer Kaserne\">Böblingen</a></li> <li><a title=\"Chièvres Air Base\">Chièvres</a></li> <li><a title=\"Darby Military Community\">Darby</a></li> <li><a title=\"RoAF 57th Air Base\">Mihail Kogălniceanu</a></li> <li><a title=\"Kelley Barracks\">Stuttgart</a></li> <li><a title=\"U.S. Army Garrison Bavaria\">Vilseck</a></li> <li><a title=\"Hohenfels, Bavaria\">Hohenfels</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Major units</th><td class=\"navbox-list\"> <ul><li><a>Southern European Task Force, Africa</a></li> <li><a>7th Army Training Command</a></li> <li><a>10th Army Air and Missile Defense Command</a></li> <li><a>21st Theater Sustainment Command</a></li> <li><a>56th Artillery Command</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Other units</th><td class=\"navbox-list\"> <ul><li><a>United States Army Europe Band and Chorus</a></li> <li><a>U.S. Army Corps of Engineers, Europe District</a></li> <li><a>US Army NATO Brigade</a></li> <li><a title=\"2nd Theater Signal Brigade (United States)\">2nd Theater Signal Brigade</a></li> <li><a title=\"66th Military Intelligence Brigade (United States)\">66th Military Intelligence Brigade</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Force Protection",
+    "keyword": "Force Protection",
+    "qid": "Q3277290"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Force protection",
+    "article_title": "Force protection",
+    "page_id": 8846262,
+    "revision_id": 1297634721,
+    "revision_time": "2025-06-27T13:35:22Z",
+    "revision_sha1": "4b6bcc1b32925c66140fd9c4a11fc7fa3be1e260",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1297634721",
+    "collected_at": "2026-08-21T03:43:52+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Force protection</span></span>",
+    "html": "<figure><figcaption><a>Port Security Unit</a> 305 simulate stopping an attack on an entry control point during a demonstration.</figcaption></figure> <p><b>Force protection</b> (<b>FP</b>) is the concept of protecting military personnel, family members, civilians, facilities, equipment and operations from threats or hazards in order to preserve <a title=\"Operational effectiveness\">operational effectiveness</a> and contribute to mission success. It is used as a doctrine by members of <a>NATO</a>. </p><p>The concept of force protection was initially created after the <a title=\"1983 Beirut barracks bombing\">Beirut barrack bombings</a> in <a>Lebanon</a> in 1983. With its <a>Cold War</a> focus toward potential adversaries employing large conventional military forces at the time (e.g., the <a>Soviet Union</a>, etc.), the <a title=\"United States Armed Forces\">U.S. military</a> had become complacent and predictable with regard to asymmetric attacks by state and non-state actors employing terrorist and guerrilla methodologies . As a result, during what were ostensibly peacekeeping operations by a U.S. Marine Corps landing force ashore in Lebanon in 1983, two explosives-laden civilian trucks were able to breach the perimeter of the Marines' containment area and detonate the <a title=\"Car bomb\">car bombs</a> adjacent to the Marines' billeting areas. </p><p>Force protection was subsequently implemented throughout the Defense Department (and later adopted by the Coast Guard) to ensure that such a scenario never happened to U.S. forces again. Force protection itself is characterized by changing protective tactics to avoid becoming predictable. </p> <h2>See also</h2> <ul><li><a>Pentagon Force Protection Agency</a></li> <li><a>Maritime Force Protection Unit</a></li> <li><a>United States Air Force Security Forces</a></li> <li><a>Force Protection Condition</a></li> <li><a>Base defense operations center</a></li> <li><a>Quick reaction force</a></li> <li><a>RNZAF Force Protection</a></li> <li><a title=\"People&#x27;s Liberation Army Rocket Force\">People's Liberation Army Rocket Force Special Operations Group</a>, a missile base guard unit</li> <li><a>Nuclear Protection and Security Corps</a></li></ul> <h2>References</h2> <p><br> </p>",
+    "navboxes": []
+  }
+}

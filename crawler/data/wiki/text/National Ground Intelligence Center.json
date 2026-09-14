@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "国家地面情报中心",
+    "keyword": "国家地面情报中心",
+    "qid": "Q6972945"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "National Ground Intelligence Center",
+    "article_title": "National Ground Intelligence Center",
+    "page_id": 5721020,
+    "revision_id": 1368466698,
+    "revision_time": "2026-08-09T05:36:37Z",
+    "revision_sha1": "443965a6b98b1a384290101b1e49e63c72b5e7d3",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1368466698",
+    "collected_at": "2026-08-20T16:18:55+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">National Ground Intelligence Center</span></span>",
+    "html": "<table class=\"infobox\"><caption>National Ground Intelligence Center<br>— NGIC —</caption><tbody><tr><td colspan=\"2\">Seal of the center</td></tr><tr><td colspan=\"2\"></td></tr><tr><th colspan=\"2\">Agency overview</th></tr><tr><th scope=\"row\">Formed</th><td>8 July 1994</td></tr><tr><th scope=\"row\">Headquarters</th><td><ul><li>Nicholson Building, Rivanna Station, <a title=\"Charlottesville, Virginia\">Charlottesville, VA</a></li></ul></td></tr><tr><th scope=\"row\">Motto</th><td><i>Intelligence Today for Tomorrow's Fight</i></td></tr><tr><th scope=\"row\">Employees</th><td><a title=\"Classified information\">Classified</a></td></tr><tr><th scope=\"row\">Annual budget</th><td><a title=\"Classified information\">Classified</a></td></tr><tr><th scope=\"row\">Agency executive</th><td><ul><li>COL Christopher C. Rankin</li></ul></td></tr><tr><th scope=\"row\">Parent agency</th><td><a>United States Army Intelligence and Security Command</a></td></tr><tr><th scope=\"row\">Website</th><td><a href=\"https://www.inscom.army.mil/msc/ngic.aspx\">Official site</a></td></tr></tbody></table> <p>The <b>National Ground Intelligence Center</b> (<b>NGIC</b>) is part of the <a>United States Army Intelligence and Security Command</a>. The NGIC provides scientific and technical intelligence (S&amp;T) and general military intelligence (GMI) on foreign ground forces in support of the warfighting commanders, force and material developers, Department of the Army, Department of Defense, and National-level decisionmakers. The NGIC also manages the Army's Foreign Materiel Exploitation Program and foreign material acquisition requirements, and constitutes a single authoritative source for comprehensive ground forces threats to the Army and other services. (Chapter 8, Army Field Manual 34–37, Preliminary Draft) </p><p>The center is located in northern <a>Albemarle County</a>, Virginia, just north of <a>Charlottesville</a>. It is approximately 100 miles (160 km) southwest of <a>Washington, D.C.</a>, and 85 miles (137 km) west of <a>Richmond, Virginia</a>. It also maintains a test and evaluation facility at <a>Aberdeen Proving Ground</a>, Maryland, co-located with the Army's <a title=\"Technical intelligence\">technical intelligence</a> unit, the <a>203rd Military Intelligence Battalion</a>. </p><p>NGIC was created on 8 July 1994, by merging the <a>US Army Foreign Science and Technology Center</a> (FSTC) and the <a title=\"US Army Intelligence and Threat Analysis Center (page does not exist)\">US Army Intelligence and Threat Analysis Center</a> (ITAC). The former headquarters of FSTC in Charlottesville, Virginia, became the headquarters of the new Center. (<a>INSCOM</a> Permanent Order 41-1, 3 June 1994) </p><p>The Air Force counterpart to NGIC is the <a>National Air and Space Intelligence Center</a>, located at <a>Wright-Patterson AFB</a>, Ohio. </p> <h2>External links</h2> <ul><li><a href=\"https://www.inscom.army.mil/MSC/NGIC.aspx\">Official website</a></li> <li><a href=\"http://www.fas.org/irp/doddir/army/fm34-37_97/8-chap.htm\">Chapter 8, \"National Ground Intelligence Center (NGIC),\"</a> FM 34-37M, Strategic, Departmental, and Operational IEW Operations, Preliminary Draft</li></ul> <p><a href=\"https://geohack.toolforge.org/geohack.php?pagename=National_Ground_Intelligence_Center&amp;params=38.156_N_78.415_W_\">38°09′22″N 78°24′54″W / 38.156°N 78.415°W / 38.156; -78.415</a> </p>",
+    "navboxes": []
+  }
+}

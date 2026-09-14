@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "M18烟雾弹",
+    "keyword": "M18烟雾弹",
+    "qid": "Q4653110"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "M18烟雾弹",
+    "article_title": "M18烟雾弹",
+    "page_id": 9351331,
+    "revision_id": 93587872,
+    "revision_time": "2026-07-21T11:08:25Z",
+    "revision_sha1": "1ab571d490a234a453e49a58e5a67d61aad9a8bb",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93587872&variant=zh-cn",
+    "collected_at": "2026-08-20T15:55:05+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">M18烟雾弹</span></span>",
+    "html": "<p><b>M18烟雾弹</b> (<a>英语</a>：M18 Colored Smoke Grenade) 是<a>美国</a>的<a>烟雾弹</a>，由1943年开始使用至今。 </p> <table class=\"infobox\"><tbody><tr><th colspan=\"2\"> M18烟雾弹 </th></tr><tr><td colspan=\"2\">M18烟雾弹</td></tr><tr><th scope=\"row\">类型</th><td><a>烟雾弹</a></td></tr><tr><th scope=\"row\">原产地</th><td> <a>美国</a></td></tr><tr><th colspan=\"2\">生产历史</th></tr><tr><th scope=\"row\">研发者</th><td>1943</td></tr><tr><th scope=\"row\">生产商</th><td>1943至今</td></tr><tr><th scope=\"row\">制造数量</th><td>3,800,000+</td></tr></tbody></table> <h2>设计</h2> <figure><figcaption>在伊拉克训练投掷M18的美军士兵。</figcaption></figure> <figure><figcaption> M18的内部结构。</figcaption></figure> <p>M18按烟雾颜色分为4个型号，G940 (绿色), G945 (黄色), G950 (红色) 和 G955 (紫色) 。由普通士兵投掷的M18，有效范围为35米。 </p> <ul> <li> </li> <li> </li> <li> </li> <li> </li> </ul> <h2>使用国</h2> <ul><li> <a>阿富汗</a></li> <li> <a>新西兰</a> </li> <li> <a>乌克兰</a> </li> <li> <a>美国</a></li></ul> <h3>前使用国</h3> <ul><li> <a>澳大利亚</a> </li></ul> <ul><li> <a>伊拉克</a> </li> <li> <a>波兰</a></li> <li> <a>越南共和国</a> </li></ul> <h2>参考资料</h2>",
+    "navboxes": [
+      {
+        "title": "现代乌克兰武装部队单兵武器及弹药",
+        "format": "text/html",
+        "sha256": "29b244d266319a8245c866b39674392937c1dfa5038a55e2683477ffba881719",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"> 现代<a>乌克兰武装部队</a>单兵武器及弹药</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>手枪</a></th><td class=\"navbox-list\"><a title=\"马卡洛夫手枪\">PM</a> • <a title=\"PB消音手枪\">PB</a><sup>S</sup> • <a title=\"斯捷奇金自动手枪\">APS</a> • <a title=\"斯捷奇金自动手枪\">APB</a><sup>S</sup> • <a title=\"Fort-12手枪\">Fort-12</a><sup>L</sup> • Fort-14P<sup>S</sup> • Fort-17 <sup>S</sup> • <a title=\"SPP-1水下手枪\">SPP-1</a><sup>S</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>突击步枪</a>／<a>战斗步枪</a></th><td class=\"navbox-list\"><a title=\"AK-74突击步枪\">AK-74</a> • <a title=\"AK-74突击步枪\">AKS-74</a> • <a title=\"AKS-74U卡宾枪\">AKS-74U</a> • <a title=\"AKM突击步枪\">AKM</a> • <a title=\"AKM突击步枪\">AKMS</a> • <a title=\"马柳克突击步枪\">火山-M</a><sup>S</sup> • <a title=\"Fort-221突击步枪\">Fort-221</a><sup>L</sup>• <a title=\"Fort-221突击步枪\">Fort-222</a><sup>L</sup>• <a title=\"IWI塔沃尔X95突击步枪\">Fort-223</a><sup>L</sup>• <a title=\"IWI塔沃尔X95突击步枪\">Fort-224</a><sup>L</sup>• <a title=\"SIG MCX突击步枪\">SIG MCX VIRTUS</a><sup>S</sup> • <a title=\"APS水下突击步枪\">APS</a><sup>S</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>狙击步枪</a></th><td class=\"navbox-list\"><a title=\"SVD狙击步枪\">SVD</a> • <a title=\"IMI加利尔狙击型步枪\">Fort-301</a><sup>L</sup> • UAR-10 • <a title=\"莫辛-纳甘步枪\">M1891/30</a><sup>L</sup>• <a title=\"SIG SG 716战斗步枪\">SIG 716</a><sup>S</sup> • <a title=\"巴雷特M82狙击步枪\">巴雷特M107A1</a> • <a title=\"巴雷特M82狙击步枪\">巴雷特M82A3</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>冲锋枪</a></th><td class=\"navbox-list\"><a title=\"PPSh-41冲锋枪\">PPSh-41</a><sup>L</sup> • <a title=\"PPS冲锋枪\">PPS-43</a><sup>L</sup> • <a title=\"FN P90冲锋枪\">FN P90</a><sup>S</sup> • <a title=\"B&amp;T APC冲锋枪\">B&amp;T APC9K PRO</a><sup>S</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>霰弹枪</a></th><td class=\"navbox-list\"><a title=\"Saiga-12半自动霰弹枪\">Saiga-12K</a><sup>L</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>机枪</a></th><td class=\"navbox-list\"><a title=\"PK通用机枪\">PKM、PKT</a> • <a title=\"KM通用机枪\">KM</a> • <a title=\"KT重机枪\">KT</a> • <a title=\"DP轻机枪\">DP-27</a><sup>L</sup> • <a title=\"RPD轻机枪\">RPD</a><sup>L</sup> • <a title=\"RPK轻机枪\">RPK</a> • <a title=\"RPK-74轻机枪\">RPK-74</a> • <a title=\"内盖夫轻机枪\">Fort-401</a><sup>L</sup> • <a title=\"马克沁1910型重机枪\">马克沁M1910</a><sup>L</sup> • <a title=\"DShK重机枪\">DShK／DShKM</a> • <a title=\"NSV重机枪\">NSV、NSVT</a> • <a title=\"KPV重机枪\">KPV、KPVT</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>榴弹发射器</a></th><td class=\"navbox-list\"><a title=\"GP-25榴弹发射器\">GP-25</a> • <a title=\"KBA-117自动榴弹发射器\">KBA-117</a> • <a title=\"AGS-17烈火自动榴弹发射器\">AGS-17</a> • UAG-40<sup>L</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>手榴弹</a></th><td class=\"navbox-list\"><a title=\"RGD-5手榴弹\">RGD-5</a> • <a title=\"苏联F-1手榴弹\">F-1</a> • <a title=\"RGN手榴弹\">RGN</a> • <a title=\"RGO手榴弹\">RGO</a> • <a title=\"RKG-3反坦克手雷\">RKG-3</a> • RDG-2</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>火箭推进榴弹</a>及<a>反坦克武器</a></th><td class=\"navbox-list\"><a>RPG-7</a> • <a>RPG-16</a> • <a>RPG-18</a> • <a>RPG-22</a> • <a>RPG-26</a> • <a>RPG-29</a> • <a title=\"SPG-9无后座力炮\">SPG-9</a> • <a title=\"PSRL-1火箭筒\">PSRG-1</a><sup>L</sup></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>火箭发射器</a></th><td class=\"navbox-list\"><a title=\"RPO-A大黄蜂火箭筒\">RPO-A</a> • RPV-16</td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>导弹</a></th><td class=\"navbox-list\"><a>9K111反坦克导弹</a> • 9K11 Malyutka • 9K115 Metis • <a title=\"9K115-2麦士蒂索人-M反坦克导弹\">9K115-2麦士蒂索人-M反战车导弹</a> • <a title=\"9K116指节套环反坦克导弹\">9K117堡垒反坦克导弹</a> • <a>9M133短号反坦克导弹</a> • <a title=\"RK-3海盗船反坦克导弹\">海盗船反战车导弹</a> • Skif • <a title=\"R-2障碍反坦克导弹\">障碍反战车导弹</a> • <a title=\"战斗反坦克导弹\">战斗反战车导弹</a> • <a title=\"斯图格纳-P反坦克导弹\">斯图格纳-P反战车导弹</a> • <a title=\"9K32便携式防空导弹\">9K32箭-2防空导弹</a> • <a title=\"9K34箭-3便携式防空导弹\">9K34箭-3防空导弹</a> • <a>9K38针式防空导弹</a></td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a>弹药</a></th><td class=\"navbox-list\"><a>5.45×39mm</a> • <a>5.56×45mm NATO</a> • <a>5.7×28mm</a> • <a>7.62×39mm</a> • <a>.300 AAC Blackout</a> • <a>7.62×54mmR</a> • <a>7.62×51mm NATO</a> • <a title=\"7.62×25mm托卡列夫手枪弹\">7.62×25mm托卡列夫</a> • <a title=\"9×18mm马可洛夫（页面不存在）\">9×18mm马可洛夫</a> • <a title=\"9×19毫米帕拉贝伦弹\">9×19mm帕拉贝伦</a> • <a>12.7×99mm NATO</a> • <a>12.7×108mm</a> • <a>14.5×114mm</a> • <a title=\"霰弹\">12铅径霰弹</a> • 30×29mm • <a title=\"40毫米榴弹\">40×53mm</a></td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><sup>L</sup>少量列装 <sup>S</sup>特种部队使用为主</td></tr></tbody></table>"
+      }
+    ]
+  }
+}

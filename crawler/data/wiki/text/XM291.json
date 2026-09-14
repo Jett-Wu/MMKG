@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "XM291",
+    "keyword": "XM291",
+    "qid": "Q2597520"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "XM291",
+    "article_title": "XM291",
+    "page_id": 74293622,
+    "revision_id": 1343854703,
+    "revision_time": "2026-03-16T20:12:21Z",
+    "revision_sha1": "f6f4b5a6ef76c6f09d057c5f6f2b6b536e38c22b",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1343854703",
+    "collected_at": "2026-08-21T04:14:08+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">XM291</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\"> XM291 </th></tr><tr><th scope=\"row\">Type</th><td><a>Tank gun</a></td></tr><tr><th scope=\"row\">Place of origin</th><td>United States</td></tr><tr><th colspan=\"2\">Specifications</th></tr><tr><th scope=\"row\"><a>Caliber</a></th><td>140 mm / 120 mm</td></tr></tbody></table> <p>The <b>XM291 Advanced Tank Cannon (ATAC)</b> is an American experimental 120 or 140 mm smoothbore <a title=\"Tank gun\">tank cannon</a>. It started development in 1991 as a way to substantially increase the performance of tank cannons against the perceived threat of future Russian main battle tanks. It can be used in two configurations, one in 120 mm and one in 140 mm <a title=\"Electrothermal-chemical technology\">electrothermal-chemical technology</a> (ETC). The XM291 was the first cannon to incorporate a system that counteracted the vibrations in the barrel caused by the tank moving over terrain, using the dynamically tuned shroud (DTS). </p><p>While it was originally developed for the <a>Block III tank</a>, development of the Block III was halted while the XM291 saw continuous development and was used on other testbeds such as the <a title=\"M1 Abrams\">CATTB</a> and the M1 Thumper. </p> <h2>Ammunition</h2> <table class=\"wikitable\"> <caption>Table of ammunition </caption> <tbody><tr> <th>Designation </th> <th>Munition type </th> <th>Calibre </th> <th>Projectile mass </th> <th>Muzzle velocity </th></tr> <tr> <td>XM866 </td> <td><a>Kinetic energy penetrator</a> or <a>Armour-piercing fin-stabilized discarding sabot</a> (KE or APFSDS) </td> <td>120 mm </td> <td>5.4 kg </td> <td>1675 m/s </td></tr> <tr> <td>XM831 </td> <td><a>High-explosive anti-tank</a> (HEAT) </td> <td>120 mm </td> <td>13.6 kg </td> <td>1145 m/s </td></tr></tbody></table> <h2>Specifications</h2> <dl><dt>XM291 (120 mm)</dt></dl> <ul><li><b>Barrel length</b>: 6,731 mm / 265 in (56 calibre)</li> <li><b>Weight (total)</b>: 1,451 kg / 3,200 lb</li> <li><b>Weight (breech)</b>: 590 kg / 1,300 lb</li> <li><b>Weight (hull) </b>:861 kg / 1898 lb</li></ul> <h2>See also</h2> <ul><li><a>XM360</a>, American electrothermal-chemical tank gun</li> <li><a>M1 Abrams</a>, American main battle tank</li></ul> <h2>References</h2>",
+    "navboxes": [
+      {
+        "title": "Tank guns of American origin after World War II",
+        "format": "text/html",
+        "sha256": "22739cc8bd9a79e7143e7c10a3fa7aa665adb300d2bcbc40750b250560574316",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a title=\"Tank gun\">Tank guns</a> of <a title=\"United States\">American</a> origin after World War II</th></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"105 mm calibre\">105 mm</a></th><td class=\"navbox-list\"> <ul><li><a title=\"M68 (tank gun)\">M68</a></li> <li><a title=\"M35 (tank gun)\">M35</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\"><a title=\"120×570mm NATO\">120 mm</a></th><td class=\"navbox-list\"> <ul><li><a title=\"M256 (tank gun)\">M256</a></li> <li><a>XM291</a></li> <li><a>XM360</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li> <a title=\"Category:Tank guns of the United States\">American tank guns</a></li></ul> <p>Background: <a>Tank gun</a>, <a>List of tank guns</a> </p> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

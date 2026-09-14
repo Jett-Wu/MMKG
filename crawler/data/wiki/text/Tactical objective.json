@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "战术目标",
+    "keyword": "战术目标",
+    "qid": "Q30893250"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Tactical objective",
+    "article_title": "Tactical objective",
+    "page_id": 17588539,
+    "revision_id": 1223906588,
+    "revision_time": "2024-05-15T02:37:05Z",
+    "revision_sha1": "88c7f0d16c5c2f0505a8a117c1e7c797e4d1de4f",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1223906588",
+    "collected_at": "2026-08-20T16:31:41+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Tactical objective</span></span>",
+    "html": "<figure><figcaption>Soviet tank troops (<a>Battle of Budapest</a>, October 1944)</figcaption></figure> <p>A <b>tactical objective</b> is the immediate short-term desired result of a given activity, task, or mission. While historically the term had been applied to <a title=\"Military operations\">military operations</a>, in the 20th century, it has been increasingly applied in the fields of <a title=\"Public safety\">public safety</a>, such as <a title=\"Policing\">policing</a> and <a title=\"Fire-fighting\">fire-fighting</a>, as well as <a title=\"Commerce\">commerce</a>, <a title=\"International trade\">trade</a> planning, political, and <a title=\"International relations policy\">international relations policy</a>. </p><p>Whereas strategy in the military sense is about overall planning, tactics refers to day-to-day events in a war. A tactical objective is often an intermediate step to achieving an <a title=\"Operational objective\">operational objective</a>, and, as such, requires <a title=\"Decision making\">decision making</a> and <a title=\"Problem solving\">problem solving</a> skills applied during the execution of the tactical plan as part of the <a title=\"Operation plan\">operational plan</a>. </p><p>Tactical objectives are usually entrusted to the lower positioned management in a three-tier organisation's structure of field or front desk, middle and executive management. </p><p>Tactical objectives in the commercial use represent performance targets established by the middle management for achieving specific organisational outcomes. For <a title=\"Firefighters\">firefighters</a> tactical objectives have historically focused on life-safety as the priority in the plan when attending structure fires. </p> <h2>References</h2>",
+    "navboxes": []
+  }
+}

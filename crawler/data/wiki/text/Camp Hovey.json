@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "霍维营",
+    "keyword": "霍维营",
+    "qid": "Q563132"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Camp Hovey",
+    "article_title": "Camp Hovey",
+    "page_id": 3101722,
+    "revision_id": 1334702137,
+    "revision_time": "2026-01-25T04:15:36Z",
+    "revision_sha1": "644a3f1dc8f9f83aaf856dfee02db8f7229f656f",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1334702137",
+    "collected_at": "2026-08-20T16:00:07+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Camp Hovey</span></span>",
+    "html": "<figure><figcaption>Camp Hovey Gate</figcaption></figure> <p><b>Camp Hovey</b> is a <a>United States Army</a> <a title=\"Military base\">military base</a> in <a>Dongducheon</a>, <a>Gyeonggi</a> Province, <a>South Korea</a>. It was named after Master Sergeant Howard Hovey who was killed in action at <a title=\"Battle of Pork Chop Hill\">Pork Chop Hill</a> during the Korean War. The camp is adjacent to the larger <a title=\"Camp Casey, South Korea\">Camp Casey</a> connected by a road known as \"Hovey Cut\". The nearest city to Camp Hovey is Dongducheon (also spelled Tongduch'on), which is roughly 15 miles (24 km) from the <a>Korean Demilitarized Zone</a> (DMZ). There is a south gate into Camp Hovey from Gwangam-dong village. </p><p>Prior to the deactivation of the 1st ABCT, Camp Hovey was home to 1st ABCT Headquarters; <a title=\"15th Field Artillery Regiment (United States)\">1st Battalion, 15th Field Artillery</a>; 1st Brigade Special Troops Bn; <a title=\"4th Chemical Company (page does not exist)\">4th Chemical Company</a>; and <a title=\"7th Cavalry Regiment\">4th Squadron, 7th Cavalry Regiment</a>. C Co 1st Bn 503rd Infantry. </p><p>Camp Hovey has an AAFES shoppette, Hovey Lanes Bowling Alley, Iron Triangle All-Ranks Club, Hovey Boys 10 HQ, DOD Community Bank, post office, athletic fields, Hovey Gym and indoor Swimming Pool, Library, Troop Medical Center, Military Clothing Store, Barber Shop, Dry Cleaners, New Car Sales, LG U+ Phone and Internet Store, Furniture Store, Tailor Shop, Mini-Mall, Bedding Store, Anthony's Pizza, AAFES American Cafe, Krispy Kreme Donuts, KATUSA snack bar and a DFAC (Dining Facility). Camp Hovey is one of the camps north of Seoul authorized Hardship Duty Pay of $150 per month as of 1 January 2001. </p><p>It is part of an area containing many installations known as the \"Casey Enclave\". Camp Hovey, together with other U.S. Army camps north of Seoul, was scheduled for closure in the 2019 time frame, with units moving to <a>Camp Humphreys</a>. Camp Hovey did not close down and is now the home of the Army's Rotational Stryker Brigade's Headquarters. </p> <h2>See also</h2> <ul><li><figure><figcaption>Aerial view of Camp Hovey from the East.</figcaption></figure><a>List of United States Army installations in South Korea</a></li></ul> <h2>Notes</h2> <h2>External links</h2> <ul><li><a href=\"https://www.2id.korea.army.mil/\">Second Infantry Division website</a></li> <li><a href=\"https://www.facebook.com/usagrc\">www.facebook.com/usagrc</a>, Camp Hovey &amp; Area I Facebook page</li> <li><a href=\"https://web.archive.org/web/20130213205629/http://redcloud.korea.army.mil/\">redcloud.korea.army.mil</a>, official website of USAG Area I, Camp Red Cloud, Camp Casey &amp; Camp Hovey, Korea</li></ul> <p><a href=\"https://geohack.toolforge.org/geohack.php?pagename=Camp_Hovey&amp;params=37_54_18_N_127_05_03_E_type:city\">37°54′18″N 127°05′03″E / 37.90500°N 127.08417°E / 37.90500; 127.08417</a> </p>",
+    "navboxes": []
+  }
+}

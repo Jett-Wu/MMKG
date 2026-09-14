@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Joint Special Operations University",
+    "keyword": "Joint Special Operations University",
+    "qid": "Q642216"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Joint Special Operations University",
+    "article_title": "Joint Special Operations University",
+    "page_id": 13431093,
+    "revision_id": 1359296680,
+    "revision_time": "2026-06-14T12:45:42Z",
+    "revision_sha1": "cd669ce9c834892ec653c4dfdf70cd69d286b70f",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1359296680",
+    "collected_at": "2026-08-21T03:28:33+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Joint Special Operations University</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">Joint Special Operations University</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Active</th><td>September 2000</td></tr><tr><th scope=\"row\">Country</th><td>United States</td></tr><tr><th scope=\"row\">Type</th><td><a>Special Operations</a> education</td></tr><tr><th scope=\"row\">Role</th><td>JSOU prepares SOF professionals to address strategic and operational challenges, arming them with the ability to think through problems with knowledge, insight, and foresight.</td></tr><tr><th scope=\"row\">Part of</th><td><a>United States Special Operations Command</a></td></tr><tr><th scope=\"row\">Garrison/HQ</th><td><a>MacDill Air Force Base</a></td></tr><tr><th scope=\"row\">Nickname</th><td>JSOU</td></tr></tbody></table> <p>The <b>Joint Special Operations University</b> (JSOU) is the designated agency within <a title=\"United States Special Operations Command\">USSOCOM</a> to conduct joint Special Operations Force (SOF) education and thus is tasked with and directed to provide relevant, realistic, leading-edge education opportunities to military and civilian special operations forces personnel around the world, located at <a>MacDill Air Force Base, Florida</a>, United States. </p><p>Capable of full-spectrum joint SOF focused instruction, JSOU provides cohesive education support to SOF personnel, and other non-SOF decision makers at intermediate and senior levels. The university conducts off-station tutorials and courses as well as video teleconferencing instruction to supported units worldwide. </p> <h2>JSOU Education</h2> <p>JSOU delivers unique SOF educational opportunities through residence and distance learning (and combined) courses. It also supports SOF curriculum within the service Professional Military Education schools both through liaisons and SOF chairs at most PME institutions. JSOU faculty are regularly called upon to teach SOF-related blocks of instruction at PME institutions across the country. Additionally, through their mobile training teams, they conduct educational events for countries all over the world on a wide range of subjects, including support to resistance, the strategic effects of SOF, and design. </p> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://www.jsou.edu\">Official website</a></li> <li><a href=\"https://www.jsou.us/Courses/Catalog\">current course offerings</a></li></ul> <p><a href=\"https://geohack.toolforge.org/geohack.php?pagename=Joint_Special_Operations_University&amp;params=27.8541_N_82.4859_W_\">27°51′15″N 82°29′09″W / 27.8541°N 82.4859°W / 27.8541; -82.4859</a> </p>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "65th Field Artillery Brigade",
+    "keyword": "65th Field Artillery Brigade",
+    "qid": "Q4642129"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "65th Field Artillery Brigade",
+    "article_title": "65th Field Artillery Brigade",
+    "page_id": 19784730,
+    "revision_id": 1362596875,
+    "revision_time": "2026-07-05T00:59:48Z",
+    "revision_sha1": "0f96af6e12f950bf1e319904514d0f3557249e2e",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1362596875",
+    "collected_at": "2026-08-20T15:49:10+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">65th Field Artillery Brigade</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">65th Field Artillery Brigade</th></tr><tr><td colspan=\"2\">Shoulder sleeve insignia.</td></tr><tr><th scope=\"row\">Country</th><td> <a>United States</a></td></tr><tr><th scope=\"row\">Branch</th><td> <a>United States Army National Guard</a></td></tr><tr><th scope=\"row\">Type</th><td><a>Field Artillery</a></td></tr><tr><th scope=\"row\">Size</th><td><a>Brigade</a></td></tr><tr><th scope=\"row\">Part of</th><td> <a>Utah Army National Guard</a></td></tr><tr><th scope=\"row\">Garrison/HQ</th><td><a>Camp Williams</a>, Riverton, Utah</td></tr><tr><th scope=\"row\">Motto</th><td>America's Thunder</td></tr><tr><th colspan=\"2\">Insignia</th></tr><tr><th scope=\"row\">Distinctive unit insignia</th><td></td></tr><tr><th scope=\"row\">65th Field Artillery Brigade Flag</th><td></td></tr></tbody></table> <p>The <b>65th Field Artillery Brigade</b> is an artillery brigade in the <a title=\"Army National Guard\">United States Army National Guard</a>. It is part of the <a>Utah Army National Guard</a>. The brigade was formerly called the 65th Fires Brigade, and prior to that, <a title=\"I Corps Artillery (United States)\">I Corps Artillery</a>. </p> <h2>Current Structure</h2> <ul><li><b>65th Field Artillery Brigade</b>, at <a>Camp Williams, Utah</a> <ul><li>Headquarters Battery, at <a>Camp Williams, Utah</a></li> <li>1st Battalion, <a>145th Field Artillery Regiment</a> (<a>M109A6 Paladin</a>), in <a>Spanish Fork, Utah</a></li> <li>2nd Battalion, 222nd Field Artillery Regiment (<a>M109A6 Paladin</a>), in <a>Cedar City, Utah</a></li> <li>340th Brigade Support Battalion, at <a>Fort Ord</a> (<a>California Army National Guard</a>)</li> <li>190th Signal Company, at <a>Camp Williams, Utah</a></li> <li>Battery F (Target Acquisition), <a title=\"144th Field Artillery Regiment (page does not exist)\">144th Field Artillery Regiment</a> (<a>California Army National Guard</a>)</li></ul></li></ul> <p>Three additional field artillery battalions of the brigade are under administrative control of other formations: </p> <ul><li><b>60th Troop Command</b>, in <a>Raleigh, North Carolina</a> (<a>North Carolina Army National Guard</a>) <ul><li>5th Battalion, <a>113th Field Artillery Regiment</a> (<a>M142 HIMARS</a>), in <a>Louisburg, North Carolina</a></li></ul></li> <li><b><a>648th Maneuver Enhancement Brigade</a></b>, in <a>Columbus, Georgia</a> (<a>Georgia Army National Guard</a>) <ul><li>1st Battalion, <a>214th Field Artillery Regiment</a> (<a>M109A6 Paladin</a>), in <a>Elberton, Georgia</a></li></ul></li> <li><b><a title=\"678th Air Defense Artillery Brigade (United States)\">678th Air Defense Artillery Brigade</a></b>, in <a>Eastover, South Carolina</a> (<a>South Carolina Army National Guard</a>) <ul><li>1st Battalion, 178th Field Artillery Regiment (<a>M109A6 Paladin</a>), in <a>Georgetown, South Carolina</a></li></ul></li></ul> <h2>References</h2> <p><a href=\"https://web.archive.org/web/20130228023744/http://www.ut.ngb.army.mil/html/pao/news/4oct08.html\">[1]</a> </p>",
+    "navboxes": []
+  }
+}

@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "激光制导先进战术火箭弹",
+    "keyword": "激光制导先进战术火箭弹",
+    "qid": "Q16977673"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Guided Advanced Tactical Rocket",
+    "article_title": "Guided Advanced Tactical Rocket",
+    "page_id": 18579555,
+    "revision_id": 1331060938,
+    "revision_time": "2026-01-04T07:13:52Z",
+    "revision_sha1": "16f004cafc684c165f79a4738e456478268a149a",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1331060938",
+    "collected_at": "2026-08-21T00:39:05+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Guided Advanced Tactical Rocket</span></span>",
+    "html": "<p>The <b>Guided Advanced Tactical Rocket</b> (<b>GATR</b>) is a weapons system under development by <a>Orbital ATK</a> and <a>Elbit Systems</a>. It is intended to provide a low-cost <a title=\"Guided missile\">guided missile</a> compatible with existing unguided 70mm <a title=\"Rocket\">rocket</a> launch platforms such as the <a>Hydra 70</a>. The penetrating version of the GATR is equipped with a steel-cased M282 warhead and a <a title=\"Proximity fuse\">programmable fuze</a>. It can be set from the cockpit to detonate on impact or after a delay and is capable of penetrating a triple-brick wall and light-vehicle armor. </p> <h2>History</h2> <p>In April 2013, ATK was awarded a $3.2 million contract from the <a>U.S. Special Operations Command</a> to provide GATR precision guided missiles for evaluation. </p><p>In April 2025, German defense company <a>Diehl Defence</a> announced a partnership with <a>Elbit Systems</a> to pitch the GATR to the <a>German Army</a> under the brand <b>Euro-GATR</b>. </p><p>In early August 2025, Elbit Systems placed an order with <a>India</a> based NIBE Limited to manufacture and supply the 70mm-class air-to-surface GATR rockets. </p> <h2>Specifications</h2> <ul><li>Diameter: 70mm</li> <li>Guidance: <a>Semi-active laser homing</a></li></ul> <h2>See also</h2> <ul><li><a>Advanced Precision Kill Weapon System</a> – (United States)</li> <li><a>Direct Attack Guided Rocket</a> – (United States)</li> <li><a>FZ275 LGR</a> – (Belgium)</li> <li><a>Low-Cost Guided Imaging Rocket</a> – (South Korea)</li> <li><a>Roketsan Cirit</a> – (Turkey)</li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"https://elbitsystems.com/product/laser-guided-rockets/\">Elbit Systems Guided Advanced Tactical Rocket (GATR) webpage</a></li></ul>",
+    "navboxes": [
+      {
+        "title": "1963 United States tri-service rocket designations and post-1963 undesignated rockets",
+        "format": "text/html",
+        "sha256": "aad5df1fb610f0dc05c32511a753e6aa1a01ddfc26d96f7d38136589fcb95ca5",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">1963 <a title=\"1963 United States Tri-Service rocket and guided missile designation system\">United States tri-service</a> rocket designations and post-1963 undesignated rockets</th></tr><tr><th scope=\"row\" class=\"navbox-group\">Designated (1–)</th><td class=\"navbox-list\"> <ul><li><a title=\"MGR-1 Honest John\">MGR-1</a></li> <li><a title=\"AIR-2 Genie\">AIR-2</a></li> <li><a title=\"MGR-3 Little John\">MGR-3</a></li> <li><a title=\"RUR-4 Weapon Alpha\">RUR-4</a></li> <li><a title=\"RUR-5 ASROC\">RUR-5</a></li> <li><a title=\"Scout (rocket family)\">MER-6</a></li> <li><a title=\"ADR-7 (page does not exist)\">ADR-7</a></li> <li><a>ADR-8</a></li> <li><a title=\"ADR-9 (page does not exist)\">ADR-9</a></li> <li><a title=\"ADR-10 (page does not exist)\">ADR-10</a></li> <li><a title=\"ADR-11 (page does not exist)\">ADR-11</a></li> <li><a title=\"ADR-12 (page does not exist)\">ADR-12</a></li> <li><a title=\"MQR-13 BMTS\">MQR-13</a></li> <li><a title=\"AGR-14 ZAP\">AGR-14</a></li> <li><a title=\"MTR-15 BATS (page does not exist)\">MTR-15</a></li> <li><a title=\"MQR-16 Gunrunner\">MQR-16</a></li> <li><a title=\"FGR-17 Viper\">FGR-17</a></li> <li><a title=\"GTR-18 Smokey Sam\">GTR-18</a></li> <li><a title=\"Advanced Precision Kill Weapon System\">AGR-19</a></li> <li><a title=\"Advanced Precision Kill Weapon System\">AGR-20</a></li> <li><a title=\"Advanced Precision Kill Weapon System\">AGR-21</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">Undesignated</th><td class=\"navbox-list\"> <ul><li><a>Hydra 70</a> <ul><li><a>GATR</a></li> <li><a title=\"Direct Attack Guided Rocket\">DAGR</a></li></ul></li> <li><a>LOCAT</a></li> <li><a title=\"Low-Cost Guided Imaging Rocket\">LOGIR</a></li> <li><a title=\"Folding-Fin Aerial Rocket\">FFAR</a></li> <li><a title=\"Zuni (rocket)\">Zuni</a></li> <li><a>M72 LAW</a></li> <li><a title=\"Mk 153 Shoulder-Launched Multipurpose Assault Weapon\">MK153 SMAW</a></li> <li><a title=\"M141 Bunker Defeat Munition\">M141 BDM</a></li> <li><a>M202 FLASH</a></li> <li><a title=\"M26 artillery rocket\">M26 MLRS</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li><a>United States tri-service rocket and guided missile designations post-1962</a></li> <li><a>Research rocket designations</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

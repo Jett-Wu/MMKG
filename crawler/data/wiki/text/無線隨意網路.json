@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "智能地雷",
+    "keyword": "智能地雷",
+    "qid": "Q4085781"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "無線隨意網路",
+    "article_title": "無線隨意網路",
+    "page_id": 1279477,
+    "revision_id": 91053664,
+    "revision_time": "2026-01-10T05:49:59Z",
+    "revision_sha1": "694e945b21547c35f5923bc3c956f528219133e8",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91053664&variant=zh-cn",
+    "collected_at": "2026-08-21T01:47:59+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">无线随意网络</span></span>",
+    "html": "<p><b>无线随意网络</b>（英语：Wireless ad hoc network，mobile ad hoc network, 缩写为WANET, MANET），又称<b>无线临时网络</b>，是一种分布式的<a>无线网络</a>系统。<a title=\"Ad hoc\">ad hoc</a>源自拉丁文，原意是临时、专用、特设的。它被称为ad hoc，是因为这种网络系统是临时形成，由节点与节点间的动态链接所形成。它不需要依赖一个既存的网络架构，像是有线系统的<a>路由器</a>，或是无线系统的<a>无线网络基地台</a>。相反的，它每一个<a title=\"节点 (电信网络)\">节点</a>，都有能力转送网络数据包给其他节点（这称为<a>路由</a>）。 </p><p>早期由<a>DARPA</a>在1970年代开始的<a>数据包无线电</a>技术研究，是无线随意网络的一种。但它很笨重，只用于军事通信。 20世纪1990年代诞生了 WiFi ad hoc 无线随意网络. <a>英格兰</a><a>剑桥大学</a>发明了一种随意网络成型方法. 那时，技术挑战在于处理移动性和通信链接。 关于这一主题的第一本书于1997年出版. 该主题的后续知识发表在2001年<a title=\"普林帝斯霍尔\">Prentice Hall</a> Book“Ad Hoc Mobile Wireless Networks：Protocols＆Systems”书本, 成为当时畅销书本之一.. 也被世界各地大学当研究和教学使用. </p> <figure><figcaption>无线临时网络硬件组件</figcaption></figure> <figure><figcaption>无线临时网络软件组件</figcaption></figure> <p>无线随意网络是在1998年证实可实用可落地的.. 2000年后无线随意网络被包涵在<a>IEEE 802.11</a>标准之中。无线随意网络也被称为 WiFi Ad Hoc 无线随意网络应用非常广泛, 例如: </p> <ul><li>救援移动通信</li> <li>无线传感器网络</li> <li>智能家居连接</li> <li>汽连网络 (VANET)</li> <li>路灯通信</li> <li>物联网</li> <li>无人机随意网络 (UAV ad hoc)</li> <li>跳跃的地雷</li> <li>船舶局域网</li> <li>智能手机点对点网络</li></ul> <p>无线随意网络对民用和国防世界的影响是巨大的。数百万人在不知情的情况下使用这项科技。国防在该领域的研究花费了数十亿美元。 全球的国家科学基金会也在该领域花费了数百万的研究经费。因此，可以看出这个领域的重要性。WiFi Ad Hoc无线随意网络为 IoT 物联网铺平了可行的道路。随后，智能城市将使用物联网, 5G, <a>人工智能</a>和无线随意网络完成使命和落地。 </p> <h2>实际应用</h2> <ul> <li> 无线临时网路早期的应用程序 FTP, TELNET </li> <li> 无线临时网路早期的多媒体应用 MPEG </li> <li> 无人机随意网路 - (国防用途) </li> <li> 跳跃的地雷 - (国防用途) </li> <li> 智能家居连接 - Smart Homes </li> <li> 灾难救援 - 地震，洪水等 </li> <li> 道路交通事故救援 </li> <li> 智能手机同行网络 </li> <li> 智能城市的智能路灯 </li> <li> 传感器网络 </li> <li> 陆军无线随意网路 </li> <li> 机器人无线随意网路 </li> </ul> <p>早期的无线随意网络网络必须透明的。它必须支持现有应用程序。 1998 已经证明无线随意网络可以支持FTP，<a title=\"Telnet\">TELNET</a>，PING和 Web端服务应用程序。多媒体应用也被证明是成功的。 早期实现线随意网络多媒体应用使用的是 <a>MPEG</a>视频和 64K ADPCM 音频。 无线随意网络最早是因应军事用途而开发，但现在已经广泛使用于日常生活。根据其应用，无线随意网络还可以被分类成： </p> <ul><li><a>随建即连网络</a>(MANET)</li> <li><a>无线网状网络</a>(WMN)</li> <li><a>无线感测网络</a> (WSN)</li> <li>智能家 (Smart Homes)</li></ul> <h2>注释</h2>",
+    "navboxes": []
+  }
+}

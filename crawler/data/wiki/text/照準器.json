@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "影像增强器",
+    "keyword": "影像增强器",
+    "qid": "Q1134322"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "照準器",
+    "article_title": "照準器",
+    "page_id": 3964487,
+    "revision_id": 92139385,
+    "revision_time": "2026-04-02T15:23:53Z",
+    "revision_sha1": "6ca331b2380241076d878d2ed3cc6c67c3612048",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=92139385&variant=zh-cn",
+    "collected_at": "2026-08-20T22:52:38+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">瞄准具</span></span>",
+    "html": "<figure><figcaption><a>H&amp;K MP5</a>的<a>机械瞄具</a></figcaption></figure> <figure><figcaption>20倍放大的望远<a>瞄准镜</a></figcaption></figure> <p><b>瞄准具</b>（英语：sighting device）也称<b>瞄具</b>（sight，用在<a>枪械</a>上时称为gunsight），是一种装设在<a>武器</a>或<a>测量仪器</a>上用来帮助用户对目标进行精确观瞄和测量的工具。瞄准具可以是个简单和目标排成直线作<a>参照物</a>的标记系统，或者是一种可以让用户可以看见目标的影像并附有同等<a>焦距</a>的瞄准点的<a>光学仪器</a>，也可以是将瞄准点直接投射到目标身上的光学照射器。 </p> <h2>种类</h2> <h3>机械瞄具</h3> <p><a>机械瞄具</a>（simple sights）俗称“铁瞄”（iron sights），分<a>准星</a>与<a>照门</a>两部分，配合在一起与目标对准排列形成“三点一线”用以瞄准。具体种类包括： </p> <ul><li>开放式（open sight）</li> <li>觇孔式（aperture sight） <ul><li>鬼环（ghost ring）</li> <li>目标孔（target aperture sight）</li></ul></li></ul> <h3>光学瞄具</h3> <p>光学瞄具（optical sight，简称optics）指通过<a>光学</a>或<a>光电</a>手段将<a>肉眼</a>观察到的目标图像加以增强和补充，从而改进瞄准效果的瞄具，分为<b>被动式</b>（不向目标放射<a>光线</a>）和<b>主动式</b>（向目标放射光线）两大类。具体种类包括： </p> <h4>被动式</h4> <ul><li><a>望远镜式瞄具</a>（telescopic sight），俗称的“瞄准镜”（scope），与<a>折射望远镜</a>的光学原理相似，因为通常用于<a>步枪</a>上因而也称为步枪瞄准镜（riflescope），由于通常依赖天然的<a>可见光</a>因此在<a>中国大陆</a>也称为“白光瞄准镜” <ul><li><a>低倍可变式光瞄</a>（low-power variable optics，简称LPVO），一类<a>放大倍数</a>最低为1×、最高倍不超过10×的瞄准镜，常见于<a>近身距离作战</a>使用的<a>突击步枪</a>和现代卡宾枪上，因此在中国大陆也俗称“战术镜”</li> <li><a>棱镜式瞄准镜</a>（prism scope），使用<a>屋顶棱镜</a>而不是<a>中继透镜</a>作为正像镜组的瞄准镜的，优点是长度和重量通常很低，缺点是放大倍数最高不超过5×，著名型号包括是<a>美国</a>的<a>Trijicon</a> <a>ACOG</a>、<a>加拿大</a>的<a>ELCAN</a> <a title=\"ELCAN SpecterDR光学瞄准镜\">Specter DR</a>/TR系列、以及<a>中国</a>新装配的QMK152和QMK-171A</li></ul></li> <li><a title=\"鉴识望远镜\">观测镜</a>（spotting scope），一种便携的高倍望远镜，通常具有比步枪瞄准镜高出许多的<a title=\"望远镜放大倍数\">放大倍数</a>因此可以用来辅助射击者进行观瞄和<a>外弹道</a><a>校准</a></li> <li>准直式瞄具（collimator sight），最早在<a>越南战争</a>后期出现，1990年代末期被反射式瞄具取代</li> <li><a>反射式瞄具</a>（reflector sight）， <ul><li><a>红点瞄具</a>（red dot sight），也称“红点反射镜”、“红点镜”或俗称“内红点”（中国大陆叫法），只使用<a>LED</a>生成反射的单一红点最为射击参照的反射式瞄具</li></ul></li> <li><a title=\"全息武器瞄准具\">全息式瞄具</a>（holographic sight），俗称“全息镜”</li> <li><a title=\"夜视仪\">微光成像仪</a>（low light imaging），也称微光夜视仪（low light night vision），利用放大环境光（ambient light）的<a>对比度</a>来观察肉眼不敏感的亮度 <ul><li>模拟式夜视仪（analogue night vision），主要使用影像增强器（image intensifier）来达到夜视作用，是最常见的<a title=\"夜视仪\">夜视装置</a></li> <li>数码式夜视仪（digital night vision），本质上是一种使用<a>滤光器</a>的<a>数码相机</a>，用调节<a>感光度</a>来在<a>液晶显示器</a>上产生增强影像对比度的效果，是一种还在技术初期的新式夜视装置，但优点在于可以日夜通用、录制或编辑影音、和其他的<a>移动设备</a>进行即时共享，而且可以整合<a>激光测距仪</a></li></ul></li> <li>热影像仪（thermographic device），也称<a>热成像仪</a>（thermal imaging）、被动式红外夜视仪（passive infrared night vision）</li></ul> <h4>主动式</h4> <ul><li><a title=\"夜视仪\">主动式红外夜视仪</a>（active infrared night vision），带有<a>红外线</a>照射功能的热成像仪</li> <li><a>激光瞄准器</a>（laser aiming module），和<a>激光笔</a>原理一致，俗称“外红点”，有时也被一些科盲外行误称为“红外线”</li> <li><a>激光测距仪</a>（laser rangefinder）</li> <li><a title=\"夜视仪\">距离选通激光成像系统</a>（laser range-gated imaging system）</li> <li><a>光学雷达</a>（LIDAR）</li></ul> <h2>参考</h2>",
+    "navboxes": []
+  }
+}

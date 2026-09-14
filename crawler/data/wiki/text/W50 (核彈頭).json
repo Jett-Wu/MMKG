@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "W50核弹头",
+    "keyword": "W50核弹头",
+    "qid": "Q1183808"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "W50 (核彈頭)",
+    "article_title": "W50 (核彈頭)",
+    "page_id": 7982173,
+    "revision_id": 73129885,
+    "revision_time": "2022-08-09T03:33:05Z",
+    "revision_sha1": "e71f12b89461d0ad7826ff36af17463aac122cc9",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=73129885&variant=zh-cn",
+    "collected_at": "2026-08-21T02:46:28+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">W50 (核弹头)</span></span>",
+    "html": "<p><b>W50核弹头</b>是美国一种用于MGM-31短程核导弹的<a title=\"氢弹\">热核弹头</a>。它也曾计划搭载在<a title=\"奈基-宙斯导弹\">奈基-宙斯</a><a>反弹道导弹</a>上，但该计划在部署前便被取消了。W50由<a>洛斯阿拉莫斯国家实验室</a>研发。 </p><p>它主要有两种变种型号(W50-1和W50-2)，分别以三种当量选项生产(Y1为6万吨，Y2为20万吨，Y3为40万吨)。所有变种型号的尺寸都是长44英寸(1.1 m)，15.4英寸(0.39 m)直径和重410磅(190 kg)。 </p><p>W50在其第一裂变阶段中采用了<a title=\"Tsetse初级核弹设计（页面不存在）\">Tsetse初级核弹设计</a>，以及1950年代中、后期的几种设计。W50也被认为是<a title=\"W78型核弹\">W78核弹头</a>的第二聚变阶段设计的源头。 </p><p>W50在1965-1963年期间生产，合共生产了280枚W50。它们自1973年开始退役，最后一枚在1991年退役。 </p> <h2>参考资料</h2> <ul><li><a href=\"http://nuclearweaponarchive.org/Usa/Weapons/Allbombs.html\">Allbombs.html list of all US nuclear weapons</a> at <a href=\"http://nuclearweaponarchive.org\">nuclearweaponarchive.org</a></li> <li><a href=\"http://thebulletin.metapress.com/content/26613570165t2883/?p=bd8073a6a670493e95bcea5c5a939b31&amp;pi=14\">Beware the old story</a> by Chuck Hansen, <a href=\"http://thebulletin.org\"><i>Bulletin of the Atomic Scientists</i></a> （<a href=\"//web.archive.org/web/20060928023542/http://thebulletin.org/\">页面存档备份</a>，存于<a>互联网档案馆</a>）, March/April 2001 pp. 52-55.</li></ul>",
+    "navboxes": []
+  }
+}

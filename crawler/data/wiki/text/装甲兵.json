@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "装甲兵",
+    "keyword": "装甲兵",
+    "qid": "Q880637"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "装甲兵",
+    "article_title": "装甲兵",
+    "page_id": 633735,
+    "revision_id": 87602236,
+    "revision_time": "2025-06-05T10:56:01Z",
+    "revision_sha1": "16869d06413d2a4fd153e10145a9098af2520e50",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=87602236&variant=zh-cn",
+    "collected_at": "2026-08-20T06:22:48+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">装甲兵</span></span>",
+    "html": "<figure><figcaption><a>英军</a>装甲兵</figcaption></figure> <p><b>装甲兵</b>是以<a>战车</a>、<a>装甲输送车</a>等为基本单位的<a>战斗</a>兵种。具有火力、机动力和装甲防护力相结合的特点。在进攻过程中，在步兵开出路后，会是<a>陆军</a>的重要中坚突击力量，但也需要大量后勤单位协助才能发挥战斗力。故需要一定人数规模才能组建。 </p> <h2>历史</h2> <h2>著名装甲兵</h2> <h3>德国</h3> <ul><li><a title=\"约翰内斯·汉斯·鲍尔特（页面不存在）\">约翰内斯·汉斯·鲍尔特</a></li> <li><a>奥托·卡利乌斯</a></li> <li><a title=\"坎特·柯尼斯佩尔（页面不存在）\">坎特·柯尼斯佩尔</a></li> <li><a>米歇尔·魏特曼</a></li> <li><a title=\"瓦尔特·施罗伊夫（页面不存在）\">瓦尔特·施罗伊夫</a></li> <li><a>阿尔博特·科舍尔</a></li> <li><a>恩斯特·巴克曼</a></li> <li><a>埃尔温·隆美尔</a></li> <li><a>埃里希·霍普纳</a></li> <li><a>约阿希姆·派佩尔</a></li></ul> <h3>美国</h3> <ul><li><a>克雷顿·艾布兰</a></li> <li><a title=\"拉斐特‧普尔（页面不存在）\">拉斐特‧G‧普尔</a>（战争老爹/战爸）</li></ul> <h2>参考资料</h2>",
+    "navboxes": []
+  }
+}

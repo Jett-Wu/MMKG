@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "147th Aviation Regiment",
+    "keyword": "147th Aviation Regiment",
+    "qid": "Q28453085"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "147th Aviation Regiment",
+    "article_title": "147th Aviation Regiment",
+    "page_id": 52629318,
+    "revision_id": 1356498661,
+    "revision_time": "2026-05-28T03:38:14Z",
+    "revision_sha1": "7da53ddc377f6f7210a915f8b01dcc8603c01209",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1356498661",
+    "collected_at": "2026-08-21T03:14:47+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">147th Aviation Regiment</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">147th Aviation Regiment</th></tr><tr><td colspan=\"2\"></td></tr><tr><th scope=\"row\">Active</th><td>1987-present</td></tr><tr><th scope=\"row\">Country</th><td>United States</td></tr><tr><th scope=\"row\">Branch</th><td><a>United States Army Aviation Branch</a></td></tr><tr><th scope=\"row\">Type</th><td>Aviation</td></tr><tr><th colspan=\"2\">Aircraft flown</th></tr><tr><th scope=\"row\"><a>Utility helicopter</a></th><td><a title=\"Sikorsky UH-60 Black Hawk\">UH-60M Black Hawk</a></td></tr></tbody></table> <p>The <b>147th Aviation Regiment</b> is an aviation regiment of the U.S. Army. </p><p>It was constituted 1 October 1987 in the <a>Wisconsin</a>, Iowa, and <a>Minnesota Army National Guard</a> as the 147th Aviation, a parent regiment under the <a>U.S. Army Regimental System</a>; and concurrently organized from existing units to consist of the 1st Battalion and Companies D, E, and F, elements 'of the <a title=\"47th Infantry Division (United States)\">47th Infantry Division</a>. </p><p>It was then reorganized on 1 September 1990 in the <a>Wisconsin</a>, Illinois, Iowa, and Minnesota Army National Guard to consist of the 1st and 2d Battalions and Company F, elements of the 47th Infantry Division; reorganized 10 February 1991 in the Wisconsin, Illinois, Iowa, and Minnesota Army National Guard to consist of the 1st and 2d Battalions and Company F, elements of the 34th Infantry Division; reorganized 1 September 1995 in the Wisconsin, Illinois, Indiana, Iowa, and Minnesota Army National Guard to consist of the 1st Battalion, non-divisional, and the 2d and 3d Battalions and Company F, elements of the 34th Infantry Division; reorganized 1 September 1 996 in the Wisconsin, Colorado, Indiana, Michigan, and Minnesota Army National Guard to consist of the 1st Battalion, non-divisional, and the 2d and 3d Battalions and Company F, elements of the 34th Infantry Division. </p> <h2>Structure</h2> <ul><li>1st Battalion <ul><li>Headquarters and Headquarters Company <ul><li>Detachment 1 at <a>Abrams Municipal Airport</a>, <a title=\"Grand Ledge, Michigan\">Grand Ledge</a> (<a title=\"Michigan Army National Guard\">MI ARNG</a>)</li></ul></li> <li>Company A at <a>Truax Field Air National Guard Base</a>, <a title=\"Madison, Wisconsin\">Madison</a> (<a title=\"Wisconsin Army National Guard\">WI ARNG</a>)</li> <li>Company B at Grand Ledge (MI ARNG)</li> <li>Company C at Grand Ledge (MI ARNG) <ul><li>Detachment 1 (WI ARNG)</li></ul></li> <li>Company D (WI ARNG) <ul><li>Detachment 1 at Grand Ledge (MI ARNG)</li></ul></li> <li>Company E (WI ARNG) <ul><li>Detachment 1 at Grand Ledge (MI ARNG)</li></ul></li></ul></li> <li>2nd Battalion (Assault Helicopter) (<a title=\"Minnesota Army National Guard\">MN ARNG</a>) <ul><li>Headquarters and Headquarters Company <ul><li>Detachment 2 at <a>Boone Municipal Airport</a>, <a title=\"Boone, Iowa\">Boone</a> <a title=\"Iowa Army National Guard\">(IA ARNG)</a></li></ul></li> <li>Company A (UH-60)</li> <li>Company B (UH-60)</li> <li>Company C (UH-60) at Boone (IA ARNG)</li> <li>Company D (Aviation Maintenance) <ul><li>Detachment 2 at Boone (IA ARNG)</li></ul></li> <li>Company E (FSC) <ul><li>Detachment 2 at Boone (IA ARNG)</li></ul></li></ul></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

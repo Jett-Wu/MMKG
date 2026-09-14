@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "中国地下长城",
+    "keyword": "中国地下长城",
+    "qid": "Q22909539"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "地下长城",
+    "article_title": "地下长城",
+    "page_id": 8152442,
+    "revision_id": 93455797,
+    "revision_time": "2026-07-14T08:16:47Z",
+    "revision_sha1": "7f459c02e25a4b31ab089985e0ebdbf545cb5dc5",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93455797&variant=zh-cn",
+    "collected_at": "2026-08-21T04:11:56+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">地下长城</span></span>",
+    "html": "<p><b>地下长城</b>是<a>中华人民共和国</a>用于储存和运输机动<a>洲际弹道导弹</a>的庞大隧道系统的非正式名称（词语也曾经在火箭军官方贴文用过）。由于隧道高度保密，有关它们的信息很少公开。 然而，据信隧道允许移动洲际弹道导弹穿梭到不同的发射井，并可能储存在加固的地下掩体中。 这大大提高了洲际弹道导弹在直接核打击中的生存机会，这使得它们能够在第<a>二次打击</a>中使用，这与基于静态核<a title=\"导弹发射井\">发射井</a>的洲际弹道导弹通常无法在直接核攻击中幸存下来不同。 </p><p>由Phillip Karber领导的<a>乔治城大学</a>团队撰写的一份报告进行了一项为期三年的研究，绘制了中国复杂的隧道系统，该系统绵延5,000千米（3,100英里）。 该报告确定，中国核武库的规模被低估了，隧道网络中可能储存了多达3000枚<a title=\"核武器\">核弹头</a>。这种假设的最大储存或基地容量以及卡伯自己误解的裂变生产建议，导致西方媒体声称该设施中实际上有3,000枚弹头。 卡伯的研究继续指出，隧道不太可能被B61-11等常规或低当量的探地核武器所破坏。 </p><p>地下长城由<a>中国人民解放军火箭军</a>导弹工程兵建筑；建筑期间总共有313<a title=\"烈士 (中华人民共和国)\">烈士</a>牺牲。 </p> <h2>参见</h2> <ul><li><a>816地下核工厂</a></li></ul> <h2>参考文献</h2> <h2>外部链接</h2> <ul><li><a href=\"https://fas.org/nuke/guide/china/Karber_UndergroundFacilities-Full_2011_reduced.pdf\">Strategic implications of China's Underground Great Wall, Karber 2011.Hosted by FAS.PDF</a> （<a href=\"//web.archive.org/web/20190514195309/https://fas.org/nuke/guide/china/Karber_UndergroundFacilities-Full_2011_reduced.pdf\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <p> </p>",
+    "navboxes": []
+  }
+}

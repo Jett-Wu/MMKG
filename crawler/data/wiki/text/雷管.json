@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "雷管",
+    "keyword": "雷管",
+    "qid": "Q1088842"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "雷管",
+    "article_title": "雷管",
+    "page_id": 579621,
+    "revision_id": 90613418,
+    "revision_time": "2025-12-09T17:08:19Z",
+    "revision_sha1": "11731be5b5d2d5a3e0132bc62adb50ef63b02437",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90613418&variant=zh-cn",
+    "collected_at": "2026-08-20T22:51:22+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">雷管</span></span>",
+    "html": "<figure><figcaption>电气式雷管</figcaption></figure> <figure><figcaption>电气式雷管使用于军事爆破，白色块状物即为<a title=\"C4炸药\">C4</a><a>塑胶炸药</a></figcaption></figure> <figure><figcaption></figcaption></figure> <p><b>雷管</b>（英语：Detonator）是一种用来<a title=\"爆轰\">引爆</a><a title=\"爆炸物\">炸药</a>的装置，也是一种管制爆炸物。19世纪，<a>瑞典</a>化学家<a>阿佛烈·诺贝尔</a>在炸药研究中发明雷汞雷管与安全导火索合用，成为硝化甘油炸药等高级炸药的可靠引爆手段。 </p><p>工业和军用炸药一般较为稳定，用<a title=\"焰\">明火</a>无法引爆，因此普遍使用雷管作为爆炸媒介。雷管的成分在一开始时是装有<a>雷酸汞</a>的金属管子，故名为雷管。但雷酸汞与外壳的铜等金属接触受潮后容易产生不稳定的<a>雷酸盐</a>而发生安全事故。后来改用<a>叠氮化铅</a>等较稳定的化学物制作。 </p> <h2>构造</h2> <p>雷管通常是由一种称为“ASA复合物”（ASA compound）的起爆药与作为起爆增强剂的微量<a>TNT</a>、<a>特屈儿</a>（tetryl）或<a>PETN</a>封于直径约10 mm左右的薄金属管内构成。“ASA复合物”是<a>叠氮化铅</a>（Pb(N<sub>3</sub>)<sub>2</sub>，Lead Azide）、<a title=\"史蒂芬酸铅（页面不存在）\">史蒂芬酸铅</a>（lead 2,4,6-trinitroresorcinate, C<sub>6</sub>HN<sub>3</sub>O<sub>8</sub>Pb, Lead styphnate）与<a>铝粉</a>的混合物，取英文字首为名。<a>重氮基二硝基酚</a>（DDNP, Diazodinitrophenol）也可被用作起爆药以减少排入大气中的<a>铅</a>。旧式雷管用<a>雷酸汞</a>（Mercury(II) fulminate）当一级炸药（起爆药），通常会混些<a>氯酸钾</a>增加效能。 </p> <h2>分类</h2> <h3>电气式雷管</h3> <ul><li><b>即发式电雷管</b>（instantaneous electrical detonator，<b>IED</b>）。</li> <li><b>短延迟式电雷管</b>（short period delay detonator，<b>SPD</b>），延迟以毫秒计算。</li> <li><b>长延迟式电雷管</b>（long period delay detonator，<b>LPD</b>），延迟以秒计算。</li> <li><b>电桥式电雷管</b>（exploding-bridgewire detonator），使用于精确度要求在1纳秒（nanosecond）之内的原子弹引爆。</li> <li><b>slapper式电雷管</b>（slapper detonator）以金属薄膜爆炸驱动的塑胶片撞击装药激发的雷管</li></ul> <h2>发展历史</h2> <p>雷管是由诺贝尔于1862年发明的。当时已经知道硝化甘油是一种很强烈的爆炸物，因过于敏感，在受到震动、撞击或火化时就会爆炸，因此缺少实用价值。后来诺贝尔发现，硝化甘油滴在土中不会爆炸，在用硅藻土吸附之后就会非常稳定，但如何来引爆它又成了难题。经过多次实验并付出了血的代价后，他终于发现可以用雷酸汞作为起爆材料，爆炸后来引爆硅藻土吸附的硝化甘油。把雷酸汞装在小管子里，就成了雷管。 </p><p>可是当时的雷管里面就是单一的<a>雷酸汞</a>，它不是很稳定，与<a>铜</a>等接触受潮后，容易产生不稳定的雷酸盐，这时当插入到主爆药时就自己提早引爆的话，很容易会引发更严重的爆炸事故。后来雷管也用<a>叠氮化铅</a>，它更稳定一些。目前的雷管一般上层使用叠氮化铅，下层使用高爆炸药。 </p> <h2>参考和引用</h2>",
+    "navboxes": []
+  }
+}

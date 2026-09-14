@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "特种作战",
+    "keyword": "特种作战",
+    "qid": "Q1060062"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "特種作戰",
+    "article_title": "特種作戰",
+    "page_id": 3749549,
+    "revision_id": 93957932,
+    "revision_time": "2026-08-20T00:22:59Z",
+    "revision_sha1": "18cf59b516c142abdaa2f767fa6b016488db5792",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93957932&variant=zh-cn",
+    "collected_at": "2026-08-20T06:19:31+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "特种作战",
+    "html": "<p><b>特种作战</b>通常是指由<a>特种部队</a>实施的非常规<a>军事行动</a>；而<b>特别行动</b>的涵义更广，除军事领域外，还可指<a>警方</a>开展的<a>反恐</a>处置、<a>人质</a>营救以及大规模治安清查等行动。 </p><p>特种作战用较少的力量去对战争结果构成一定影响，或在常规部队无法抵达的地区达成需要的政治或军事目的，需要参战人员人数较少，以便不引起敌方注意，同时要求参战人员有较快的速度和较快的应变能力，能够给敌人以出其不意的打击。 </p><p><a>中国人民解放军</a>将特种作战分为斩首、骚扰、护卫、反恐、救援、侦查六类。 </p> <h2>参考文献</h2> <h2>外部链接</h2> <ul><li>（简体中文） <a href=\"http://mil.sohu.com/20110128/n279134690.shtml\">美国特种部队行动的理论指导—搜狐网军事频道</a> （<a href=\"//web.archive.org/web/20190609230830/http://mil.sohu.com/20110128/n279134690.shtml\">页面存档备份</a>，存于<a>互联网档案馆</a>）</li></ul> <h2>参见</h2> <ul><li><a>特种部队</a></li> <li><a>跳马行动</a>（<a>纳粹德国</a>）</li> <li><a>333风暴行动</a>（<a>苏联</a>）</li> <li><a title=\"科特迪瓦行动（页面不存在）\">象牙海岸行动</a>（<a>美国</a>）</li> <li><a>海神之矛行动</a>（<a>美国</a>）</li></ul>",
+    "navboxes": [
+      {
+        "title": "军事战术",
+        "format": "text/html",
+        "sha256": "24ad57d14ab71518c75aa0bd1840679b6e1e66ed0bf8041e537da0e9235763ca",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">军事战术</th></tr><tr><th scope=\"row\" class=\"navbox-group\">基本战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力运用（页面不存在）\">火力</a></li> <li><a title=\"侦察与监视（页面不存在）\">侦察</a></li> <li><a title=\"协同作战（页面不存在）\">协同</a></li> <li><a title=\"步兵战术（页面不存在）\">步兵战术</a></li> <li><a title=\"装甲战术（页面不存在）\">装甲战术</a></li> <li><a title=\"炮兵支援（页面不存在）\">炮兵支援</a></li> <li><a title=\"空中支援（页面不存在）\">空中支援</a></li> <li><a title=\"密接空中支援\">近距离空中支援</a></li> <li><a>制空权</a></li> <li><a>战术轰炸</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">特殊地形战术</th><td class=\"navbox-list\"> <ul><li><a title=\"城镇战\">城市战</a></li> <li><a>山地战</a></li> <li><a>丛林战</a></li> <li><a title=\"沙漠战（页面不存在）\">沙漠战</a></li> <li><a title=\"寒带战（页面不存在）\">寒带战</a></li> <li><a title=\"水面战术（页面不存在）\">海上作战</a></li> <li><a>反潜作战</a></li> <li><a title=\"两栖突击（页面不存在）\">两栖作战</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">机动与攻防战术</th><td class=\"navbox-list\"> <ul><li><a title=\"包围\">包围战</a></li> <li><a>侧翼机动</a></li> <li><a title=\"突穿（页面不存在）\">突穿</a></li> <li><a title=\"迂回（页面不存在）\">迂回</a></li> <li><a title=\"防御阵地（页面不存在）\">防御</a></li> <li><a>主动式防御</a></li> <li><a>反击</a></li> <li><a title=\"袭击\">突袭</a></li> <li><a title=\"埋伏\">伏击</a></li> <li><a>闪电战</a></li> <li><a>游击战</a></li> <li><a title=\"反游击战（页面不存在）\">反游击战</a></li> <li><a>机动战</a></li> <li><a>密集攻击</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">支援与辅助战术</th><td class=\"navbox-list\"> <ul><li><a title=\"电子作战\">电子战</a></li> <li><a>无人机作战</a></li> <li><a title=\"情报支援（页面不存在）\">情报</a></li> <li><a title=\"心理战\">心理作战</a></li> <li><a title=\"错误资讯\">假讯息</a></li> <li><a title=\"欺敌（页面不存在）\">欺敌</a></li> <li><a title=\"军事伪装\">伪装</a></li> <li><a>低可侦测性技术</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">战略与高阶手段</th><td class=\"navbox-list\"> <ul><li><a>战略轰炸</a></li> <li><a>以战养战</a></li> <li><a>斩首行动</a></li> <li><a>非对称作战</a></li> <li><a>封锁</a></li> <li><a>反介入/区域拒止</a></li> <li><a>力量投射</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">其他常见战术</th><td class=\"navbox-list\"> <ul><li><a title=\"火力压制（页面不存在）\">火力压制</a></li> <li><a>纵深防御</a></li> <li><a>消耗战</a></li> <li><a title=\"夜间作战\">夜战</a></li> <li><a title=\"反装甲战术（页面不存在）\">反装甲战术</a></li> <li><a>特种作战</a></li> <li><a title=\"反恐战术（页面不存在）\">反恐战术</a></li> <li><a title=\"空降作战（页面不存在）\">空降作战</a></li> <li><a title=\"撤退\">撤离/撤退</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"> <ul><li> <b><a title=\"Category:军事战术\">分类:军事战术</a></b></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

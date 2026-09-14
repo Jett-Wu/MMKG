@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "185th Aviation Regiment",
+    "keyword": "185th Aviation Regiment",
+    "qid": "Q65081411"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "185th Aviation Regiment (United States)",
+    "article_title": "185th Aviation Regiment (United States)",
+    "page_id": 60183605,
+    "revision_id": 1197775765,
+    "revision_time": "2024-01-21T22:18:11Z",
+    "revision_sha1": "8e4109068c456729a565d2904810cdf69557e277",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1197775765",
+    "collected_at": "2026-08-21T00:07:02+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">185th Aviation Regiment (United States)</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">185th Aviation Regiment</th></tr><tr><th scope=\"row\">Country</th><td>United States</td></tr><tr><th scope=\"row\">Branch</th><td><a>United States Army Aviation Branch</a></td></tr><tr><th scope=\"row\">Type</th><td>Aviation</td></tr><tr><th colspan=\"2\">Aircraft flown</th></tr><tr><th scope=\"row\"><a>Utility helicopter</a></th><td><a title=\"Sikorsky UH-60 Black Hawk\">UH-60L Black Hawk</a></td></tr></tbody></table> <p><b>185th Aviation Regiment</b> is an <a title=\"Aviation\">aviation</a> <a title=\"Regiment\">regiment</a> of the <a>United States Army</a>. </p> <h2>Structure</h2> <ul><li>1st Battalion <ul><li>Headquarters and Headquarters Company <ul><li>Detachment 2 at Army Aviation Support Facility #1, <a>Barrow County Airport</a> (<a title=\"Georgia Army National Guard\">GA ARNG</a>)</li></ul></li> <li>Company A (UH-60)</li> <li>Company C (UH-60) at Army Aviation Support Facility #1, Barrow County Airport (GA ARNG)</li> <li>Company D (UH-60) <ul><li>Detachment 2 at Army Aviation Support Facility #1, Barrow County Airport (GA ARNG)</li></ul></li> <li>Company E <ul><li>Detachment 2 at Army Aviation Support Facility #1, Barrow County Airport (GA ARNG)</li></ul></li></ul></li></ul> <h2>References</h2>",
+    "navboxes": []
+  }
+}

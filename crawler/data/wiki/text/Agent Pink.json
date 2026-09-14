@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "粉剂",
+    "keyword": "粉剂",
+    "qid": "Q392744"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Agent Pink",
+    "article_title": "Agent Pink",
+    "page_id": 3015704,
+    "revision_id": 1354038216,
+    "revision_time": "2026-05-13T23:12:57Z",
+    "revision_sha1": "776b10de6b44b877f42093671e7ba4ccd15bc266",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1354038216",
+    "collected_at": "2026-08-20T23:12:20+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Agent Pink</span></span>",
+    "html": "<figure><figcaption>Ranch Hand UC-123B spraying defoliant in 1962</figcaption></figure> <p><b>Agent Pink</b> is the code name for a powerful <a title=\"Herbicide\">herbicide</a> and <a title=\"Defoliant\">defoliant</a> used by the <a>U.S. military</a> in its <a title=\"Herbicidal warfare\">herbicidal warfare</a> program during the <a>Vietnam War</a>. The name comes from the pink stripe painted on the barrels to identify the contents. Largely inspired by the British use of <a title=\"Herbicides\">herbicides</a> and <a title=\"Defoliants\">defoliants</a> during the <a>Malayan Emergency</a>, it was one of the <a title=\"Rainbow herbicides\">rainbow herbicides</a> that included the more infamous <a>Agent Orange</a>. Agent Pink was only used during the early \"testing\" stages of the spraying program before 1964. </p><p>Agent Pink's only active ingredient was <a>2,4,5-trichlorophenoxyacetic acid</a> (2,4,5-T), one of the common <a title=\"Phenoxy herbicide\">phenoxy herbicides</a> of the era. Agent Pink contained about 60%–40% of this active substance. Even prior to <a>Operation Ranch Hand</a> (1962–1971) it was known that a <a title=\"Polychlorinated dibenzodioxins\">dioxin</a>, <a title=\"Tetrachlorodibenzodioxin\">2,3,7,8-tetrachlorodibenzo-para-dioxin</a> (TCDD), is produced as a byproduct of the manufacture of 2,4,5-T, and was present in any of the herbicides that used it, but to greater proportion in the earlier Agents, such as Pink. </p><p>A 2003 <i><a title=\"Nature (journal)\">Nature</a></i> paper by Stellman et al., which re-apprised the average TCDD content of Agent Orange from the 3 <a title=\"Parts per million\">ppm</a> that USAF had reported to a level of 13 ppm, also estimated that Agent Pink may have had 65.5 ppm of TCDD on average. The comparatively smaller amounts of Agent Pink and <a>Agent Purple</a>, with the spraying of 50,312 L (11,067 imp gal; 13,291 US gal) of Agent Pink is documented, but an additional 413,852 L (91,035 imp gal; 109,328 US gal) appear on procurement records, probably depositing a larger percentage of the total dioxin. </p> <h2>References</h2>",
+    "navboxes": [
+      {
+        "title": "Rainbow Herbicides",
+        "format": "text/html",
+        "sha256": "23d5d0ece0c46147b5bb1a051693fb1e22cbb643eb2881a1e88f3fa2bf793cbb",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>Rainbow Herbicides</a></th></tr><tr><td colspan=\"2\" class=\"navbox-list\"> <ul><li><a>Agent Orange</a></li> <li><a>Agent Purple</a></li> <li><a>Agent Pink</a></li> <li><a>Agent Green</a></li> <li><a>Agent Blue</a></li> <li><a>Agent White</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

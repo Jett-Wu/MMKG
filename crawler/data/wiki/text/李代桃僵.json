@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "李代桃僵",
+    "keyword": "李代桃僵",
+    "qid": "Q4922642"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "李代桃僵",
+    "article_title": "李代桃僵",
+    "page_id": 536388,
+    "revision_id": 80033720,
+    "revision_time": "2023-12-08T00:38:11Z",
+    "revision_sha1": "f8a0b8704e0da5d925c10f241c862d8fd08eb71d",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=80033720&variant=zh-cn",
+    "collected_at": "2026-08-20T08:25:00+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">李代桃僵</span></span>",
+    "html": "<p><b>李代桃僵</b>是<a>兵法</a><a>三十六计</a>的第十一计。 </p><p>原文为：“势必有损，损阴则益阳。”谓当战局发展必然会有损失时，要舍得局部的损失，以换取全局的胜利，即所谓“弃车保帅”。 </p> <h2>按语</h2> <p>僵：枯死。李树代替桃树而死。原比喻兄弟<b>互相爱护</b>互相帮助。(另: 原用以讽刺兄弟间<b>不能互助互爱</b>) </p><p><b>后转用</b>来比喻互相顶替或代人受过。 </p><p>李树代替桃树受虫咬而枯死，<b>用以讽刺兄弟间不能互助互爱</b>。典出宋书·卷二十一·乐志三：桃生露井上，李树生桃傍，虫来啮桃根，李树代桃僵。<b>树木身相代，兄弟还相忘！</b>后比喻以此代彼或代人受过。二刻拍案惊奇·卷三十八：李代桃僵，羊易牛死。世上冤情，最不易理。亦作僵李代桃。 </p> <h2>典故</h2> <p>南宋·郭茂倩《乐府诗集·鸡鸣》：“桃在露井上，李树在桃旁，虫来啮桃根，李树代桃僵。树木身相代，兄弟还相忘！” </p> <h2>参考文献</h2>",
+    "navboxes": [
+      {
+        "title": "三十六计",
+        "format": "text/html",
+        "sha256": "10cf34cb46dcadc00ed49fcce9058c4ba7a73e372dd572813522b08cdf29531a",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\"><a>三十六计</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">胜战计</th><td class=\"navbox-list\"> <ul><li> 一 <a>瞒天过海</a></li> <li> 二 <a>围魏救赵</a></li> <li> 三 <a>借刀杀人</a></li> <li> 四 <a>以逸待劳</a></li> <li> 五 <a>趁火打劫</a></li> <li> 六 <a>声东击西</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">敌战计</th><td class=\"navbox-list\"> <ul><li> 七 <a>无中生有</a></li> <li> 八 <a>暗渡陈仓</a></li> <li> 九 <a>隔岸观火</a></li> <li> 十 <a>笑里藏刀</a></li> <li> 十一 <a>李代桃僵</a></li> <li> 十二 <a>顺手牵羊</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">攻战计</th><td class=\"navbox-list\"> <ul><li> 十三 <a>打草惊蛇</a></li> <li> 十四 <a title=\"借尸还魂 (兵法)\">借尸还魂</a></li> <li> 十五 <a>调虎离山</a></li> <li> 十六 <a>欲擒故纵</a></li> <li> 十七 <a>抛砖引玉</a></li> <li> 十八 <a>擒贼擒王</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">混战计</th><td class=\"navbox-list\"> <ul><li> 十九 <a>釜底抽薪</a></li> <li> 二十 <a>浑水摸鱼</a></li> <li> 二一 <a>金蝉脱壳</a></li> <li> 二二 <a>关门捉贼</a></li> <li> 二三 <a>远交近攻</a></li> <li> 二四 <a>假道伐虢</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">并战计</th><td class=\"navbox-list\"> <ul><li> 二五 <a>偷梁换柱</a></li> <li> 二六 <a>指桑骂槐</a></li> <li> 二七 <a>假痴不癫</a></li> <li> 二八 <a>上屋抽梯</a></li> <li> 二九 <a>树上开花</a></li> <li> 三十 <a>反客为主</a></li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">败战计</th><td class=\"navbox-list\"> <ul><li> 三一 <a>美人计</a> </li> <li> 三二 <a>空城计</a> </li> <li> 三三 <a>反间计</a> </li> <li> 三四 <a>苦肉计</a> </li> <li> 三五 <a>连环计</a> </li> <li> 三六 <a>走为上计</a></li></ul> </td></tr></tbody></table>"
+      }
+    ]
+  }
+}

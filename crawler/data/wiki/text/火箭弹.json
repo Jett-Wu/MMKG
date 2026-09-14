@@ -1,0 +1,36 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "火箭弹",
+    "keyword": "火箭弹",
+    "qid": "Q2037215"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "火箭弹",
+    "article_title": "火箭弹",
+    "page_id": 19520,
+    "revision_id": 90505144,
+    "revision_time": "2025-12-05T12:07:57Z",
+    "revision_sha1": "7b6b1a2a00b5ef4ef7ce26df761b2d08575b32af",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=90505144&variant=zh-cn",
+    "collected_at": "2026-08-21T00:00:55+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">火箭弹</span></span>",
+    "html": "<figure><figcaption><a>德国联邦国防军陆军</a>的<a title=\"铁拳三型火箭筒\">铁拳3火箭弹发射器</a></figcaption></figure> <p><b>火箭弹</b>又称<b>喷进弹</b>，是靠自身携带的燃料在<a>火箭发动机</a>燃烧产生的动力推进下投掷弹头，它主要靠<a>火箭弹发射器</a>或<a>火箭炮</a>发射，它主要用于压制、杀伤对方的有生目标或其他设施。它通常由战斗部、动力推进系统和飞行稳定装置组成。 </p> <h2>历史</h2> <p>12世纪中叶的<a>中国</a><a>宋朝</a>就已经发明了以<a>黑火药</a>为动力源的火箭弹。当时的战斗部多由可燃烧的物体在发射前点燃后，以纵火的形式杀伤对方。19世纪初，英国人W·康格里夫研制发射成功了第一枚具有现代军事用途特征的火箭弹，射程只有2.5公里。在<a>第二次世界大战</a>中，<a>纳粹德国</a>的<a>V-1</a>/<a>V-2</a>系列火箭。攻击了远在英吉利海峡对岸的伦敦。 </p><p>由于火箭弹的射击精度比较低，在20世纪40年代末，火箭弹被装上了制导系统，大大提高了对目标的命中率。从而产生了一种划时代的新武器——<a>导弹</a>。同时部分反坦克火箭弹发射器仍然在在军队中服役，例如<a>中华人民共和国</a>的<a>89式火箭筒</a>、美国的<a title=\"M72轻型反装甲武器\">M72火箭筒</a>、新加坡的<a>斗牛士火箭筒</a>等。 </p> <h2>参见</h2> <ul><li><a>火箭弹发射器</a></li> <li><a>火箭筒</a></li> <li><a>火箭炮</a></li> <li><a>多管火箭炮</a></li> <li><a>S-5航空火箭弹</a></li> <li><a>S-8航空火箭弹</a></li> <li><a>S-13航空火箭弹</a></li> <li><a>S-24航空火箭弹</a></li> <li><a>S-25航空火箭弹</a></li></ul> <h2>注释</h2>",
+    "navboxes": [
+      {
+        "title": "各种类型导弹",
+        "format": "text/html",
+        "sha256": "12f6fe8e30a44da4b93cddd0afe43a7f2aaf9e4f50cc151819cd03c93e4744e2",
+        "html": "<table><tbody><tr><th scope=\"col\" class=\"navbox-title\" colspan=\"2\">各种类型<a>导弹</a></th></tr><tr><th scope=\"row\" class=\"navbox-group\">依发射平台<br>分类</th><td class=\"navbox-list\"> <ul><li><a>巡航导弹</a> <ul><li><a title=\"陆射巡航导弹（页面不存在）\">陆射巡航导弹</a>（GLCM）</li></ul></li> <li><a>面对空导弹</a>（SAM） <ul><li><a>便携式防空导弹</a></li></ul></li> <li><a>面对面导弹</a>（SSM） <ul><li><a>舰对舰导弹</a></li> <li><a>战术弹道导弹</a>（TBM）</li> <li><a>弹道导弹</a> <ul><li><a>战区弹道导弹</a>（TBM）</li></ul></li> <li><a>洲际弹道导弹</a>（ICBM）</li> <li><a>远程弹道导弹</a>（IRBM）</li> <li><a>中程弹道导弹</a>（MRBM）</li> <li><a>短程弹道导弹</a>（SRBM）</li></ul></li> <li><a>空对空导弹</a>（AAM） <ul><li><a title=\"超视距作战\">超视距导弹</a></li></ul></li> <li><a>空对面导弹</a>（ASM） <ul><li><a>空射弹道导弹</a>（ALBM）</li> <li><a>空射巡航导弹</a>（ALCM）</li> <li><a>空对舰导弹</a></li></ul></li> <li><a>潜射弹道导弹</a>（SLBM）</li> <li><a>潜射巡航导弹</a>（SLCM）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依攻击目标<br>分类</th><td class=\"navbox-list\"> <ul><li><a>反弹道导弹</a>（ABM）</li> <li><a>反辐射导弹</a>（ARM）</li> <li><a>反卫星武器</a>（ASAT）</li> <li><a>反舰弹道导弹</a>（ASBM）</li> <li><a>反舰导弹</a>（AShM）</li> <li><a>反潜导弹</a>（ASuM）</li> <li><a title=\"反坦克导弹\">反战车导弹</a>（ATGM）</li> <li><a title=\"对地攻击导弹（页面不存在）\">对地攻击导弹</a>（LAM）</li> <li><a title=\"便携式防空导弹\">人携式防空导弹系统</a>（MANPADS）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">依<a>导弹制导</a><br>方式分类</th><td class=\"navbox-list\"> <ul><li><a>无导引</a></li> <li><a>雷达导引</a> <ul><li><a>雷达高度计</a></li> <li><a>主动雷达导引</a>（ARH）</li> <li><a title=\"半主动雷达制导\">半主动雷达导引</a>（SARH）</li> <li><a title=\"被动雷达（页面不存在）\">被动雷达</a></li></ul></li> <li><a title=\"导弹制导\">被动导引</a></li> <li><a title=\"经导弹中继导引（页面不存在）\">经导弹中继导引</a>（TVM）</li> <li><a title=\"反辐射导弹\">反辐射导引</a></li> <li><a title=\"指令导引（页面不存在）\">指令导引</a></li> <li><a title=\"视线内指令导引（页面不存在）\">视线内指令导引</a>（CLOS）</li> <li><a title=\"视线外指令导引（页面不存在）\">视线外指令导引</a>（COLOS）</li> <li><a title=\"手动瞄准线指令\">人工视线内指令导引</a>（MCLOS）</li> <li><a title=\"瞄准线半自动指令\">半自动视线内指令导引</a>（SACLOS）</li> <li><a title=\"全自动视线内指令导引（页面不存在）\">全自动视线内指令导引</a>（ACLOS）</li> <li><a>比例导引</a></li> <li><a>追踪导引</a></li> <li><a title=\"乘波导引\">波束导引</a>（LOSBR）</li> <li><a>红外线导引</a></li> <li><a title=\"激光导引（页面不存在）\">激光导引</a></li> <li><a title=\"有线导引导弹\">有线导引</a></li> <li><a title=\"导引炸弹\">卫星导引</a> <ul><li><a>全球定位系统</a>（GPS）</li> <li><a>格洛纳斯系统</a></li></ul></li> <li><a title=\"惯性导航系统\">惯性导引</a></li> <li><a title=\"星光-惯性导引（页面不存在）\">星光-惯性导引</a></li> <li>地形导引 <ul><li><a title=\"地形比对导航（页面不存在）\">地形比对导航</a></li> <li><a title=\"数位场景比对相关（页面不存在）\">数位场景比对相关</a></li></ul></li> <li><a title=\"自动目标识别\">自动目标辨识</a>（ATR）</li> <li><a>无线电导引</a></li> <li><a>电视导引</a></li> <li><a title=\"对比导引头（页面不存在）\">对比导引头</a></li> <li><a>预测视线导引</a>（PLOS）</li></ul> </td></tr><tr><th scope=\"row\" class=\"navbox-group\">相关列表</th><td class=\"navbox-list\"> <ul><li><a title=\"军用火箭列表（页面不存在）\">军用火箭列表</a></li> <li><a title=\"导弹列表（页面不存在）\">导弹列表</a></li> <li><a title=\"各国导弹列表（页面不存在）\">各国导弹列表</a></li> <li><a title=\"反舰导弹列表（页面不存在）\">反舰导弹列表</a></li> <li><a title=\"反战车导弹列表（页面不存在）\">反战车导弹列表</a></li> <li><a title=\"洲际弹道导弹列表（页面不存在）\">洲际弹道导弹列表</a></li> <li><a title=\"地对空导弹列表（页面不存在）\">地对空导弹列表</a></li></ul> </td></tr><tr><td class=\"navbox-abovebelow\" colspan=\"2\"><i>另见：</i> <a>探空火箭</a></td></tr></tbody></table>"
+      }
+    ]
+  }
+}

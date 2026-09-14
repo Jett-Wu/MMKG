@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "可塑炸药",
+    "keyword": "可塑炸药",
+    "qid": "Q898359"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "塑性炸药",
+    "article_title": "塑性炸药",
+    "page_id": 1188061,
+    "revision_id": 91063401,
+    "revision_time": "2026-01-11T02:07:20Z",
+    "revision_sha1": "4eb32e4af3b3ad6a86b4061a4d449095231dd15f",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=91063401&variant=zh-cn",
+    "collected_at": "2026-08-20T22:51:19+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "塑性炸药",
+    "html": "<figure><figcaption>白色块状物为塑性炸药</figcaption></figure> <p><b>塑性炸药</b>（英文：Plastic explosive）是一种可塑性高、呈黏土状的高能炸药配方，可依需要塑形成不同形状。其特性来自高能炸药与<a>塑化剂</a>、黏结剂的结合，使其在常温下具有良好的可塑性与防水性。 </p><p>常见的军用塑性炸药包括<a title=\"C4炸药\">C4</a>等型号，不同产品的成分与比例会因制造方式而有所差异。塑性炸药在一般情况下对撞击与火焰不敏感，通常需要配合起爆装置才能引爆。 </p><p>由于塑性炸药本身不含金属，早期安检技术较难以<a title=\"金属探测器\">金属探测</a>方式发现，因此曾被不法分子利用。1988年12月21日发生的<a>洛克比空难</a>，即涉及以塑性炸药制成的爆炸装置。 </p> <h2>相关条目</h2> <ul><li><a>黏着榴弹</a></li></ul> <h2>参考来源</h2>",
+    "navboxes": []
+  }
+}

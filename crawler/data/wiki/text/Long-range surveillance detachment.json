@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "Long Range Surveillance Detachment",
+    "keyword": "Long Range Surveillance Detachment",
+    "qid": "Q6673157"
+  },
+  "source": {
+    "site": "enwiki",
+    "source_name": "英文维基百科",
+    "language": "en",
+    "language_name": "英文",
+    "requested_title": "Long-range surveillance detachment",
+    "article_title": "Long-range surveillance detachment",
+    "page_id": 8750107,
+    "revision_id": 1368793878,
+    "revision_time": "2026-08-11T03:32:48Z",
+    "revision_sha1": "cc9b42dde76208cec90868fcdffa78d8433473b6",
+    "url": "https://en.wikipedia.org/w/index.php?oldid=1368793878",
+    "collected_at": "2026-08-20T23:51:35+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"en\" dir=\"ltr\"><span class=\"mw-page-title-main\">Long-range surveillance detachment</span></span>",
+    "html": "<p>The <a>United States Army</a> <b>long range surveillance detachment (LRSD)</b> is organized as a detachment organic to the <a title=\"Military intelligence\">military intelligence</a> <a title=\"Battalion\">battalion</a> at <a title=\"Division (military)\">division</a> level for the purpose of <a title=\"Long-range surveillance\">long-range surveillance</a>. The LRSD's are organized into a headquarters section, communications section (two base radio stations), and six surveillance teams. (Light division LRS detachments only have four surveillance teams.) The leaders are <a title=\"United States Army Airborne School\">airborne</a> and <a title=\"Ranger School\">Ranger</a> qualified. All other personnel in the detachment are airborne qualified. Most active Army LRSDs were inactivated in September 2005, with the notable exceptions 173rd Airborne's LRSD which was deactivated in 2006 and the 82nd Airborne's LRSD, which was converted to <a title=\"Pathfinder (military)\">Pathfinders</a> in 2008, and most <a>Army National Guard</a> units were inactivated in September 2008; remaining units were reflagged and redesignated as <a title=\"Dismounted reconnaissance troop\">dismounted reconnaissance troops</a> (typically designated Troop C) within the brigade's <a title=\"Reconnaissance, surveillance, and target acquisition\">RSTA squadron</a> by 2011. </p> <h2>Headquarters section</h2> <p>This section contains the personnel necessary for command and control of the detachment. </p> <h2>Communications section</h2> <p>Paratroopers assigned to the Communications section ensure expeditious processing of all message traffic. The two <a title=\"Base station\">base stations</a> maintain communication with deployed teams and have the capability to deploy and operate radio-relay sites if needed. The section trains all personnel in the unit on proper communications procedures and operation of communications equipment. Personnel in the communications section also receive training on infantry tactics and reconnaissance and surveillance. Personnel assigned to the section can also attend Pathfinder, Air Assault, Ranger, and other military courses. At times, members of the section will augment LRS teams on certain operations or due to manpower shortages. The LRS-D may be augmented with a base station from the Corps LRS-C if dictated by operational requirements, equipment shortages, or maintenance problems. </p> <h2>Surveillance teams (LRS teams)</h2> <p>Each team consists of a team leader, an assistant team leader, senior scout observer, scout observer, alternate radio telephone operator (ARTO) and a radio telephone operator (<a title=\"Radiotelephone\">RATELO</a>). The teams obtain and report information about enemy forces within their assigned areas. They can operate independently with little or no external support in all environments. They are lightly armed with limited self-defense capabilities. To be easily transportable, they are equipped with lightweight, man-portable equipment. The teams are limited by the amount of weight that they can carry or cache. The rucksacks used by the 82nd LRSD in Afghanistan during OEF VIII often weighed over 100lbs. </p> <h2>See also</h2> <ul><li><a>Long-range reconnaissance patrol</a></li> <li><a>Long-range surveillance</a></li> <li><a>Long-range surveillance company</a></li> <li><a title=\"United States Army Reconnaissance and Surveillance Leaders Course\">Reconnaissance and Surveillance Leaders Course</a></li></ul> <h2>References</h2> <h2>External links</h2> <ul><li><a href=\"http://pdf.textfiles.com/manuals/MILITARY/united_states_army_fm_7-93%20-%203_october_1995.pdf\">US Army doctrine FM 7-93</a></li></ul>",
+    "navboxes": []
+  }
+}

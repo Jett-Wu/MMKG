@@ -1,0 +1,29 @@
+{
+  "schema_version": 3,
+  "entity": {
+    "name": "地雷战",
+    "keyword": "地雷战",
+    "qid": "Q17500516"
+  },
+  "source": {
+    "site": "zhwiki",
+    "source_name": "中文维基百科",
+    "language": "zh-cn",
+    "language_name": "简体中文（中文维基官方zh-cn转换）",
+    "requested_title": "地雷战",
+    "article_title": "地雷战",
+    "page_id": 4013783,
+    "revision_id": 93455804,
+    "revision_time": "2026-07-14T08:17:45Z",
+    "revision_sha1": "6b4a4cb3221ce431c55c21fab91f557eee210599",
+    "url": "https://zh.wikipedia.org/w/index.php?oldid=93455804&variant=zh-cn",
+    "collected_at": "2026-08-21T04:15:59+00:00"
+  },
+  "content": {
+    "format": "text/html",
+    "article_body_only": true,
+    "display_title_html": "<span lang=\"zh-Hans-CN\" dir=\"ltr\"><span class=\"mw-page-title-main\">地雷战</span></span>",
+    "html": "<table class=\"infobox\"><tbody><tr><th colspan=\"2\">地雷战</th></tr><tr><th colspan=\"2\">基本资料</th></tr><tr><th scope=\"row\">导演</th><td><a title=\"唐英奇（页面不存在）\">唐英奇</a><br><a>徐达</a><br><a title=\"吴健海（页面不存在）\">吴健海</a></td></tr><tr><th scope=\"row\">主演</th><td><a title=\"白大均（页面不存在）\">白大均</a><br><a title=\"董元夫（页面不存在）\">董元夫</a><br><a title=\"张长瑞（页面不存在）\">张长瑞</a><br><a title=\"吴健海（页面不存在）\">吴健海</a></td></tr><tr><th scope=\"row\">制片商</th><td><a>八一电影制片厂</a></td></tr><tr><th scope=\"row\">片长</th><td>97分钟</td></tr><tr><th scope=\"row\">产地</th><td>中国</td></tr><tr><th scope=\"row\">语言</th><td><a>汉语</a></td></tr><tr><th colspan=\"2\">上映及发行</th></tr><tr><th scope=\"row\">上映日期</th><td>1962年</td></tr></tbody></table> <p><b>《地雷战》</b>，<a title=\"中华人民共和国\">中国</a>电影，1962年，<a>八一电影制片厂</a>以<a title=\"海阳市\">海阳</a>地雷战真实历史为背景，在海阳拍摄了军事教育片《地雷战》。同年上映，全国观众家喻户晓。主演白大均、董元夫等。该片在1974年的第14届<a>维也纳国际电影节</a>获纪念奖。 </p> <h2>情节概述</h2> <p>1942年<a>抗战</a>时期，<a>胶东抗日根据地</a>赵家庄等村庄，为应对日军扫荡，雷主任与民兵队长赵虎等人利用地雷作战，沉重打击了来犯之敌。 </p> <h2>评价</h2> <p>在《<a>中国青年报</a>》2015年的一次调查中，有四成受访者认为《地雷战》是“最经典的抗战剧”。 </p> <h2>参考文献</h2> <h2>相关条目</h2> <ul><li><a title=\"地道战 (电影)\">地道战</a></li> <li><a>赵疃地雷战遗址</a></li></ul>",
+    "navboxes": []
+  }
+}
